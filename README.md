@@ -1,8 +1,8 @@
-# Sarangsho Engine
+# Nirjas News Engine
 
-A greenfield editorial-intelligence and learning-content engine for Sarangsho Plus.
+A greenfield editorial-intelligence and learning-content engine for Nirjas.
 
-This is not a fork, port, or renamed copy of the previous Sarangsho pipeline. Existing repositories are reference-only and remain unchanged.
+This is not a fork, port, or renamed copy of the previous Nirjas pipeline. Existing repositories are reference-only and remain unchanged.
 
 ## Mission
 

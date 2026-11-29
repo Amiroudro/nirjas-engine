@@ -1,6 +1,6 @@
 import pytest
 
-from sngso_engine.contracts import ContractValidationError, load_schema, validate_payload
+from nirjas_engine.contracts import ContractValidationError, load_schema, validate_payload
 
 
 def test_runtime_loader_loads_known_contract() -> None:

@@ -1,6 +1,6 @@
 import pytest
 
-from sngso_engine.canonical import canonical_json_bytes, sha256_fingerprint
+from nirjas_engine.canonical import canonical_json_bytes, sha256_fingerprint
 
 
 def test_object_key_order_does_not_change_fingerprint() -> None:

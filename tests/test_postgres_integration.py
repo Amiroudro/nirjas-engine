@@ -12,13 +12,13 @@ import pytest
 psycopg = pytest.importorskip("psycopg")
 from psycopg import sql
 
-from sngso_engine.canonical import canonical_json_bytes, sha256_fingerprint
-from sngso_engine.audit_chain_reconciliation import compare_sqlite_postgres_audit_chains
-from sngso_engine.postgres_audit import append_audit_event
-from sngso_engine.postgres_migration_runner import apply_postgres_migrations
-from sngso_engine.postgres_target_inspection import inspect_postgres_import_target
-from sngso_engine.postgres_import_preflight import inspect_empty_import_target
-from sngso_engine.postgres_transaction import run_atomic
+from nirjas_engine.canonical import canonical_json_bytes, sha256_fingerprint
+from nirjas_engine.audit_chain_reconciliation import compare_sqlite_postgres_audit_chains
+from nirjas_engine.postgres_audit import append_audit_event
+from nirjas_engine.postgres_migration_runner import apply_postgres_migrations
+from nirjas_engine.postgres_target_inspection import inspect_postgres_import_target
+from nirjas_engine.postgres_import_preflight import inspect_empty_import_target
+from nirjas_engine.postgres_transaction import run_atomic
 
 
 @pytest.fixture
@@ -27,7 +27,7 @@ def postgres_schema():
     if not dsn:
         pytest.skip("TEST_POSTGRES_DSN is not configured")
 
-    schema = "sngso_test_" + uuid.uuid4().hex
+    schema = "nirjas_test_" + uuid.uuid4().hex
     with psycopg.connect(dsn, autocommit=True) as admin:
         admin.execute(sql.SQL("CREATE SCHEMA {}").format(sql.Identifier(schema)))
 
@@ -1389,7 +1389,7 @@ def test_postgres_audit_event_and_head_roll_back_together(postgres_schema):
 
 def test_postgres_default_runtime_role_cannot_mutate_audit_storage(postgres_schema):
     connect = postgres_schema
-    role_name = "sngso_audit_reader_" + uuid.uuid4().hex[:12]
+    role_name = "nirjas_audit_reader_" + uuid.uuid4().hex[:12]
     schema_name = None
     try:
         with connect() as owner:
@@ -1448,7 +1448,7 @@ def test_postgres_default_runtime_role_cannot_mutate_audit_storage(postgres_sche
 
 def test_postgres_runtime_writer_can_append_but_cannot_rewrite_audit_head(postgres_schema):
     connect = postgres_schema
-    role_name = "sngso_audit_writer_" + uuid.uuid4().hex[:12]
+    role_name = "nirjas_audit_writer_" + uuid.uuid4().hex[:12]
     schema_name = None
     try:
         with connect() as owner:
@@ -2400,13 +2400,13 @@ def test_postgres_domain_record_updates_require_monotonic_revisions_and_snapshot
 
 def _seed_atomic_staging_case(connection):
     from datetime import datetime, timedelta, timezone
-    from sngso_engine.benchmark_access import AuthenticatedIdentity
+    from nirjas_engine.benchmark_access import AuthenticatedIdentity
 
     now = datetime(2026, 11, 23, 0, 4, tzinfo=timezone.utc)
     operator_identity = AuthenticatedIdentity(
         principal_id="principal:atomic-operator",
         issuer="https://identity.example",
-        audience="sarangsho-editorial",
+        audience="nirjas-editorial",
         authenticated_at=now - timedelta(minutes=1),
         expires_at=now + timedelta(minutes=30),
         session_id="principal:atomic-operator-session",
@@ -2486,7 +2486,7 @@ def _seed_atomic_staging_case(connection):
     )
     identity_attestation = {
         "issuer": "https://identity.example",
-        "audience": "sarangsho-editorial",
+        "audience": "nirjas-editorial",
         "subject": "oidc|principal:atomic-approver",
         "authenticated_at": (now - timedelta(minutes=1)).isoformat(),
         "expires_at": (now + timedelta(minutes=30)).isoformat(),
@@ -2573,7 +2573,7 @@ def _seed_atomic_staging_case(connection):
 
 
 def test_postgres_atomic_staging_commits_event_state_and_global_audit_together(postgres_schema):
-    from sngso_engine.postgres_edition_staging import stage_edition_export
+    from nirjas_engine.postgres_edition_staging import stage_edition_export
 
     connect = postgres_schema
     with connect() as connection:
@@ -2611,7 +2611,7 @@ def test_postgres_atomic_staging_commits_event_state_and_global_audit_together(p
 def test_postgres_atomic_staging_rolls_back_event_and_state_if_audit_append_fails(
     postgres_schema, monkeypatch
 ):
-    import sngso_engine.postgres_edition_staging as staging
+    import nirjas_engine.postgres_edition_staging as staging
 
     connect = postgres_schema
     with connect() as connection:
@@ -2647,7 +2647,7 @@ def test_postgres_atomic_staging_rolls_back_event_and_state_if_audit_append_fail
 
 
 def test_postgres_atomic_staging_rejects_stale_state_before_reverification(postgres_schema):
-    from sngso_engine.postgres_edition_staging import (
+    from nirjas_engine.postgres_edition_staging import (
         PostgresStagingError, stage_edition_export,
     )
 
@@ -2672,7 +2672,7 @@ def test_postgres_atomic_staging_rejects_stale_state_before_reverification(postg
 
 
 def _attempt_atomic_stage(connect, identity, now, package, event_id):
-    from sngso_engine.postgres_edition_staging import (
+    from nirjas_engine.postgres_edition_staging import (
         PostgresStagingError, stage_edition_export,
     )
     with connect() as connection:
@@ -2731,7 +2731,7 @@ def test_postgres_atomic_staging_serializes_competing_promotions(postgres_schema
 
 
 def test_postgres_atomic_staging_rollback_restores_prior_export_and_tracks_lkg(postgres_schema):
-    from sngso_engine.postgres_edition_staging import stage_edition_export
+    from nirjas_engine.postgres_edition_staging import stage_edition_export
 
     connect = postgres_schema
     with connect() as connection:
@@ -2892,7 +2892,7 @@ def _seed_postgres_permission_case(connection):
 
 def test_postgres_staging_permission_evaluator_locks_and_checks_relational_evidence(postgres_schema):
     from datetime import datetime, timezone
-    from sngso_engine.postgres_permission_read import evaluate_postgres_grant_for_staging
+    from nirjas_engine.postgres_permission_read import evaluate_postgres_grant_for_staging
 
     connect = postgres_schema
     evaluation_time = datetime(2026, 11, 23, 0, 4, tzinfo=timezone.utc)
@@ -2948,7 +2948,7 @@ def test_postgres_staging_permission_evaluator_locks_and_checks_relational_evide
 
 
 def test_postgres_edition_read_view_uses_transaction_cursor_and_checks_revision_heads(postgres_schema):
-    from sngso_engine.postgres_edition_read import (
+    from nirjas_engine.postgres_edition_read import (
         PostgresEditionReadAdapterError, PostgresEditionReadAdapterIncomplete,
         PostgresEditionRegistryReadView,
     )
@@ -3286,7 +3286,7 @@ def test_postgres_edition_read_view_uses_transaction_cursor_and_checks_revision_
         assert lease["worker_id"] == "worker:read-view"
         assert lease["fencing_token"] == 1
         assert lease["history"][0]["revision"] == 1
-        from sngso_engine.registry import SQLiteRegistry
+        from nirjas_engine.registry import SQLiteRegistry
         sqlite_registry = SQLiteRegistry(":memory:")
         sqlite_registry._connection.execute(
             "INSERT INTO domain_records "
@@ -3423,7 +3423,7 @@ def test_postgres_edition_read_view_uses_transaction_cursor_and_checks_revision_
 
 
 def test_postgres_staging_reverifier_requires_exact_snapshot_and_quality_ports():
-    from sngso_engine.postgres_edition_verifier import (
+    from nirjas_engine.postgres_edition_verifier import (
         build_postgres_staging_export_reverifier,
     )
 
@@ -3519,7 +3519,7 @@ def test_postgres_specialized_learning_evidence_validation_locks_current_claim_a
 
 
 def test_postgres_benchmark_review_quality_report_rechecks_artifact_and_draft_state(postgres_schema):
-    from sngso_engine.postgres_edition_read import PostgresEditionRegistryReadView
+    from nirjas_engine.postgres_edition_read import PostgresEditionRegistryReadView
 
     connect = postgres_schema
     artifact = {"artifact_id": "benchmark-quality", "items": [{"id": "item-1"}]}
@@ -3574,7 +3574,7 @@ def test_postgres_benchmark_review_quality_report_rechecks_artifact_and_draft_st
 
 
 def test_postgres_benchmark_quality_reports_fail_closed_for_unknown_records(postgres_schema):
-    from sngso_engine.postgres_benchmark_quality import (
+    from nirjas_engine.postgres_benchmark_quality import (
         PostgresBenchmarkQualityError,
         benchmark_acceptance_review_quality_report,
         benchmark_review_quality_report,
@@ -3589,7 +3589,7 @@ def test_postgres_benchmark_quality_reports_fail_closed_for_unknown_records(post
 
 
 def test_postgres_story_snapshot_includes_benchmark_review_quality_and_history(postgres_schema):
-    from sngso_engine.postgres_story_snapshot import load_postgres_story_editorial_snapshot
+    from nirjas_engine.postgres_story_snapshot import load_postgres_story_editorial_snapshot
 
     connect = postgres_schema
     stamp = "2026-11-23T00:00:00Z"
@@ -3680,8 +3680,8 @@ def test_postgres_story_snapshot_includes_benchmark_review_quality_and_history(p
 
 
 def test_postgres_benchmark_readiness_and_agreement_reports_are_descriptive_and_fail_closed(postgres_schema):
-    from sngso_engine.postgres_edition_read import PostgresEditionRegistryReadView
-    from sngso_engine.postgres_benchmark_quality import PostgresBenchmarkQualityError
+    from nirjas_engine.postgres_edition_read import PostgresEditionRegistryReadView
+    from nirjas_engine.postgres_benchmark_quality import PostgresBenchmarkQualityError
 
     connect = postgres_schema
     artifact = {"artifact_id": "benchmark-readiness", "items": [{"id": "item-1"}]}
@@ -3706,7 +3706,7 @@ def test_postgres_benchmark_readiness_and_agreement_reports_are_descriptive_and_
 
 
 def test_postgres_approved_benchmark_review_rechecks_live_source_permission(postgres_schema):
-    from sngso_engine.postgres_edition_read import PostgresEditionRegistryReadView
+    from nirjas_engine.postgres_edition_read import PostgresEditionRegistryReadView
 
     connect = postgres_schema
     stamp = "2026-11-23T00:00:00Z"
@@ -3855,9 +3855,9 @@ def test_postgres_approved_benchmark_review_rechecks_live_source_permission(post
 
 def test_postgres_acceptance_quality_rechecks_exact_protocol_execution_and_review_coverage(postgres_schema):
     from datetime import datetime, timezone
-    from sngso_engine.benchmark_study import validate_benchmark_study_protocol
-    from sngso_engine.benchmark_study_execution import validate_benchmark_study_execution
-    from sngso_engine.postgres_edition_read import PostgresEditionRegistryReadView
+    from nirjas_engine.benchmark_study import validate_benchmark_study_protocol
+    from nirjas_engine.benchmark_study_execution import validate_benchmark_study_execution
+    from nirjas_engine.postgres_edition_read import PostgresEditionRegistryReadView
     from test_benchmark_study import _protocol
     from test_benchmark_study_execution import _execution
     from test_benchmark_acceptance_review import _review
@@ -4094,7 +4094,7 @@ def test_postgres_acceptance_quality_rechecks_exact_protocol_execution_and_revie
                 "attestation_id": "attestation:" + reviewer_id,
                 "review_id": source_review["review_id"], "review_revision": 1,
                 "principal_id": reviewer_id, "issuer": "https://login.example.test/",
-                "audience": "sngso-benchmark-review", "subject": "oidc:" + reviewer_id,
+                "audience": "nirjas-benchmark-review", "subject": "oidc:" + reviewer_id,
                 "authenticated_at": "2026-11-23T00:01:00Z",
                 "expires_at": "2026-11-23T01:00:00Z",
                 "authentication_methods": ["password", "webauthn"],
@@ -4133,8 +4133,8 @@ def test_postgres_acceptance_quality_rechecks_exact_protocol_execution_and_revie
 
 
 def test_postgres_benchmark_story_snapshot_matches_sqlite_canonical_fingerprint(postgres_schema):
-    from sngso_engine.registry import SQLiteRegistry
-    from sngso_engine.postgres_story_snapshot import load_postgres_story_editorial_snapshot
+    from nirjas_engine.registry import SQLiteRegistry
+    from nirjas_engine.postgres_story_snapshot import load_postgres_story_editorial_snapshot
 
     connect = postgres_schema
     stamp = "2026-11-23T00:00:00Z"
@@ -4246,10 +4246,10 @@ def test_postgres_benchmark_story_snapshot_matches_sqlite_canonical_fingerprint(
 
 
 def test_postgres_staging_runtime_role_has_only_atomic_staging_and_audit_write_privileges(postgres_schema):
-    from sngso_engine.postgres_edition_staging import stage_edition_export
+    from nirjas_engine.postgres_edition_staging import stage_edition_export
 
     connect = postgres_schema
-    role_name = "sngso_stage_runtime_" + uuid.uuid4().hex[:12]
+    role_name = "nirjas_stage_runtime_" + uuid.uuid4().hex[:12]
     schema_name = None
     try:
         with connect() as connection:
@@ -4393,7 +4393,7 @@ def test_postgres_staging_runtime_role_has_only_atomic_staging_and_audit_write_p
 
 
 def test_postgres_learning_object_quality_report_matches_sqlite_for_draft_summary(postgres_schema):
-    from sngso_engine.postgres_edition_read import PostgresEditionRegistryReadView
+    from nirjas_engine.postgres_edition_read import PostgresEditionRegistryReadView
     from test_learning_objects import _prepared, _summary
 
     connect = postgres_schema
@@ -4450,7 +4450,7 @@ def test_postgres_learning_object_quality_report_matches_sqlite_for_draft_summar
 
 
 def test_postgres_approved_supported_learning_quality_report_matches_sqlite(postgres_schema):
-    from sngso_engine.postgres_edition_read import PostgresEditionRegistryReadView
+    from nirjas_engine.postgres_edition_read import PostgresEditionRegistryReadView
     from test_learning_objects import (
         _approve_learning_object, _prepared, _summary, _support_claim_with_evidence,
     )
@@ -4627,8 +4627,8 @@ def test_postgres_bilingual_learning_variants_keep_independent_review_states(pos
 
 
 def test_postgres_independent_bilingual_variant_verification_matches_sqlite(postgres_schema):
-    from sngso_engine import verify_independent_bilingual_variants
-    from sngso_engine.postgres_edition_read import PostgresEditionRegistryReadView
+    from nirjas_engine import verify_independent_bilingual_variants
+    from nirjas_engine.postgres_edition_read import PostgresEditionRegistryReadView
     from test_learning_objects import _approved_bilingual_pair, _prepared
 
     connect = postgres_schema
@@ -4717,7 +4717,7 @@ def test_postgres_independent_bilingual_variant_verification_matches_sqlite(post
 
 
 def test_postgres_mcq_quality_report_matches_sqlite_rationale_and_source_checks(postgres_schema):
-    from sngso_engine.postgres_edition_read import PostgresEditionRegistryReadView
+    from nirjas_engine.postgres_edition_read import PostgresEditionRegistryReadView
     from test_learning_objects import _mcq, _prepared
 
     connect = postgres_schema
@@ -4776,7 +4776,7 @@ def test_postgres_mcq_quality_report_matches_sqlite_rationale_and_source_checks(
 
 
 def test_postgres_vocabulary_quality_report_matches_sqlite_glossary_and_evidence_checks(postgres_schema):
-    from sngso_engine.postgres_edition_read import PostgresEditionRegistryReadView
+    from nirjas_engine.postgres_edition_read import PostgresEditionRegistryReadView
     from test_glossary_entries import _glossary, _prepared as prepared_glossary, _vocabulary
 
     connect = postgres_schema
@@ -4850,7 +4850,7 @@ def test_postgres_vocabulary_quality_report_matches_sqlite_glossary_and_evidence
 
 
 def test_postgres_approved_vocabulary_quality_report_matches_sqlite(postgres_schema):
-    from sngso_engine.postgres_edition_read import PostgresEditionRegistryReadView
+    from nirjas_engine.postgres_edition_read import PostgresEditionRegistryReadView
     from test_glossary_entries import _glossary, _prepared as prepared_glossary, _vocabulary
 
     connect = postgres_schema
@@ -4995,7 +4995,7 @@ def test_postgres_approved_vocabulary_quality_report_matches_sqlite(postgres_sch
 
 
 def test_postgres_target_inspection_is_read_only_repeatable_and_fail_closed(postgres_schema):
-    from sngso_engine.postgres_target_inspection import inspect_postgres_import_target
+    from nirjas_engine.postgres_target_inspection import inspect_postgres_import_target
 
     connect = postgres_schema
     with connect() as connection:
@@ -5035,7 +5035,7 @@ def test_postgres_target_inspection_is_read_only_repeatable_and_fail_closed(post
 
 
 def test_postgres_target_inspection_rejects_active_transaction(postgres_schema):
-    from sngso_engine.postgres_target_inspection import (
+    from nirjas_engine.postgres_target_inspection import (
         PostgresInspectionError,
         inspect_postgres_import_target,
     )
@@ -5051,10 +5051,10 @@ def test_postgres_target_inspection_rejects_active_transaction(postgres_schema):
 def test_postgres_mapped_row_inspection_is_read_only_and_reports_target_digest(postgres_schema):
     import hashlib
 
-    from sngso_engine.canonical import canonical_json_bytes
-    from sngso_engine.postgres_row_inspection import inspect_postgres_mapped_rows
-    from sngso_engine.postgres_target_inspection import inspect_postgres_import_target
-    from sngso_engine.postgres_reconciliation import MAPPING_FORMAT
+    from nirjas_engine.canonical import canonical_json_bytes
+    from nirjas_engine.postgres_row_inspection import inspect_postgres_mapped_rows
+    from nirjas_engine.postgres_target_inspection import inspect_postgres_import_target
+    from nirjas_engine.postgres_reconciliation import MAPPING_FORMAT
 
     connect = postgres_schema
     with connect() as connection:
@@ -5088,8 +5088,8 @@ def test_postgres_mapped_row_inspection_is_read_only_and_reports_target_digest(p
         "storage_class_counts": storage_counts,
     }
     manifest = {
-        "format": "sngso-registry-import-manifest-v1",
-        "checksum_format": "sngso-sqlite-row-stream-v1",
+        "format": "nirjas-registry-import-manifest-v1",
+        "checksum_format": "nirjas-sqlite-row-stream-v1",
         "source": {
             "schema_version": 36, "schema_sha256": "c" * 64,
             "object_counts": {"table": 1, "index": 0, "trigger": 0, "view": 0},
@@ -5154,16 +5154,16 @@ def test_sqlite_converted_row_proof_matches_postgres_target_digest(postgres_sche
     import hashlib
     import sqlite3
 
-    from sngso_engine.canonical import canonical_json_bytes
-    from sngso_engine.postgres_reconciliation import MAPPING_FORMAT
-    from sngso_engine.postgres_row_inspection import inspect_postgres_mapped_rows
-    from sngso_engine.postgres_jsonb_semantic import prove_sqlite_jsonb_semantic_equivalence
-    from sngso_engine.postgres_target_inspection import inspect_postgres_import_target
-    from sngso_engine.sqlite_converted_row_inspection import (
+    from nirjas_engine.canonical import canonical_json_bytes
+    from nirjas_engine.postgres_reconciliation import MAPPING_FORMAT
+    from nirjas_engine.postgres_row_inspection import inspect_postgres_mapped_rows
+    from nirjas_engine.postgres_jsonb_semantic import prove_sqlite_jsonb_semantic_equivalence
+    from nirjas_engine.postgres_target_inspection import inspect_postgres_import_target
+    from nirjas_engine.sqlite_converted_row_inspection import (
         compare_converted_row_reports,
         inspect_sqlite_converted_rows,
     )
-    from sngso_engine.sqlite_export import _stream_table, _table_metadata
+    from nirjas_engine.sqlite_export import _stream_table, _table_metadata
 
     connect = postgres_schema
     migration_values = [
@@ -5273,8 +5273,8 @@ def test_sqlite_converted_row_proof_matches_postgres_target_digest(postgres_sche
         }
 
     manifest = {
-        "format": "sngso-registry-import-manifest-v1",
-        "checksum_format": "sngso-sqlite-row-stream-v1",
+        "format": "nirjas-registry-import-manifest-v1",
+        "checksum_format": "nirjas-sqlite-row-stream-v1",
         "source": {
             "schema_version": 36,
             "schema_sha256": schema_digest,
@@ -5357,7 +5357,7 @@ def test_sqlite_converted_row_proof_matches_postgres_target_digest(postgres_sche
     source_report = inspect_sqlite_converted_rows(
         source_db, manifest, mapping, batch_size=1
     )
-    from sngso_engine.postgres_reconciliation import plan_schema_v36_reconciliation
+    from nirjas_engine.postgres_reconciliation import plan_schema_v36_reconciliation
     plan = plan_schema_v36_reconciliation(manifest, inventory, mapping)
     assert plan["structure_valid"], plan["issues"]
     with connect() as connection:
@@ -5455,7 +5455,7 @@ def _audit_source_fixture(path, payload):
     finally:
         connection.close()
     manifest = {
-        "format": "sngso-registry-import-manifest-v1",
+        "format": "nirjas-registry-import-manifest-v1",
         "source": {
             "schema_version": 36,
             "audit_checkpoint": {"sequence": 1, "event_hash": event_hash},
@@ -5753,7 +5753,7 @@ def test_postgres_primary_key_guards_cover_every_primary_key_table(postgres_sche
               FROM primary_key_tables
               LEFT JOIN pg_trigger trigger_row
                 ON trigger_row.tgrelid = primary_key_tables.table_oid
-               AND trigger_row.tgname = 'sngso_primary_key_immutable'
+               AND trigger_row.tgname = 'nirjas_primary_key_immutable'
                AND NOT trigger_row.tgisinternal
               LEFT JOIN pg_proc trigger_function
                 ON trigger_function.oid = trigger_row.tgfoid

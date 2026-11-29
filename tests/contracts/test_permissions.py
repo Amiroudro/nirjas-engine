@@ -2,7 +2,7 @@ from datetime import datetime, timezone
 
 import pytest
 
-from sngso_engine.permissions import OPERATIONS, evaluate_permission
+from nirjas_engine.permissions import OPERATIONS, evaluate_permission
 
 
 NOW = datetime(2026, 11, 19, 0, 0, tzinfo=timezone.utc)

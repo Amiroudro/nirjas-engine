@@ -2,7 +2,7 @@
 
 ## Objective
 
-Use previous Sarangsho work as a source of requirements and lessons without inheriting its implementation. The old private repository and public editions repository remain read-only.
+Use previous Nirjas work as a source of requirements and lessons without inheriting its implementation. The old private repository and public editions repository remain read-only.
 
 ## Preservation rules
 

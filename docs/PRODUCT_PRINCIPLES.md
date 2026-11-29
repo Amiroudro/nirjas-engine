@@ -2,13 +2,13 @@
 
 ## Product outcome
 
-Sarangsho Engine should help a reader answer: What happened? What is known and uncertain? How did the story develop? How do credible sources describe it differently? Why does it matter for civic understanding and exam preparation?
+Nirjas Engine should help a reader answer: What happened? What is known and uncertain? How did the story develop? How do credible sources describe it differently? Why does it matter for civic understanding and exam preparation?
 
 This is an evidence-led learning publication system, not a headline scraper or paraphrase factory.
 
 ## Originality
 
-This is a greenfield design. Previous Sarangsho repositories may be consulted for requirements, historical examples, editorial lessons, and migration fixtures. Their code, pipeline sequence, database schema, naming conventions, and assumptions are not the default architecture. Every component must justify its existence against the new requirements.
+This is a greenfield design. Previous Nirjas repositories may be consulted for requirements, historical examples, editorial lessons, and migration fixtures. Their code, pipeline sequence, database schema, naming conventions, and assumptions are not the default architecture. Every component must justify its existence against the new requirements.
 
 ## Evidence before prose
 

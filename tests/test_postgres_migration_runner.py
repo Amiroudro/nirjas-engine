@@ -5,7 +5,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from sngso_engine.postgres_migration_runner import (
+from nirjas_engine.postgres_migration_runner import (
     PostgresMigrationError,
     apply_postgres_migrations,
 )
@@ -210,7 +210,7 @@ def test_postgres_migration_runner_rejects_unknown_future_schema_version():
 
 
 def test_postgres_migration_runner_rejects_noncontiguous_migration_ledger(monkeypatch):
-    import sngso_engine.postgres_migration_runner as migration_runner
+    import nirjas_engine.postgres_migration_runner as migration_runner
 
     monkeypatch.setattr(
         migration_runner,

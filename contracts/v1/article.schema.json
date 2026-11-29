@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://new-sngso.local/contracts/v1/article.schema.json",
+  "$id": "https://nirjas-engine.local/contracts/v1/article.schema.json",
   "title": "Article",
   "type": "object",
   "additionalProperties": false,
