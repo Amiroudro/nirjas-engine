@@ -47,26 +47,38 @@ def evaluate_permission(
 ) -> PermissionDecision:
     """Evaluate one operation; every missing or ambiguous condition denies.
 
-    This function expects a permission record already selected for the source.
     Contract validation should also be performed at the repository boundary.
+    This evaluator deliberately validates its security-critical fields again so
+    malformed input cannot turn an authorization check into an exception or an
+    accidental allow.
     """
     if permission is None:
         return PermissionDecision(False, "no_permission_record")
-    if operation not in OPERATIONS:
+    if not isinstance(permission, dict):
+        return PermissionDecision(False, "invalid_permission_record")
+    if not isinstance(operation, str) or operation not in OPERATIONS:
         return PermissionDecision(False, "unknown_operation")
 
     permission_id = permission.get("id")
+    if not isinstance(permission_id, str) or not permission_id.strip():
+        return PermissionDecision(False, "invalid_permission_id")
     if permission.get("status") != "approved":
         return PermissionDecision(False, "permission_not_approved", permission_id)
 
+    if now is not None and not isinstance(now, datetime):
+        return PermissionDecision(False, "invalid_evaluation_time", permission_id)
     current = now or datetime.now(timezone.utc)
     if current.tzinfo is None or current.utcoffset() is None:
-        return PermissionDecision(False, "evaluation_time_must_be_timezone_aware", permission_id)
+        return PermissionDecision(
+            False, "evaluation_time_must_be_timezone_aware", permission_id
+        )
     current = current.astimezone(timezone.utc)
 
     starts = _parse_aware_datetime(permission.get("effective_from"))
     if starts is None:
-        return PermissionDecision(False, "invalid_or_missing_effective_from", permission_id)
+        return PermissionDecision(
+            False, "invalid_or_missing_effective_from", permission_id
+        )
     if current < starts:
         return PermissionDecision(False, "permission_not_yet_effective", permission_id)
 
@@ -75,18 +87,35 @@ def evaluate_permission(
         ends = _parse_aware_datetime(ends_value)
         if ends is None:
             return PermissionDecision(False, "invalid_effective_until", permission_id)
+        if ends <= starts:
+            return PermissionDecision(False, "invalid_permission_window", permission_id)
         if current >= ends:
             return PermissionDecision(False, "permission_expired", permission_id)
 
     operations = permission.get("operations")
     if not isinstance(operations, dict):
-        return PermissionDecision(False, "operation_permissions_missing", permission_id)
+        return PermissionDecision(
+            False, "operation_permissions_missing", permission_id
+        )
     operation_permission = operations.get(operation)
     if not isinstance(operation_permission, dict):
-        return PermissionDecision(False, "operation_permission_missing", permission_id)
+        return PermissionDecision(
+            False, "operation_permission_missing", permission_id
+        )
     if operation_permission.get("status") != "approved":
         return PermissionDecision(False, "operation_not_approved", permission_id)
     if operation_permission.get("allowed") is not True:
         return PermissionDecision(False, "operation_not_allowed", permission_id)
+
+    conditions = operation_permission.get("conditions", [])
+    if not isinstance(conditions, list) or any(
+        not isinstance(condition, str) or not condition.strip()
+        for condition in conditions
+    ):
+        return PermissionDecision(False, "invalid_operation_conditions", permission_id)
+    if conditions:
+        return PermissionDecision(
+            False, "operation_conditions_require_review", permission_id
+        )
 
     return PermissionDecision(True, "approved", permission_id)
