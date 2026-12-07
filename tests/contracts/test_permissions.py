@@ -37,6 +37,8 @@ def test_explicitly_approved_operation_is_allowed() -> None:
         (None, "discovery", "no_permission_record"),
         (permission_record(), "full_text_storage", "operation_not_approved"),
         (permission_record(), "unknown", "unknown_operation"),
+        ([], "discovery", "invalid_permission_record"),
+        (permission_record(), None, "unknown_operation"),
     ],
 )
 def test_missing_or_unapproved_permission_denies(record, operation, reason) -> None:
@@ -69,6 +71,11 @@ def test_naive_evaluation_time_denies() -> None:
     )
 
 
+def test_invalid_evaluation_time_type_denies() -> None:
+    result = evaluate_permission(permission_record(), "discovery", now="2026-11-19")
+    assert (result.allowed, result.reason) == (False, "invalid_evaluation_time")
+
+
 def test_naive_permission_timestamp_denies() -> None:
     record = permission_record()
     record["effective_from"] = "2026-11-18T00:00:00"
@@ -76,6 +83,40 @@ def test_naive_permission_timestamp_denies() -> None:
     assert (result.allowed, result.reason) == (
         False,
         "invalid_or_missing_effective_from",
+    )
+
+
+def test_invalid_permission_identity_denies() -> None:
+    record = permission_record()
+    record["id"] = " "
+    result = evaluate_permission(record, "discovery", now=NOW)
+    assert (result.allowed, result.reason) == (False, "invalid_permission_id")
+
+
+def test_invalid_or_reversed_permission_window_denies() -> None:
+    record = permission_record()
+    record["effective_until"] = "2026-11-17T00:00:00Z"
+    result = evaluate_permission(record, "discovery", now=NOW)
+    assert (result.allowed, result.reason) == (False, "invalid_permission_window")
+
+
+def test_malformed_operation_conditions_deny() -> None:
+    record = permission_record()
+    record["operations"]["discovery"]["conditions"] = "unreviewed"
+    result = evaluate_permission(record, "discovery", now=NOW)
+    assert (result.allowed, result.reason) == (
+        False,
+        "invalid_operation_conditions",
+    )
+
+
+def test_nonempty_operation_conditions_require_review() -> None:
+    record = permission_record()
+    record["operations"]["discovery"]["conditions"] = ["retain metadata for 30 days"]
+    result = evaluate_permission(record, "discovery", now=NOW)
+    assert (result.allowed, result.reason) == (
+        False,
+        "operation_conditions_require_review",
     )
 
 
