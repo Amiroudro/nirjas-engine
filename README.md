@@ -28,9 +28,9 @@ Transform lawfully accessible, attributable reporting into accurate, explainable
 
 ## Project status
 
-The engine can collect individual, explicitly registered HTTPS pages for editorial triage. Collection requires a trusted permission repository. Review candidates include attributed observations, normalized content hashes and a bilingual priority score. They never grant approval.
+The engine can collect individual registered HTTPS pages or discover article links from [Bangladesh publishers](docs/BANGLADESH.md) for editorial triage. Collection requires a trusted permission repository. Review candidates include attributed observations, normalized content hashes and a bilingual priority score. They never grant approval.
 
-See [Engine Peak setup and migration](docs/ENGINE_PEAK.md) for a network-free example, supported inputs and limitations. Persistence adapters, editorial production, Android delivery and publication remain separate work. No publisher permissions or live schedules are bundled.
+See [Engine Peak setup and migration](docs/ENGINE_PEAK.md) for a network-free example, supported inputs and limitations. Persistence adapters, editorial production, Android delivery and publication remain separate work. The Bangladesh profile records the operator’s own scope of collection. It does not license other users or enable a publishing schedule.
 
 ## Documents
 
