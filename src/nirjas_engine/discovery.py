@@ -26,7 +26,7 @@ def story_url(base: str, href: str) -> str | None:
             return None
         if re.search(r"\.(?:jpg|jpeg|png|webp|pdf|gif|mp4|xml|zip|svg)$", path, re.I):
             return None
-        if re.search(r"/(?:login|logout|register|subscribe|search|tag|author|account|topics|topic|tags|archive|gallery|video|static)(?:/|$)", path, re.I):
+        if re.search(r"/(?:login|logout|register|subscribe|search|tag|author|account|topics|topic|tags|archive|gallery|video|star-multimedia|static)(?:/|$)", path, re.I):
             return None
         url = f"https://{target.netloc}{path}"
         endpoint(url)
@@ -70,7 +70,8 @@ class _Headlines(HTMLParser):
             title = normalized(" ".join(self.parts)) or self.label
             # Image-only headline cards also carry long numeric story IDs.
             story_id = re.search(r"(?:-|/)\d{5,}(?:/)?$", self.href)
-            if (len(title) >= 18 and len(title.split()) >= 3) or story_id:
+            detail_id = re.fullmatch(r"/details/[a-fA-F0-9]{12}/?", self.href)
+            if detail_id or (len(title) >= 18 and len(title.split()) >= 3) or story_id:
                 self.links.append((self.href, None))
             self.href = None
 
@@ -142,7 +143,7 @@ class _Story(HTMLParser):
             self.body_depth += 1
         elif not self.body_depth and tag in ("div", "section", "article", "main"):
             marker = " ".join(attrs.get(key) or "" for key in ("class", "id", "itemprop"))
-            if re.search(r"(?i)\b(?:article[-_]?body|story[-_]?body|news[-_]?(?:body|details|content)|entry-content|field-name-body|post-content|detail-content|article-content|story-content|news-description|article-description|paragraph-content|detail-body|news-text)\b", marker):
+            if re.search(r"(?i)\b(?:article[-_]?body|story[-_]?body|news[-_]?(?:body|details|content)|entry-content|field-name-body|post-content|post-details-content|detail-content|article-content|story-content|news-description|article-description|paragraph-content|detail-body|news-text)\b", marker):
                 self.body_tag = tag
                 self.body_depth = 1
         if tag == "meta":

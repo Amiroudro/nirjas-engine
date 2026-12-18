@@ -220,3 +220,15 @@ def test_403_is_not_retried(settings):
     result = run(*settings, collect=True, transport=transport, sleep=lambda _: None)
     assert result["sources"][0]["reason"] == "http_403"
     assert len(calls) == 2
+
+
+def test_post_details_and_image_only_hex_detail_link():
+    fragment = '<h1>Bulletin</h1><div class="post-details-content">' + BODY + '</div>'
+    assert extract_story(fragment)[0] == BODY.strip()
+    page = '<a href="/details/01a23b17ebe8"><img src="/preview.jpg"></a>'
+    assert discover(BASE, "text/html", page, 1) == [(BASE + "details/01a23b17ebe8", None)]
+
+
+def test_multimedia_teasers_do_not_crowd_out_news():
+    video = '<a href="/star-multimedia/news/short-video-123456">Watch this short video</a>'
+    assert discover(BASE, "text/html", video + HOME, 1)[0][0] == BASE + "news/12345"
