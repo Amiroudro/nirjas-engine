@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nirjas-engine"
-version = "0.1.0"
+version = "0.2.0"
 description = "Evidence-led bilingual news and learning engine"
 requires-python = ">=3.12"
 dependencies = [
@@ -21,7 +21,8 @@ testpaths = ["tests"]
 addopts = "-ra"
 
 [tool.setuptools]
-package-dir = {"" = "src"}
+packages = ["nirjas_engine", "nirjas_engine.schemas"]
+package-dir = {"" = "src", "nirjas_engine.schemas" = "contracts/v1"}
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.setuptools.package-data]
+"nirjas_engine.schemas" = ["*.schema.json"]

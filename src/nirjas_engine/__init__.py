@@ -1,6 +1,6 @@
 """Nirjas greenfield engine package."""
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 from .canonical import canonical_json_bytes, sha256_fingerprint
 from .contracts import ContractValidationError, load_schema, validate_payload

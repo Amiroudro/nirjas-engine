@@ -28,7 +28,11 @@ Transform lawfully accessible, attributable reporting into accurate, explainable
 
 ## Project status
 
-Foundation milestone in progress. Versioned domain contracts, contract CI, runtime schema validation, deterministic content hashing, and a fail-closed permission evaluator are implemented. Collection, persistence adapters, editorial production, and publication are not implemented yet. No production pipeline or publisher permission is implied.
+The [daily Android workflow](docs/DAILY.md) converts the published bilingual archive into a mobile edition with source comparisons, practice questions and contextual vocabulary.
+
+The engine can collect individual registered HTTPS pages or discover article links from [Bangladesh publishers](docs/BANGLADESH.md) for editorial triage. Collection requires a trusted permission repository. Review candidates include attributed observations, normalized content hashes and a bilingual priority score. They never grant approval.
+
+See [Engine Peak setup and migration](docs/ENGINE_PEAK.md) for a network-free example, supported inputs and limitations. Original editorial approval and upstream publication remain separate. The Bangladesh profile records the operator’s own scope of collection. It does not license other users or enable a publishing schedule.
 
 ## Documents
 
@@ -46,7 +50,7 @@ Requires Python 3.12+.
 
 ```bash
 python -m pip install -e ".[test]"
-python -m pytest tests/contracts -q
+python -m pytest -q
 ```
 
 ## Preservation rule

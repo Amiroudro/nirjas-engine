@@ -1,0 +1,38 @@
+name: Bangladesh publisher check
+on:
+  workflow_dispatch:
+  push:
+    branches: [ops/check-bd-publishers]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-bd-publishers
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.repository == 'Amiroudro/nirjas-engine' && github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install .
+      - name: Check grants without network access
+        run: python -m nirjas_engine.publishers > "$RUNNER_TEMP/preflight.json"
+      - name: Check up to two articles per eligible publisher
+        run: |
+          result=0
+          python -m nirjas_engine.publishers --collect --limit 2 > "$RUNNER_TEMP/report.json" || result=$?
+          python tools/check_collection.py "$RUNNER_TEMP/report.json"
+          if [ "$result" = 1 ]; then
+            echo "::warning::Partial coverage. See the per-source results."
+          else
+            exit "$result"
+          fi

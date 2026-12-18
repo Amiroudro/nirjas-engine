@@ -1,0 +1,90 @@
+name: Daily Android edition
+on:
+  schedule:
+    - cron: '37 2,5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [ops/daily-edition]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nirjas-daily-delivery
+  cancel-in-progress: false
+
+jobs:
+  project:
+    if: github.repository == 'Amiroudro/nirjas-engine' && (github.event_name == 'schedule' || github.actor == github.repository_owner)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Amiroudro/nirjas-editions
+          ref: main
+          path: archive
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install .
+      - name: Build from the published pair and compare secondary reports
+        run: python -m nirjas_engine.daily archive/editions latest.json --compare --require-today
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-mobile-edition
+          path: latest.json
+          retention-days: 3
+          if-no-files-found: error
+
+  deliver:
+    needs: project
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: delivery
+          path: channel
+      - uses: actions/download-artifact@v4
+        with:
+          name: validated-mobile-edition
+          path: incoming
+      - name: Update only the validated mobile mirror
+        working-directory: channel
+        run: |
+          python - <<'PY'
+          from datetime import datetime
+          from hashlib import sha256
+          import json
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          incoming = Path("../incoming/latest.json").read_bytes()
+          data = json.loads(incoming)
+          if sha256(data["payload"].encode()).hexdigest() != data["sha256"]:
+              raise ValueError("Digest mismatch")
+          doc = json.loads(data["payload"])
+          today = datetime.now(ZoneInfo("Asia/Dhaka")).date().isoformat()
+          if (doc["date"] != today or doc["status"] != "published" or
+              doc["schema"] != "nirjas.daily.v1" or not all(doc[k] for k in ("stories","quiz","words"))):
+              raise ValueError("Invalid edition")
+          path = Path("latest.json")
+          if path.exists():
+              old = json.loads(json.loads(path.read_text())["payload"])
+              if old["date"] > today:
+                  raise ValueError("Refusing rollback")
+          path.write_bytes(incoming)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- latest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh published Nirjas Android digest"
+            git push origin HEAD:delivery
+          fi

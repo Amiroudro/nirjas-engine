@@ -10,7 +10,10 @@ from typing import Any
 from jsonschema import Draft202012Validator, FormatChecker
 from referencing import Registry, Resource
 
-CONTRACTS_DIR = Path(__file__).resolve().parents[2] / "contracts" / "v1"
+# The wheel packages the same registry next to this module.
+CONTRACTS_DIR = Path(__file__).resolve().parent / "schemas"
+if not CONTRACTS_DIR.is_dir():
+    CONTRACTS_DIR = Path(__file__).resolve().parents[2] / "contracts" / "v1"
 
 
 class ContractValidationError(ValueError):
@@ -24,11 +27,11 @@ class ContractValidationError(ValueError):
 
 @lru_cache(maxsize=1)
 def _registry() -> Registry:
-    common_path = CONTRACTS_DIR / "common.schema.json"
-    common = json.loads(common_path.read_text(encoding="utf-8"))
-    return Registry().with_resource(
-        common["$id"], Resource.from_contents(common)
-    )
+    registry = Registry()
+    for name in ("common", "source-observation"):
+        schema = load_schema(name)
+        registry = registry.with_resource(schema["$id"], Resource.from_contents(schema))
+    return registry
 
 
 @lru_cache(maxsize=32)
