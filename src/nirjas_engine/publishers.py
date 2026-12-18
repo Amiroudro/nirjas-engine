@@ -154,7 +154,7 @@ def _discover(site, limit):
         return [], "discovery_error"
 
 
-def run(registry, policy_path, *, collect=False, limit=2, transport=request, sleep=time.sleep):
+def run(registry, policy_path, *, collect=False, limit=2, transport=request, sleep=time.sleep, evidence=None):
     if type(limit) is not int or not 1 <= limit <= 5:
         raise ValueError("invalid limit")
     rows = _read(registry)
@@ -210,8 +210,15 @@ def run(registry, policy_path, *, collect=False, limit=2, transport=request, sle
             for url, date in links:
                 entries.append(dict(sites[host].row, url=url, rank=0.5, published_at=date))
 
+    # Only retain temporary in-process text when the caller requests comparison.
+    # Export it to that caller only after both engine permission checks pass.
+    pages = {}
+
     def fetch(url):
-        return sites[endpoint(url)[0]].article(url)
+        page = sites[endpoint(url)[0]].article(url)
+        if evidence is not None:
+            pages[url] = page.text
+        return page
 
     engine = NirjasEnginePeak(entries, permissions=policy, fetch=fetch)
     result["articles"] = engine.process_pipeline()
@@ -220,6 +227,9 @@ def run(registry, policy_path, *, collect=False, limit=2, transport=request, sle
         report = by_host[entries[event["index"]]["host"]]
         if event["status"] == "collected":
             report["collected"] += 1
+            if evidence is not None:
+                url = entries[event["index"]]["url"]
+                evidence[url] = (report["name"], pages[url])
         else:
             report["errors"].append(event["reason"])
     for report in reports:
