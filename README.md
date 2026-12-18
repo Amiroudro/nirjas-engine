@@ -2,7 +2,7 @@
 
 A greenfield editorial-intelligence and learning-content engine for Nirjas.
 
-This is not a fork, port, or renamed copy of the previous Nirjas pipeline. Existing repositories are reference-only and remain unchanged.
+The engine reads the published Nirjas archive and delivers validated editions to the Android client. The legacy application and the archive remain separate.
 
 ## Mission
 
@@ -27,6 +27,8 @@ Transform lawfully accessible, attributable reporting into accurate, explainable
 - Replacing human judgment in translation, disputed claims, or sensitive editorial decisions.
 
 ## Project status
+
+Read the [0.2.0 upgrade report](UPGRADE_REPORT.md) for the before-and-after comparison, live results by newspaper, test runs, signed APK and recovery instructions.
 
 The [daily Android workflow](docs/DAILY.md) converts the published bilingual archive into a mobile edition with source comparisons, practice questions and contextual vocabulary.
 
