@@ -90,9 +90,20 @@ class NirjasEnginePeak:
                 raise CollectionError(op + ":" + decision.reason)
         return record["id"]
 
-    def _collect(self, index: int, reference: datetime) -> tuple[dict, dict | None]:
+    def preflight(self) -> list[dict]:
+        """Check the trusted registry and policy locally without scheduling any fetch."""
+        reference = self._now()
+        return [
+            self._collect(index, reference, check_only=True)[0]
+            for index in range(len(self.publishers))
+        ]
+
+    def _collect(
+        self, index: int, reference: datetime, *, check_only: bool = False
+    ) -> tuple[dict, dict | None]:
         row = self.publishers[index]
         try:
+            endpoint(row.get("url"))
             source = row["source_id"]
             name = row["name"]
             if (not isinstance(source, str) or not source.strip() or source != source.strip()
@@ -101,6 +112,8 @@ class NirjasEnginePeak:
             check_rank(row["rank"])
             published = publication_time(row.get("published_at"))
             permission = self._authorize(source, self._now())
+            if check_only:
+                return {"index": index, "status": "eligible", "permission_id": permission}, None
             text = self._fetch(row["url"])
             if not isinstance(text, str) or len(text.encode("utf-8")) > MAX_BYTES:
                 raise CollectionError("invalid_content")

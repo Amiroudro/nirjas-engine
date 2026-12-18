@@ -143,3 +143,44 @@ def test_utc_conversion_overflow_denies():
     assert not evaluate_permission(record, "discovery", now=NOW).allowed
     instant = datetime.min.replace(tzinfo=timezone(timedelta(hours=1)))
     assert not evaluate_permission(grant(), "metadata", now=instant).allowed
+
+
+def test_preflight_only_checks_inputs_and_is_not_a_grant():
+    policy, fetch = Mock(), Mock()
+    policy.get_current_for_source.side_effect = [grant(), None]
+    run = engine(publisher(), fetch=fetch, policy=policy)
+    assert run.preflight()[0]["status"] == "eligible"
+    assert run.process_pipeline()["failed"] == 1
+    fetch.assert_not_called()
+
+
+def test_file_command_network_free_by_default(tmp_path, capsys, monkeypatch):
+    from nirjas_engine.__main__ import main
+
+    forbidden = Mock(side_effect=AssertionError("no DNS"))
+    monkeypatch.setattr("socket.getaddrinfo", forbidden)
+    registry, policy = tmp_path / "registry.json", tmp_path / "permissions.json"
+    registry.write_text(json.dumps([publisher(), publisher("b")]))
+    monkeypatch.setattr(NirjasEnginePeak, "_now", lambda self: NOW)
+    policy.write_text(json.dumps({"source:a": grant()}))
+    assert main([str(registry), str(policy)]) == 1
+    report = json.loads(capsys.readouterr().out)
+    assert report["mode"] == "preflight"
+    assert [item["status"] for item in report["outcomes"]] == ["eligible", "failed"]
+    policy.write_text(json.dumps({"source:a": grant(), "source:b": grant("source:b")}))
+    assert main([str(registry), str(policy)]) == 0
+    forbidden.assert_not_called()
+
+
+def test_file_command_rejects_ambiguous_input(tmp_path, capsys):
+    from nirjas_engine.__main__ import main
+
+    registry, policy = tmp_path / "registry.json", tmp_path / "permissions.json"
+    registry.write_text('[{"rank": 0, "rank": 1}]')
+    assert main([str(registry), str(policy)]) == 2
+    registry.write_text(json.dumps([publisher()]))
+    policy.write_text('{"source:a":null,"source:a":' + json.dumps(grant()) + '}')
+    assert main([str(registry), str(policy), "--collect"]) == 1
+    report = json.loads(capsys.readouterr().out)
+    assert report["outcomes"][0]["reason"] == "unreadable_policy"
+    assert report["candidates"] == []

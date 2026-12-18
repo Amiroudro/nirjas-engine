@@ -2,7 +2,32 @@
 
 Engine Peak produces an internal queue for an editor. It does not publish, generate claims, check factual truth, or create an Android edition. The [publication gates](QUALITY_GATES.md) still apply.
 
-## Run offline
+## Check local files without writing an adapter
+
+After installation, run the following command to validate sources and permissions offline. The command makes no DNS or HTTP requests by default.
+
+```bash
+python -m nirjas_engine registry.json permissions.json
+```
+
+Use a trusted, read-only registry.json array of exact reviewed routes. For example, the following test record will be denied if permissions.json is an empty object (`{}`).
+
+```json
+[
+  {
+    "source_id": "source:demo",
+    "name": "Demo",
+    "url": "https://demo.example.org/report",
+    "rank": 0.8
+  }
+]
+```
+
+Keep permissions.json separate. Each key is a source ID and each value is one current [v1 source permission](../contracts/v1/source-permission.schema.json). Keep both files outside version control. Replace policy files atomically when permissions change. The CLI rereads the policy on every check.
+
+Only append `--collect` to make live requests after independently reviewing routes and permissions. Collection checks permissions again and writes a JSON report to standard output. Exit code 0 means all entries succeeded in the selected mode, 1 indicates failed or partial results, and 2 indicates invalid arguments or registry structure. No mode publishes anything.
+
+## Run a synthetic example
 
 Install the project as shown in the README. This example uses one synthetic record, a fixed clock and an in-memory page. No network calls are made.
 
