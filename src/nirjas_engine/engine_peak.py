@@ -1,140 +1,217 @@
-import urllib.request
-import urllib.error
+"""Permission-gated collection and deterministic triage for editorial review."""
+
+from __future__ import annotations
+
 import json
-import concurrent.futures
-from datetime import datetime
-from collections import Counter
-import re
+import time
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from http.client import HTTPException
+from typing import Callable, Iterable
 
-# ==============================================================================
-# CONFIGURATION & WEIGHTS
-# ==============================================================================
-# Weights determine how much a check contributes to the final Quality Score.
-# Total potential weight is 100. Threshold for Auto-Approval is 85.
-WQI_WEIGHTS = {
-    "length_check": 20,       # Sufficient content length
-    "keyword_relevance": 30,  # Presence of high-value keywords
-    "source_reliability": 20, # Source ranking (Internal metadata)
-    "formatting_clean": 15,   # Lack of HTML junk/noise
-    "recency": 15             # Time decay factor
-}
-AUTO_APPROVAL_THRESHOLD = 85
+from .canonical import sha256_fingerprint
+from .connector import MAX_BYTES, CollectionError, endpoint, fetch_page
+from .contracts import ContractValidationError, validate_payload
+from .permissions import evaluate_permission
+from .ports import SourcePermissionRepository
+from .quality import check_rank, fingerprint, publication_time, score_parts
 
-# ==============================================================================
-# THE NERVE CENTER (Core Engine)
-# ==============================================================================
+# The connector reads article bodies. Metadata-only licenses cannot authorize it.
+REQUIRED = ("discovery", "metadata", "full_text_storage")
+
+
+def _utc_now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def _failure(index: int, reason: str) -> dict:
+    return {"index": index, "status": "failed", "reason": reason}
+
+
 class NirjasEnginePeak:
-    def __init__(self, publishers_registry):
-        self.publishers = publishers_registry
+    """One trusted registry snapshot. Only process_pipeline performs collection."""
+
+    def __init__(
+        self,
+        publishers_registry: Iterable[dict],
+        *,
+        permissions: SourcePermissionRepository | None = None,
+        fetch: Callable[[str], str] = fetch_page,
+        clock: Callable[[], datetime] = _utc_now,
+        max_workers: int = 6,
+    ):
+        if type(max_workers) is not int or not 1 <= max_workers <= 20:
+            raise ValueError("max_workers must be between 1 and 20")
+        self.publishers = tuple(
+            dict(row) if isinstance(row, dict) else {} for row in publishers_registry
+        )
+        self._permissions = permissions
+        self._fetch = fetch
+        self._clock = clock
+        self._workers = max_workers
         self.processed_data = []
-        self.deduplication_cache = set()
+        self.outcomes = []
+        self.summary = {"status": "not_started"}
 
-    def fetch_source(self, publisher):
-        """Parallel-ready fetcher. Isolation for failure points."""
+    def _now(self) -> datetime:
+        value = self._clock()
+        if not isinstance(value, datetime) or value.utcoffset() is None:
+            raise ValueError("clock must return an aware datetime")
+        return value.astimezone(timezone.utc)
+
+    @staticmethod
+    def semantic_hash(text: str) -> str:
+        """Compatibility name for exact normalized identity, not story similarity."""
+        return fingerprint(text)
+
+    def calculate_wqi(self, content, publisher_rank, published_at=None) -> float:
+        parts = score_parts(content, publisher_rank, publication_time(published_at), self._now())
+        return round(sum(parts.values()), 2)
+
+    def _authorize(self, source_id: str, at: datetime) -> str:
+        if self._permissions is None:
+            raise CollectionError("no_permission_record")
+        record = self._permissions.get_current_for_source(source_id, at=at)
+        if record is None:
+            raise CollectionError("no_permission_record")
         try:
-            # Using a custom User-Agent to avoid simple 403 blocks
-            req = urllib.request.Request(
-                publisher['url'], 
-                headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
-            )
-            with urllib.request.urlopen(req, timeout=10) as response:
-                return {"publisher": publisher['name'], "content": response.read().decode('utf-8'), "status": "success"}
-        except Exception as e:
-            return {"publisher": publisher['name'], "error": str(e), "status": "fail"}
+            validate_payload("source-permission", record)
+        except ContractValidationError:
+            raise CollectionError("invalid_permission") from None
+        if record["source_id"] != source_id:
+            raise CollectionError("source_mismatch")
+        if (not record["basis"].strip() or publication_time(record["reviewed_at"]) > at
+                or record["id"] != record["id"].strip()):
+            raise CollectionError("invalid_permission")
+        for op in REQUIRED:
+            decision = evaluate_permission(record, op, now=at)
+            if not decision.allowed:
+                raise CollectionError(op + ":" + decision.reason)
+        return record["id"]
 
-    def calculate_wqi(self, content, publisher_rank):
-        """
-        The Weighted Quality Index (WQI). 
-        Replaces binary 15-check gate with a fluid scoring system.
-        """
-        score = 0
-        
-        # 1. Length Check (Weight: 20)
-        if len(content) > 500: score += WQI_WEIGHTS["length_check"]
-        elif len(content) > 200: score += WQI_WEIGHTS["length_check"] // 2
+    def _collect(self, index: int, reference: datetime) -> tuple[dict, dict | None]:
+        row = self.publishers[index]
+        try:
+            source = row["source_id"]
+            name = row["name"]
+            if (not isinstance(source, str) or not source.strip() or source != source.strip()
+                    or not isinstance(name, str) or not name.strip() or len(name) > 160):
+                raise CollectionError("invalid_publisher")
+            check_rank(row["rank"])
+            published = publication_time(row.get("published_at"))
+            permission = self._authorize(source, self._now())
+            text = self._fetch(row["url"])
+            if not isinstance(text, str) or len(text.encode("utf-8")) > MAX_BYTES:
+                raise CollectionError("invalid_content")
+            observed = self._now()
+            if self._authorize(source, observed) != permission:
+                raise CollectionError("permission_changed")
+            parts = score_parts(text, row["rank"], published, reference)
+            digest = fingerprint(text)
+            observation = {
+                "schema_version": "1.0.0",
+                "source_id": source,
+                "observed_at": observed.isoformat(),
+                "canonical_uri": row["url"],
+                "connector": "nirjas-page",
+                "connector_version": "1",
+                "operation": "full_text_storage",
+                "result": "success",
+                "permission_id": permission,
+                "observation_hash": digest,
+            }
+            observation["id"] = "observation:" + sha256_fingerprint(observation).split(":")[1]
+            validate_payload("source-observation", observation)
+            score = round(sum(parts.values()), 2)
+            candidate = {
+                "schema_version": "1.0.0",
+                "source": name,
+                "score": score,
+                "score_parts": parts,
+                "status": "PENDING_REVIEW" if score >= 40 else "REJECTED",
+                "published_at": published.isoformat() if published else None,
+                "timestamp": observed.isoformat(),
+                "fingerprint": digest,
+                "observations": [observation],
+            }
+            return {"index": index, "status": "collected", "fingerprint": digest}, candidate
+        except CollectionError as exc:
+            return _failure(index, str(exc)), None
+        except (OSError, HTTPException):
+            return _failure(index, "network_error"), None
+        except (KeyError, TypeError, ValueError, OverflowError):
+            return _failure(index, "invalid_input"), None
+        except Exception:
+            # A provider failure must neither expose response text nor discard other sources.
+            return _failure(index, "provider_error"), None
 
-        # 2. Keyword Relevance (Weight: 30) - Heuristic placeholder
-        # In production, this would check against a dynamic keyword set
-        keywords = ['news', 'education', 'bangladesh', 'exam', 'update']
-        found_keywords = sum(1 for k in keywords if k in content.lower())
-        score += (found_keywords / len(keywords)) * WQI_WEIGHTS["keyword_relevance"]
+    def _host_batch(self, indices: list[int], reference: datetime) -> list:
+        results = []
+        for offset, index in enumerate(indices):
+            if offset and self._fetch is fetch_page:
+                time.sleep(1)
+            results.append(self._collect(index, reference))
+        return results
 
-        # 3. Source Reliability (Weight: 20)
-        score += publisher_rank * WQI_WEIGHTS["source_reliability"]
+    def process_pipeline(self) -> dict:
+        self.processed_data = []
+        self.outcomes = []
+        self.summary = {"status": "incomplete"}
+        reference = self._now()
+        hosts = defaultdict(list)
+        candidates = []
+        for index, row in enumerate(self.publishers):
+            try:
+                host, _ = endpoint(row.get("url"))
+                hosts[host].append(index)
+            except CollectionError as exc:
+                self.outcomes.append(_failure(index, str(exc)))
 
-        # 4. Formatting Cleanliness (Weight: 15)
-        # Penalize excessive HTML noise
-        noise_ratio = content.count('<') / (len(content) + 1)
-        if noise_ratio < 0.1: score += WQI_WEIGHTS["formatting_clean"]
+        with ThreadPoolExecutor(max_workers=self._workers) as pool:
+            jobs = [pool.submit(self._host_batch, batch, reference) for batch in hosts.values()]
+            for job in jobs:
+                for outcome, item in job.result():
+                    self.outcomes.append(outcome)
+                    if item:
+                        candidates.append(item)
 
-        # 5. Recency (Weight: 15) - Simplified
-        score += WQI_WEIGHTS["recency"] # Assume fresh for fetch phase
+        self.outcomes.sort(key=lambda event: event["index"])
+        grouped = {}
+        # Strongest representative first. A tie cannot depend on network timing.
+        for item in sorted(candidates, key=lambda row: (
+            -row["score"], row["fingerprint"], row["observations"][0]["source_id"],
+            row["observations"][0]["canonical_uri"], row["source"],
+        )):
+            key = item["fingerprint"]
+            if key in grouped:
+                grouped[key]["observations"].extend(item["observations"])
+            else:
+                grouped[key] = item
 
-        return score
+        results = list(grouped.values())
+        for item in results:
+            validate_payload("review-candidate", item)
+        total = len(self.publishers)
+        count = len(candidates)
+        self.processed_data = results
+        self.summary = {
+            "status": "failed" if not count else "partial" if count < total else "succeeded",
+            "as_of": reference.isoformat(),
+            "attempted": total,
+            "collected": count,
+            "failed": total - count,
+            "duplicates": count - len(results),
+            "unique": len(results),
+            "pending_review": sum(item["status"] == "PENDING_REVIEW" for item in results),
+            "output_hash": sha256_fingerprint(results),
+        }
+        return self.summary.copy()
 
-    def semantic_hash(self, text):
-        """
-        Lighweight deduplication. Creates a structural fingerprint of the content.
-        """
-        # Normalize and create a simplified signature
-        clean_text = re.sub(r'\W+', '', text).lower()
-        return hash(clean_text[:100] + clean_text[-100:]) # Fingerprint endpoints
-
-    def process_pipeline(self):
-        """The main execution loop utilizing concurrency."""
-        print(f"[{datetime.now()}] Engine peak initiated. Processing {len(self.publishers)} sources...")
-
-        # Parallel Fetching
-        with concurrent.futures.ThreadPoolExecutor(max_workers=20) as executor:
-            future_to_url = {executor.submit(self.fetch_source, p): p for p in self.publishers}
-            for future in concurrent.futures.as_completed(future_to_url):
-                result = future.result()
-                if result["status"] == "success":
-                    self.analyze_content(result)
-
-    def analyze_content(self, raw_data):
-        """Analysis, Scoring, and Deduplication."""
-        content = raw_data["content"]
-        pub_name = raw_data["publisher"]
-        
-        # Deduplication check
-        fprint = self.semantic_hash(content)
-        if fprint in self.deduplication_cache:
-            return # Kill duplicate
-        
-        # Scoring (Weighting)
-        # Assuming publisher_rank is a float 0.0 to 1.0 provided in registry
-        rank = next((p['rank'] for p in self.publishers if p['name'] == pub_name), 0.5)
-        score = self.calculate_wqi(content, rank)
-
-        # Final Verdict
-        status = "AUTO_APPROVED" if score >= AUTO_APPROVAL_THRESHOLD else "PENDING_REVIEW"
-        if score < 40: status = "REJECTED"
-
-        self.processed_data.append({
-            "source": pub_name,
-            "score": score,
-            "status": status,
-            "content": content[:200] + "...", # Snippet for log
-            "timestamp": datetime.now().isoformat()
-        })
-        self.deduplication_cache.add(fprint)
-
-    def export_results(self):
-        """Schema-validated output."""
-        return json.dumps(self.processed_data, indent=4)
-
-# ==============================================================================
-# EXECUTION EXAMPLE
-# ==============================================================================
-if __name__ == "__main__":
-    # Simulated publisher registry (In reality, load from your JSON files)
-    mock_publishers = [
-        {"name": "SourceA", "url": "https://example.com/news1", "rank": 0.9},
-        {"name": "SourceB", "url": "https://example.com/news2", "rank": 0.4},
-        # ... imagine 50+ more here
-    ]
-
-    engine = NirjasEnginePeak(mock_publishers)
-    engine.process_pipeline()
-    print(engine.export_results())
+    def export_results(self) -> str:
+        """Serialize validated review candidates. Never export article text."""
+        for item in self.processed_data:
+            validate_payload("review-candidate", item)
+        if self.summary.get("output_hash") != sha256_fingerprint(self.processed_data):
+            raise ValueError("missing run or modified results")
+        return json.dumps(self.processed_data, ensure_ascii=False, sort_keys=True, allow_nan=False)

@@ -28,7 +28,9 @@ Transform lawfully accessible, attributable reporting into accurate, explainable
 
 ## Project status
 
-Foundation milestone in progress. Versioned domain contracts, contract CI, runtime schema validation, deterministic content hashing, and a fail-closed permission evaluator are implemented. Collection, persistence adapters, editorial production, and publication are not implemented yet. No production pipeline or publisher permission is implied.
+The engine can collect individual, explicitly registered HTTPS pages for editorial triage. Collection requires a trusted permission repository. Review candidates include attributed observations, normalized content hashes and a bilingual priority score. They never grant approval.
+
+See [Engine Peak setup and migration](docs/ENGINE_PEAK.md) for a network-free example, supported inputs and limitations. Persistence adapters, editorial production, Android delivery and publication remain separate work. No publisher permissions or live schedules are bundled.
 
 ## Documents
 
@@ -46,7 +48,7 @@ Requires Python 3.12+.
 
 ```bash
 python -m pip install -e ".[test]"
-python -m pytest tests/contracts -q
+python -m pytest -q
 ```
 
 ## Preservation rule

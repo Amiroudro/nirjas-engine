@@ -36,7 +36,10 @@ def _parse_aware_datetime(value: Any) -> datetime | None:
         return None
     if parsed.tzinfo is None or parsed.utcoffset() is None:
         return None
-    return parsed.astimezone(timezone.utc)
+    try:
+        return parsed.astimezone(timezone.utc)
+    except OverflowError:
+        return None
 
 
 def evaluate_permission(
@@ -72,7 +75,10 @@ def evaluate_permission(
         return PermissionDecision(
             False, "evaluation_time_must_be_timezone_aware", permission_id
         )
-    current = current.astimezone(timezone.utc)
+    try:
+        current = current.astimezone(timezone.utc)
+    except OverflowError:
+        return PermissionDecision(False, "invalid_evaluation_time", permission_id)
 
     starts = _parse_aware_datetime(permission.get("effective_from"))
     if starts is None:
