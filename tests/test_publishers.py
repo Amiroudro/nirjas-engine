@@ -185,3 +185,38 @@ def test_allow_one_canonical_slash_change_only(settings, destination):
     else:
         assert result["sources_collected"] == 0
         assert calls == [BASE + "robots.txt"]
+
+
+def test_publisher_declared_news_sitemap_and_numbered_category_story(settings):
+    calls = []
+
+    def transport(url, reader):
+        calls.append(url)
+        if url.endswith("/robots.txt"):
+            return reader(response("User-agent: *\nAllow: /\nSitemap: https://other.org/news_map.xml\n"
+                                   "Sitemap: https://example.org/news_sitemap.xml", "text/plain"))
+        if url == BASE:
+            return reader(response("<html>JS application</html>"))
+        if url.endswith(".xml"):
+            return reader(response("<urlset><url><loc>https://example.org/category/city/test/56614</loc>"
+                                   "</url></urlset>", "application/xml"))
+        return reader(response(STORY))
+
+    result = run(*settings, collect=True, transport=transport, sleep=lambda _: None)
+    assert result["sources_collected"] == 1
+    assert all(url.startswith(BASE) for url in calls)
+    assert story_url(BASE, "/category/section") is None
+
+
+def test_403_is_not_retried(settings):
+    calls = []
+
+    def transport(url, reader):
+        calls.append(url)
+        if url.endswith("/robots.txt"):
+            return reader(response("User-agent: *\nAllow: /", "text/plain"))
+        return reader(response("Denied", status=403))
+
+    result = run(*settings, collect=True, transport=transport, sleep=lambda _: None)
+    assert result["sources"][0]["reason"] == "http_403"
+    assert len(calls) == 2

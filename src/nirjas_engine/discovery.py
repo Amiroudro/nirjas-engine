@@ -20,11 +20,13 @@ def story_url(base: str, href: str) -> str | None:
         if target.scheme != "https" or target.netloc != urlsplit(base).netloc:
             return None
         path = quote(target.path, safe="/%~.-_")
+        if path.lower().startswith("/category/") and not re.search(r"/[0-9]{4,}/?$", path):
+            return None
         if not path.strip("/") or path.startswith("//") or len(path) < 6:
             return None
         if re.search(r"\.(?:jpg|jpeg|png|webp|pdf|gif|mp4|xml|zip|svg)$", path, re.I):
             return None
-        if re.search(r"/(?:login|logout|register|subscribe|search|tag|author|account|category|topics|topic|tags|archive|gallery|video|static)(?:/|$)", path, re.I):
+        if re.search(r"/(?:login|logout|register|subscribe|search|tag|author|account|topics|topic|tags|archive|gallery|video|static)(?:/|$)", path, re.I):
             return None
         url = f"https://{target.netloc}{path}"
         endpoint(url)
@@ -66,7 +68,9 @@ class _Headlines(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "a" and self.href:
             title = normalized(" ".join(self.parts)) or self.label
-            if len(title) >= 18 and len(title.split()) >= 3:
+            # Image-only headline cards also carry long numeric story IDs.
+            story_id = re.search(r"(?:-|/)\d{5,}(?:/)?$", self.href)
+            if (len(title) >= 18 and len(title.split()) >= 3) or story_id:
                 self.links.append((self.href, None))
             self.href = None
 
@@ -138,7 +142,7 @@ class _Story(HTMLParser):
             self.body_depth += 1
         elif not self.body_depth and tag in ("div", "section", "article", "main"):
             marker = " ".join(attrs.get(key) or "" for key in ("class", "id", "itemprop"))
-            if re.search(r"(?i)\b(?:article[-_]?body|story[-_]?body|news[-_]?(?:body|details|content)|entry-content|field-name-body|post-content|detail-content)\b", marker):
+            if re.search(r"(?i)\b(?:article[-_]?body|story[-_]?body|news[-_]?(?:body|details|content)|entry-content|field-name-body|post-content|detail-content|article-content|story-content|news-description|article-description|paragraph-content|detail-body|news-text)\b", marker):
                 self.body_tag = tag
                 self.body_depth = 1
         if tag == "meta":
@@ -148,6 +152,8 @@ class _Story(HTMLParser):
             self.json_text = []
         elif tag == "article":
             self.article = True
+        elif tag == "time" and attrs.get("datetime"):
+            self.meta.setdefault("datepublished", attrs["datetime"])
         elif tag == "h1":
             self.heading = True
         elif tag == "p":

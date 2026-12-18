@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -122,7 +123,15 @@ class Site:
         if self.delay > 60:
             raise CollectionError("slow_crawl_required")
         start = self.row.get("start", "/")
-        for path in dict.fromkeys([start, "/"]):
+        # Only attempt publisher-declared RSS/news maps on the approved origin.
+        paths = [start, "/"]
+        for line in raw.splitlines():
+            if line.lower().startswith("sitemap:"):
+                target = line.partition(":")[2].strip()
+                if target.startswith(origin + "/") and re.search(r"news.*map|map.*news", target, re.I):
+                    paths.append(target[len(origin):])
+                    break
+        for path in dict.fromkeys(paths):
             url = origin + path
             try:
                 kind, document = self._get(
@@ -137,7 +146,12 @@ class Site:
         raise CollectionError("no_story_links")
 
     def article(self, url):
-        kind, text = self._get(url, lambda r: read_document(r, limit=4_194_304))
+        try:
+            kind, text = self._get(url, lambda r: read_document(r, limit=4_194_304))
+        except (TimeoutError, ConnectionResetError):
+            # One bounded retry only for a dropped connection, never 403/429.
+            self.sleep(2)
+            kind, text = self._get(url, lambda r: read_document(r, limit=4_194_304))
         if "html" not in kind:
             raise CollectionError("expected_html")
         return Article(*extract_story(text))

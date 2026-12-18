@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 
 BN = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 EN = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
-NUMBER = re.compile(r"(?<![\w.,])\d+(?:,\d{3})*(?:\.\d+)?(?!\w|[.,]\d)")
+NUMBER = re.compile(r"(?<![\w.,])\d+(?:,\d{3})*(?:\.\d+)?(?=টি|টা|জন|তম|বছর|(?!\w|[.,]\d))")
 IGNORE = set("will from this said that were with after about their through over been also more have country news reports into while next under against they than proposes".split())
 
 
