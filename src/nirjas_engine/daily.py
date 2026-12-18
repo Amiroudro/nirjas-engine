@@ -9,7 +9,7 @@ import hashlib
 import json
 import re
 import unicodedata
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
@@ -269,8 +269,9 @@ def project(root, today, articles=None):
     index = read("index.json")
     latest = max(date.fromisoformat(x["edition_date"]) for x in index["editions"]
                  if x["status"] == "published" and date.fromisoformat(x["edition_date"]) <= today)
-    doc = build(index, read(f"data-{latest}.json"), read(f"bn-{latest}.json"),
-                today=today, articles=articles)
+    # Prior Nirjas editions are secondary leads only. Keep citations attached
+    # and never treat another edition or translation as a new publisher.
+    comparisons = dict(articles or {})
     history = sorted({date.fromisoformat(x["edition_date"]) for x in index["editions"]
                       if x["status"] == "published" and date.fromisoformat(x["edition_date"]) < latest},
                      reverse=True)
@@ -281,8 +282,47 @@ def project(root, today, articles=None):
             past = read(path.name)
             if past.get("status") == "published" and past.get("edition_date") == str(day):
                 glossary.extend(past.get("words", []))
+                if latest - day <= timedelta(days=2):
+                    for story in past.get("stories", []):
+                        references = story.get("sources", [])
+                        if len(references) != 1:
+                            continue
+                        source = references[0]
+                        if not source.get("url", "").startswith("https://"):
+                            continue
+                        comparisons.setdefault(source["url"], (source["publication"], story["summary"]))
+    doc = build(index, read(f"data-{latest}.json"), read(f"bn-{latest}.json"),
+                today=today, articles=comparisons)
     doc["words"].extend(extract_vocabulary(doc["stories"], glossary, doc["words"]))
     return doc
+
+
+def publisher_files(directory, registry, policy, today):
+    """Read partner-supplied files locally when the web route is unavailable."""
+    from .connector import MAX_BYTES, endpoint
+    from .engine_peak import NirjasEnginePeak
+    from .publishers import CollectionPolicy
+    from .quality import publication_time
+    hosts = {row["source_id"]: row for row in json.loads(registry.read_text(encoding="utf-8"))
+             if row.get("host") and not row.get("disabled")}
+    permissions = CollectionPolicy(policy, {key: row["host"] for key, row in hosts.items()})
+    gate = NirjasEnginePeak([], permissions=permissions)
+    corpus = {}
+    require(directory.is_dir(), "invalid partner directory")
+    for path in sorted(directory.glob("*.json")):
+        require(not path.is_symlink() and path.stat().st_size <= MAX_BYTES, "invalid partner file")
+        item = json.loads(path.read_text(encoding="utf-8"))
+        key, url = item["source_id"], item["url"]
+        require(key in hosts and endpoint(url)[0] == hosts[key]["host"], "unregistered source")
+        gate.authorize(key, datetime.now(ZoneInfo("UTC")))
+        published = publication_time(item["published_at"])
+        require(published and timedelta(0) <= today - published.astimezone(ZoneInfo("Asia/Dhaka")).date()
+                <= timedelta(days=2), "invalid partner date")
+        require(isinstance(item["body"], str) and len(item["body"].strip()) >= 200,
+                "missing partner text")
+        require(url not in corpus, "duplicate partner URL")
+        corpus[url] = (hosts[key]["name"], item["body"])
+    return corpus
 
 
 def main():
@@ -290,18 +330,23 @@ def main():
     parser.add_argument("editions", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--compare", action="store_true")
+    parser.add_argument("--partner-dir", type=Path)
     parser.add_argument("--require-today", action="store_true")
     args = parser.parse_args()
     today = datetime.now(ZoneInfo("Asia/Dhaka")).date()
     doc = project(args.editions, today)
     if args.require_today:
         require(doc["date"] == today.isoformat(), "today's upstream edition is not published")
+    articles = {}
+    if args.partner_dir:
+        articles = publisher_files(args.partner_dir, Path("publishers/bangladesh.json"),
+                                   Path("publishers/collection-policy.json"), today)
+        doc = project(args.editions, today, articles)
     if args.compare:
         from .publishers import run
-        articles = {}
         report = run(Path("publishers/bangladesh.json"), Path("publishers/collection-policy.json"),
                      collect=True, limit=3, evidence=articles)
-        print("Independent comparison pool:", report["sources_collected"], "publishers,", len(articles), "articles")
+        print("Live comparison pool:", report["sources_collected"], "publishers,", len(articles), "articles")
         for item in report["sources"]:
             print(item["source_id"], item["status"], item.get("collected", 0),
                   item.get("reason", ""), ",".join(item.get("errors", [])))

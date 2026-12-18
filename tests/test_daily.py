@@ -99,3 +99,25 @@ def test_future_entries_ignored(tmp_path):
     for name, data in [("index.json", ix), (f"data-{DAY}.json", en), (f"bn-{DAY}.json", bn)]:
         (tmp_path / name).write_text(json.dumps(data))
     assert project(tmp_path, TODAY)["date"] == DAY
+
+
+def test_partner_files_reject_swapped_host_and_unknown_grant(tmp_path):
+    from nirjas_engine.daily import publisher_files
+    partner = tmp_path / "partner"
+    partner.mkdir()
+    registry, policy = tmp_path / "registry.json", tmp_path / "policy.json"
+    registry.write_text(json.dumps([{"source_id": "source:demo", "name": "Demo", "host": "demo.example"}]))
+    policy.write_text(json.dumps({"basis": "Fixture", "reviewed_at": "2020-01-01T00:00:00Z",
+                                  "sources": {"source:demo": "demo.example"}}))
+    row = {"source_id": "source:demo", "url": "https://other.example/story",
+           "published_at": DAY + "T01:00:00Z", "body": EN * 5}
+    path = partner / "article.json"
+    path.write_text(json.dumps(row))
+    with pytest.raises(ValueError):
+        publisher_files(partner, registry, policy, TODAY)
+    row["url"] = "https://demo.example/story"
+    path.write_text(json.dumps(row))
+    assert list(publisher_files(partner, registry, policy, TODAY)) == [row["url"]]
+    policy.write_text("{}")
+    with pytest.raises(ValueError):
+        publisher_files(partner, registry, policy, TODAY)
