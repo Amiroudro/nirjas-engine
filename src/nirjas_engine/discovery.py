@@ -6,7 +6,7 @@ from datetime import datetime
 from email.utils import parsedate_to_datetime
 from html import unescape
 from html.parser import HTMLParser
-from urllib.parse import quote, urljoin, urlsplit
+from urllib.parse import quote, unquote, urljoin, urlsplit
 from xml.etree import ElementTree
 
 from .connector import CollectionError, endpoint
@@ -24,7 +24,7 @@ def story_url(base: str, href: str) -> str | None:
             return None
         if re.search(r"\.(?:jpg|jpeg|png|webp|pdf|gif|mp4|xml|zip|svg)$", path, re.I):
             return None
-        if re.search(r"/(?:login|logout|register|subscribe|search|tag|author|account)(?:/|$)", path, re.I):
+        if re.search(r"/(?:login|logout|register|subscribe|search|tag|author|account|category|topics|topic|tags|archive|gallery|video|static)(?:/|$)", path, re.I):
             return None
         url = f"https://{target.netloc}{path}"
         endpoint(url)
@@ -56,7 +56,8 @@ class _Headlines(HTMLParser):
         if tag == "a":
             data = dict(attrs)
             self.href = data.get("href")
-            self.parts = [data.get("title") or data.get("aria-label") or ""]
+            self.label = data.get("title") or data.get("aria-label") or ""
+            self.parts = []
 
     def handle_data(self, data):
         if self.href:
@@ -64,7 +65,7 @@ class _Headlines(HTMLParser):
 
     def handle_endtag(self, tag):
         if tag == "a" and self.href:
-            title = normalized(" ".join(self.parts))
+            title = normalized(" ".join(self.parts)) or self.label
             if len(title) >= 18 and len(title.split()) >= 3:
                 self.links.append((self.href, None))
             self.href = None
@@ -105,7 +106,14 @@ def discover(base: str, kind: str, text: str, limit: int) -> list[tuple]:
         url = story_url(base, href)
         if url:
             unique.setdefault(url, date)
-    ordered = sorted(unique.items(), key=lambda x: x[1].isoformat() if x[1] else "", reverse=True)
+    def priority(item):
+        url, date = item
+        path = unquote(urlsplit(url).path).strip("/")
+        # Prefer story IDs and long headline slugs over section or menu links.
+        story = bool(re.search(r"\d{4,}", path)) or path.count("-") >= 3
+        return date.isoformat() if date else "", story, "/" in path
+
+    ordered = sorted(unique.items(), key=priority, reverse=True)
     return ordered[:limit]
 
 
@@ -120,9 +128,19 @@ class _Story(HTMLParser):
         self.paragraphs = []
         self.article = False
         self.heading = False
+        self.body_depth = 0
+        self.body_tag = None
+        self.body_parts = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if self.body_depth and tag == self.body_tag:
+            self.body_depth += 1
+        elif not self.body_depth and tag in ("div", "section", "article", "main"):
+            marker = " ".join(attrs.get(key) or "" for key in ("class", "id", "itemprop"))
+            if re.search(r"(?i)\b(?:article[-_]?body|story[-_]?body|news[-_]?(?:body|details|content)|entry-content|field-name-body|post-content|detail-content)\b", marker):
+                self.body_tag = tag
+                self.body_depth = 1
         if tag == "meta":
             key = attrs.get("property") or attrs.get("name") or attrs.get("itemprop")
             self.meta[(key or "").lower()] = attrs.get("content") or ""
@@ -139,10 +157,15 @@ class _Story(HTMLParser):
     def handle_data(self, data):
         if self.json_text is not None:
             self.json_text.append(data)
-        elif self.in_p and self.cdata_elem is None:
-            self.parts.append(data)
+        elif self.cdata_elem is None:
+            if self.in_p:
+                self.parts.append(data)
+            if self.body_depth:
+                self.body_parts.append(data)
 
     def handle_endtag(self, tag):
+        if self.body_depth and tag == self.body_tag:
+            self.body_depth -= 1
         if tag == "script" and self.json_text is not None:
             self.scripts.append("".join(self.json_text))
             self.json_text = None
@@ -182,6 +205,9 @@ def extract_story(text: str) -> tuple[str, datetime | None]:
                 body = normalized(unescape(re.sub(r"<[^>]{1,512}>", " ", body)))
                 if len(body) >= 200:
                     return body, published
+    scoped = normalized(" ".join(page.body_parts))
+    if len(scoped) >= 200 and (marked or page.heading):
+        return scoped, published
     body = " ".join(dict.fromkeys(page.paragraphs))
     if not (marked or (page.heading and (page.article or published))) or len(body) < 200:
         raise CollectionError("no_article_body")

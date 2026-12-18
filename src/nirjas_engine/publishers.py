@@ -7,6 +7,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urljoin
 from urllib.robotparser import RobotFileParser
 
 from .__main__ import _read
@@ -51,9 +52,10 @@ class CollectionPolicy:
 def _robots(response):
     if response.status in (404, 410):
         return ""
-    if response.headers.get_content_type() != "text/plain" and response.status == 200:
+    kind, text = read_document(response, limit=512_000)
+    if text.lstrip().startswith("<") or (kind != "text/plain" and "user-agent:" not in text.lower()):
         raise CollectionError("invalid_robots")
-    return read_document(response, limit=512_000)[1]
+    return text
 
 
 class Site:
@@ -77,8 +79,30 @@ class Site:
             self.sleep(self.delay)
         source = self.row["source_id"]
         permission = self.gate.authorize(source, datetime.now(timezone.utc))
+        def canonical_response(response):
+            # Handle only a canonical slash change, never another origin or route.
+            if response.status in (301, 302, 307, 308):
+                location = response.headers.get("Location")
+                target = urljoin(url, location) if location else None
+                if target and target != url and target.rstrip("/") == url.rstrip("/"):
+                    if target == url + "/" or url == target + "/":
+                        return target
+                raise CollectionError(f"http_{response.status}")
+            return None
+
+        def inspect(response):
+            target = canonical_response(response)
+            return (target, None) if target else (None, reader(response))
+
         try:
-            result = self.transport(url, reader)
+            target, result = self.transport(url, inspect)
+            if target:
+                if not robots and not self.robots.can_fetch(AGENT, target):
+                    raise CollectionError("robots_denied")
+                self.sleep(self.delay)
+                if self.gate.authorize(source, datetime.now(timezone.utc)) != permission:
+                    raise CollectionError("permission_changed")
+                result = self.transport(target, reader)
         except CollectionError as exc:
             if str(exc) in {"rate_limited", "http_401", "http_403", "http_503"}:
                 self.stopped = True
@@ -95,7 +119,7 @@ class Site:
         rate = self.robots.request_rate(AGENT)
         if rate and rate.requests:
             self.delay = max(self.delay, rate.seconds / rate.requests)
-        if self.delay > 10:
+        if self.delay > 60:
             raise CollectionError("slow_crawl_required")
         start = self.row.get("start", "/")
         for path in dict.fromkeys([start, "/"]):

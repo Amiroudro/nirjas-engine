@@ -157,3 +157,31 @@ def test_robots_cannot_be_bypassed(settings):
     assert calls == [BASE + "robots.txt", BASE]
     assert result["sources"][0]["errors"] == ["robots_denied"]
     assert result["sources_collected"] == 0
+
+
+def test_article_body_outside_p_tags():
+    fragment = '<h1>Daily bulletin</h1><div class="article-body">' + BODY + '</div>'
+    assert extract_story(fragment)[0] == BODY.strip()
+    assert discover(BASE, "text/html", '<a href="/general">All local news stories</a>' + HOME, 1)[0][0] == BASE + "news/12345"
+
+
+@pytest.mark.parametrize("destination", ["/robots.txt/", "https://unrelated.org/robots.txt", "/new-route"])
+def test_allow_one_canonical_slash_change_only(settings, destination):
+    calls = []
+
+    def transport(url, reader):
+        calls.append(url)
+        if url.endswith("/robots.txt"):
+            stream = response("", status=302)
+            stream.headers["Location"] = destination
+            return reader(stream)
+        if url.endswith("/robots.txt/"):
+            return reader(response("User-agent: *\nAllow: /", "text/plain"))
+        return reader(response(HOME if url == BASE else STORY))
+
+    result = run(*settings, collect=True, transport=transport, sleep=lambda _: None)
+    if destination == "/robots.txt/":
+        assert result["sources_collected"] == 1
+    else:
+        assert result["sources_collected"] == 0
+        assert calls == [BASE + "robots.txt"]
