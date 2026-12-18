@@ -11,7 +11,7 @@ from http.client import HTTPException
 from typing import Callable, Iterable
 
 from .canonical import sha256_fingerprint
-from .connector import MAX_BYTES, CollectionError, endpoint, fetch_page
+from .connector import MAX_BYTES, Article, CollectionError, endpoint, fetch_page
 from .contracts import ContractValidationError, validate_payload
 from .permissions import evaluate_permission
 from .ports import SourcePermissionRepository
@@ -37,7 +37,7 @@ class NirjasEnginePeak:
         publishers_registry: Iterable[dict],
         *,
         permissions: SourcePermissionRepository | None = None,
-        fetch: Callable[[str], str] = fetch_page,
+        fetch: Callable[[str], str | Article] = fetch_page,
         clock: Callable[[], datetime] = _utc_now,
         max_workers: int = 6,
     ):
@@ -69,7 +69,7 @@ class NirjasEnginePeak:
         parts = score_parts(content, publisher_rank, publication_time(published_at), self._now())
         return round(sum(parts.values()), 2)
 
-    def _authorize(self, source_id: str, at: datetime) -> str:
+    def authorize(self, source_id: str, at: datetime) -> str:
         if self._permissions is None:
             raise CollectionError("no_permission_record")
         record = self._permissions.get_current_for_source(source_id, at=at)
@@ -111,14 +111,17 @@ class NirjasEnginePeak:
                 raise CollectionError("invalid_publisher")
             check_rank(row["rank"])
             published = publication_time(row.get("published_at"))
-            permission = self._authorize(source, self._now())
+            permission = self.authorize(source, self._now())
             if check_only:
                 return {"index": index, "status": "eligible", "permission_id": permission}, None
             text = self._fetch(row["url"])
+            if isinstance(text, Article):
+                published = text.published_at or published
+                text = text.text
             if not isinstance(text, str) or len(text.encode("utf-8")) > MAX_BYTES:
                 raise CollectionError("invalid_content")
             observed = self._now()
-            if self._authorize(source, observed) != permission:
+            if self.authorize(source, observed) != permission:
                 raise CollectionError("permission_changed")
             parts = score_parts(text, row["rank"], published, reference)
             digest = fingerprint(text)

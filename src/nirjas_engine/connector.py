@@ -2,16 +2,26 @@
 
 from __future__ import annotations
 
+import gzip
+import io
 import ipaddress
 import re
 import socket
 import ssl
+from dataclasses import dataclass
+from datetime import datetime
 from html.parser import HTMLParser
 from http.client import HTTPSConnection
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 MAX_BYTES = 1_048_576
 TIMEOUT = 10
+
+
+@dataclass(frozen=True)
+class Article:
+    text: str
+    published_at: datetime | None
 
 
 class CollectionError(ValueError):
@@ -22,10 +32,16 @@ def endpoint(url: str) -> tuple[str, str]:
     # Exact operator-configured routes only. No credentials, queries, ports,
     # encoded path separators, IP literals, fragments or redirects.
     if not isinstance(url, str) or len(url) > 2048 or not re.fullmatch(
-        r"https://[a-z0-9.-]+(?:/[A-Za-z0-9._~/-]*)?", url
+        r"https://[a-z0-9.-]+(?:/(?:[A-Za-z0-9._~/-]|%[89A-Fa-f][0-9A-Fa-f])*)?", url
     ):
         raise CollectionError("invalid_url")
     parts = urlsplit(url)
+    try:
+        decoded = unquote(parts.path, errors="strict")
+    except UnicodeDecodeError:
+        raise CollectionError("invalid_url") from None
+    if any(not c.isascii() and not ("\u0980" <= c <= "\u09ff") for c in decoded):
+        raise CollectionError("invalid_url")
     host = parts.netloc
     labels = host.split(".")
     if (len(host) > 253 or not labels[-1].isalpha() or len(labels) < 2
@@ -90,25 +106,42 @@ class _PageText(HTMLParser):
                 self.article.append(data)
 
 
-def read_page(response) -> str:
+def read_document(response, *, discovery=False, limit=MAX_BYTES) -> tuple[str, str]:
+    """Limit both bytes transferred and decompressed size before parsing."""
     if response.status != 200:
-        raise CollectionError("rate_limited" if response.status == 429 else "http_error")
+        raise CollectionError("rate_limited" if response.status == 429 else f"http_{response.status}")
     headers = response.headers
     kind = headers.get_content_type()
-    if not headers.get("Content-Type") or kind not in ("text/plain", "text/html"):
+    supported = {"text/plain", "text/html", "application/xhtml+xml"}
+    if discovery:
+        supported.update({"application/xml", "application/rss+xml", "application/atom+xml", "text/xml"})
+    if not headers.get("Content-Type") or kind not in supported:
         raise CollectionError("unsupported_type")
-    if headers.get("Content-Encoding", "identity").lower() != "identity":
+    encoding = headers.get("Content-Encoding", "identity").lower()
+    if encoding not in ("identity", "gzip"):
         raise CollectionError("unsupported_encoding")
     if headers.get_content_charset("utf-8") not in ("utf-8", "utf8"):
         raise CollectionError("unsupported_charset")
     size = headers.get("Content-Length")
-    if size is not None and (not re.fullmatch(r"[0-9]{1,10}", size) or int(size) > MAX_BYTES):
+    if size is not None and (not re.fullmatch(r"[0-9]{1,10}", size) or int(size) > limit):
         raise CollectionError("invalid_size")
-    raw = response.read(MAX_BYTES + 1)
-    if len(raw) > MAX_BYTES or (size is not None and len(raw) != int(size)):
+    raw = response.read(limit + 1)
+    if len(raw) > limit or (size is not None and len(raw) != int(size)):
         raise CollectionError("invalid_size")
-    text = raw.decode("utf-8-sig")
-    if kind == "text/html":
+    if encoding == "gzip":
+        try:
+            with gzip.GzipFile(fileobj=io.BytesIO(raw)) as stream:
+                raw = stream.read(limit + 1)
+        except (OSError, EOFError):
+            raise CollectionError("invalid_gzip") from None
+        if len(raw) > limit:
+            raise CollectionError("invalid_size")
+    return kind, raw.decode("utf-8-sig")
+
+
+def read_page(response) -> str:
+    kind, text = read_document(response)
+    if kind in ("text/html", "application/xhtml+xml"):
         parser = _PageText()
         parser.feed(text)
         parser.close()
@@ -117,6 +150,11 @@ def read_page(response) -> str:
 
 
 def fetch_page(url: str) -> str:
+    return request(url, read_page)
+
+
+def request(url: str, reader):
+    """Apply the same TLS and DNS checks to every document type."""
     host, path = endpoint(url)
     address = public_address(host)
     # Connect to the validated numeric address while verifying TLS and sending
@@ -127,10 +165,10 @@ def fetch_page(url: str) -> str:
             conn.sock = ssl.create_default_context().wrap_socket(raw, server_hostname=host)
             conn.request("GET", path, headers={
                 "User-Agent": "NirjasEngine/0.2",
-                "Accept": "text/plain, text/html",
+                "Accept": "text/html, text/plain, application/xml, application/rss+xml, */*;q=0.1",
                 "Accept-Encoding": "identity",
             })
             with conn.getresponse() as response:
-                return read_page(response)
+                return reader(response)
     finally:
         conn.close()
