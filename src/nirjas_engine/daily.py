@@ -7,8 +7,10 @@ signal and a source link. It never supplies a published sentence or answer.
 import argparse
 import hashlib
 import json
+import os
 import re
 import unicodedata
+from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -50,9 +52,15 @@ def digest(text):
 
 
 def envelope(doc):
+    for key in ("stories", "words", "quiz"):
+        require(1 <= len(doc[key]) <= 150, "invalid mobile count for " + key)
+    for story in doc["stories"]:
+        require(1 <= len(story["sources"]) <= 150, "invalid mobile citation count")
     payload = compact(doc)
     require(len(payload.encode()) < 1_000_000, "oversize daily")
-    return compact({"payload": payload, "sha256": digest(payload)})
+    raw = compact({"payload": payload, "sha256": digest(payload)})
+    require(len(raw.encode()) <= 1_500_000, "oversize mobile envelope")
+    return raw
 
 
 def tokens(text):
@@ -118,16 +126,30 @@ def index_evidence(articles):
     return indexed
 
 
-def summarize(row):
+def statements(row):
     # Select a whole statement, preserving qualifications, attribution and figures.
     lines = [clean(x) for x in row.get("what_happened", []) if x and x.strip()]
     if not lines:
         lines = [clean(row.get("one_liner") or row["summary"])]
-    title = tokens(row["headline"])
+    return lines
+
+
+def summarize_pair(en, bn):
+    """Keep the English lead and align the Bangla statement to its figures and position."""
+    lines = statements(en)
+    title = tokens(en["headline"])
     def relevance(candidate):
         i, line = candidate
         return (3 if i == 0 else 0) + len(tokens(line) & title) + bool(figures(line)) - (len(line) > 400)
-    return max(enumerate(lines), key=relevance)[1]
+    position, lead = max(enumerate(lines), key=relevance)
+    anchors = figures(lead)
+    def alignment(candidate):
+        index, line = candidate
+        numbers = figures(line)
+        return (bool(anchors) and anchors == numbers, len(anchors & numbers),
+                index == position, -abs(index - position))
+    _, translation = max(enumerate(statements(bn)), key=alignment)
+    return pair(translation, lead)
 
 
 def terms(en):
@@ -227,7 +249,7 @@ def build(index, en, bn, *, today, articles=None):
         refs = [citation(r["publication"], r["url"]) for r in row["sources"]]
         require(refs, "missing sources")
         item = {"id": row["id"], "title": pair(other["headline"], row["headline"]),
-                "brief": pair(summarize(other), summarize(row)),
+                "brief": summarize_pair(row, other),
                 "detail": pair(other["summary"], row["summary"]), "sources": refs}
         require(re.search("[অ-হ]", item["brief"]["bn"]) and re.search("[a-zA-Z]", item["brief"]["en"]),
                 "missing translated briefing")
@@ -325,6 +347,24 @@ def publisher_files(directory, registry, policy, today):
     return corpus
 
 
+def coverage_summary(doc, report):
+    """Report only counts. Never include article text or partner metadata."""
+    sources = report["sources"]
+    failures = [s for s in sources if s["status"] == "failed"]
+    denied = sum("http_403" in [s.get("reason"), *s.get("errors", [])] for s in failures)
+    checks = Counter(s["check"] for s in doc["stories"])
+    return (
+        f"## Mobile edition for {doc['date']}\n\n"
+        f"{len(doc['stories'])} stories · {len(doc['words'])} cards · {len(doc['quiz'])} questions\n\n"
+        f"Web collection reached {report['sources_collected']} of {report['eligible']} eligible entries. "
+        f"{report['disabled']} disabled, {denied} denied with HTTP 403, "
+        f"{len(failures) - denied} other failures. See the job log for each source.\n\n"
+        f"Single source {checks['single']} · Unconfirmed {checks['unconfirmed']} · "
+        f"Overlap {checks['overlap']} · Conflicts {checks['conflict']}\n\n"
+        "Overlap is a review signal. It does not establish factual accuracy.\n"
+    )
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("editions", type=Path)
@@ -356,6 +396,9 @@ def main():
     tmp = args.output.with_suffix(".tmp")
     tmp.write_text(envelope(doc), encoding="utf-8")
     tmp.replace(args.output)
+    if args.compare and os.environ.get("GITHUB_STEP_SUMMARY"):
+        with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf-8") as output:
+            output.write(coverage_summary(doc, report))
 
 
 if __name__ == "__main__":
