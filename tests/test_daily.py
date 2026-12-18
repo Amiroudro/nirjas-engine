@@ -121,3 +121,31 @@ def test_partner_files_reject_swapped_host_and_unknown_grant(tmp_path):
     policy.write_text("{}")
     with pytest.raises(ValueError):
         publisher_files(partner, registry, policy, TODAY)
+
+
+def test_alignment_prefers_shared_fact_to_unrelated_headline_overlap():
+    index, en, bn = inputs()
+    en["stories"][0]["what_happened"] = [EN, "Planning began 40 years ago."]
+    overlay = bn["stories"]["CA01"]
+    overlay["headline"] = "রেলস্টেশন নির্মাণ প্রকল্প পরিকল্পনা ইতিহাস শুরু"
+    alternate = overlay["headline"] + " ৪০ বছর আগে।"
+    for lines in ([BN, alternate], [alternate, BN]):
+        overlay["what_happened"] = lines
+        doc = build(index, en, bn, today=TODAY)
+        assert doc["stories"][0]["brief"] == pair(BN, EN)
+        assert doc["quiz"][0]["options"][doc["quiz"][0]["correct"]] == pair("৩৪", "34")
+
+
+def test_mobile_limits_and_private_coverage_summary():
+    from nirjas_engine.daily import coverage_summary
+    doc = build(*inputs(), today=TODAY)
+    report = {"eligible": 3, "disabled": 1, "sources_collected": 1, "sources": [
+        {"status": "collected", "errors": ["http_403"]},
+        {"status": "failed", "errors": ["http_403", "blocked_origin"]},
+        {"status": "failed", "reason": "network_error"}, {"status": "disabled"}]}
+    summary = coverage_summary(doc, report)
+    assert "1 denied with HTTP 403, 1 other failures" in summary
+    assert "Single source 1" in summary and EN not in summary
+    doc["quiz"] = doc["quiz"] * 31
+    with pytest.raises(ValueError, match="mobile count"):
+        envelope(doc)
