@@ -1,0 +1,782 @@
+{
+ "count": 60,
+ "sets": [
+  {
+   "antonyms": [],
+   "exam_ref": "40th BCS Q141",
+   "headword": "ulysses",
+   "meaning": "Latin name of Odysseus, hero of Homer's *Odyssey*; title of James Joyce's 1922 novel",
+   "pos": "n (proper)",
+   "question_form": "meaning_only",
+   "synonyms": []
+  },
+  {
+   "antonyms": [
+    "copy"
+   ],
+   "exam_ref": "BB AD Q46",
+   "headword": "original",
+   "meaning": "The first form from which copies derive; a unique, creative person",
+   "pos": "n/adj",
+   "synonyms": [
+    "prototype"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "BB AD Q97",
+   "headword": "bcc",
+   "meaning": "Blind Carbon Copy — email copies hidden from other recipients (exam sense). Also *body-centred cubic* in physics — different domain",
+   "pos": "abbrev",
+   "question_form": "abbreviation",
+   "synonyms": []
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "BB AD Q63",
+   "headword": "water",
+   "meaning": "Clear liquid, H₂O; rain, rivers, lakes, seas",
+   "pos": "n",
+   "question_form": "meaning_only",
+   "synonyms": []
+  },
+  {
+   "antonyms": [
+    "voluntary",
+    "persuasive"
+   ],
+   "definition_based": true,
+   "exam_ref": "11 Bank SO Q1",
+   "headword": "coercive",
+   "meaning": "Using force or threats to make someone do something",
+   "pos": "adj",
+   "synonyms": [
+    "forceful",
+    "compulsory"
+   ]
+  },
+  {
+   "antonyms": [
+    "clarify",
+    "explain"
+   ],
+   "exam_ref": "11 Bank SO Q15",
+   "headword": "obfuscate",
+   "meaning": "Deliberately make unclear/confusing to hide the truth",
+   "pos": "v",
+   "synonyms": [
+    "confuse",
+    "obscure"
+   ]
+  },
+  {
+   "antonyms": [
+    "brave",
+    "courageous"
+   ],
+   "definition_based": true,
+   "exam_ref": "11 Bank SO Q16",
+   "headword": "pusillanimous",
+   "meaning": "Showing contemptible cowardice or timidity",
+   "pos": "adj",
+   "synonyms": [
+    "cowardly",
+    "timid"
+   ]
+  },
+  {
+   "antonyms": [
+    "thorough",
+    "careful"
+   ],
+   "exam_ref": "11 Bank SO Q17",
+   "headword": "perfunctory",
+   "meaning": "Done only to fulfil a duty, carelessly / mechanically",
+   "pos": "adj",
+   "synonyms": [
+    "cursory",
+    "mechanical"
+   ]
+  },
+  {
+   "antonyms": [
+    "inarticulate"
+   ],
+   "definition_based": true,
+   "exam_ref": "11 Bank SO Q18",
+   "headword": "eloquent",
+   "meaning": "Fluent, persuasive and articulate in speech",
+   "pos": "adj",
+   "synonyms": [
+    "articulate"
+   ]
+  },
+  {
+   "antonyms": [
+    "taciturn",
+    "reserved"
+   ],
+   "exam_ref": "11 Bank SO Q19",
+   "headword": "loquacious",
+   "meaning": "Very talkative",
+   "pos": "adj",
+   "synonyms": [
+    "talkative",
+    "garrulous"
+   ]
+  },
+  {
+   "antonyms": [
+    "reluctance",
+    "apathy"
+   ],
+   "exam_ref": "11 Bank SO Q20",
+   "headword": "alacrity",
+   "meaning": "Brisk, cheerful eagerness; promptness",
+   "pos": "n",
+   "synonyms": [
+    "eagerness",
+    "enthusiasm"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "11 Bank SO Q92",
+   "headword": "bit",
+   "meaning": "A small piece or amount",
+   "pos": "n",
+   "synonyms": [
+    "morsel"
+   ]
+  },
+  {
+   "antonyms": [],
+   "definition_based": true,
+   "exam_ref": "7 Bank Cash Q44",
+   "headword": "mimic",
+   "meaning": "Imitate someone's speech or behaviour; an imitation",
+   "pos": "v/n",
+   "synonyms": [
+    "imitate",
+    "copy"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "7 Bank Cash Q92",
+   "headword": "omr",
+   "meaning": "Optical Mark Recognition — machine reading of marked bubbles on exam answer sheets (Wikipedia)",
+   "pos": "abbrev",
+   "question_form": "abbreviation",
+   "synonyms": []
+  },
+  {
+   "antonyms": [
+    "rejoice",
+    "celebrate"
+   ],
+   "definition_based": true,
+   "exam_ref": "9 Bank General Q28",
+   "headword": "lament",
+   "meaning": "Mourn or grieve; an expression of grief",
+   "pos": "v/n",
+   "synonyms": [
+    "mourn",
+    "bewail"
+   ]
+  },
+  {
+   "antonyms": [
+    "setback"
+   ],
+   "definition_based": true,
+   "exam_ref": "9 Bank General Q33",
+   "headword": "breakthrough",
+   "meaning": "A major advance that overcomes a significant obstacle",
+   "pos": "n",
+   "synonyms": [
+    "advance",
+    "discovery"
+   ]
+  },
+  {
+   "antonyms": [
+    "profane",
+    "unholy"
+   ],
+   "exam_ref": "9 Bank General Q41",
+   "headword": "sacred",
+   "meaning": "Holy, consecrated; connected with religion",
+   "pos": "adj",
+   "synonyms": [
+    "holy",
+    "hallowed"
+   ]
+  },
+  {
+   "antonyms": [
+    "stability"
+   ],
+   "definition_based": true,
+   "exam_ref": "Janata Bank RC Q41",
+   "headword": "vicissitude",
+   "meaning": "A change of circumstances, usu. unwelcome; (plural) the ups and downs of life",
+   "pos": "n",
+   "synonyms": [
+    "ups and downs"
+   ]
+  },
+  {
+   "antonyms": [
+    "ignore",
+    "dismiss"
+   ],
+   "definition_based": true,
+   "exam_ref": "Janata Bank RC Q43",
+   "headword": "ponder",
+   "meaning": "Think about something deeply and carefully",
+   "pos": "v",
+   "synonyms": [
+    "consider",
+    "reflect; mull over"
+   ]
+  },
+  {
+   "antonyms": [
+    "bias",
+    "injustice"
+   ],
+   "definition_based": true,
+   "exam_ref": "31st BCS Q24",
+   "headword": "equity",
+   "meaning": "Fairness, impartiality, justice",
+   "pos": "n",
+   "synonyms": [
+    "fairness",
+    "justice"
+   ]
+  },
+  {
+   "antonyms": [
+    "prepared",
+    "rehearsed"
+   ],
+   "definition_based": true,
+   "exam_ref": "32nd BCS (Special) Q38",
+   "headword": "extempore",
+   "meaning": "Done without preparation; impromptu",
+   "pos": "adj/adv",
+   "synonyms": [
+    "impromptu",
+    "improvised"
+   ]
+  },
+  {
+   "antonyms": [],
+   "definition_based": true,
+   "exam_ref": "32nd BCS (Special) Q40",
+   "headword": "oblige",
+   "meaning": "Constrain by force/law/morality; do someone a favour",
+   "pos": "v",
+   "synonyms": [
+    "compel",
+    "require"
+   ]
+  },
+  {
+   "antonyms": [
+    "plain language"
+   ],
+   "definition_based": true,
+   "exam_ref": "33rd BCS Q72",
+   "headword": "officialese",
+   "meaning": "The formal, pompous language of officials and official documents",
+   "pos": "n",
+   "synonyms": [
+    "bureaucratese"
+   ]
+  },
+  {
+   "antonyms": [
+    "resist",
+    "overcome"
+   ],
+   "definition_based": true,
+   "exam_ref": "33rd BCS Q73",
+   "headword": "succumb",
+   "meaning": "Yield to a superior force or desire; die from a disease",
+   "pos": "v",
+   "synonyms": [
+    "yield",
+    "submit"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "36th BCS Q52",
+   "headword": "candida",
+   "meaning": "A yeast of the genus *Candida*, esp. *Candida albicans* (causes thrush)",
+   "pos": "n (scientific)",
+   "question_form": "meaning_only",
+   "synonyms": []
+  },
+  {
+   "antonyms": [
+    "despise",
+    "dishonour"
+   ],
+   "definition_based": true,
+   "exam_ref": "36th BCS Q67",
+   "headword": "venerate",
+   "meaning": "Treat with great respect and deference; revere",
+   "pos": "v",
+   "synonyms": [
+    "revere",
+    "honour"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "37th BCS Q104",
+   "headword": "omnivorous",
+   "meaning": "Eating both plants and animals; interested in many subjects",
+   "note": "carnivorous/herbivorous are contrasts, not antonyms",
+   "pos": "adj",
+   "question_form": "meaning_only",
+   "synonyms": []
+  },
+  {
+   "antonyms": [
+    "strong",
+    "solid"
+   ],
+   "definition_based": true,
+   "exam_ref": "37th BCS Q128",
+   "headword": "tenuous",
+   "meaning": "Very weak, flimsy; thin, insubstantial",
+   "pos": "adj",
+   "synonyms": [
+    "flimsy",
+    "delicate"
+   ]
+  },
+  {
+   "antonyms": [
+    "removed",
+    "detached"
+   ],
+   "definition_based": true,
+   "exam_ref": "37th BCS Q132",
+   "headword": "appended",
+   "meaning": "Added or attached to the end of something",
+   "pos": "v (append, past)",
+   "synonyms": [
+    "added",
+    "attached"
+   ]
+  },
+  {
+   "antonyms": [
+    "carelessly",
+    "inattentively"
+   ],
+   "definition_based": true,
+   "exam_ref": "37th BCS Q133",
+   "headword": "vigilantly",
+   "meaning": "In a watchful, alert way (from *vigilant*: keenly watchful to detect danger) — Oxford Learner's / Merriam-Webster",
+   "pos": "adv",
+   "synonyms": [
+    "watchfully",
+    "alertly"
+   ]
+  },
+  {
+   "antonyms": [
+    "repulsive",
+    "repellent"
+   ],
+   "definition_based": true,
+   "exam_ref": "37th BCS Q134",
+   "headword": "alluring",
+   "meaning": "Powerfully attractive or charming; enticing",
+   "pos": "adj",
+   "synonyms": [
+    "enticing",
+    "attractive"
+   ]
+  },
+  {
+   "antonyms": [
+    "strength",
+    "robustness"
+   ],
+   "definition_based": true,
+   "exam_ref": "37th BCS Q136",
+   "headword": "frailty",
+   "meaning": "Weakness (physical, mental or moral); a fault coming from weakness",
+   "pos": "n",
+   "synonyms": [
+    "weakness",
+    "infirmity"
+   ]
+  },
+  {
+   "antonyms": [
+    "confusing",
+    "misleading"
+   ],
+   "definition_based": true,
+   "exam_ref": "37th BCS Q137",
+   "headword": "enlightening",
+   "meaning": "Giving knowledge or understanding; informative",
+   "pos": "adj",
+   "synonyms": [
+    "informative",
+    "illuminating"
+   ]
+  },
+  {
+   "antonyms": [
+    "dysphemism"
+   ],
+   "exam_ref": "38th BCS Q54",
+   "headword": "euphemism",
+   "meaning": "A mild word used in place of a harsh or offensive one",
+   "pos": "n",
+   "synonyms": []
+  },
+  {
+   "antonyms": [
+    "condemnation",
+    "invective"
+   ],
+   "definition_based": true,
+   "exam_ref": "38th BCS Q63",
+   "headword": "panegyric",
+   "meaning": "A formal speech or text publicly praising someone",
+   "pos": "n",
+   "synonyms": [
+    "eulogy"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "39th BCS (Special) Q33",
+   "headword": "culinary",
+   "meaning": "Relating to cooking or the kitchen",
+   "pos": "adj",
+   "synonyms": [
+    "cooking"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "39th BCS (Special) Q35",
+   "headword": "panacea",
+   "meaning": "A cure for all ills; a solution to all problems",
+   "pos": "n",
+   "synonyms": [
+    "cure-all"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "39th BCS (Special) Q43",
+   "headword": "geriatrics",
+   "meaning": "The branch of medicine for health in old age",
+   "note": "paediatrics is the opposite branch, a contrast not an antonym",
+   "pos": "n",
+   "question_form": "meaning_only",
+   "synonyms": []
+  },
+  {
+   "antonyms": [
+    "denied",
+    "refuted"
+   ],
+   "definition_based": true,
+   "exam_ref": "40th BCS Q45",
+   "headword": "attested",
+   "meaning": "Affirmed as correct/true; certified by signature or oath",
+   "pos": "v (attest, past)",
+   "synonyms": [
+    "certified",
+    "confirmed"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "40th BCS Q150",
+   "headword": "sibling",
+   "meaning": "A brother or sister (shares a parent)",
+   "note": "relational term",
+   "pos": "n",
+   "question_form": "meaning_only",
+   "synonyms": []
+  },
+  {
+   "antonyms": [
+    "verbose",
+    "wordy"
+   ],
+   "exam_ref": "41st BCS Q37",
+   "headword": "terse",
+   "meaning": "Brief and to the point; abruptly short",
+   "pos": "adj",
+   "synonyms": [
+    "concise",
+    "succinct"
+   ]
+  },
+  {
+   "antonyms": [],
+   "definition_based": true,
+   "exam_ref": "41st BCS Q49",
+   "headword": "shylock",
+   "meaning": "The moneylender in Shakespeare's *The Merchant of Venice*; (lowercase, dated/offensive) a loan shark, usurer — Merriam-Webster / Dictionary.com",
+   "pos": "n (proper)",
+   "synonyms": [
+    "usurer",
+    "loan shark"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "42nd BCS (Special) Q8",
+   "headword": "musk",
+   "meaning": "A strong-smelling substance from the male musk deer, used in perfumes",
+   "pos": "n",
+   "question_form": "meaning_only",
+   "synonyms": []
+  },
+  {
+   "antonyms": [
+    "unimportant",
+    "trivial"
+   ],
+   "definition_based": true,
+   "exam_ref": "44th BCS Q90",
+   "headword": "vital",
+   "meaning": "Essential for life; extremely important",
+   "pos": "adj",
+   "synonyms": [
+    "crucial",
+    "essential"
+   ]
+  },
+  {
+   "antonyms": [
+    "depth"
+   ],
+   "definition_based": true,
+   "exam_ref": "45th BCS Q47",
+   "headword": "altitude",
+   "meaning": "Height above sea level / above the ground",
+   "pos": "n",
+   "synonyms": [
+    "height",
+    "elevation"
+   ]
+  },
+  {
+   "antonyms": [
+    "humble",
+    "modest"
+   ],
+   "exam_ref": "45th BCS Q50",
+   "headword": "arrogant",
+   "meaning": "Having excessive pride, often with contempt for others",
+   "pos": "adj",
+   "synonyms": [
+    "haughty",
+    "conceited"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "45th BCS Q193",
+   "headword": "utilitarianism",
+   "meaning": "Ethics theory: actions should aim at the greatest happiness for the greatest number",
+   "note": "philosophical doctrine",
+   "pos": "n",
+   "question_form": "meaning_only",
+   "synonyms": []
+  },
+  {
+   "antonyms": [
+    "brave",
+    "courageous"
+   ],
+   "definition_based": true,
+   "exam_ref": "47th BCS Q39",
+   "headword": "cowardly",
+   "meaning": "Lacking courage; weakly fearful",
+   "pos": "adj",
+   "synonyms": [
+    "timid",
+    "fearful"
+   ]
+  },
+  {
+   "antonyms": [
+    "agreement",
+    "consensus"
+   ],
+   "definition_based": true,
+   "exam_ref": "47th BCS Q55",
+   "headword": "controversy",
+   "meaning": "Public debate/disagreement about something",
+   "pos": "n",
+   "synonyms": [
+    "dispute",
+    "debate"
+   ]
+  },
+  {
+   "antonyms": [
+    "hurried",
+    "hasty"
+   ],
+   "definition_based": true,
+   "exam_ref": "49th BCS (Special) Q82",
+   "headword": "leisurely",
+   "meaning": "Unhurried; in a relaxed way",
+   "pos": "adj/adv",
+   "synonyms": [
+    "unhurried",
+    "relaxed"
+   ]
+  },
+  {
+   "antonyms": [
+    "honesty",
+    "truthfulness"
+   ],
+   "definition_based": true,
+   "exam_ref": "NTRCA 18th Lecturer Q38",
+   "headword": "deceit",
+   "meaning": "The act of deceiving; dishonesty",
+   "pos": "n",
+   "synonyms": [
+    "deception",
+    "fraud"
+   ]
+  },
+  {
+   "antonyms": [
+    "enemy",
+    "adversary"
+   ],
+   "definition_based": true,
+   "exam_ref": "NTRCA 18th School Q55",
+   "headword": "ally",
+   "meaning": "A person/state united with another for a common purpose; a supporter",
+   "pos": "n",
+   "synonyms": [
+    "supporter",
+    "confederate"
+   ]
+  },
+  {
+   "antonyms": [
+    "taciturn",
+    "quiet"
+   ],
+   "definition_based": true,
+   "exam_ref": "NTRCA 18th School Q66",
+   "headword": "garrulous",
+   "meaning": "Excessively, tiresomely talkative",
+   "pos": "adj",
+   "synonyms": [
+    "talkative",
+    "loquacious"
+   ]
+  },
+  {
+   "antonyms": [
+    "disenfranchisement (sense 1",
+    "def.)"
+   ],
+   "exam_ref": "NTRCA 18th School Q73",
+   "headword": "franchise",
+   "meaning": "(1) The right to vote; (2) a licence to trade under a brand",
+   "pos": "n",
+   "synonyms": [
+    "suffrage (sense 1); licence (sense 2)"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "NTRCA 18th School-2 Q30",
+   "headword": "apology",
+   "meaning": "An expression of regret for a wrong; (formal) a defence/justification",
+   "pos": "n",
+   "synonyms": [
+    "apologia (defence sense)"
+   ]
+  },
+  {
+   "antonyms": [
+    "normal",
+    "ordinary"
+   ],
+   "definition_based": true,
+   "exam_ref": "DG Food Sub-Inspector Q10",
+   "headword": "bizarre",
+   "meaning": "Very strange or unusual",
+   "pos": "adj",
+   "synonyms": [
+    "strange",
+    "weird"
+   ]
+  },
+  {
+   "antonyms": [
+    "hard",
+    "harsh"
+   ],
+   "exam_ref": "DG Food Sub-Inspector Q13",
+   "headword": "soft",
+   "meaning": "Not hard; gentle; (sound/light) quiet",
+   "pos": "adj",
+   "synonyms": [
+    "gentle"
+   ]
+  },
+  {
+   "antonyms": [],
+   "exam_ref": "Primary Assistant Teacher Q59",
+   "headword": "synergy",
+   "meaning": "Combined effect greater than the sum of the separate effects",
+   "note": "technical term",
+   "pos": "n",
+   "question_form": "meaning_only",
+   "synonyms": []
+  },
+  {
+   "antonyms": [],
+   "definition_based": true,
+   "exam_ref": "Primary Assistant Teacher Q72",
+   "headword": "time",
+   "meaning": "The measured progression of past, present and future; a duration",
+   "pos": "n",
+   "synonyms": [
+    "duration",
+    "period"
+   ]
+  },
+  {
+   "antonyms": [
+    "innermost"
+   ],
+   "exam_ref": "Primary Assistant Teacher Q54",
+   "headword": "outest",
+   "meaning": "Superlative of \"out\": farthest out. **Standard form is outermost / outmost** — \"outest\" is the non-standard form the exam tested (Wiktionary: superlative of out; standard superlative outermost verified via definitions.net/WordNet)",
+   "pos": "adj (non-standard)",
+   "synonyms": [
+    "outermost"
+   ]
+  }
+ ],
+ "source": "Phase 1 pack engine-enrichment-pack-ethics-edu-2026-12-09.md (2026-12-09); headwords from ~/workspace/pyq-bank/analysis/exam-vocabulary.json; meanings verified against the Free Dictionary API (dictionaryapi.dev) 2026-12-09, 5 API misses verified by web search the same day (see pack §H)."
+}

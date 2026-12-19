@@ -1,0 +1,1849 @@
+{
+  "changes": [
+    {
+      "w": "verdict",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday court-news noun (রায়); every candidate knows it from headlines"
+    },
+    {
+      "w": "amendment",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school civics noun (সংশোধনী); constitutional amendments are daily news"
+    },
+    {
+      "w": "ratify",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "formal treaty verb, but standard news vocabulary; most graduates know it — not rare enough for Advanced"
+    },
+    {
+      "w": "allegation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "daily newspaper noun (অভিযোগ); every candidate knows it"
+    },
+    {
+      "w": "conviction",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday court noun; every candidate knows the guilty-verdict sense"
+    },
+    {
+      "w": "referendum",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school civics noun (গণভোট); taught in school"
+    },
+    {
+      "w": "manifesto",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "election-season noun (ইশতেহার); every candidate knows it"
+    },
+    {
+      "w": "coalition",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday politics noun (জোট); coalition government is basic news vocabulary"
+    },
+    {
+      "w": "bureaucracy",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "standard civics noun (আমলাতন্ত্র); every graduate knows it — not exam-rare"
+    },
+    {
+      "w": "governance",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "governance buzzword (শাসন); every candidate knows it cold"
+    },
+    {
+      "w": "transparency",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday governance buzzword (স্বচ্ছতা); known cold"
+    },
+    {
+      "w": "accountability",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday governance buzzword (জবাবদিহি); known cold"
+    },
+    {
+      "w": "unrest",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news noun (অস্থিরতা); known cold"
+    },
+    {
+      "w": "crackdown",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news noun (দমন অভিযান); known cold"
+    },
+    {
+      "w": "embargo",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "standard trade-news noun; most graduates know it — not rare enough for Advanced"
+    },
+    {
+      "w": "treaty",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level noun (চুক্তি); known cold"
+    },
+    {
+      "w": "diplomacy",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school civics noun (কূটনীতি); known cold"
+    },
+    {
+      "w": "envoy",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "formal but familiar news noun (দূত); most graduates know it"
+    },
+    {
+      "w": "delegation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্রতিনিধি দল); known cold"
+    },
+    {
+      "w": "summit",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news noun (শীর্ষ সম্মেলন); known cold"
+    },
+    {
+      "w": "multilateral",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "standard counterpart of bilateral; graduates who know bilateral know this"
+    },
+    {
+      "w": "inflation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school economics noun (মূল্যস্ফীতি); every candidate knows it"
+    },
+    {
+      "w": "deficit",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday budget noun (ঘাটতি); school economics"
+    },
+    {
+      "w": "surplus",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday budget noun (উদ্বৃত্ত); school economics"
+    },
+    {
+      "w": "revenue",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (রাজস্ব/আয়); known cold"
+    },
+    {
+      "w": "subsidy",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school economics noun (ভর্তুকি); known cold"
+    },
+    {
+      "w": "remittance",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "daily-life noun in Bangladesh (রেমিট্যান্স); every candidate knows it"
+    },
+    {
+      "w": "monetary",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday economics adjective (মুদ্রাসংক্রান্ত); known cold"
+    },
+    {
+      "w": "allocation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বরাদ্দ); known cold"
+    },
+    {
+      "w": "recession",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news noun (মন্দা); known cold"
+    },
+    {
+      "w": "pension",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (পেনশন); known cold"
+    },
+    {
+      "w": "emission",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday environment noun (নির্গমন); known cold"
+    },
+    {
+      "w": "drought",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school geography noun (খরা); known cold"
+    },
+    {
+      "w": "epidemic",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school health noun (মহামারী); universally known since COVID"
+    },
+    {
+      "w": "pandemic",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "universally known word since COVID; known cold"
+    },
+    {
+      "w": "outbreak",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news noun (প্রাদুর্ভাব); known cold"
+    },
+    {
+      "w": "mortality",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "common health-news noun (মৃত্যুহার); most graduates know it"
+    },
+    {
+      "w": "sanitation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday development noun (স্বাস্থ্যবিধি); known cold"
+    },
+    {
+      "w": "rehabilitation",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "familiar news noun (পুনর্বাসন); most graduates know it"
+    },
+    {
+      "w": "curriculum",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school noun (পাঠ্যক্রম); every student knows it"
+    },
+    {
+      "w": "syllabus",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school noun (সিলেবাস); every student knows it"
+    },
+    {
+      "w": "literacy",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school noun (সাক্ষরতা); known cold"
+    },
+    {
+      "w": "enrolment",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday education noun (ভর্তি); known cold"
+    },
+    {
+      "w": "stipend",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "every Bangladeshi student knows উপবৃত্তি; not exam-rare"
+    },
+    {
+      "w": "plagiarism",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "every student knows চৌর্যবৃত্তি; not exam-rare"
+    },
+    {
+      "w": "inevitable",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (অনিবার্য); known cold"
+    },
+    {
+      "w": "unprecedented",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "very common news adjective (নজিরবিহীন); most graduates know it"
+    },
+    {
+      "w": "comprehensive",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday formal adjective (ব্যাপক); every graduate knows it"
+    },
+    {
+      "w": "significant",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (উল্লেখযোগ্য); known cold"
+    },
+    {
+      "w": "substantial",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday formal adjective (বিপুল); every graduate knows it"
+    },
+    {
+      "w": "crucial",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (অত্যন্ত গুরুত্বপূর্ণ); known cold"
+    },
+    {
+      "w": "feasible",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "common formal adjective (সম্ভব); most graduates know it"
+    },
+    {
+      "w": "sustainable",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "buzzword adjective (টেকসই); every candidate knows it"
+    },
+    {
+      "w": "resilient",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "common development-news adjective; most graduates know it"
+    },
+    {
+      "w": "vulnerable",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (ঝুঁকিপূর্ণ); known cold"
+    },
+    {
+      "w": "prevalent",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "formal but familiar adjective (প্রচলিত); most graduates know it"
+    },
+    {
+      "w": "robust",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "common formal adjective (মজবুত) in news; most graduates know it"
+    },
+    {
+      "w": "fragile",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (ভঙ্গুর); known cold"
+    },
+    {
+      "w": "stagnant",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "familiar adjective (স্থবির); most graduates know it"
+    },
+    {
+      "w": "surge",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news noun (হঠাৎ বৃদ্ধি); known cold"
+    },
+    {
+      "w": "plunge",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news verb (হঠাৎ পড়ে যাওয়া); known cold"
+    },
+    {
+      "w": "bolster",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "common news verb; most graduates know it"
+    },
+    {
+      "w": "undermine",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "common formal verb; most graduates know it"
+    },
+    {
+      "w": "hinder",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (বাধা দেওয়া); known cold"
+    },
+    {
+      "w": "facilitate",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "common formal verb (সহজ করা); most graduates know it"
+    },
+    {
+      "w": "implement",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (বাস্তবায়ন); known cold"
+    },
+    {
+      "w": "enforce",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (কার্যকর করা); known cold"
+    },
+    {
+      "w": "violate",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (লঙ্ঘন); known cold"
+    },
+    {
+      "w": "deter",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "familiar formal verb (নিরুৎসাহিত করা); most graduates know it"
+    },
+    {
+      "w": "provoke",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (উসকে দেওয়া); known cold"
+    },
+    {
+      "w": "condemn",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news verb (নিন্দা); known cold"
+    },
+    {
+      "w": "pledge",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (অঙ্গীকার); known cold"
+    },
+    {
+      "w": "anticipate",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday formal verb; every graduate knows it"
+    },
+    {
+      "w": "forecast",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday word (পূর্বাভাস); known cold"
+    },
+    {
+      "w": "disclose",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "common formal verb (প্রকাশ করা); most graduates know it"
+    },
+    {
+      "w": "unveil",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news verb (উন্মোচন); known cold"
+    },
+    {
+      "w": "inaugurate",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "every Bangladeshi knows উদ্বোধন from news; not exam-rare"
+    },
+    {
+      "w": "suspend",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (স্থগিত); known cold"
+    },
+    {
+      "w": "resume",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (আবার শুরু করা); known cold"
+    },
+    {
+      "w": "prolong",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "familiar formal verb (দীর্ঘায়িত করা); most graduates know it"
+    },
+    {
+      "w": "decline",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (কমে যাওয়া); known cold"
+    },
+    {
+      "w": "rebound",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news verb (ঘুরে দাঁড়ানো); known cold"
+    },
+    {
+      "w": "thrive",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (উন্নতি করা); known cold"
+    },
+    {
+      "w": "endure",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (সহ্য করা); known cold"
+    },
+    {
+      "w": "withstand",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "familiar formal verb (প্রতিরোধ করা); most graduates know it"
+    },
+    {
+      "w": "announce",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (ঘোষণা); known cold"
+    },
+    {
+      "w": "declare",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (ঘোষণা); known cold"
+    },
+    {
+      "w": "propose",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (প্রস্তাব); known cold"
+    },
+    {
+      "w": "assure",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (আশ্বস্ত করা); known cold"
+    },
+    {
+      "w": "insist",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (জোর দিয়ে বলা); known cold"
+    },
+    {
+      "w": "seek",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (খোঁজা); known cold"
+    },
+    {
+      "w": "expand",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (সম্প্রসারিত করা); known cold"
+    },
+    {
+      "w": "boost",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (বাড়িয়ে দেওয়া); known cold"
+    },
+    {
+      "w": "criticise",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (সমালোচনা); known cold"
+    },
+    {
+      "w": "investigate",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (তদন্ত); known cold"
+    },
+    {
+      "w": "appoint",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (নিয়োগ); known cold"
+    },
+    {
+      "w": "dismiss",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (বরখাস্ত); known cold"
+    },
+    {
+      "w": "resign",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (পদত্যাগ); known cold"
+    },
+    {
+      "w": "invest",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (বিনিয়োগ); known cold"
+    },
+    {
+      "w": "ensure",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (নিশ্চিত করা); known cold"
+    },
+    {
+      "w": "authority",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (কর্তৃপক্ষ); known cold"
+    },
+    {
+      "w": "council",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school civics noun (পরিষদ); known cold"
+    },
+    {
+      "w": "scheme",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (পরিকল্পনা); known cold"
+    },
+    {
+      "w": "strategy",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (কৌশল); known cold"
+    },
+    {
+      "w": "reform",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সংস্কার); known cold"
+    },
+    {
+      "w": "measure",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (পদক্ষেপ); known cold"
+    },
+    {
+      "w": "survey",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (জরিপ); known cold"
+    },
+    {
+      "w": "sector",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday economics noun (খাত); known cold"
+    },
+    {
+      "w": "employer",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (নিয়োগকর্তা); known cold"
+    },
+    {
+      "w": "labour",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school noun (শ্রম); known cold"
+    },
+    {
+      "w": "employment",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (কর্মসংস্থান); known cold"
+    },
+    {
+      "w": "debt",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level noun (ঋণ); known cold"
+    },
+    {
+      "w": "credit",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (ঋণ/ধার); known cold"
+    },
+    {
+      "w": "duty",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (শুল্ক); known cold"
+    },
+    {
+      "w": "tourism",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (পর্যটন); known cold"
+    },
+    {
+      "w": "cooperation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সহযোগিতা); known cold"
+    },
+    {
+      "w": "crisis",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সংকট); known cold"
+    },
+    {
+      "w": "justice",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school noun (ন্যায়বিচার); known cold"
+    },
+    {
+      "w": "trial",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday court noun (বিচার); known cold"
+    },
+    {
+      "w": "draft",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (খসড়া); known cold"
+    },
+    {
+      "w": "capital",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday economics noun (মূলধন); known cold"
+    },
+    {
+      "w": "negotiation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (দর-কষাকষি); known cold"
+    },
+    {
+      "w": "investment",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বিনিয়োগ); known cold"
+    },
+    {
+      "w": "financial",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (আর্থিক); known cold"
+    },
+    {
+      "w": "economic",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (অর্থনৈতিক); known cold"
+    },
+    {
+      "w": "responsible",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (দায়ী); known cold"
+    },
+    {
+      "w": "limit",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb; known cold"
+    },
+    {
+      "w": "maintain",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (বজায় রাখা); known cold"
+    },
+    {
+      "w": "affect",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (প্রভাবিত করা); known cold"
+    },
+    {
+      "w": "chief",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্রধান); known cold"
+    },
+    {
+      "w": "initiative",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (উদ্যোগ); known cold"
+    },
+    {
+      "w": "commission",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (কমিশন); known cold"
+    },
+    {
+      "w": "intelligence",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বুদ্ধিমত্তা); known cold"
+    },
+    {
+      "w": "discussion",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (আলোচনা); known cold"
+    },
+    {
+      "w": "address",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (বক্তব্য দেওয়া); known cold"
+    },
+    {
+      "w": "strengthen",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (শক্তিশালী করা); known cold"
+    },
+    {
+      "w": "artificial",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (কৃত্রিম); known cold"
+    },
+    {
+      "w": "institution",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্রতিষ্ঠান); known cold"
+    },
+    {
+      "w": "management",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (ব্যবস্থাপনা); known cold"
+    },
+    {
+      "w": "secretary",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সচিব); known cold"
+    },
+    {
+      "w": "resource",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সম্পদ); known cold"
+    },
+    {
+      "w": "academic",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (শিক্ষাগত); known cold"
+    },
+    {
+      "w": "executive",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (নির্বাহী); known cold"
+    },
+    {
+      "w": "secure",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (নিশ্চিত করা); known cold"
+    },
+    {
+      "w": "administration",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্রশাসন); known cold"
+    },
+    {
+      "w": "civil",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school civics adjective (বেসামরিক); known cold"
+    },
+    {
+      "w": "potential",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (সম্ভাব্য); known cold"
+    },
+    {
+      "w": "professional",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (পেশাদার); known cold"
+    },
+    {
+      "w": "treatment",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (চিকিৎসা); known cold"
+    },
+    {
+      "w": "seized",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news verb (বাজেয়াপ্ত করা); known cold"
+    },
+    {
+      "w": "department",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বিভাগ); known cold"
+    },
+    {
+      "w": "ministry",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (মন্ত্রণালয়); known cold"
+    },
+    {
+      "w": "approval",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (অনুমোদন); known cold"
+    },
+    {
+      "w": "association",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সংঘ/সমিতি); known cold"
+    },
+    {
+      "w": "application",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (আবেদন); known cold"
+    },
+    {
+      "w": "constitution",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school civics noun (সংবিধান); every candidate knows it"
+    },
+    {
+      "w": "leadership",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (নেতৃত্ব); known cold"
+    },
+    {
+      "w": "effective",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (কার্যকর); known cold"
+    },
+    {
+      "w": "expansion",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সম্প্রসারণ); known cold"
+    },
+    {
+      "w": "assistance",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সহায়তা); known cold"
+    },
+    {
+      "w": "process",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্রক্রিয়া); known cold"
+    },
+    {
+      "w": "majority",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সংখ্যাগরিষ্ঠতা); known cold"
+    },
+    {
+      "w": "technical",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (কারিগরি); known cold"
+    },
+    {
+      "w": "independent",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (স্বাধীন); known cold"
+    },
+    {
+      "w": "essential",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (অপরিহার্য); known cold"
+    },
+    {
+      "w": "supreme",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (সর্বোচ্চ); the Supreme Court makes it known cold"
+    },
+    {
+      "w": "obtain",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday formal verb (পাওয়া); every graduate knows it"
+    },
+    {
+      "w": "commitment",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্রতিশ্রুতি); known cold"
+    },
+    {
+      "w": "consultation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (পরামর্শ); known cold"
+    },
+    {
+      "w": "contribution",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (অবদান); known cold"
+    },
+    {
+      "w": "coordination",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সমন্বয়); known cold"
+    },
+    {
+      "w": "recognition",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (স্বীকৃতি); known cold"
+    },
+    {
+      "w": "include",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb; known cold"
+    },
+    {
+      "w": "control",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level word; known cold"
+    },
+    {
+      "w": "independence",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level noun (স্বাধীনতা); known cold"
+    },
+    {
+      "w": "request",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (অনুরোধ); known cold"
+    },
+    {
+      "w": "protect",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb; known cold"
+    },
+    {
+      "w": "allow",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb; known cold"
+    },
+    {
+      "w": "awareness",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সচেতনতা); known cold"
+    },
+    {
+      "w": "diplomatic",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (কূটনৈতিক); known cold"
+    },
+    {
+      "w": "production",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (উৎপাদন); known cold"
+    },
+    {
+      "w": "military",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (সামরিক); known cold"
+    },
+    {
+      "w": "announcement",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (ঘোষণা); known cold"
+    },
+    {
+      "w": "environment",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level noun (পরিবেশ); known cold"
+    },
+    {
+      "w": "expertise",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (দক্ষতা); known cold"
+    },
+    {
+      "w": "instability",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (অস্থিতিশীলতা); known cold"
+    },
+    {
+      "w": "separate",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective; known cold"
+    },
+    {
+      "w": "appointment",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (নিয়োগ); known cold"
+    },
+    {
+      "w": "uncertainty",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (অনিশ্চয়তা); known cold"
+    },
+    {
+      "w": "achievement",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (অর্জন); known cold"
+    },
+    {
+      "w": "declaration",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (ঘোষণা); known cold"
+    },
+    {
+      "w": "importance",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (গুরুত্ব); known cold"
+    },
+    {
+      "w": "implementation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বাস্তবায়ন); known cold"
+    },
+    {
+      "w": "foundation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (ভিত্তি); known cold"
+    },
+    {
+      "w": "corporation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (কর্পোরেশন); known cold"
+    },
+    {
+      "w": "organisation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সংস্থা); known cold"
+    },
+    {
+      "w": "completion",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সমাপ্তি); known cold"
+    },
+    {
+      "w": "extension",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সম্প্রসারণ); known cold"
+    },
+    {
+      "w": "priority",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (অগ্রাধিকার); known cold"
+    },
+    {
+      "w": "enforcement",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্রয়োগ); known cold"
+    },
+    {
+      "w": "nomination",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday election noun (মনোনয়ন); known cold"
+    },
+    {
+      "w": "evaluation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (মূল্যায়ন); known cold"
+    },
+    {
+      "w": "resignation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (পদত্যাগ); known cold"
+    },
+    {
+      "w": "assessment",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (মূল্যায়ন); known cold"
+    },
+    {
+      "w": "consideration",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বিবেচনা); known cold"
+    },
+    {
+      "w": "enhancement",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (উন্নতি); known cold"
+    },
+    {
+      "w": "dignity",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (মর্যাদা); known cold"
+    },
+    {
+      "w": "excellence",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (শ্রেষ্ঠত্ব); known cold"
+    },
+    {
+      "w": "assembly",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (পরিষদ/সমাবেশ); known cold"
+    },
+    {
+      "w": "director",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (পরিচালক); known cold"
+    },
+    {
+      "w": "former",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (সাবেক); known cold"
+    },
+    {
+      "w": "division",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বিভাগ); known cold"
+    },
+    {
+      "w": "package",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্যাকেজ); known cold"
+    },
+    {
+      "w": "population",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (জনসংখ্যা); known cold"
+    },
+    {
+      "w": "emergency",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (জরুরি); known cold"
+    },
+    {
+      "w": "grant",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (অনুদান); known cold"
+    },
+    {
+      "w": "proposal",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্রস্তাব); known cold"
+    },
+    {
+      "w": "institute",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্রতিষ্ঠান); known cold"
+    },
+    {
+      "w": "creative",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (সৃজনশীল); known cold"
+    },
+    {
+      "w": "practical",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (ব্যবহারিক); known cold"
+    },
+    {
+      "w": "corporate",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (কর্পোরেট); known cold"
+    },
+    {
+      "w": "disability",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (প্রতিবন্ধিতা); known cold"
+    },
+    {
+      "w": "industrial",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (শিল্প-সংক্রান্ত); known cold"
+    },
+    {
+      "w": "resolve",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (সমাধান করা); known cold"
+    },
+    {
+      "w": "ambassador",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level noun (রাষ্ট্রদূত); known cold"
+    },
+    {
+      "w": "facility",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সুবিধা); known cold"
+    },
+    {
+      "w": "welfare",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (কল্যাণ); known cold"
+    },
+    {
+      "w": "chamber",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (চেম্বার); known cold"
+    },
+    {
+      "w": "equity",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "common finance word (shares/fairness); most graduates know it"
+    },
+    {
+      "w": "protection",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সুরক্ষা); known cold"
+    },
+    {
+      "w": "strategic",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (কৌশলগত); known cold"
+    },
+    {
+      "w": "campaign",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (অভিযান/প্রচারণা); known cold"
+    },
+    {
+      "w": "competitive",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (প্রতিযোগিতামূলক); known cold"
+    },
+    {
+      "w": "dialogue",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সংলাপ); known cold"
+    },
+    {
+      "w": "setback",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news noun (ধাক্কা); known cold"
+    },
+    {
+      "w": "cancellation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বাতিল); known cold"
+    },
+    {
+      "w": "confederation",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "standard civics noun (সংঘ); most graduates know it"
+    },
+    {
+      "w": "customs",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (কাস্টমস); known cold"
+    },
+    {
+      "w": "evade",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (এড়িয়ে যাওয়া); known cold"
+    },
+    {
+      "w": "inclusion",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (অন্তর্�ভুক্তি); known cold"
+    },
+    {
+      "w": "presence",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (উপস্থিতি); known cold"
+    },
+    {
+      "w": "regulatory",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (নিয়ন্ত্রক); known cold"
+    },
+    {
+      "w": "statistics",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school subject noun (পরিসংখ্যান); known cold"
+    },
+    {
+      "w": "structural",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (কাঠামোগত); known cold"
+    },
+    {
+      "w": "suspicious",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (সন্দেহজনক); known cold"
+    },
+    {
+      "w": "original",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (মূল/আসল); known cold"
+    },
+    {
+      "w": "attested",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "every Bangladeshi knows সত্যায়িত (attested copies); not exam-rare"
+    },
+    {
+      "w": "vital",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (অত্যাবশ্যক); known cold"
+    },
+    {
+      "w": "ally",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (মিত্র); known cold"
+    },
+    {
+      "w": "resolute",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "familiar formal adjective (দৃঢ়প্রতিজ্ঞ); most graduates know it"
+    },
+    {
+      "w": "progressive",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (প্রগতিশীল); known cold"
+    },
+    {
+      "w": "simplify",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (সহজ করা); known cold"
+    },
+    {
+      "w": "deadlock",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday news noun (অচলাবস্থা); known cold"
+    },
+    {
+      "w": "stability",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (স্থিতিশীলতা); known cold"
+    },
+    {
+      "w": "consistent",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (সামঞ্জস্যপূর্ণ); known cold"
+    },
+    {
+      "w": "uniform",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (অভিন্ন); known cold"
+    },
+    {
+      "w": "integrity",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সততা); known cold"
+    },
+    {
+      "w": "immediate",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (তাৎক্ষণিক); known cold"
+    },
+    {
+      "w": "encouraging",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (উৎসাহব্যঞ্জক); known cold"
+    },
+    {
+      "w": "promising",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (আশাপ্রদ); known cold"
+    },
+    {
+      "w": "extraordinary",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (অসাধারণ); known cold"
+    },
+    {
+      "w": "narrow",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (সংকীর্ণ); known cold"
+    },
+    {
+      "w": "restricted",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (সীমিত); known cold"
+    },
+    {
+      "w": "dispute",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বিরোধ); known cold"
+    },
+    {
+      "w": "alliance",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (জোট); known cold"
+    },
+    {
+      "w": "conflict",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সংঘাত); known cold"
+    },
+    {
+      "w": "autonomy",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "standard civics noun (স্বায়ত্তশাসন); most graduates know it"
+    },
+    {
+      "w": "numerous",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (অসংখ্য); known cold"
+    },
+    {
+      "w": "delayed",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (বিলম্বিত); known cold"
+    },
+    {
+      "w": "inactive",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (নিষ্ক্রিয়); known cold"
+    },
+    {
+      "w": "planned",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (পরিকল্পিত); known cold"
+    },
+    {
+      "w": "elderly",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday adjective (বয়স্ক); known cold"
+    },
+    {
+      "w": "temporary",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level adjective (অস্থায়ী); known cold"
+    },
+    {
+      "w": "friendly",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "primary-school adjective; every candidate knows it cold"
+    },
+    {
+      "w": "conduct",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (পরিচালনা করা); known cold"
+    },
+    {
+      "w": "file",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (দাখিল করা); known cold"
+    },
+    {
+      "w": "present",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb (উপস্থাপন করা); known cold"
+    },
+    {
+      "w": "negotiate",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (দর-কষাকষি); known cold"
+    },
+    {
+      "w": "initiate",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "common formal verb (শুরু করা); most graduates know it"
+    },
+    {
+      "w": "impose",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (আরোপ করা); known cold"
+    },
+    {
+      "w": "recommendation",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (সুপারিশ); known cold"
+    },
+    {
+      "w": "rise",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb; known cold"
+    },
+    {
+      "w": "question",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "primary-school word; known cold"
+    },
+    {
+      "w": "prepare",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb; known cold"
+    },
+    {
+      "w": "operate",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday verb (পরিচালনা করা); known cold"
+    },
+    {
+      "w": "focus",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "primary-school word (মনোযোগ); known cold"
+    },
+    {
+      "w": "effort",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level noun (প্রচেষ্টা); known cold"
+    },
+    {
+      "w": "direct",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "primary-school adjective; known cold"
+    },
+    {
+      "w": "describe",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "primary-school verb; known cold"
+    },
+    {
+      "w": "critical",
+      "old_diff": "Advanced",
+      "new_diff": "Intermediate",
+      "reason": "very common adjective (সংকটপূর্ণ/সমালোচনামূলক); every graduate knows it"
+    },
+    {
+      "w": "continue",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "primary-school verb; known cold"
+    },
+    {
+      "w": "contain",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb; known cold"
+    },
+    {
+      "w": "collect",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "school-level verb; known cold"
+    },
+    {
+      "w": "close",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "primary-school word; known cold"
+    },
+    {
+      "w": "change",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "primary-school word; known cold"
+    },
+    {
+      "w": "bill",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বিল/খসড়া আইন); known cold"
+    },
+    {
+      "w": "affair",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (বিষয়); known cold"
+    },
+    {
+      "w": "action",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "primary-school word; known cold"
+    },
+    {
+      "w": "account",
+      "old_diff": "Intermediate",
+      "new_diff": "Basic",
+      "reason": "everyday noun (হিসাব); known cold"
+    }
+  ],
+  "field_fixes": [
+    {
+      "w": "question",
+      "field": "bn",
+      "old": "প্রশ্ন; প্রশ্ন করা",
+      "new": "প্রশ্ন",
+      "evidence": "entry is pos Noun, but bn includes the verb sense 'প্রশ্ন করা' (to ask)"
+    },
+    {
+      "w": "question",
+      "field": "def",
+      "old": "Something asked to find out information; to ask questions about something.",
+      "new": "Something asked to find out information.",
+      "evidence": "entry is pos Noun, but def includes the verb sense 'to ask questions about something'"
+    },
+    {
+      "w": "focus",
+      "field": "def",
+      "old": "The main point of attention or interest; to give attention to one thing.",
+      "new": "The main point of attention or interest.",
+      "evidence": "entry is pos Noun, but def includes the verb sense 'to give attention to one thing'"
+    },
+    {
+      "w": "direct",
+      "field": "def",
+      "old": "Straight, without anything in between; to guide or control.",
+      "new": "Straight, without anything in between.",
+      "evidence": "entry is pos Adjective, but def includes the verb sense 'to guide or control'"
+    },
+    {
+      "w": "close",
+      "field": "bn",
+      "old": "বন্ধ করা; ঘনিষ্ঠ",
+      "new": "বন্ধ করা",
+      "evidence": "entry is pos Verb, but bn includes the adjective sense 'ঘনিষ্ঠ' (near/close)"
+    },
+    {
+      "w": "close",
+      "field": "def",
+      "old": "To shut something; near in distance or relationship.",
+      "new": "To shut something.",
+      "evidence": "entry is pos Verb, but def includes the adjective sense 'near in distance or relationship'"
+    },
+    {
+      "w": "change",
+      "field": "def",
+      "old": "The act of becoming different; to become different.",
+      "new": "The act of becoming different.",
+      "evidence": "entry is pos Noun, but def includes the verb sense 'to become different'"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "corrections": [
+    {
+      "applied_in": "engine-v2/content_gate.py (check 16, forecast-as-fact) + engine-v2/publish_v2.py (gate now 16 checks)",
+      "date": "2026-11-20",
+      "fix": "Content gate (Phase 3): every number/date/claim in a page story and every MCQ is checked against the quoted source lines before publishing; a number that is a forecast in the source but stated as a fact fails the gate with the claim named. The 15-check form gate is blind to this shape (proven: old gate 15/15 PASS on the planted copy).",
+      "id": "corr-2026-11-20-gdp-forecast-as-fact",
+      "regression_test": {
+        "file": "test_phase4.py",
+        "name": "gdp_forecast_as_fact"
+      },
+      "rule_implied": {
+        "kind": "gate",
+        "rule": "A forecast number must never be rendered as a completed fact: the rendered line must carry a hedge, or the item's status must be forecast/proposed/scheduled without assertive completed-event phrasing."
+      },
+      "status": "verified",
+      "title": "Edition 20 CA11: IMF 3.2% GDP forecast stated as a fact",
+      "what_was_wrong": "The Edition 20 GDP story headlined 'GDP growth hits 25-year low of 3.2%' and MCQ 10 asked candidates to memorise it. Verified from the sources: 3.2% is the IMF's Oct 2026 FORECAST for FY2026-27 ('if realised, lowest in 37 years'); the 23 Nov Daily Star column only said 'apparently', no fiscal year, no source. The old 15-check gate passed it (form checks only).",
+      "where": "Edition 20 (2026-11-26), story CA11 + MCQ 10; repair brief edition20-ca11-repair-brief.md"
+    },
+    {
+      "applied_in": "engine-v2/learning_module.py + engine-v2/rules/enrichment.json (word enrichment: IPA, synonyms, antonyms, word families, collocations reused/built at generation time)",
+      "date": "2026-11-24",
+      "fix": "Word enrichment fixed in the engine (Phase 2): every generated word now carries IPA, synonyms, antonyms, word families and collocations, so future words do not print blank. Proven on the 30 Nov replay: 20/20 words with IPA (live Edition 24: 0/20).",
+      "id": "corr-2026-11-24-blank-words",
+      "regression_test": {
+        "file": "test_phase4.py",
+        "name": "edition24_words_enriched"
+      },
+      "rule_implied": {
+        "kind": "word-enrichment",
+        "rule": "A generated word is not shippable blank: IPA, synonyms and collocations must be present or the word is not emitted (shortfall reported, never padded)."
+      },
+      "status": "verified",
+      "title": "Edition 24: 20 words printed blank (IPA 0/20)",
+      "what_was_wrong": "Edition 24's 20 words carried no IPA, synonyms, antonyms, word families or collocations — the word pipeline emitted headwords with empty enrichment fields, so the app printed blank word cards. (The 'financial' example was also flagged: copyright footer only.)",
+      "where": "Edition 24 (2026-11-30), all 20 words; fixed in the engine 2026-11-30 (Edition 24 word-enrichment supplement)"
+    },
+    {
+      "applied_in": "engine-v2/step4_facts.py (_make_what: value removed as a TOKEN via digit-guarded regex, never as a substring)",
+      "date": "2026-11-30",
+      "fix": "The value is removed as a TOKEN (digit-guarded regex) in _make_what; regression test added in tests/test_step456.py and re-checked here.",
+      "id": "corr-2026-11-30-make-what-2025",
+      "regression_test": {
+        "file": "test_phase4.py",
+        "name": "make_what_token"
+      },
+      "rule_implied": {
+        "kind": "regression-test",
+        "rule": "Never remove a value as a substring: '5' inside '2025' is part of the year, not the value."
+      },
+      "status": "verified",
+      "title": "Step 4 _make_what mangled '2025' into '202' (a290)",
+      "what_was_wrong": "a290's fact 'what' read 'According to a 202 report cited by the Environmental and Energy Study Institute' — value '5' was removed as a SUBSTRING and ate the 5 inside '2025'. The content gate rightly failed the edition on the invented-looking number 202.",
+      "where": "30 Nov 2026 replay 2, article a290; found by the content gate, fixed before replay 3"
+    },
+    {
+      "applied_in": "engine-v2/step4_facts.py (_first_value_number skips _is_compound_modifier numbers) + engine-v2/content_gate.py (compound-modifier numbers excluded from forecast numbers)",
+      "date": "2026-11-29",
+      "fix": "Step 4 no longer takes a fact value from a compound modifier: a number hyphen-glued to a word ('11-party', '5-year') describes the entity, not a measured value. The content gate already excluded such numbers from forecast-as-fact (Phase 3); Step 4 now refuses them as values too.",
+      "id": "corr-2026-11-29-11-party-value",
+      "regression_test": {
+        "file": "test_phase4.py",
+        "name": "compound_modifier_value"
+      },
+      "rule_implied": {
+        "kind": "decider-guard",
+        "rule": "A number that is part of a hyphen-glued compound modifier is a description of the entity, never a fact value."
+      },
+      "status": "verified",
+      "title": "Step 4 took fact value 11 from '11-party alliance' (a317)",
+      "what_was_wrong": "The fact extractor took '11' from '11-party alliance' as a fact value, producing the meaningless fact line '…referendum: ১১'. Not false, but meaningless — and the same shape had already false-positived the content gate on 29 Nov (the gate excluded compound modifiers; Step 4 did not).",
+      "where": "29 Nov 2026 replay 1, article a317 '11-party alliance to press govt on referendum verdict in dialogue'"
+    },
+    {
+      "id": "corr-2026-12-03-rooppur-time-planned",
+      "date": "2026-12-03",
+      "title": "Step 4 took fact value 6 from '6am' and status 'scheduled' from 'planned' (a236)",
+      "what_was_wrong": "Edition 27's Rooppur story (a236) failed the content gate on the morning run: fact 1 took '6' out of '6am' as a value and was marked 'scheduled' because the quote says 'planned fuel imports' — but the arrival itself happened on 1 Dec at 6am ('The latest consignment reached the project site in Pabna at 6am today (1 December), completing the planned fuel imports...'). The gate rightly failed the edition: number 6 stated as a scheduled fact. The same extractor also took Unit ordinals as values ('1' for Unit 1, '2' for Unit 2) in the same story.",
+      "where": "Edition 27 (2026-12-03), story a236 'Rooppur gets final uranium shipment, secures 2 years' fuel for both units'; run content-gate-2026-12-03.json, 1 failure in 15 items",
+      "fix": "Step 4 (step4_facts.py), four parts: (a) _number_matches skips a number glued to am/pm ('6am', '5pm') — a time, not a quantity; (b) _first_value_number skips ordinal identifiers ('Unit 2', 'Phase 3', 'Part 1') — the number names which one, not a measured value, same class as the 29 Nov '11-party' fix; (c) _make_what strips bare time-of-day tokens as well as colon times; (d) _status_for: 'planned' alone no longer forces 'scheduled' when a completion verb ('reached', 'arrived', 'completed', 'delivered', 'received', 'secured', 'held', ...) occurs before it in the sentence — 'planned' then governs a different noun. Re-extraction of the real article gives values ['', '300', '10', '', '350'], all 'happened', and the content gate passes 0 failures; Step 5 keeps 5/5 facts.",
+      "rule_implied": {
+        "kind": "decider-guard",
+        "rule": "A number inside a time-of-day ('6am') is never a fact value; a number naming which unit/phase/part is never a fact value; and 'scheduled' must not be inherited from a word ('planned') that describes a different noun than the fact's own event."
+      },
+      "regression_test": {
+        "file": "test_phase4.py",
+        "name": "time_number_planned_status"
+      },
+      "status": "verified",
+      "applied_in": "engine-v2/step4_facts.py (_number_matches am/pm skip; _is_ordinal_identifier; _make_what bare-time strip; _status_for planned-after-completion rule)"
+    },
+    {
+      "id": "corr-2026-12-03-gold-decimal-cloze",
+      "date": "2026-12-03",
+      "title": "Tier 3a cloze split the decimal 48.38 into '38' (CA08 gold MCQ)",
+      "what_was_wrong": "Edition 27's CA08 gold story got a Tier 3a MCQ with stem 'Tk48.______ crore' and key '38 crore'. The source says Tk48.38 crore. The cloze tokenizer (_quote_numbers in learning_module.py) matched the fractional part '38' as a standalone number: the lookbehind excluded letters but not a preceding digit-dot, so '38' in '48.38' looked standalone. The same tokenizer also split grouped numbers ('2' of '2,400MW'), times ('11' of '11:50pm') and Indian-grouped figures ('06,462' of '22,06,462'). A second, smaller fault in the same tier: _synthesise_cloze returned only the first candidate per quote, so when its 29.5 cloze was rejected downstream (answer already used) the quote's second number — 10 female passengers — was never tried.",
+      "where": "Edition 27 (2026-12-03), story CA08 'Record 29.5kg gold paste worth Tk48.38cr seized at Dhaka airport' (a250), learning-module MCQ 4; run learning-module output, BN staged version",
+      "fix": "learning_module.py _quote_numbers: a number is atomic — (a) lookbehind (?<!\\d\\.) refuses a fractional part, (b) lookbehind (?<!\\d,) refuses a mid-grouped-figure start, (c) a match ending in ',' or ':' followed by a digit is skipped (head of a grouped number or a time). Decimals at a quote start still match whole ('48.38 crore'), as do spaced grouped numbers ('2,400 crore') and sentence-end numbers ('. 48 crore'). _synthesise_cloze became a generator (_synthesise_clozes) yielding one MCQ per candidate number in order, and the Tier 3a loop tries each until 4 MCQs fill — so CA08's 4th MCQ is now the 10-passengers cloze ('...from ______ female passengers arriving at Hazrat Shahjalal International Airport.', correct ১০, distractors ২৯.৫/৯/১১). Verified by rebuilding the CA08 module from the morning's run files: 4/4 MCQs, validate_module clean, no decimal-split stem.",
+      "rule_implied": {
+        "kind": "question-pattern",
+        "rule": "A cloze never splits a number: decimals, grouped figures, times and codes are atomic — blank the whole token or do not blank it. When a tier's first candidate is rejected, try the later numbers in the same quote before moving on."
+      },
+      "regression_test": {
+        "file": "test_phase4.py",
+        "name": "decimal_atomic_cloze"
+      },
+      "status": "verified",
+      "applied_in": "engine-v2/learning_module.py (_quote_numbers atomic-number guards; _synthesise_clozes generator; Tier 3a loop tries every candidate)"
+    }
+  ],
+  "note": "Learning-loop correction records (Phase 4). Each record is a labelled training signal: what was wrong, where, the fix, the rule it implies, and the regression test that proves the fix still holds. The loop (learning_loop.py) re-runs every record's regression test on every daily run. A record with no regression test is rejected at ingest. No reader data is recorded here — there is none (no server, no analytics); see learning_loop.py for what the loop cannot learn yet and what it needs from the app."
+}

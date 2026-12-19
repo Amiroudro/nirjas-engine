@@ -1,0 +1,1217 @@
+{
+  "method": "exam_hits counts a word ONLY when it was the tested vocabulary stem of an English question of type synonym, antonym, meaning or spelling, across all 41 papers in ~/workspace/pyq-bank/index.json (4,872 questions). Subject-tagged English questions were used where tagged; 11 papers carry no subject tags, so their English vocabulary questions were identified by the same four-type patterns in the question text itself, and two Bangla-section questions whose tested stem is a single English word (Lyric, Epistemology) were included on the same basis. Type was read from the question stem ('synonym of', 'antonym of', 'opposite', 'same as', 'equivalent to', 'meaning of', 'means', 'implies', Bengali অর্থ/পরিভাষা/সমার্থক/প্রতিশব্দ/বিপরীত, and 'correctly/incorrectly spelt'); the stem was the quoted word or the capitalised word the question asks about, lowercased, with an inflection stripped only when the base form is an unambiguous real word (enemies->enemy, appended->append, attested->attest; a past form is stripped only if the base is solidly attested, which keeps 'sacred' intact). EXCLUDED: answer options and distractors (never counted, even when correct), grammar, analogy and pair questions, one-word substitution, idioms/phrases/proverbs (multi-word stems), sentence-meaning questions, acronyms (an all-caps token of 5 letters or fewer in a meaning question: BCC, OMR, PC, GDP, GPRS, RFID, WMD), letter-coding questions, Bengali-language questions (Bengali framing with Bengali options and a Bengali synonym/antonym marker), and any question whose tested word could not be identified with confidence (listed under 'skipped'). Spelling questions were counted only when the tested word could be identified from the options plus the answer key: all options spelling-variants of one word, or the answer-keyed word (corrected to its unique closest real word when it was the misspelt form, e.g. ocassion->occasion, consciencious->conscientious); spelling questions with no recorded options were skipped. A few stems needed triangulation and are documented in the run notes: four BB AD 2026 underlined-word antonyms, bare-word group questions (Combined 5 Bank 2025, 31st BCS Q22, BNFE Q33-40) whose type comes from the group header or the answer key, 32nd BCS Q41 Cynical (type from the answer key), and source typos confirmed by the bank's NOTES.md ('Munity'->mutiny, 'Adiew'->adieu, 'minuter'->minutes, 'Eplstemology'->epistemology) or by the options and answer key ('Outest'->outset).",
+  "count": 169,
+  "stems": [
+    {
+      "word": "abjure",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Officer (General) (2022) Q28"
+    },
+    {
+      "word": "accelerate",
+      "exam_frequency": 1,
+      "example_ref": "31st BCS Preliminary (2011) Q32"
+    },
+    {
+      "word": "acquiescence",
+      "exam_frequency": 1,
+      "example_ref": "Directorate General of Food - Sub Inspector of Food (2025) Q28"
+    },
+    {
+      "word": "adieu",
+      "exam_frequency": 2,
+      "example_ref": "45th BCS Preliminary (2023) Q62"
+    },
+    {
+      "word": "alacrity",
+      "exam_frequency": 2,
+      "example_ref": "Bangladesh Bank Officer (General) (2022) Q32"
+    },
+    {
+      "word": "alluring",
+      "exam_frequency": 2,
+      "example_ref": "37th BCS Preliminary (2016) Q134"
+    },
+    {
+      "word": "ally",
+      "exam_frequency": 1,
+      "example_ref": "NTRCA 18th Teacher Registration - School Level (2024) Q55"
+    },
+    {
+      "word": "altercation",
+      "exam_frequency": 1,
+      "example_ref": "Bureau of Non-Formal Education - Office Sohayok (Office Support Staff) (2025) Q33"
+    },
+    {
+      "word": "altitude",
+      "exam_frequency": 1,
+      "example_ref": "45th BCS Preliminary (2023) Q47"
+    },
+    {
+      "word": "ameliorate",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2025) Q8"
+    },
+    {
+      "word": "amicable",
+      "exam_frequency": 1,
+      "example_ref": "30th BCS Preliminary (2010) Q22"
+    },
+    {
+      "word": "anarchy",
+      "exam_frequency": 1,
+      "example_ref": "Bureau of Non-Formal Education - Office Sohayok (Office Support Staff) (2025) Q40"
+    },
+    {
+      "word": "anatomy",
+      "exam_frequency": 1,
+      "example_ref": "30th BCS Preliminary (2010) Q6"
+    },
+    {
+      "word": "appal",
+      "exam_frequency": 1,
+      "example_ref": "40th BCS Preliminary (2019) Q123"
+    },
+    {
+      "word": "append",
+      "exam_frequency": 1,
+      "example_ref": "37th BCS Preliminary (2016) Q132"
+    },
+    {
+      "word": "arrogant",
+      "exam_frequency": 1,
+      "example_ref": "45th BCS Preliminary (2023) Q50"
+    },
+    {
+      "word": "attest",
+      "exam_frequency": 2,
+      "example_ref": "40th BCS Preliminary (2019) Q45"
+    },
+    {
+      "word": "audacious",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2025) Q1"
+    },
+    {
+      "word": "auspicious",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2025) Q9"
+    },
+    {
+      "word": "authoritarian",
+      "exam_frequency": 1,
+      "example_ref": "33rd BCS Preliminary (2012) Q65"
+    },
+    {
+      "word": "authoritative",
+      "exam_frequency": 1,
+      "example_ref": "44th BCS Preliminary (2022) Q69"
+    },
+    {
+      "word": "avert",
+      "exam_frequency": 1,
+      "example_ref": "Bureau of Non-Formal Education - Office Sohayok (Office Support Staff) (2025) Q36"
+    },
+    {
+      "word": "benign",
+      "exam_frequency": 1,
+      "example_ref": "48th BCS Preliminary (Special) (2025) Q27"
+    },
+    {
+      "word": "bizarre",
+      "exam_frequency": 1,
+      "example_ref": "Directorate General of Food - Sub Inspector of Food (2025) Q10"
+    },
+    {
+      "word": "boisterous",
+      "exam_frequency": 1,
+      "example_ref": "46th BCS Preliminary (2024) Q24"
+    },
+    {
+      "word": "breakthrough",
+      "exam_frequency": 1,
+      "example_ref": "Combined 9 Bank Officer (General) (2025) Q33"
+    },
+    {
+      "word": "brochure",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2023) Q6"
+    },
+    {
+      "word": "bureaucracy",
+      "exam_frequency": 1,
+      "example_ref": "48th BCS Preliminary (Special) (2025) Q29"
+    },
+    {
+      "word": "caesarian",
+      "exam_frequency": 1,
+      "example_ref": "42nd BCS Preliminary (Special) (2021) Q18"
+    },
+    {
+      "word": "coercive",
+      "exam_frequency": 1,
+      "example_ref": "Combined 11 Bank Senior Officer (General) (2026) Q1"
+    },
+    {
+      "word": "competent",
+      "exam_frequency": 1,
+      "example_ref": "48th BCS Preliminary (Special) (2025) Q38"
+    },
+    {
+      "word": "condemn",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2022) Q18"
+    },
+    {
+      "word": "conscientious",
+      "exam_frequency": 2,
+      "example_ref": "40th BCS Preliminary (2019) Q126"
+    },
+    {
+      "word": "contrite",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2025) Q3"
+    },
+    {
+      "word": "controversy",
+      "exam_frequency": 1,
+      "example_ref": "47th BCS Preliminary (2025) Q55"
+    },
+    {
+      "word": "cordial",
+      "exam_frequency": 1,
+      "example_ref": "Bureau of Non-Formal Education - Office Sohayok (Office Support Staff) (2025) Q39"
+    },
+    {
+      "word": "custom",
+      "exam_frequency": 1,
+      "example_ref": "37th BCS Preliminary (2016) Q159"
+    },
+    {
+      "word": "cynical",
+      "exam_frequency": 2,
+      "example_ref": "32nd BCS Preliminary (Special) (2012) Q41"
+    },
+    {
+      "word": "dearth",
+      "exam_frequency": 1,
+      "example_ref": "40th BCS Preliminary (2019) Q124"
+    },
+    {
+      "word": "deformation",
+      "exam_frequency": 1,
+      "example_ref": "43rd BCS Preliminary (2021) Q36"
+    },
+    {
+      "word": "deleterious",
+      "exam_frequency": 1,
+      "example_ref": "37th BCS Preliminary (2016) Q111"
+    },
+    {
+      "word": "disparate",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (General) (2022) Q43"
+    },
+    {
+      "word": "dissemination",
+      "exam_frequency": 1,
+      "example_ref": "Combined 9 Bank Officer (General) (2025) Q48"
+    },
+    {
+      "word": "doctor",
+      "exam_frequency": 1,
+      "example_ref": "42nd BCS Preliminary (Special) (2021) Q4"
+    },
+    {
+      "word": "dormant",
+      "exam_frequency": 1,
+      "example_ref": "Combined 7 Bank Officer (Cash) (2024) Q45"
+    },
+    {
+      "word": "eloquent",
+      "exam_frequency": 1,
+      "example_ref": "Combined 11 Bank Senior Officer (General) (2026) Q18"
+    },
+    {
+      "word": "embezzle",
+      "exam_frequency": 1,
+      "example_ref": "Bureau of Non-Formal Education - Office Sohayok (Office Support Staff) (2025) Q35"
+    },
+    {
+      "word": "endeavor",
+      "exam_frequency": 1,
+      "example_ref": "Bureau of Non-Formal Education - Office Sohayok (Office Support Staff) (2025) Q34"
+    },
+    {
+      "word": "epistemology",
+      "exam_frequency": 1,
+      "example_ref": "Combined 9 Bank Officer (General) (2025) Q15"
+    },
+    {
+      "word": "equilibrium",
+      "exam_frequency": 2,
+      "example_ref": "Combined 7 Bank Officer (Cash) (2024) Q43"
+    },
+    {
+      "word": "equity",
+      "exam_frequency": 1,
+      "example_ref": "31st BCS Preliminary (2011) Q24"
+    },
+    {
+      "word": "equivocal",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (General) (2022) Q46"
+    },
+    {
+      "word": "equivocation",
+      "exam_frequency": 1,
+      "example_ref": "44th BCS Preliminary (2022) Q67"
+    },
+    {
+      "word": "esoteric",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (2026) Q14"
+    },
+    {
+      "word": "euphemism",
+      "exam_frequency": 1,
+      "example_ref": "38th BCS Preliminary (2017) Q54"
+    },
+    {
+      "word": "evade",
+      "exam_frequency": 1,
+      "example_ref": "Bureau of Non-Formal Education - Office Sohayok (Office Support Staff) (2025) Q37"
+    },
+    {
+      "word": "exacerbate",
+      "exam_frequency": 1,
+      "example_ref": "Combined 11 Bank Senior Officer (General) (2026) Q11"
+    },
+    {
+      "word": "exponentially",
+      "exam_frequency": 1,
+      "example_ref": "35th BCS Preliminary (2015) Q162"
+    },
+    {
+      "word": "extempore",
+      "exam_frequency": 1,
+      "example_ref": "32nd BCS Preliminary (Special) (2012) Q38"
+    },
+    {
+      "word": "fare",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2024) Q54"
+    },
+    {
+      "word": "flagitious",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Officer (General) (2022) Q31"
+    },
+    {
+      "word": "forgery",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2024) Q51"
+    },
+    {
+      "word": "franchise",
+      "exam_frequency": 2,
+      "example_ref": "38th BCS Preliminary (2017) Q38"
+    },
+    {
+      "word": "frequency",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (General) (2022) Q44"
+    },
+    {
+      "word": "fright",
+      "exam_frequency": 1,
+      "example_ref": "49th BCS Preliminary (Special, General Education) (2025) Q1"
+    },
+    {
+      "word": "frivolous",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2025) Q2"
+    },
+    {
+      "word": "frugal",
+      "exam_frequency": 2,
+      "example_ref": "38th BCS Preliminary (2017) Q44"
+    },
+    {
+      "word": "garrulous",
+      "exam_frequency": 1,
+      "example_ref": "NTRCA 18th Teacher Registration - School Level (2024) Q66"
+    },
+    {
+      "word": "genuflect",
+      "exam_frequency": 1,
+      "example_ref": "43rd BCS Preliminary (2021) Q56"
+    },
+    {
+      "word": "glossary",
+      "exam_frequency": 1,
+      "example_ref": "47th BCS Preliminary (2025) Q10"
+    },
+    {
+      "word": "grievance",
+      "exam_frequency": 1,
+      "example_ref": "Combined 7 Bank Officer (Cash) (2024) Q42"
+    },
+    {
+      "word": "hate",
+      "exam_frequency": 1,
+      "example_ref": "30th BCS Preliminary (2010) Q24"
+    },
+    {
+      "word": "heterogeneous",
+      "exam_frequency": 1,
+      "example_ref": "38th BCS Preliminary (2017) Q64"
+    },
+    {
+      "word": "hibernate",
+      "exam_frequency": 1,
+      "example_ref": "35th BCS Preliminary (2015) Q171"
+    },
+    {
+      "word": "inadvertent",
+      "exam_frequency": 1,
+      "example_ref": "Combined 8 Bank Officer (General) (2022) Q24"
+    },
+    {
+      "word": "inclement",
+      "exam_frequency": 1,
+      "example_ref": "47th BCS Preliminary (2025) Q47"
+    },
+    {
+      "word": "indifferent",
+      "exam_frequency": 1,
+      "example_ref": "Combined 9 Bank Officer (General) (2025) Q47"
+    },
+    {
+      "word": "inhibit",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Officer (General) (2022) Q29"
+    },
+    {
+      "word": "initiative",
+      "exam_frequency": 2,
+      "example_ref": "35th BCS Preliminary (2015) Q143"
+    },
+    {
+      "word": "innocuous",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2025) Q5"
+    },
+    {
+      "word": "intricate",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Officer (General) (2022) Q30"
+    },
+    {
+      "word": "jingoism",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2025) Q10"
+    },
+    {
+      "word": "laconic",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (2026) Q15"
+    },
+    {
+      "word": "lament",
+      "exam_frequency": 1,
+      "example_ref": "Combined 9 Bank Officer (General) (2025) Q28"
+    },
+    {
+      "word": "leisure",
+      "exam_frequency": 1,
+      "example_ref": "30th BCS Preliminary (2010) Q37"
+    },
+    {
+      "word": "liability",
+      "exam_frequency": 1,
+      "example_ref": "30th BCS Preliminary (2010) Q23"
+    },
+    {
+      "word": "loquacious",
+      "exam_frequency": 1,
+      "example_ref": "Combined 11 Bank Senior Officer (General) (2026) Q19"
+    },
+    {
+      "word": "lyric",
+      "exam_frequency": 1,
+      "example_ref": "Combined 9 Bank Officer (General) (2022) Q1"
+    },
+    {
+      "word": "magnanimous",
+      "exam_frequency": 1,
+      "example_ref": "43rd BCS Preliminary (2021) Q61"
+    },
+    {
+      "word": "manoeuvre",
+      "exam_frequency": 1,
+      "example_ref": "Janata Bank Officer (Rural Credit) (2025) Q31"
+    },
+    {
+      "word": "many",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2024) Q67"
+    },
+    {
+      "word": "melee",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (2023) Q30"
+    },
+    {
+      "word": "menacing",
+      "exam_frequency": 1,
+      "example_ref": "32nd BCS Preliminary (Special) (2012) Q39"
+    },
+    {
+      "word": "meticulous",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2024) Q51"
+    },
+    {
+      "word": "microscopic",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (General) (2022) Q45"
+    },
+    {
+      "word": "mimic",
+      "exam_frequency": 1,
+      "example_ref": "Combined 7 Bank Officer (Cash) (2024) Q44"
+    },
+    {
+      "word": "minutes",
+      "exam_frequency": 1,
+      "example_ref": "35th BCS Preliminary (2015) Q161"
+    },
+    {
+      "word": "mollify",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2025) Q4"
+    },
+    {
+      "word": "musk",
+      "exam_frequency": 1,
+      "example_ref": "42nd BCS Preliminary (Special) (2021) Q8"
+    },
+    {
+      "word": "mutiny",
+      "exam_frequency": 1,
+      "example_ref": "Combined 8 Bank Officer (General) (2022) Q19"
+    },
+    {
+      "word": "obfuscate",
+      "exam_frequency": 1,
+      "example_ref": "Combined 11 Bank Senior Officer (General) (2026) Q15"
+    },
+    {
+      "word": "oblige",
+      "exam_frequency": 1,
+      "example_ref": "32nd BCS Preliminary (Special) (2012) Q40"
+    },
+    {
+      "word": "occasion",
+      "exam_frequency": 1,
+      "example_ref": "43rd BCS Preliminary (2021) Q64"
+    },
+    {
+      "word": "officialese",
+      "exam_frequency": 1,
+      "example_ref": "33rd BCS Preliminary (2012) Q72"
+    },
+    {
+      "word": "omnipotent",
+      "exam_frequency": 1,
+      "example_ref": "31st BCS Preliminary (2011) Q22"
+    },
+    {
+      "word": "omnivorous",
+      "exam_frequency": 2,
+      "example_ref": "37th BCS Preliminary (2016) Q104"
+    },
+    {
+      "word": "outset",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2024) Q54"
+    },
+    {
+      "word": "panacea",
+      "exam_frequency": 1,
+      "example_ref": "39th BCS Preliminary (Special) (2018) Q35"
+    },
+    {
+      "word": "panegyric",
+      "exam_frequency": 1,
+      "example_ref": "38th BCS Preliminary (2017) Q63"
+    },
+    {
+      "word": "panoramic",
+      "exam_frequency": 1,
+      "example_ref": "44th BCS Preliminary (2022) Q63"
+    },
+    {
+      "word": "parliament",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2023) Q5"
+    },
+    {
+      "word": "pedagogy",
+      "exam_frequency": 1,
+      "example_ref": "46th BCS Preliminary (2024) Q116"
+    },
+    {
+      "word": "perceive",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2023) Q41"
+    },
+    {
+      "word": "perfunctory",
+      "exam_frequency": 2,
+      "example_ref": "Combined 11 Bank Senior Officer (General) (2026) Q17"
+    },
+    {
+      "word": "periphery",
+      "exam_frequency": 1,
+      "example_ref": "35th BCS Preliminary (2015) Q167"
+    },
+    {
+      "word": "permissive",
+      "exam_frequency": 1,
+      "example_ref": "33rd BCS Preliminary (2012) Q66"
+    },
+    {
+      "word": "pernicious",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (2026) Q13"
+    },
+    {
+      "word": "perpetual",
+      "exam_frequency": 1,
+      "example_ref": "Combined 9 Bank Officer (General) (2022) Q24"
+    },
+    {
+      "word": "personnel",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2024) Q38"
+    },
+    {
+      "word": "philanthropist",
+      "exam_frequency": 1,
+      "example_ref": "Janata Bank Officer (Rural Credit) (2025) Q25"
+    },
+    {
+      "word": "pitfall",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2022) Q21"
+    },
+    {
+      "word": "plagiarism",
+      "exam_frequency": 1,
+      "example_ref": "46th BCS Preliminary (2024) Q25"
+    },
+    {
+      "word": "plethora",
+      "exam_frequency": 1,
+      "example_ref": "Combined 9 Bank Officer (General) (2022) Q25"
+    },
+    {
+      "word": "pneumonia",
+      "exam_frequency": 1,
+      "example_ref": "45th BCS Preliminary (2023) Q68"
+    },
+    {
+      "word": "ponder",
+      "exam_frequency": 1,
+      "example_ref": "Janata Bank Officer (Rural Credit) (2025) Q43"
+    },
+    {
+      "word": "pragmatic",
+      "exam_frequency": 1,
+      "example_ref": "NTRCA 18th Teacher Registration - School Level (2024) Q54"
+    },
+    {
+      "word": "praise",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2024) Q59"
+    },
+    {
+      "word": "precedence",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (2023) Q41"
+    },
+    {
+      "word": "precinct",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2025) Q12"
+    },
+    {
+      "word": "prevalent",
+      "exam_frequency": 1,
+      "example_ref": "Bureau of Non-Formal Education - Office Sohayok (Office Support Staff) (2025) Q38"
+    },
+    {
+      "word": "proletariat",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2024) Q55"
+    },
+    {
+      "word": "promulgate",
+      "exam_frequency": 1,
+      "example_ref": "Combined 8 Bank Officer (General) (2022) Q30"
+    },
+    {
+      "word": "protocol",
+      "exam_frequency": 1,
+      "example_ref": "35th BCS Preliminary (2015) Q159"
+    },
+    {
+      "word": "proviso",
+      "exam_frequency": 1,
+      "example_ref": "37th BCS Preliminary (2016) Q109"
+    },
+    {
+      "word": "pusillanimous",
+      "exam_frequency": 1,
+      "example_ref": "Combined 11 Bank Senior Officer (General) (2026) Q16"
+    },
+    {
+      "word": "quarterly",
+      "exam_frequency": 1,
+      "example_ref": "31st BCS Preliminary (2011) Q15"
+    },
+    {
+      "word": "questionnaire",
+      "exam_frequency": 1,
+      "example_ref": "41st BCS Preliminary (2021) Q44"
+    },
+    {
+      "word": "rank",
+      "exam_frequency": 1,
+      "example_ref": "45th BCS Preliminary (2023) Q15"
+    },
+    {
+      "word": "ratio",
+      "exam_frequency": 1,
+      "example_ref": "NTRCA 18th Lecturer Registration - College Level (2024) Q16"
+    },
+    {
+      "word": "relinquish",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (2023) Q48"
+    },
+    {
+      "word": "reminiscence",
+      "exam_frequency": 2,
+      "example_ref": "44th BCS Preliminary (2022) Q80"
+    },
+    {
+      "word": "repeal",
+      "exam_frequency": 1,
+      "example_ref": "31st BCS Preliminary (2011) Q23"
+    },
+    {
+      "word": "ridiculous",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2025) Q11"
+    },
+    {
+      "word": "rudimentary",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2024) Q39"
+    },
+    {
+      "word": "sacred",
+      "exam_frequency": 1,
+      "example_ref": "Combined 9 Bank Officer (General) (2025) Q41"
+    },
+    {
+      "word": "sagacious",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (2023) Q29"
+    },
+    {
+      "word": "sapling",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2024) Q18"
+    },
+    {
+      "word": "satellite",
+      "exam_frequency": 1,
+      "example_ref": "Combined 7 Bank Officer (Cash) (2024) Q41"
+    },
+    {
+      "word": "schizophrenia",
+      "exam_frequency": 1,
+      "example_ref": "39th BCS Preliminary (Special) (2018) Q28"
+    },
+    {
+      "word": "schizophrenic",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (2023) Q42"
+    },
+    {
+      "word": "sibling",
+      "exam_frequency": 1,
+      "example_ref": "40th BCS Preliminary (2019) Q150"
+    },
+    {
+      "word": "slothful",
+      "exam_frequency": 1,
+      "example_ref": "44th BCS Preliminary (2022) Q64"
+    },
+    {
+      "word": "sporadic",
+      "exam_frequency": 1,
+      "example_ref": "31st BCS Preliminary (2011) Q21"
+    },
+    {
+      "word": "subconscious",
+      "exam_frequency": 1,
+      "example_ref": "32nd BCS Preliminary (Special) (2012) Q82"
+    },
+    {
+      "word": "succumb",
+      "exam_frequency": 1,
+      "example_ref": "33rd BCS Preliminary (2012) Q73"
+    },
+    {
+      "word": "suffrage",
+      "exam_frequency": 1,
+      "example_ref": "Combined 9 Bank Officer (General) (2025) Q49"
+    },
+    {
+      "word": "superficial",
+      "exam_frequency": 1,
+      "example_ref": "Combined 5 Bank Officer (Cash) (2022) Q32"
+    },
+    {
+      "word": "supersede",
+      "exam_frequency": 1,
+      "example_ref": "30th BCS Preliminary (2010) Q38"
+    },
+    {
+      "word": "synergy",
+      "exam_frequency": 1,
+      "example_ref": "Primary Assistant Teacher (2023) Q59"
+    },
+    {
+      "word": "tenacious",
+      "exam_frequency": 1,
+      "example_ref": "Bangladesh Bank Assistant Director (2026) Q16"
+    },
+    {
+      "word": "tenuous",
+      "exam_frequency": 1,
+      "example_ref": "37th BCS Preliminary (2016) Q128"
+    },
+    {
+      "word": "terrific",
+      "exam_frequency": 1,
+      "example_ref": "40th BCS Preliminary (2019) Q127"
+    },
+    {
+      "word": "terse",
+      "exam_frequency": 1,
+      "example_ref": "41st BCS Preliminary (2021) Q37"
+    },
+    {
+      "word": "transitory",
+      "exam_frequency": 1,
+      "example_ref": "36th BCS Preliminary (2016) Q58"
+    },
+    {
+      "word": "tsunami",
+      "exam_frequency": 1,
+      "example_ref": "31st BCS Preliminary (2011) Q33"
+    },
+    {
+      "word": "ubiquitous",
+      "exam_frequency": 2,
+      "example_ref": "46th BCS Preliminary (2024) Q64"
+    },
+    {
+      "word": "venerate",
+      "exam_frequency": 1,
+      "example_ref": "36th BCS Preliminary (2016) Q67"
+    },
+    {
+      "word": "vicissitude",
+      "exam_frequency": 1,
+      "example_ref": "Janata Bank Officer (Rural Credit) (2025) Q41"
+    },
+    {
+      "word": "voluntary",
+      "exam_frequency": 1,
+      "example_ref": "31st BCS Preliminary (2011) Q31"
+    }
+  ],
+  "skipped": [
+    {
+      "question_ref": "32nd BCS Preliminary (Special) (2012) Q54",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "33rd BCS Preliminary (2012) Q63",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "33rd BCS Preliminary (2012) Q64",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "33rd BCS Preliminary (2012) Q68",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "33rd BCS Preliminary (2012) Q70",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "33rd BCS Preliminary (2012) Q76",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "33rd BCS Preliminary (2012) Q79",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "33rd BCS Preliminary (2012) Q80",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "33rd BCS Preliminary (2012) Q88",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "34th BCS Preliminary (2013) Q53",
+      "reason": "all-caps token 'PC' in a meaning question is an acronym, not a vocabulary word"
+    },
+    {
+      "question_ref": "34th BCS Preliminary (2013) Q56",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "35th BCS Preliminary (2015) Q106",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "35th BCS Preliminary (2015) Q168",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "35th BCS Preliminary (2015) Q170",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "36th BCS Preliminary (2016) Q152",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "36th BCS Preliminary (2016) Q194",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "36th BCS Preliminary (2016) Q47",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "36th BCS Preliminary (2016) Q69",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "36th BCS Preliminary (2016) Q9",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "37th BCS Preliminary (2016) Q106",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "37th BCS Preliminary (2016) Q125",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "38th BCS Preliminary (2017) Q19",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "38th BCS Preliminary (2017) Q39",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "38th BCS Preliminary (2017) Q40",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "38th BCS Preliminary (2017) Q45",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "39th BCS Preliminary (Special) (2018) Q20",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "40th BCS Preliminary (2019) Q102",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "41st BCS Preliminary (2021) Q114",
+      "reason": "all-caps token 'RFID' in a meaning question is an acronym, not a vocabulary word"
+    },
+    {
+      "question_ref": "41st BCS Preliminary (2021) Q162",
+      "reason": "all-caps token 'WMD' in a meaning question is an acronym, not a vocabulary word"
+    },
+    {
+      "question_ref": "41st BCS Preliminary (2021) Q42",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "42nd BCS Preliminary (Special) (2021) Q16",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "43rd BCS Preliminary (2021) Q193",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "43rd BCS Preliminary (2021) Q38",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "43rd BCS Preliminary (2021) Q68",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "44th BCS Preliminary (2022) Q135",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "44th BCS Preliminary (2022) Q166",
+      "reason": "all-caps token 'GDP' in a meaning question is an acronym, not a vocabulary word"
+    },
+    {
+      "question_ref": "44th BCS Preliminary (2022) Q56",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "44th BCS Preliminary (2022) Q62",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "45th BCS Preliminary (2023) Q37",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "45th BCS Preliminary (2023) Q45",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "46th BCS Preliminary (2024) Q193",
+      "reason": "all-caps token 'GPRS' in a meaning question is an acronym, not a vocabulary word"
+    },
+    {
+      "question_ref": "46th BCS Preliminary (2024) Q6",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "46th BCS Preliminary (2024) Q8",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "47th BCS Preliminary (2025) Q46",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "47th BCS Preliminary (2025) Q78",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "48th BCS Preliminary (Special) (2025) Q21",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "48th BCS Preliminary (Special) (2025) Q34",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "49th BCS Preliminary (Special, General Education) (2025) Q17",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "49th BCS Preliminary (Special, General Education) (2025) Q36",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Assistant Director (2023) Q31",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Assistant Director (2023) Q46",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Assistant Director (2023) Q83",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Assistant Director (2023) Q97",
+      "reason": "all-caps token 'BCC' in a meaning question is an acronym, not a vocabulary word"
+    },
+    {
+      "question_ref": "Bangladesh Bank Assistant Director (General) (2022) Q26",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Assistant Director (General) (2022) Q49",
+      "reason": "spelling question but no options recorded in the bank; tested word unidentifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Assistant Director (General) (2022) Q50",
+      "reason": "spelling question but no options recorded in the bank; tested word unidentifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Assistant Director (General) (2022) Q59",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Officer (General) (2022) Q43",
+      "reason": "spelling question but no options recorded in the bank; tested word unidentifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Officer (General) (2022) Q44",
+      "reason": "spelling question but no options recorded in the bank; tested word unidentifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Officer (General) (2022) Q47",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Bangladesh Bank Officer (General) (2022) Q49",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Combined 11 Bank Senior Officer (General) (2026) Q10",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Combined 5 Bank Officer (Cash) (2022) Q25",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Combined 7 Bank Officer (Cash) (2024) Q33",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Combined 7 Bank Officer (Cash) (2024) Q92",
+      "reason": "all-caps token 'OMR' in a meaning question is an acronym, not a vocabulary word"
+    },
+    {
+      "question_ref": "Combined 8 Bank Officer (General) (2022) Q17",
+      "reason": "spelling question but no options recorded in the bank; tested word unidentifiable"
+    },
+    {
+      "question_ref": "Combined 8 Bank Officer (General) (2022) Q20",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Combined 8 Bank Officer (General) (2022) Q21",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Combined 9 Bank Officer (General) (2022) Q18",
+      "reason": "spelling question but no options recorded in the bank; tested word unidentifiable"
+    },
+    {
+      "question_ref": "Combined 9 Bank Officer (General) (2022) Q19",
+      "reason": "spelling question but no options recorded in the bank; tested word unidentifiable"
+    },
+    {
+      "question_ref": "Combined 9 Bank Officer (General) (2022) Q28",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Combined 9 Bank Officer (General) (2022) Q29",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Combined 9 Bank Officer (General) (2022) Q42",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Combined 9 Bank Officer (General) (2025) Q40",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Combined 9 Bank Officer (General) (2025) Q91",
+      "reason": "'lot' is a typo for IoT (bank NOTES.md); ICT acronym question, not a vocabulary stem"
+    },
+    {
+      "question_ref": "Directorate General of Food - Sub Inspector of Food (2025) Q13",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Janata Bank Officer (Rural Credit) (2025) Q29",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Janata Bank Officer (Rural Credit) (2025) Q35",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Janata Bank Officer (Rural Credit) (2025) Q75",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Janata Bank Officer (Rural Credit) (2025) Q90",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "NTRCA 18th Lecturer Registration - College Level (2024) Q12",
+      "reason": "Bengali-language synonym/antonym question (Bengali stem and options)"
+    },
+    {
+      "question_ref": "NTRCA 18th Lecturer Registration - College Level (2024) Q26",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "NTRCA 18th Teacher Registration - School Level (2024) Q51",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "NTRCA 18th Teacher Registration - School Level (2024) Q53",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "NTRCA 18th Teacher Registration - School Level (2024) Q64",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "NTRCA 18th Teacher Registration - School Level (2024) Q77",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Primary Assistant Teacher (2023) Q35",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Primary Assistant Teacher (2023) Q72",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Primary Assistant Teacher (2023) Q74",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Primary Assistant Teacher (2024) Q5",
+      "reason": "no quoted or capitalised stem identifiable"
+    },
+    {
+      "question_ref": "Primary Assistant Teacher (2024) Q74",
+      "reason": "no quoted or capitalised stem identifiable"
+    }
+  ]
+}

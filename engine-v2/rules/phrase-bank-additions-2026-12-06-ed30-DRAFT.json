@@ -1,0 +1,32 @@
+[
+  {
+    "bn": "হোয়াইট হাউস",
+    "explanation": "The official home and workplace of the President of the United States, in Washington, D.C.",
+    "p": "white house",
+    "type": "Noun phrase"
+  },
+  {
+    "bn": "সমান সুযোগ",
+    "explanation": "The same chances for everyone, regardless of background, to learn, work and succeed.",
+    "p": "equal opportunities",
+    "type": "Noun phrase"
+  },
+  {
+    "bn": "বিমান বাহিনী",
+    "explanation": "The branch of a country's armed forces that operates aircraft and defends the skies.",
+    "p": "air force",
+    "type": "Noun phrase"
+  },
+  {
+    "bn": "স্বাস্থ্যসেবা",
+    "explanation": "Medical care and related services provided to people to keep them healthy or treat illness.",
+    "p": "healthcare services",
+    "type": "Noun phrase"
+  },
+  {
+    "bn": "বিশ্ব রেকর্ড",
+    "explanation": "The best result ever achieved in a sport or other activity anywhere in the world.",
+    "p": "world record",
+    "type": "Noun phrase"
+  }
+]

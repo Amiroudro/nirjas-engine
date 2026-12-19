@@ -1,0 +1,76 @@
+{
+ "count": 7,
+ "sets": [
+  {
+   "correct": "ridiculous",
+   "distractors": [
+    "rediculous",
+    "ridiculus",
+    "ridiculas"
+   ],
+   "first_seen": "Combined 5 Bank Officer (Cash) Q11, 2025",
+   "id": "spelling-01"
+  },
+  {
+   "correct": "satellite",
+   "distractors": [
+    "sattellite",
+    "sattelite",
+    "satelite"
+   ],
+   "first_seen": "Combined 7 Bank Officer (Cash) Q41, 2024",
+   "id": "spelling-02"
+  },
+  {
+   "correct": "leisure",
+   "distractors": [
+    "liesure",
+    "leasure",
+    "lesiure"
+   ],
+   "first_seen": "30th BCS Preliminary Q37, 2010",
+   "id": "spelling-03"
+  },
+  {
+   "correct": "supersede",
+   "distractors": [
+    "superceed",
+    "superseed",
+    "supercede"
+   ],
+   "first_seen": "30th BCS Preliminary Q38, 2010",
+   "id": "spelling-04"
+  },
+  {
+   "correct": "heterogeneous",
+   "distractors": [
+    "hetarogeneous",
+    "hetrogeneous",
+    "hetroganeous"
+   ],
+   "first_seen": "38th BCS Preliminary Q64, 2017",
+   "id": "spelling-05"
+  },
+  {
+   "correct": "reminiscence",
+   "distractors": [
+    "reminescence",
+    "remeniscence",
+    "reminissence"
+   ],
+   "first_seen": "47th BCS Preliminary Q45, 2025",
+   "id": "spelling-06"
+  },
+  {
+   "correct": "conscientious",
+   "distractors": [
+    "conscintious",
+    "consientious",
+    "concientious"
+   ],
+   "first_seen": "49th BCS Preliminary (Special, General Education) Q34, 2025",
+   "id": "spelling-07"
+  }
+ ],
+ "source": "Phase 1 pack engine-enrichment-pack-ethics-edu-2026-12-09.md (2026-12-09); headwords from ~/workspace/pyq-bank/analysis/exam-vocabulary.json; meanings verified against the Free Dictionary API (dictionaryapi.dev) 2026-12-09, 5 API misses verified by web search the same day (see pack §H). Correct spellings re-verified 2026-12-09 against the Free Dictionary API; distractors are real exam misspellings — use as options, never as headwords."
+}

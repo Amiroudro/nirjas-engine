@@ -1,0 +1,17 @@
+[
+  {"p": "loan recovery", "bn": "ঋণ আদায়", "explanation": "Getting back money a bank has lent when borrowers fail to repay on time.", "type": "Noun phrase"},
+  {"p": "banking sector", "bn": "ব্যাংক খাত", "explanation": "All the banks of a country taken together as one part of the economy.", "type": "Noun phrase"},
+  {"p": "civil service", "bn": "সিভিল সার্ভিস", "explanation": "Government jobs filled through competitive examinations, such as the BCS.", "type": "Noun phrase"},
+  {"p": "public service commission", "bn": "সরকারি কর্ম কমিশন", "explanation": "The body that recruits people into government jobs through competitive examinations.", "type": "Noun phrase"},
+  {"p": "data security", "bn": "তথ্য নিরাপত্তা", "explanation": "Protecting digital information from theft, loss or unauthorised access.", "type": "Noun phrase"},
+  {"p": "digital privacy", "bn": "ডিজিটাল গোপনীয়তা", "explanation": "Keeping a person's online information and activity private and under their own control.", "type": "Noun phrase"},
+  {"p": "cancer screening", "bn": "ক্যানসার পরীক্ষা", "explanation": "Tests that look for cancer early, before symptoms appear.", "type": "Noun phrase"},
+  {"p": "general secretary", "bn": "সাধারণ সম্পাদক", "explanation": "The chief executive officer of an organisation or political party.", "type": "Noun phrase"},
+  {"p": "public administration", "bn": "জনপ্রশাসন", "explanation": "The running of government departments and public services.", "type": "Noun phrase"},
+  {"p": "letter of credit", "bn": "ঋণপত্র", "explanation": "A bank's written promise to pay a seller once the agreed documents are shown.", "type": "Noun phrase"},
+  {"p": "risk management", "bn": "ঝুঁকি ব্যবস্থাপনা", "explanation": "Identifying and reducing the dangers that could cause a bank or business to lose money.", "type": "Noun phrase"},
+  {"p": "classified loan", "bn": "শ্রেণিকৃত ঋণ", "explanation": "A loan a bank has marked as substandard, doubtful or bad because repayment is uncertain.", "type": "Noun phrase"},
+  {"p": "securities and exchange commission", "bn": "সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন", "explanation": "The regulator that oversees the stock market and protects investors.", "type": "Noun phrase"},
+  {"p": "medical college", "bn": "মেডিকেল কলেজ", "explanation": "A college that trains students to become doctors.", "type": "Noun phrase"},
+  {"p": "trade deal", "bn": "বাণিজ্য চুক্তি", "explanation": "An agreement between countries on the terms of trading with each other.", "type": "Noun phrase"}
+]

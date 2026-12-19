@@ -1,0 +1,6218 @@
+{
+  "phrases": [
+    {
+      "bn": "রাজস্ব নীতি",
+      "explanation": "How a government taxes and spends to manage the economy.",
+      "p": "fiscal policy",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মুদ্রানীতি",
+      "explanation": "How a central bank sets interest rates and money supply.",
+      "p": "monetary policy",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাণিজ্য ঘাটতি",
+      "explanation": "When a country imports more than it exports.",
+      "p": "trade deficit",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বৈদেশিক মুদ্রা",
+      "explanation": "Money in foreign currencies, held or traded by a country.",
+      "p": "foreign exchange",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রত্যক্ষ বিদেশি বিনিয়োগ",
+      "explanation": "Investment by a foreign company in a country's businesses.",
+      "p": "foreign direct investment",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সুদের হার",
+      "explanation": "The cost of borrowing money, set by banks or the central bank.",
+      "p": "interest rate",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মূল্যস্ফীতির হার",
+      "explanation": "How fast prices are rising over a year.",
+      "p": "inflation rate",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মোট দেশজ উৎপাদন",
+      "explanation": "The total value of goods and services a country produces.",
+      "p": "gross domestic product",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মাথাপিছু আয়",
+      "explanation": "Average income per person in a country.",
+      "p": "per capita income",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সরকারি ক্রয়",
+      "explanation": "How the government buys goods and services.",
+      "p": "public procurement",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আইনের শাসন",
+      "explanation": "The principle that everyone, including leaders, obeys the law.",
+      "p": "rule of law",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মানবাধিকার",
+      "explanation": "Basic rights every person has, such as life and free speech.",
+      "p": "human rights",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জলবায়ু পরিবর্তন",
+      "explanation": "Long-term change in the earth's climate, mostly from human activity.",
+      "p": "climate change",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বৈশ্বিক উষ্ণায়ন",
+      "explanation": "The rise in the earth's average temperature.",
+      "p": "global warming",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কার্বন নির্গমন",
+      "explanation": "Carbon dioxide and other gases released into the air.",
+      "p": "carbon emission",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নবায়নযোগ্য শক্তি",
+      "explanation": "Energy from sources that do not run out, like sun and wind.",
+      "p": "renewable energy",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "খাদ্য নিরাপত্তা",
+      "explanation": "When all people have enough safe food at all times.",
+      "p": "food security",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জাতীয় নিরাপত্তা",
+      "explanation": "Protecting a country from threats to its safety.",
+      "p": "national security",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জনস্বাস্থ্য",
+      "explanation": "The health of the whole population, and the services that protect it.",
+      "p": "public health",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উচ্চশিক্ষা",
+      "explanation": "Education at university level.",
+      "p": "higher education",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রাথমিক শিক্ষা",
+      "explanation": "The first years of school education.",
+      "p": "primary education",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সমাজকল্যাণ",
+      "explanation": "Government help for people in need.",
+      "p": "social welfare",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দারিদ্র্য বিমোচন",
+      "explanation": "Reducing the number of people living in poverty.",
+      "p": "poverty alleviation",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অর্থনৈতিক প্রবৃদ্ধি",
+      "explanation": "An increase in a country's production over time.",
+      "p": "economic growth",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "টেকসই উন্নয়ন",
+      "explanation": "Development that meets today's needs without harming the future.",
+      "p": "sustainable development",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আইনশৃঙ্খলা",
+      "explanation": "A situation where laws are obeyed and society is calm.",
+      "p": "law and order",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আইন প্রয়োগ",
+      "explanation": "The police and agencies that make people obey the law.",
+      "p": "law enforcement",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সাধারণ নির্বাচন",
+      "explanation": "An election in which all voters choose their representatives.",
+      "p": "general election",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অন্তর্বর্তীকালীন সরকার",
+      "explanation": "A temporary government until an elected one takes over.",
+      "p": "interim government",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সুপ্রিম কোর্ট; সর্বোচ্চ আদালত",
+      "explanation": "The highest court in a country.",
+      "p": "supreme court",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "হাইকোর্ট; উচ্চ আদালত",
+      "explanation": "A senior court below the supreme court.",
+      "p": "high court",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কেন্দ্রীয় ব্যাংক",
+      "explanation": "The bank that controls a country's money and interest rates.",
+      "p": "central bank",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাণিজ্যিক ব্যাংক",
+      "explanation": "A bank that serves the public and businesses.",
+      "p": "commercial bank",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শেয়ার বাজার",
+      "explanation": "The market where company shares are bought and sold.",
+      "p": "stock market",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পুঁজিবাজার",
+      "explanation": "The market for long-term finance, shares and bonds.",
+      "p": "capital market",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শ্রমবাজার",
+      "explanation": "The supply of workers and the jobs available to them.",
+      "p": "labour market",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পোশাক খাত",
+      "explanation": "The clothing industry, Bangladesh's largest export earner.",
+      "p": "garment sector",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "তৈরি পোশাক",
+      "explanation": "Factory-made clothing, made for sale rather than to order.",
+      "p": "ready-made garment",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রপ্তানি আয়",
+      "explanation": "Money a country earns from selling goods abroad.",
+      "p": "export earnings",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রেমিট্যান্স প্রবাহ",
+      "explanation": "Money flowing in from citizens working abroad.",
+      "p": "remittance inflow",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাজেট ঘাটতি",
+      "explanation": "When government spending is more than its revenue.",
+      "p": "budget deficit",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রাজস্ব আদায়",
+      "explanation": "Gathering taxes and other income for the government.",
+      "p": "revenue collection",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অর্থ পাচার",
+      "explanation": "Hiding illegally earned money by moving it through legal channels.",
+      "p": "money laundering",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সীমান্ত নিরাপত্তা",
+      "explanation": "Protecting a country's borders from illegal crossing.",
+      "p": "border security",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দ্বিপাক্ষিক সম্পর্ক",
+      "explanation": "The relationship between two countries.",
+      "p": "bilateral relations",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কূটনৈতিক সম্পর্ক",
+      "explanation": "Formal relations between two countries' governments.",
+      "p": "diplomatic relations",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শান্তি চুক্তি",
+      "explanation": "An agreement to end fighting between parties.",
+      "p": "peace agreement",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "যুদ্ধবিরতি চুক্তি",
+      "explanation": "An agreement to stop fighting for a time.",
+      "p": "ceasefire agreement",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রধানমন্ত্রী",
+      "explanation": "The head of government in a parliamentary system.",
+      "p": "prime minister",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রধান উপদেষ্টা",
+      "explanation": "The head of an interim government in Bangladesh.",
+      "p": "chief adviser",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সংবাদ সম্মেলন",
+      "explanation": "A meeting where officials give news to journalists.",
+      "p": "press conference",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "যৌথ বিবৃতি",
+      "explanation": "A statement issued together by two or more parties.",
+      "p": "joint statement",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সমঝোতা স্মারক",
+      "explanation": "A written agreement between parties before a formal deal.",
+      "p": "memorandum of understanding",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মুক্ত বাণিজ্য চুক্তি",
+      "explanation": "An agreement to trade between countries with little or no tax.",
+      "p": "free trade agreement",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জলবায়ু অর্থায়ন",
+      "explanation": "Money given to help countries deal with climate change.",
+      "p": "climate finance",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ক্ষতি ও ক্ষতিপূরণ",
+      "explanation": "Losses from climate change and payments for them.",
+      "p": "loss and damage",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সরকারি খাত",
+      "explanation": "Businesses and services owned by the government.",
+      "p": "public sector",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বেসরকারি খাত",
+      "explanation": "Businesses and services owned by private people.",
+      "p": "private sector",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সুশীল সমাজ",
+      "explanation": "Citizens' groups outside government and business.",
+      "p": "civil society",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সরবরাহ শৃঙ্খল",
+      "explanation": "The chain of steps that brings goods from maker to buyer.",
+      "p": "supply chain",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জীবনযাত্রার ব্যয়",
+      "explanation": "The cost of living in a place.",
+      "p": "cost of living",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নির্বাচন কমিশন",
+      "explanation": "The body that runs elections in a country.",
+      "p": "election commission",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দুর্নীতি দমন কমিশন",
+      "explanation": "The body that investigates and prosecutes corruption.",
+      "p": "anti-corruption commission",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "bangladesh bank",
+      "bn": "বাংলাদেশ ব্যাংক",
+      "explanation": "The central bank of Bangladesh.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "state minister",
+      "bn": "প্রতিমন্ত্রী",
+      "explanation": "A junior minister below a full minister.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "good governance",
+      "bn": "সুশাসন",
+      "explanation": "Governing that is fair, open and accountable.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "law enforcers",
+      "bn": "আইনশৃঙ্খলা রক্ষাকারী বাহিনী",
+      "explanation": "Police and others who enforce the law.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "per share",
+      "bn": "প্রতি শেয়ার",
+      "explanation": "For each single share of a company.",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মৃতের সংখ্যা",
+      "explanation": "The number of people killed in an accident, disaster or war.",
+      "p": "death toll",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কৃত্রিম বুদ্ধিমত্তা",
+      "explanation": "Computer systems that can learn and do tasks needing human intelligence.",
+      "p": "artificial intelligence",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "স্বাস্থ্যসেবা",
+      "explanation": "Medical care and services provided to people, such as hospitals and clinics.",
+      "p": "health services",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সংবাদ বিজ্ঞপ্তি",
+      "explanation": "An official statement given to journalists to announce news.",
+      "p": "press release",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বৃহৎ প্রযুক্তি কোম্পানি",
+      "explanation": "The largest technology companies, such as Google, Apple and Meta.",
+      "p": "big tech",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পররাষ্ট্রমন্ত্রী",
+      "explanation": "The minister in charge of a country's relations with other countries.",
+      "p": "foreign minister",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পারমাণবিক শক্তি",
+      "explanation": "Electricity made from nuclear energy.",
+      "p": "nuclear power",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সৌরশক্তি",
+      "explanation": "Electricity made from sunlight.",
+      "p": "solar power",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জাতিসংঘ",
+      "explanation": "The international organisation of almost all countries, working for peace and cooperation.",
+      "p": "united nations",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জ্বালানি নিরাপত্তা",
+      "explanation": "Having a reliable supply of energy at prices people can afford.",
+      "p": "energy security",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বৈদেশিক ঋণ",
+      "explanation": "Money a country owes to lenders in other countries.",
+      "p": "foreign debt",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "স্থানীয় সরকার",
+      "explanation": "Government at the district, city or village level.",
+      "p": "local government",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিনিময় হার",
+      "explanation": "The price of one currency in terms of another.",
+      "p": "exchange rate",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাজারে প্রবেশাধিকার",
+      "explanation": "The ability to sell goods in a market, especially in another country.",
+      "p": "market access",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জলবায়ু পদক্ষেপ",
+      "explanation": "Steps taken to reduce climate change and adapt to it.",
+      "p": "climate action",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিশ্বব্যাংক",
+      "explanation": "The international bank that lends money to developing countries for development projects.",
+      "p": "world bank",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিদ্যুৎকেন্দ্র",
+      "explanation": "A place where electricity is made, usually from coal, gas, water or nuclear energy.",
+      "p": "power plant",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জাতীয় গ্রিড",
+      "explanation": "The network of cables and stations that carries electricity across a country.",
+      "p": "national grid",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাণিজ্যমন্ত্রী",
+      "explanation": "The minister in charge of a country's trade and commerce.",
+      "p": "commerce minister",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সতর্ক সংকেত",
+      "explanation": "An official warning that dangerous weather, such as a cyclone, is coming.",
+      "p": "warning signal",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দক্ষিণ চীন সাগর",
+      "explanation": "The sea between China, South-East Asia and the Philippines, important for trade and disputed by several countries.",
+      "p": "south china sea",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "গ্রিড সংযোগ",
+      "explanation": "Connecting a power plant or project to the national electricity grid.",
+      "p": "grid connection",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উন্নয়ন কর্মসূচি",
+      "explanation": "A planned set of projects to improve a country's economy and people's lives.",
+      "p": "development programme",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উন্নত দেশসমূহ",
+      "explanation": "Countries with advanced economies and high living standards.",
+      "p": "developed countries",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সাধারণ পরিষদ",
+      "explanation": "The main meeting of all member countries of the United Nations.",
+      "p": "general assembly",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বায়ুদূষণ",
+      "explanation": "Harmful gases and dust in the air, often from vehicles, factories and burning.",
+      "p": "air pollution",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "গৃহযুদ্ধ",
+      "explanation": "A war between groups inside the same country.",
+      "p": "civil war",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জীবাশ্ম জ্বালানি",
+      "explanation": "Fuel such as coal, oil and gas, formed from ancient plants and animals.",
+      "p": "fossil fuel",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নিয়ন্ত্রক সংস্থা",
+      "explanation": "An official body that makes and enforces rules for an industry.",
+      "p": "regulatory authority",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আন্তর্জাতিক অপরাধ",
+      "explanation": "Serious crimes such as genocide and war crimes, tried under international law.",
+      "p": "international crimes",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মাধ্যমিক শিক্ষা",
+      "explanation": "School education after primary school, usually for children aged about 11 to 16.",
+      "p": "secondary education",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বৈদেশিক বিষয়",
+      "explanation": "A country's relations with other countries.",
+      "p": "foreign affairs",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পরিকল্পনামন্ত্রী",
+      "explanation": "The minister in charge of a country's development planning.",
+      "p": "planning minister",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "তথ্যকেন্দ্র",
+      "explanation": "Large buildings full of computers that store and process data.",
+      "p": "data centres",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রধান অতিথি",
+      "explanation": "The most important guest at a ceremony or event.",
+      "p": "chief guest",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আন্তর্জাতিক কনভেনশন",
+      "explanation": "A formal agreement between countries on a particular subject.",
+      "p": "international convention",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "খনিজ সম্পদ",
+      "explanation": "Valuable minerals in the ground, such as coal, gas and iron ore.",
+      "p": "mineral resources",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জাতীয় সংসদ",
+      "explanation": "The elected body that makes a country's laws.",
+      "p": "national parliament",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আকাশ প্রতিরক্ষা",
+      "explanation": "Systems and weapons that protect a country from attack by aircraft and missiles.",
+      "p": "air defence",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আন্তর্জাতিক আদালত",
+      "explanation": "A court that settles disputes between countries under international law.",
+      "p": "international court",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সশস্ত্র বাহিনী",
+      "explanation": "A country's army, navy and air force together.",
+      "p": "armed forces",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নিরাপত্তা বাহিনী",
+      "explanation": "Police, military and other forces that keep a country safe and enforce order.",
+      "p": "security forces",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জ্বালানি খাত",
+      "explanation": "The part of the economy that produces and supplies electricity, gas and fuel.",
+      "p": "energy sector",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অর্থনৈতিক সহযোগিতা",
+      "explanation": "Countries or organisations working together to support trade and shared growth.",
+      "p": "economic cooperation",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নির্বাহী পরিচালক",
+      "explanation": "A senior official who runs the daily work of an organisation.",
+      "p": "executive director",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ঘূর্ণিঝড়",
+      "explanation": "A powerful tropical storm with strong winds circling a calm centre.",
+      "p": "cyclonic storm",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আবহাওয়া অধিদপ্তর",
+      "explanation": "The government office that studies the weather and issues forecasts and warnings.",
+      "p": "meteorological department",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মুক্তিযুদ্ধ",
+      "explanation": "The 1971 war through which Bangladesh won independence.",
+      "p": "liberation war",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শরণার্থী শিবির",
+      "explanation": "A temporary settlement where people who fled war or disaster live and receive aid.",
+      "p": "refugee camp",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রাথমিক পর্যায়ে শনাক্তকরণ",
+      "explanation": "Finding a disease or problem at an early stage, when it is easier to treat or fix.",
+      "p": "early detection",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রধান বিচারপতি",
+      "explanation": "The most senior judge of a country's highest court.",
+      "p": "chief justice",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নিরাপত্তা পরিষদ",
+      "explanation": "The United Nations body responsible for keeping international peace and security.",
+      "p": "security council",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জিডিপি প্রবৃদ্ধি",
+      "explanation": "The rise in the total value of goods and services a country produces, usually in a year.",
+      "p": "gdp growth",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কৃষি ঋণ",
+      "explanation": "Money lent to farmers to buy seeds, fertiliser, equipment or livestock.",
+      "p": "agricultural loans",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মধ্যপ্রাচ্য",
+      "explanation": "The region of Western Asia and Egypt around the Arabian Peninsula.",
+      "p": "middle east",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আশ্রয়দাতা সম্প্রদায়",
+      "explanation": "Local communities that shelter refugees or displaced people living near them.",
+      "p": "host communities",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "স্তন ক্যান্সার",
+      "explanation": "A cancer that forms in the cells of the breast.",
+      "p": "breast cancer",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সামরিক দমন-পীড়ন",
+      "explanation": "A harsh military operation to suppress a group or crush unrest.",
+      "p": "military crackdown",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মহাপরিদপ্তর",
+      "explanation": "A top-level government department led by a director general.",
+      "p": "directorate general",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ত্রিপক্ষীয় বৈঠক",
+      "explanation": "A meeting between three countries or parties.",
+      "p": "trilateral meeting",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দ্বিপক্ষীয় বৈঠক",
+      "explanation": "A meeting between two countries or parties.",
+      "p": "bilateral meeting",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দ্বিপক্ষীয় বাণিজ্য",
+      "explanation": "Trade carried on directly between two countries.",
+      "p": "bilateral trade",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জলবায়ু চুক্তি",
+      "explanation": "An agreement between countries to act against climate change.",
+      "p": "climate deal",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জ্বালানি সংস্কার",
+      "explanation": "Changes to the rules, prices and management of a country's energy sector.",
+      "p": "energy reforms",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ক্যান্সারের ঝুঁকি",
+      "explanation": "The chance that a person will develop cancer.",
+      "p": "cancer risk",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নির্মূল অভিযান",
+      "explanation": "Military operations to drive a targeted group out of an area.",
+      "p": "clearance operations",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "তেলের দাম",
+      "explanation": "The market price of crude oil.",
+      "p": "oil prices",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সচেতনতামূলক সেমিনার",
+      "explanation": "A seminar held to inform people about a health or social issue.",
+      "p": "awareness seminar",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিদেশি বিনিয়োগ",
+      "explanation": "Money invested in a country by people or companies from abroad.",
+      "p": "foreign investment",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মানব পাচার",
+      "explanation": "The illegal trade of people, usually by force or deception, for labour or exploitation.",
+      "p": "human trafficking",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জীবাশ্ম জ্বালানি",
+      "explanation": "Fuels such as coal, oil and gas formed from ancient plants and animals.",
+      "p": "fossil fuels",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জলবায়ু পরিবর্তন সম্মেলন",
+      "explanation": "A meeting of countries to negotiate action on global warming, such as the UN COP summits.",
+      "p": "climate change conference",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্যারিস চুক্তি",
+      "explanation": "The 2015 global agreement to limit climate change by cutting greenhouse-gas emissions.",
+      "p": "paris agreement",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জলবায়ু আলোচনা",
+      "explanation": "Negotiations between countries on cutting emissions and adapting to climate change.",
+      "p": "climate talks",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "চরম আবহাওয়া",
+      "explanation": "Unusually severe weather, such as heatwaves, floods or storms.",
+      "p": "extreme weather",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মহাসচিব",
+      "explanation": "The chief administrative officer of an organisation such as the United Nations.",
+      "p": "secretary general",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জাতিসংঘ নিরাপত্তা পরিষদ",
+      "explanation": "The United Nations body responsible for keeping international peace and security.",
+      "p": "un security council",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জলবায়ু কূটনীতি",
+      "explanation": "International negotiation between governments on climate action.",
+      "p": "climate diplomacy",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কৌশলগত অংশীদারিত্ব",
+      "explanation": "Long-term cooperation between countries on security, trade and shared interests.",
+      "p": "strategic partnership",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অশুল্ক বাধা",
+      "explanation": "Trade restrictions other than taxes, such as quotas, licences or safety rules.",
+      "p": "non-tariff barriers",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাণিজ্য কূটনীতি",
+      "explanation": "Negotiation between countries to open markets and settle trade disputes.",
+      "p": "trade diplomacy",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উত্তম কৃষি পদ্ধতি",
+      "explanation": "Farming methods that are safe and sustainable and produce quality food.",
+      "p": "good agricultural practices",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পূর্ণাঙ্গ অধিবেশন",
+      "explanation": "A meeting attended by all the members of a conference or assembly.",
+      "p": "plenary session",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উপপ্রধানমন্ত্রী",
+      "explanation": "The minister who acts for the prime minister when needed.",
+      "p": "deputy prime minister",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বৈশ্বিক দক্ষিণ",
+      "explanation": "The developing countries of Asia, Africa and Latin America, as a group in world affairs.",
+      "p": "global south",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ব্যবস্থাপনা পরিচালক",
+      "explanation": "The senior executive who runs a company or organisation day to day.",
+      "p": "managing director",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পারমাণবিক বিদ্যুৎকেন্দ্র",
+      "explanation": "A power station that generates electricity from nuclear reactions.",
+      "p": "nuclear power plant",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিদ্যুৎ সরবরাহ",
+      "explanation": "The provision of electric power to homes, factories and the national grid.",
+      "p": "electricity supply",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উৎপাদন ক্ষমতা",
+      "explanation": "The maximum amount of electricity a power plant or system can produce.",
+      "p": "generation capacity",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জলবায়ু বিনিয়োগ",
+      "explanation": "Money put into projects that cut emissions or help countries adapt to climate change.",
+      "p": "climate investment",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সারা দেশে; দেশজুড়ে",
+      "explanation": "In every part of a country; throughout the nation.",
+      "p": "across the country",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ছাদে স্থাপিত সৌর প্যানেল",
+      "explanation": "Solar panels fitted on rooftops to generate electricity.",
+      "p": "rooftop solar",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পরীক্ষামূলক ভিত্তিতে",
+      "explanation": "Done as a test run before a final decision or full launch.",
+      "p": "trial basis",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উপকূলীয় অঞ্চল",
+      "explanation": "Areas of land along the sea coast.",
+      "p": "coastal regions",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সামাজিক যোগাযোগমাধ্যম",
+      "explanation": "Websites and apps, such as Facebook and X, where people share news and views.",
+      "p": "social media",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মাছ উৎপাদন",
+      "explanation": "The amount of fish raised or caught, usually in a country in a year.",
+      "p": "fish production",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দীর্ঘস্থায়ী সংঘাত",
+      "explanation": "A war or dispute that goes on for a long time.",
+      "p": "prolonged conflict",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "চূড়ান্ত ফলাফল",
+      "explanation": "The last, official results of an examination or contest.",
+      "p": "final results",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সক্রিয় কৃত্রিম উপগ্রহ",
+      "explanation": "Satellites currently in orbit and working.",
+      "p": "active satellites",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রপ্তানি আয়",
+      "explanation": "The money a country earns from selling goods abroad.",
+      "p": "export receipts",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "হিমাগার",
+      "explanation": "A refrigerated store that keeps food fresh for longer.",
+      "p": "cold storage",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জাতিসংঘের শান্তিরক্ষা কার্যক্রম",
+      "explanation": "Military and civilian missions sent by the United Nations to keep peace in conflict zones.",
+      "p": "un peacekeeping",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অর্থবছর",
+      "explanation": "The twelve-month period a government uses for its budget and accounts.",
+      "p": "fiscal year",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "হাইব্রিড যানবাহন",
+      "explanation": "Vehicles that run on both a petrol engine and an electric motor.",
+      "p": "hybrid vehicles",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সৌর প্রকল্প",
+      "explanation": "A project that generates electricity from sunlight.",
+      "p": "solar project",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ডেঙ্গুতে আক্রান্ত রোগী",
+      "explanation": "Reported instances of people infected with dengue fever.",
+      "p": "dengue cases",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আমন ধান",
+      "explanation": "Bangladesh's main rice crop, sown in the monsoon and harvested in winter.",
+      "p": "aman paddy",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "গড় মূল্যস্ফীতি",
+      "explanation": "The average rate at which prices rise over a period.",
+      "p": "average inflation",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ফসলহানি",
+      "explanation": "The share of a crop lost or spoiled after harvesting, before it reaches consumers.",
+      "p": "harvest losses",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অর্থনৈতিক প্যাকেজ",
+      "explanation": "A bundle of loans, grants or tax measures offered to support an economy or a sector.",
+      "p": "economic package",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রাজনৈতিক দল",
+      "explanation": "Organised groups that contest elections and seek to govern.",
+      "p": "political parties",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পরিচ্ছন্ন জ্বালানি",
+      "explanation": "Energy from sources that produce little or no pollution, such as sun and wind.",
+      "p": "clean energy",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আমদানি শুল্ক",
+      "explanation": "Taxes charged on goods brought into a country.",
+      "p": "import duties",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "খেলাপি ঋণ",
+      "explanation": "Loans on which the borrower has stopped making payments, so the bank classes them as bad.",
+      "p": "non-performing loans",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সৌজন্য সাক্ষাৎ",
+      "explanation": "A formal polite visit, usually by an official or diplomat.",
+      "p": "courtesy call",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "লিঙ্গভিত্তিক সহিংসতা",
+      "explanation": "Violence directed at a person because of their gender.",
+      "p": "gender-based violence",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মানবিক সহায়তা",
+      "explanation": "Aid such as food, shelter and medical care given to people in a crisis.",
+      "p": "humanitarian assistance",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অন্যায্য বাণিজ্য চর্চা",
+      "explanation": "Trade actions that give one side an unjust advantage, such as dumping or hidden subsidies.",
+      "p": "unfair trade practices",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পানি বণ্টন",
+      "explanation": "An agreement on how river water is divided between countries or regions.",
+      "p": "water sharing",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ডেপুটি স্পিকার",
+      "explanation": "The deputy presiding officer of a parliament, who chairs sessions when the speaker is absent.",
+      "p": "deputy speaker",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মন্ত্রিসভা কমিটি",
+      "explanation": "A small group of ministers formed to decide on a specific policy area.",
+      "p": "cabinet committee",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রাণিসম্পদ খাত",
+      "explanation": "The part of the economy based on raising farm animals for meat, milk and eggs.",
+      "p": "livestock sector",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সরাসরি ক্রয়",
+      "explanation": "Buying goods or services straight from a supplier, without open bidding.",
+      "p": "direct procurement",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মজুরি বোর্ড",
+      "explanation": "A government body that fixes minimum wages for workers in an industry.",
+      "p": "wage board",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাণিজ্য জোট",
+      "explanation": "A group of countries that agree to trade with each other on easier terms.",
+      "p": "trade bloc",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রপ্তানি আয়কারী",
+      "explanation": "Industries or workers whose exports bring foreign currency into the country.",
+      "p": "export earners",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বায়ুর মান",
+      "explanation": "How clean or polluted the air in a place is.",
+      "p": "air quality",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আনুমানিক ব্যয়",
+      "explanation": "The expected cost of a project, calculated before the work begins.",
+      "p": "estimated cost",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নতুন শুল্ক",
+      "explanation": "Fresh taxes imposed on imported goods.",
+      "p": "new tariffs",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সংসদীয় কমিটি",
+      "explanation": "Committees of MPs that examine bills and scrutinise government ministries.",
+      "p": "parliamentary committees",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "স্থায়ী কমিটি",
+      "explanation": "Permanent parliamentary committees that oversee a ministry's work.",
+      "p": "standing committees",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাণিজ্য মেলা",
+      "explanation": "An exhibition where businesses display and sell their products.",
+      "p": "trade fair",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শরণার্থী সহায়তা কার্যক্রম",
+      "explanation": "The coordinated aid and protection effort for refugees.",
+      "p": "refugee response",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "হৃদরোগ",
+      "explanation": "Disease affecting the heart and its blood vessels.",
+      "p": "heart disease",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নারীর প্রতি সহিংসতা",
+      "explanation": "Physical, sexual or psychological harm directed at women.",
+      "p": "violence against women",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নারী ও কন্যাশিশু",
+      "explanation": "Women and young girls, often named together in development and rights reporting.",
+      "p": "women and girls",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অতিরিক্ত শিল্প উৎপাদন ক্ষমতা",
+      "explanation": "More factory capacity than demand needs, pushing prices down.",
+      "p": "excess industrial capacity",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পানিসম্পদ",
+      "explanation": "Rivers, groundwater and other water available for use.",
+      "p": "water resources",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাণিজ্য অংশীদার",
+      "explanation": "Countries that buy from and sell to each other.",
+      "p": "trading partners",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দলীয় জোট",
+      "explanation": "A coalition of political parties acting together.",
+      "p": "party alliance",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মার্কিন প্রেসিডেন্ট",
+      "explanation": "The head of state and government of the United States.",
+      "p": "us president",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অর্থমন্ত্রী",
+      "explanation": "The minister in charge of a government's budget and finances.",
+      "p": "finance minister",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জ্বালানি মূল্য",
+      "explanation": "The prices of petrol, diesel, gas and other fuels.",
+      "p": "fuel prices",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "তৈরি পোশাক",
+      "explanation": "Factory-made clothing, Bangladesh's biggest export.",
+      "p": "readymade garments",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "loan recovery",
+      "bn": "ঋণ আদায়",
+      "explanation": "Getting back money a bank has lent when borrowers fail to repay on time.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "banking sector",
+      "bn": "ব্যাংক খাত",
+      "explanation": "All the banks of a country taken together as one part of the economy.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "civil service",
+      "bn": "সিভিল সার্ভিস",
+      "explanation": "Government jobs filled through competitive examinations, such as the BCS.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "public service commission",
+      "bn": "সরকারি কর্ম কমিশন",
+      "explanation": "The body that recruits people into government jobs through competitive examinations.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "data security",
+      "bn": "তথ্য নিরাপত্তা",
+      "explanation": "Protecting digital information from theft, loss or unauthorised access.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "digital privacy",
+      "bn": "ডিজিটাল গোপনীয়তা",
+      "explanation": "Keeping a person's online information and activity private and under their own control.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "cancer screening",
+      "bn": "ক্যানসার পরীক্ষা",
+      "explanation": "Tests that look for cancer early, before symptoms appear.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "general secretary",
+      "bn": "সাধারণ সম্পাদক",
+      "explanation": "The chief executive officer of an organisation or political party.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "public administration",
+      "bn": "জনপ্রশাসন",
+      "explanation": "The running of government departments and public services.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "letter of credit",
+      "bn": "ঋণপত্র",
+      "explanation": "A bank's written promise to pay a seller once the agreed documents are shown.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "risk management",
+      "bn": "ঝুঁকি ব্যবস্থাপনা",
+      "explanation": "Identifying and reducing the dangers that could cause a bank or business to lose money.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "classified loan",
+      "bn": "শ্রেণিকৃত ঋণ",
+      "explanation": "A loan a bank has marked as substandard, doubtful or bad because repayment is uncertain.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "securities and exchange commission",
+      "bn": "সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন",
+      "explanation": "The regulator that oversees the stock market and protects investors.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "medical college",
+      "bn": "মেডিকেল কলেজ",
+      "explanation": "A college that trains students to become doctors.",
+      "type": "Noun phrase"
+    },
+    {
+      "p": "trade deal",
+      "bn": "বাণিজ্য চুক্তি",
+      "explanation": "An agreement between countries on the terms of trading with each other.",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "চরম ডানপন্থা",
+      "explanation": "The most conservative end of politics, favouring strict nationalism and traditional authority.",
+      "p": "far right",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জেলা প্রশাসক",
+      "explanation": "The chief government officer of a district, in charge of administration, land records and law and order.",
+      "p": "deputy commissioner",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মূলধন পুনর্গঠন",
+      "explanation": "Changing how a company or bank is financed, for example by raising new capital or converting debt into shares.",
+      "p": "capital restructuring",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ক্ষুদ্র ও মাঝারি উদ্যোগে অর্থায়ন",
+      "explanation": "Loans and other funding for micro, small and medium enterprises.",
+      "p": "msme financing",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কার্যনির্বাহী কমিটি",
+      "explanation": "The small group chosen to run an organisation and carry out its decisions.",
+      "p": "executive committee",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পরিবার কল্যাণ",
+      "explanation": "Government services that support the health and wellbeing of families, especially mothers and children.",
+      "p": "family welfare",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সংসদ নির্বাচন",
+      "explanation": "An election in which voters choose the members of a country's parliament.",
+      "p": "parliamentary election",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ভূমি ব্যবস্থাপনা",
+      "explanation": "How land records, ownership and use are organised and administered by the government.",
+      "p": "land management",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অন্তর্ভুক্তিমূলক ব্যাংকিং",
+      "explanation": "Banking services designed so that everyone, including people with disabilities and the poor, can use them.",
+      "p": "inclusive banking",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কম্পিউটার বিজ্ঞান",
+      "explanation": "The study of computers, software and how information is processed.",
+      "p": "computer science",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "লিখিত পরীক্ষা",
+      "explanation": "An exam in which candidates write their answers on paper, as in the BCS written stage.",
+      "p": "written examination",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সংসদ সদস্য",
+      "explanation": "A person elected to represent a constituency in parliament.",
+      "p": "member of parliament",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সিটি কর্পোরেশন",
+      "explanation": "The elected body that runs a large city, providing water, roads and other public services.",
+      "p": "city corporation",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নিত্যপ্রয়োজনীয় পণ্য",
+      "explanation": "Basic goods people need every day, such as rice, cooking oil and sugar.",
+      "p": "essential commodities",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ভাইস চেয়ারম্যান",
+      "explanation": "The person who deputises for the chairman of a committee or organisation.",
+      "p": "vice-chairman",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দ্রুত বিচার ট্রাইব্যুনাল",
+      "explanation": "A special court set up to finish trials of serious crimes, such as murder and extortion, quickly.",
+      "p": "speedy trial tribunal",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মন্ত্রিপরিষদ বিভাগ",
+      "explanation": "The government office that supports the Cabinet and coordinates decisions between ministries.",
+      "p": "cabinet division",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "তথ্য কমিশন",
+      "explanation": "The body that makes sure citizens can get information from government offices under the Right to Information Act.",
+      "p": "information commission",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বেসামরিক বিমান চলাচল কর্তৃপক্ষ",
+      "explanation": "The government body that regulates airports, airlines and flight safety in a country.",
+      "p": "civil aviation authority",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পুলিশের মহাপরিদর্শক",
+      "explanation": "The highest-ranking police officer in a country, who heads the whole police force.",
+      "p": "inspector general of police",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কনসেশন চুক্তি",
+      "explanation": "A contract letting a private company run a public service or facility, such as an airport terminal, for a fixed period.",
+      "p": "concession agreement",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মন্ত্রিসভার বৈঠক",
+      "explanation": "A meeting of the prime minister and ministers to take major government decisions.",
+      "p": "cabinet meeting",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিসিএস পরীক্ষা",
+      "explanation": "The competitive examination for entry into the Bangladesh Civil Service.",
+      "p": "bcs examination",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "করের হার",
+      "explanation": "The percentage of income or profit that must be paid as tax.",
+      "p": "tax rate",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আয়কর",
+      "explanation": "Tax paid on the money a person or company earns.",
+      "p": "income tax",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "হাইকমিশন",
+      "explanation": "The embassy of one Commonwealth country in another Commonwealth country.",
+      "p": "high commission",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পণ্য বাজার",
+      "explanation": "A market where basic goods and raw materials, such as food grains and oil, are bought and sold.",
+      "p": "commodity market",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "খেলাপি ঋণ",
+      "explanation": "Loans that borrowers have failed to repay on time.",
+      "p": "default loans",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আর্থিক সেবা",
+      "explanation": "Services such as banking, insurance and investment offered by financial companies.",
+      "p": "financial services",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ব্যাংক হিসাব",
+      "explanation": "Accounts held with a bank for keeping money, receiving payments and making withdrawals.",
+      "p": "bank accounts",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "লোকসভা",
+      "explanation": "The lower house of India's parliament, whose members are directly elected by voters.",
+      "p": "lok sabha",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রিট আবেদন",
+      "explanation": "A petition asking a high court to protect a right or order an authority to act.",
+      "p": "writ petition",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নিম্নকক্ষ",
+      "explanation": "The directly elected chamber of a parliament that has two chambers.",
+      "p": "lower house",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নির্বাহী ম্যাজিস্ট্রেট",
+      "explanation": "Government officers empowered to try minor offences and keep public order.",
+      "p": "executive magistrates",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শিক্ষাপ্রতিষ্ঠান",
+      "explanation": "Schools, colleges, universities and other places where people study.",
+      "p": "educational institutions",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জ্বালানি সংকট",
+      "explanation": "A severe shortage of fuel or electricity that disrupts homes, businesses and industry.",
+      "p": "energy crisis",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "তৈরি পোশাক রপ্তানি",
+      "explanation": "Clothes made in a country and sold abroad; Bangladesh's biggest export earner.",
+      "p": "garment exports",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ইসলামি ব্যাংকিং",
+      "explanation": "Banking run under Islamic law, which forbids interest and uses profit-sharing instead.",
+      "p": "islamic banking",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ইউরোপীয় ইউনিয়ন",
+      "explanation": "A political and economic union of European countries that share common laws and trade rules.",
+      "p": "european union",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রপ্তানি উন্নয়ন",
+      "explanation": "Government action to help a country's firms sell more goods abroad.",
+      "p": "export promotion",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ব্যাংকিং সেবা",
+      "explanation": "Services a bank offers, such as deposits, loans, payments and cards.",
+      "p": "banking services",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উন্নয়ন প্রকল্প",
+      "explanation": "A planned, usually government-funded programme of work to build or improve something.",
+      "p": "development project",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মানব উন্নয়ন সূচক",
+      "explanation": "A United Nations measure of a country's health, education and living standards.",
+      "p": "human development index",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আন্তর্জাতিক মুদ্রা তহবিল",
+      "explanation": "The global body that lends to countries in trouble and watches over the world monetary system.",
+      "p": "international monetary fund",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নোবেল শান্তি পুরস্কার",
+      "explanation": "The annual prize awarded for outstanding work to promote peace between peoples and nations.",
+      "p": "nobel peace prize",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অপরিশোধিত তেল",
+      "explanation": "Petroleum as it comes from the ground, before refining into fuel and other products.",
+      "p": "crude oil",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সংবিধান সংশোধন",
+      "explanation": "A formal change made to a country's constitution by its parliament.",
+      "p": "constitutional amendment",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "তথ্য পাওয়ার অধিকার",
+      "explanation": "The legal right of citizens to ask a public office for official information.",
+      "p": "right to information",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শিক্ষকমণ্ডলী",
+      "explanation": "The teachers of a school, college or university.",
+      "p": "faculty members",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উচ্চকক্ষ",
+      "explanation": "The chamber of a two-chamber parliament whose members are usually chosen indirectly or appointed.",
+      "p": "upper house",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "এশীয় উন্নয়ন ব্যাংক",
+      "explanation": "A regional bank that lends to Asian countries for development projects and reducing poverty.",
+      "p": "asian development bank",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রতিবন্ধী ব্যক্তি",
+      "explanation": "People with a lasting physical or mental condition that limits everyday activities.",
+      "p": "persons with disabilities",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রবাসী বাংলাদেশি",
+      "explanation": "Bangladeshis who live and work abroad, often sending money home to their families.",
+      "p": "expatriate bangladeshis",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আইনি সহায়তা",
+      "explanation": "Free or low-cost legal help for people who cannot afford a lawyer.",
+      "p": "legal aid",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আর্থিক সহায়তা",
+      "explanation": "Money given to help a person, business or country that is in difficulty.",
+      "p": "financial assistance",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ফৌজদারি কার্যবিধি",
+      "explanation": "The law that sets out how criminal cases are investigated, tried and decided.",
+      "p": "code of criminal procedure",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শিক্ষা মন্ত্রণালয়",
+      "explanation": "The government ministry that runs schools, colleges and education policy.",
+      "p": "education ministry",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কৃষি উপকরণ",
+      "explanation": "Seeds, fertiliser and other materials farmers need to grow crops.",
+      "p": "agricultural inputs",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পররাষ্ট্র মন্ত্রণালয়",
+      "explanation": "The government ministry that handles a country's relations with other countries.",
+      "p": "foreign ministry",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শ্রমিক দল",
+      "explanation": "A political party that represents workers and trade unions, usually supporting workers' rights and public services.",
+      "p": "labour party",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আন্তর্জাতিক আইন",
+      "explanation": "The rules that govern how countries deal with each other, made by treaties and accepted customs.",
+      "p": "international law",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রাজ্যসভা",
+      "explanation": "The upper house of India's parliament, whose members are chosen by the state legislatures.",
+      "p": "rajya sabha",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রতিনিধি পরিষদ",
+      "explanation": "The lower house of a parliament or congress, whose members are elected directly by voters.",
+      "p": "house of representatives",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মার্কিন সিনেট",
+      "explanation": "The upper house of the United States Congress, with two members elected from each state.",
+      "p": "us senate",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নির্বাচনী ইশতেহার",
+      "explanation": "A published list of the promises and plans a political party offers voters before an election.",
+      "p": "election manifesto",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পারমাণবিক প্রতিরোধ",
+      "explanation": "The idea that a country will not attack another because it fears a nuclear counter-attack.",
+      "p": "nuclear deterrence",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সাংবিধানিক পরিবর্তন",
+      "explanation": "Amendments or reforms made to a country's constitution.",
+      "p": "constitutional changes",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সামুদ্রিক মৎস্য",
+      "explanation": "Fishing in the sea, and the industry built around catching and selling sea fish.",
+      "p": "marine fisheries",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ঢাকা বিশ্ববিদ্যালয়",
+      "explanation": "The oldest and largest public university in Bangladesh, founded in 1921.",
+      "p": "dhaka university",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাণিজ্য সচিব",
+      "explanation": "The senior government official who runs a country's commerce ministry.",
+      "p": "commerce secretary",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাংলা একাডেমি",
+      "explanation": "Bangladesh's national academy for the Bengali language, literature and research.",
+      "p": "bangla academy",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সোনালী ব্যাংক",
+      "explanation": "The largest state-owned commercial bank of Bangladesh.",
+      "p": "sonali bank",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জ্বালানি আমদানি",
+      "explanation": "Fuel such as oil and gas bought from other countries.",
+      "p": "fuel imports",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ডলারের দর",
+      "explanation": "The price of one US dollar in another currency, such as the taka.",
+      "p": "dollar rate",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "থানা",
+      "explanation": "The local police office where complaints are filed and criminal cases are registered.",
+      "p": "police station",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাংলাদেশি শ্রমিক",
+      "explanation": "Workers from Bangladesh, often employed abroad in construction, factories or domestic work.",
+      "p": "bangladeshi workers",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অভিযোগ গঠন",
+      "explanation": "The court stage where formal charges are read out and fixed against an accused person before the trial begins.",
+      "p": "charge framing",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সাংস্কৃতিক ঐতিহ্য",
+      "explanation": "The traditions, monuments, art and customs passed down from earlier generations.",
+      "p": "cultural heritage",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রাথমিক বিদ্যালয়",
+      "explanation": "A school for young children, usually covering the first five years of formal education.",
+      "p": "primary school",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পারমাণবিক বোমা",
+      "explanation": "A powerful bomb that releases energy by splitting atoms, first used in war in 1945.",
+      "p": "atomic bomb",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পারমাণবিক অস্ত্র",
+      "explanation": "Weapons that use nuclear reactions to cause massive destruction, including atomic and hydrogen bombs.",
+      "p": "nuclear weapons",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পেশাগত উন্নয়ন",
+      "explanation": "Training and learning that helps people improve their skills and knowledge in their job.",
+      "p": "professional development",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রাথমিক স্বাস্থ্যসেবা",
+      "explanation": "Basic health services given first to people in a community, such as clinics, vaccination and health advice.",
+      "p": "primary healthcare",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শ্রমিক অসন্তোষ",
+      "explanation": "Protests, strikes or disorder by workers over pay, working conditions or rights.",
+      "p": "labour unrest",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "নির্বাচনী সংস্কার",
+      "explanation": "A large-scale reform of the system by which elections are held.",
+      "p": "electoral overhaul",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রেস সচিব",
+      "explanation": "A government official who speaks to the media on behalf of a leader or department.",
+      "p": "press secretary",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আদমশুমারির তথ্য",
+      "explanation": "Figures collected by counting a country's whole population, used for planning and seat allocation.",
+      "p": "census data",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রতিষ্ঠাবার্ষিকী",
+      "explanation": "The yearly celebration of the day an institution or organisation was founded.",
+      "p": "founding anniversary",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সাবেক প্রধানমন্ত্রী",
+      "explanation": "A person who held the office of prime minister in the past but no longer does.",
+      "p": "former prime minister",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দ্বিতীয় মেয়াদ",
+      "explanation": "A second period in office after a leader is elected or chosen again.",
+      "p": "second term",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ভ্রাম্যমাণ স্বাস্থ্য শিবির",
+      "explanation": "A temporary health clinic set up in different places to give free treatment to people who cannot easily reach a hospital.",
+      "p": "mobile health camp",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শিক্ষাবর্ষ",
+      "explanation": "The period of the year during which schools, colleges or universities hold classes and exams.",
+      "p": "academic year",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ভর্তি পরীক্ষা",
+      "explanation": "An exam that decides whether a student can join a school, college or university.",
+      "p": "admission test",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ভূমি রেকর্ড; জমির নথি",
+      "explanation": "Official documents that show who owns a piece of land and its boundaries.",
+      "p": "land records",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কল্যাণ ট্রাস্ট",
+      "explanation": "An organisation set up to hold and spend money for the benefit of a group of people, such as the poor or workers.",
+      "p": "welfare trust",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সচেতনতা কর্মসূচি",
+      "explanation": "Organised activities that teach people about an issue, such as health, safety or the environment.",
+      "p": "awareness programmes",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "একদলীয় শাসন",
+      "explanation": "A system in which only one political party is allowed to hold power.",
+      "p": "one-party rule",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "গবেষণা কেন্দ্র",
+      "explanation": "A place where scientists and researchers study a subject and carry out experiments.",
+      "p": "research centre",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মাসিক ভাতা",
+      "explanation": "A fixed amount of money paid every month to someone, for example to support their living costs.",
+      "p": "monthly allowance",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিনামূল্যে স্বাস্থ্যসেবা",
+      "explanation": "Medical treatment and services given to people without charging them.",
+      "p": "free healthcare",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "যৌথ উদ্যোগ",
+      "explanation": "A plan or project started by two or more people, groups or countries working together.",
+      "p": "joint initiative",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আইনি লড়াই",
+      "explanation": "A long fight in court over a legal question or right.",
+      "p": "legal battle",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মনোনয়নপত্র",
+      "explanation": "The official forms a person must submit to stand as a candidate in an election.",
+      "p": "nomination papers",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিরোধীদলীয় নেতা",
+      "explanation": "The leader of the main political party that is not in government.",
+      "p": "opposition leader",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শান্তিপূর্ণ সহাবস্থান",
+      "explanation": "Living together in peace even when groups have different beliefs, cultures or politics.",
+      "p": "peaceful coexistence",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পুলিশ বাহিনী",
+      "explanation": "The organised body of police officers in a country or area.",
+      "p": "police force",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সড়ক উন্নয়ন",
+      "explanation": "The building and improvement of roads.",
+      "p": "road development",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "স্বাক্ষর অনুষ্ঠান",
+      "explanation": "A formal event at which an agreement or document is signed by the parties.",
+      "p": "signing ceremony",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দক্ষতা উন্নয়ন",
+      "explanation": "Training and learning that improve a person's ability to do a job well.",
+      "p": "skills development",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "হোয়াইট হাউস",
+      "explanation": "The official home and workplace of the President of the United States, in Washington, D.C.",
+      "p": "white house",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সমান সুযোগ",
+      "explanation": "The same chances for everyone, regardless of background, to learn, work and succeed.",
+      "p": "equal opportunities",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিমান বাহিনী",
+      "explanation": "The branch of a country's armed forces that operates aircraft and defends the skies.",
+      "p": "air force",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "স্বাস্থ্যসেবা",
+      "explanation": "Medical care and related services provided to people to keep them healthy or treat illness.",
+      "p": "healthcare services",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিশ্ব রেকর্ড",
+      "explanation": "The best result ever achieved in a sport or other activity anywhere in the world.",
+      "p": "world record",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উন্নয়ন সহযোগী",
+      "explanation": "Countries or organisations that give money and support for development work.",
+      "p": "development partners",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উন্নয়নের সুযোগ",
+      "explanation": "Chances for a person, business or country to grow and improve.",
+      "p": "development opportunities",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "যুগ্ম সচিব",
+      "explanation": "A senior government officer, one rank below an additional secretary.",
+      "p": "joint secretary",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "গ্রামীণ কর্মসংস্থান",
+      "explanation": "Jobs and work available to people living in villages and rural areas.",
+      "p": "rural employment",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অন্তর্ভুক্তিমূলক শিক্ষা",
+      "explanation": "Education that welcomes all children, including those with disabilities.",
+      "p": "inclusive education",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ঊর্ধ্বতন কর্মকর্তা",
+      "explanation": "High-ranking officers or people in charge in a government or organisation.",
+      "p": "senior officials",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সরকারি উদ্যোগ",
+      "explanation": "Plans and actions started by a government to solve a problem.",
+      "p": "government initiatives",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পরিষদের সভা",
+      "explanation": "A formal meeting of a council, the group that runs an organisation or area.",
+      "p": "council meeting",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "পানি বণ্টন চুক্তি",
+      "explanation": "An agreement between countries on how the water of a shared river is divided.",
+      "p": "water sharing treaty",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বাণিজ্য উদ্বৃত্ত",
+      "explanation": "When a country exports more than it imports, so exports exceed imports in value.",
+      "p": "trade surplus",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "চলতি অর্থবছর",
+      "explanation": "The financial year that is happening now (in Bangladesh, July to June).",
+      "p": "current fiscal year",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "গভীর সমুদ্রবন্দর",
+      "explanation": "A port with deep water where large ocean-going ships can dock.",
+      "p": "deep-sea port",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "স্থানীয় সরকার নির্বাচন",
+      "explanation": "Elections for local bodies such as union parishads, municipalities and city corporations.",
+      "p": "local government elections",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "হাইকোর্ট বেঞ্চ",
+      "explanation": "A panel of High Court judges hearing a case together.",
+      "p": "high court bench",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "প্রধান নির্বাচন কমিশনার",
+      "explanation": "The head of the Election Commission, who runs national elections.",
+      "p": "chief election commissioner",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "দীর্ঘমেয়াদি",
+      "explanation": "Over a long period of time; lasting or continuing for many years.",
+      "p": "long-term",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রাষ্ট্রায়ত্ত",
+      "explanation": "Owned and controlled by the government (of a bank, company or industry).",
+      "p": "state-owned",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "উপাচার্য",
+      "explanation": "The head of a university.",
+      "p": "vice-chancellor",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কাস্টমস হাউস",
+      "explanation": "The government office at a port or airport that collects customs duties on imported goods.",
+      "p": "customs house",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শারীরিক পরীক্ষা",
+      "explanation": "A medical check of a person's body by a doctor.",
+      "p": "physical examination",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "ইউনিয়ন পরিষদ",
+      "explanation": "The smallest elected local government body in rural Bangladesh.",
+      "p": "union parishad",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "চলতি হিসাবের ঘাটতি",
+      "explanation": "When a country's spending on imports and foreign payments is more than its earnings from exports and income.",
+      "p": "current account deficit",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আর্থিক খাত",
+      "explanation": "The part of the economy made up of banks, insurers and other financial firms.",
+      "p": "financial sector",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বিদ্যুৎ বিতরণ",
+      "explanation": "The delivery of electricity from the grid to homes and businesses.",
+      "p": "power distribution",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মূলধন ঘাটতি",
+      "explanation": "When a bank or company has less capital than the rules require it to hold.",
+      "p": "capital shortfall",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কর্মবিরতি",
+      "explanation": "When workers stop working, usually as a protest.",
+      "p": "work stoppage",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অগ্রাধিকার শেয়ার",
+      "explanation": "A company share that pays a fixed dividend before ordinary shares.",
+      "p": "preference share",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সামষ্টিক অর্থনৈতিক রেটিং",
+      "explanation": "An assessment of a country's overall economic strength by a rating agency.",
+      "p": "macro rating",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রেকর্ড উদ্বৃত্ত",
+      "explanation": "The largest surplus ever recorded.",
+      "p": "record surplus",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "আমদানি ব্যয়",
+      "explanation": "The total amount a country spends on imported goods.",
+      "p": "import bill",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রপ্তানি প্রবৃদ্ধি",
+      "explanation": "An increase in the value or volume of a country's exports.",
+      "p": "export growth",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "খেলাপি ঋণ",
+      "explanation": "A loan on which the borrower has stopped paying interest or principal.",
+      "p": "non-performing loan",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "তত্ত্বাবধায়ক সরকার",
+      "explanation": "A temporary government that runs the country until a new elected government takes over.",
+      "p": "caretaker government",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কৃষি উৎপাদন",
+      "explanation": "The growing of crops and raising of livestock for food and raw materials.",
+      "p": "agricultural production",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মূল বেতন",
+      "explanation": "The fixed base pay of a job, before allowances and other benefits.",
+      "p": "basic salary",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শুল্ক",
+      "explanation": "Taxes charged on goods brought into or sent out of a country.",
+      "p": "customs duties",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শুল্ক কর্মকর্তা",
+      "explanation": "Government officers who check goods at borders and collect customs duties.",
+      "p": "customs officials",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "শুল্ক ফাঁকি",
+      "explanation": "Avoiding customs duties by illegal means, such as a false declaration.",
+      "p": "duty evasion",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "কর্মসংস্থানের সুযোগ",
+      "explanation": "Chances for people to find paid work.",
+      "p": "employment opportunities",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "গঙ্গা চুক্তি",
+      "explanation": "The 1996 agreement between Bangladesh and India on sharing Ganges water at Farakka.",
+      "p": "ganges treaty",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সবুজ প্রবৃদ্ধি",
+      "explanation": "Economic growth that protects the environment and uses resources sustainably.",
+      "p": "green growth",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "মানবিক আইন",
+      "explanation": "The rules of war that protect civilians and others not taking part in fighting.",
+      "p": "humanitarian law",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "জেট জ্বালানি",
+      "explanation": "Fuel used by jet aircraft.",
+      "p": "jet fuel",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "সংখ্যালঘু সরকার",
+      "explanation": "A government formed by a party without a majority of seats in parliament.",
+      "p": "minority government",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "অগ্রাধিকার শেয়ার",
+      "explanation": "Shares that pay a fixed dividend before ordinary shares and rank first if the company closes.",
+      "p": "preference shares",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "রাষ্ট্রপতি নির্বাচন",
+      "explanation": "An election in which voters or an electoral body choose a president.",
+      "p": "presidential election",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বেসরকারি বিনিয়োগ",
+      "explanation": "Money invested by private businesses or individuals, not by the government.",
+      "p": "private investment",
+      "type": "Noun phrase"
+    },
+    {
+      "bn": "বর্জ্য ব্যবস্থাপনা",
+      "explanation": "The collection, treatment and disposal of waste.",
+      "p": "waste management",
+      "type": "Noun phrase"
+    }
+  ],
+  "words": [
+    {
+      "bn": "অধ্যাদেশ",
+      "def": "A law made by the government when parliament is not in session.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "ordinance"
+    },
+    {
+      "bn": "ট্রাইব্যুনাল; বিশেষ আদালত",
+      "def": "A special court that settles disputes or tries particular cases.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "tribunal"
+    },
+    {
+      "bn": "রায়",
+      "def": "The formal decision of a court or jury on a case.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "verdict"
+    },
+    {
+      "bn": "আইন প্রণয়ন; আইন",
+      "def": "Laws made by a parliament or similar body.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "legislation"
+    },
+    {
+      "bn": "সংশোধনী",
+      "def": "A change made to a law, bill or constitution.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "amendment"
+    },
+    {
+      "bn": "অনুমোদন দেওয়া; অনুমোদন করা",
+      "def": "To formally approve an agreement or treaty.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "ratify"
+    },
+    {
+      "bn": "এখতিয়ার; বিচারিক ক্ষমতা",
+      "def": "The legal power of a court or authority over a place or matter.",
+      "diff": "Advanced",
+      "pos": "Noun",
+      "w": "jurisdiction"
+    },
+    {
+      "bn": "প্রসিকিউটর; অভিযোগকারী পক্ষের আইনজীবী",
+      "def": "A lawyer who brings a criminal case against someone.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "prosecutor"
+    },
+    {
+      "bn": "অভিযোগ",
+      "def": "A claim that someone has done something wrong, without proof yet.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "allegation"
+    },
+    {
+      "bn": "অভিযোগপত্র",
+      "def": "A formal charge that someone has committed a crime.",
+      "diff": "Advanced",
+      "pos": "Noun",
+      "w": "indictment"
+    },
+    {
+      "bn": "দোষী সাব্যস্তকরণ",
+      "def": "A court's decision that someone is guilty of a crime.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "conviction"
+    },
+    {
+      "bn": "খালাস",
+      "def": "A court's decision that someone is not guilty.",
+      "diff": "Advanced",
+      "pos": "Noun",
+      "w": "acquittal"
+    },
+    {
+      "bn": "গণভোট",
+      "def": "A vote by all the people on an important public question.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "referendum"
+    },
+    {
+      "bn": "নির্বাচনী এলাকা",
+      "def": "An area whose voters elect one representative.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "constituency"
+    },
+    {
+      "bn": "ইশতেহার",
+      "def": "A public statement of a party's aims and policies.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "manifesto"
+    },
+    {
+      "bn": "জোট",
+      "def": "An alliance of parties or groups formed to govern together.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "coalition"
+    },
+    {
+      "bn": "মন্ত্রিসভা",
+      "def": "The group of ministers who run the government.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "cabinet"
+    },
+    {
+      "bn": "আমলাতন্ত্র",
+      "def": "The system of officials who administer government.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "bureaucracy"
+    },
+    {
+      "bn": "শাসন; সুশাসন",
+      "def": "The way a country or organisation is governed.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "governance"
+    },
+    {
+      "bn": "স্বচ্ছতা",
+      "def": "Openness about decisions and actions, so they can be checked.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "transparency"
+    },
+    {
+      "bn": "জবাবদিহি",
+      "def": "Being responsible for decisions and answerable for them.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "accountability"
+    },
+    {
+      "bn": "দুর্নীতি",
+      "def": "Dishonest use of power for personal gain.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "corruption"
+    },
+    {
+      "bn": "আত্মসাৎ",
+      "def": "Stealing money that one is trusted to look after.",
+      "diff": "Advanced",
+      "pos": "Noun",
+      "w": "embezzlement"
+    },
+    {
+      "bn": "ভিন্নমত; বিরোধিতা",
+      "def": "Disagreement with an official opinion or decision.",
+      "diff": "Advanced",
+      "pos": "Noun",
+      "w": "dissent"
+    },
+    {
+      "bn": "অস্থিরতা; বিক্ষোভ",
+      "def": "A state of protest and disorder in a society.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "unrest"
+    },
+    {
+      "bn": "কঠোর অভিযান; দমন",
+      "def": "Strong action to stop illegal or unwanted activity.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "crackdown"
+    },
+    {
+      "bn": "কারফিউ",
+      "def": "An order forbidding people to be outside after a set time.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "curfew"
+    },
+    {
+      "bn": "নিষেধাজ্ঞা",
+      "def": "A penalty imposed on a country to make it obey a rule.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "sanction"
+    },
+    {
+      "bn": "নিষেধাজ্ঞা; বাণিজ্য অবরোধ",
+      "def": "An official ban on trade with a country.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "embargo"
+    },
+    {
+      "bn": "চুক্তি",
+      "def": "A formal agreement between countries.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "treaty"
+    },
+    {
+      "bn": "কূটনীতি",
+      "def": "Managing relations between countries by negotiation.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "diplomacy"
+    },
+    {
+      "bn": "দূত",
+      "def": "A person sent by a government to represent it abroad.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "envoy"
+    },
+    {
+      "bn": "প্রতিনিধি দল",
+      "def": "A group sent to represent others at a meeting.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "delegation"
+    },
+    {
+      "bn": "শীর্ষ সম্মেলন",
+      "def": "A meeting of heads of government.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "summit"
+    },
+    {
+      "bn": "দ্বিপাক্ষিক",
+      "def": "Involving two sides or countries.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "bilateral"
+    },
+    {
+      "bn": "বহুপাক্ষিক",
+      "def": "Involving several countries or parties.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "multilateral"
+    },
+    {
+      "bn": "মূল্যস্ফীতি",
+      "def": "A general rise in prices over time.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "inflation"
+    },
+    {
+      "bn": "ঘাটতি",
+      "def": "The amount by which spending is more than income.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "deficit"
+    },
+    {
+      "bn": "উদ্বৃত্ত",
+      "def": "An amount left over after spending.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "surplus"
+    },
+    {
+      "bn": "রাজস্ব; আয়",
+      "def": "Income received by a government or business.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "revenue"
+    },
+    {
+      "bn": "ভর্তুকি",
+      "def": "Money paid by a government to keep prices low.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "subsidy"
+    },
+    {
+      "bn": "শুল্ক",
+      "def": "A tax on imported goods.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "tariff"
+    },
+    {
+      "bn": "রেমিট্যান্স; প্রবাসী আয়",
+      "def": "Money sent home by people working abroad.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "remittance"
+    },
+    {
+      "bn": "তারল্য",
+      "def": "How easily assets can be turned into cash.",
+      "diff": "Advanced",
+      "pos": "Noun",
+      "w": "liquidity"
+    },
+    {
+      "bn": "দেউলিয়াত্ব",
+      "def": "Being unable to pay debts when they are due.",
+      "diff": "Advanced",
+      "pos": "Noun",
+      "w": "insolvency"
+    },
+    {
+      "bn": "রাজস্বসংক্রান্ত",
+      "def": "Relating to government spending and tax.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "fiscal"
+    },
+    {
+      "bn": "মুদ্রাসংক্রান্ত",
+      "def": "Relating to money and interest rates.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "monetary"
+    },
+    {
+      "bn": "বরাদ্দ",
+      "def": "An amount of money or resources given for a purpose.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "allocation"
+    },
+    {
+      "bn": "কঠোর সাশ্রয়",
+      "def": "Strict cuts in government spending.",
+      "diff": "Advanced",
+      "pos": "Noun",
+      "w": "austerity"
+    },
+    {
+      "bn": "প্রণোদনা",
+      "def": "Something that encourages economic activity.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "stimulus"
+    },
+    {
+      "bn": "মন্দা",
+      "def": "A period when the economy shrinks.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "recession"
+    },
+    {
+      "bn": "রপ্তানি",
+      "def": "Goods sold to another country.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "export"
+    },
+    {
+      "bn": "আমদানি",
+      "def": "Goods bought from another country.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "import"
+    },
+    {
+      "bn": "পোশাক",
+      "def": "An item of clothing; also the clothing industry.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "garment"
+    },
+    {
+      "bn": "কৃষি",
+      "def": "Farming and growing crops.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "agriculture"
+    },
+    {
+      "bn": "ফসল তোলা; ফসল",
+      "def": "The gathering of ripe crops.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "harvest"
+    },
+    {
+      "bn": "দারিদ্র্য",
+      "def": "The state of being very poor.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "poverty"
+    },
+    {
+      "bn": "বেকারত্ব",
+      "def": "The state of being without a job although able to work.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "unemployment"
+    },
+    {
+      "bn": "পেনশন; অবসর ভাতা",
+      "def": "Regular money paid to someone after retirement.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "pension"
+    },
+    {
+      "bn": "জলবায়ু",
+      "def": "The usual weather of a place over a long time.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "climate"
+    },
+    {
+      "bn": "নির্গমন",
+      "def": "Gas or heat sent out into the air.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "emission"
+    },
+    {
+      "bn": "দূষণ",
+      "def": "Harmful substances in air, water or land.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "pollution"
+    },
+    {
+      "bn": "ঘূর্ণিঝড়",
+      "def": "A violent tropical storm with strong winds.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "cyclone"
+    },
+    {
+      "bn": "খরা",
+      "def": "A long period with no rain.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "drought"
+    },
+    {
+      "bn": "মহামারী",
+      "def": "Many cases of a disease in one area at one time.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "epidemic"
+    },
+    {
+      "bn": "বৈশ্বিক মহামারী",
+      "def": "A disease spreading across whole countries or the world.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "pandemic"
+    },
+    {
+      "bn": "টিকা",
+      "def": "A substance that protects against a disease.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "vaccine"
+    },
+    {
+      "bn": "প্রাদুর্ভাব",
+      "def": "The sudden start of a disease or violence.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "outbreak"
+    },
+    {
+      "bn": "মৃত্যুহার",
+      "def": "The number of deaths in a group over a time.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "mortality"
+    },
+    {
+      "bn": "অপুষ্টি",
+      "def": "Poor health from not eating enough or the right food.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "malnutrition"
+    },
+    {
+      "bn": "পয়ঃনিষ্কাশন; স্বাস্থ্যবিধি",
+      "def": "Clean water and waste systems that protect health.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "sanitation"
+    },
+    {
+      "bn": "দুর্যোগ",
+      "def": "A sudden event causing great damage or loss.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "disaster"
+    },
+    {
+      "bn": "ত্রাণ",
+      "def": "Help given to people in trouble or after a disaster.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "relief"
+    },
+    {
+      "bn": "পুনর্বাসন",
+      "def": "Helping people return to normal life after harm or illness.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "rehabilitation"
+    },
+    {
+      "bn": "পাঠ্যক্রম",
+      "def": "The subjects taught in a school or course.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "curriculum"
+    },
+    {
+      "bn": "ভর্তি",
+      "def": "Being allowed to enter a school, university or hospital.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "admission"
+    },
+    {
+      "bn": "বৃত্তি",
+      "def": "Money given to a student to pay for study.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "scholarship"
+    },
+    {
+      "bn": "সিলেবাস; পাঠ্যসূচি",
+      "def": "The list of topics in a course or exam.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "syllabus"
+    },
+    {
+      "bn": "সাক্ষরতা",
+      "def": "The ability to read and write.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "literacy"
+    },
+    {
+      "bn": "ভর্তি; নথিভুক্তি",
+      "def": "The act of joining a school or course.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "enrolment"
+    },
+    {
+      "bn": "উপবৃত্তি",
+      "def": "A regular small payment to a student or trainee.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "stipend"
+    },
+    {
+      "bn": "চৌর্যবৃত্তি",
+      "def": "Copying someone else's work and calling it your own.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "plagiarism"
+    },
+    {
+      "bn": "তীব্রতর হওয়া; দ্রুত বেড়ে যাওয়া",
+      "def": "To become more intense or serious; to increase rapidly.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "escalate"
+    },
+    {
+      "bn": "লাঘব করা; কমানো",
+      "def": "To make pain or a problem less severe.",
+      "diff": "Advanced",
+      "pos": "Verb",
+      "w": "alleviate"
+    },
+    {
+      "bn": "অবনতি হওয়া",
+      "def": "To become worse over time.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "deteriorate"
+    },
+    {
+      "bn": "আরও খারাপ করা",
+      "def": "To make a bad situation worse.",
+      "diff": "Advanced",
+      "pos": "Verb",
+      "w": "exacerbate"
+    },
+    {
+      "bn": "প্রশমিত করা; কমানো",
+      "def": "To make something less harmful or serious.",
+      "diff": "Advanced",
+      "pos": "Verb",
+      "w": "mitigate"
+    },
+    {
+      "bn": "অনিবার্য",
+      "def": "Certain to happen; impossible to avoid.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "inevitable"
+    },
+    {
+      "bn": "নজিরবিহীন",
+      "def": "Never having happened before.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "unprecedented"
+    },
+    {
+      "bn": "ব্যাপক; সর্বাঙ্গীণ",
+      "def": "Covering everything; complete.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "comprehensive"
+    },
+    {
+      "bn": "উল্লেখযোগ্য",
+      "def": "Large or important enough to matter.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "significant"
+    },
+    {
+      "bn": "বিপুল; যথেষ্ট",
+      "def": "Large in size or amount.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "substantial"
+    },
+    {
+      "bn": "অত্যন্ত গুরুত্বপূর্ণ",
+      "def": "Very important; deciding success or failure.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "crucial"
+    },
+    {
+      "bn": "সম্ভব; বাস্তবায়নযোগ্য",
+      "def": "Possible to do.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "feasible"
+    },
+    {
+      "bn": "টেকসই",
+      "def": "Able to continue over time without harm.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "sustainable"
+    },
+    {
+      "bn": "সহনশীল; ঘুরে দাঁড়াতে সক্ষম",
+      "def": "Able to recover quickly from difficulties.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "resilient"
+    },
+    {
+      "bn": "ঝুঁকিপূর্ণ; অসুরক্ষিত",
+      "def": "Easy to harm or attack.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "vulnerable"
+    },
+    {
+      "bn": "প্রচলিত; ব্যাপক",
+      "def": "Common in a place or at a time.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "prevalent"
+    },
+    {
+      "bn": "কঠোর",
+      "def": "Very strict.",
+      "diff": "Advanced",
+      "pos": "Adjective",
+      "w": "stringent"
+    },
+    {
+      "bn": "মজবুত; শক্তিশালী",
+      "def": "Strong and able to work well.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "robust"
+    },
+    {
+      "bn": "ভঙ্গুর; নাজুক",
+      "def": "Easily broken or damaged.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "fragile"
+    },
+    {
+      "bn": "স্থবির",
+      "def": "Not growing or changing.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "stagnant"
+    },
+    {
+      "bn": "ঢেউ; হঠাৎ বৃদ্ধি",
+      "def": "A sudden large increase.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "surge"
+    },
+    {
+      "bn": "হঠাৎ পড়ে যাওয়া",
+      "def": "To fall suddenly and steeply.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "plunge"
+    },
+    {
+      "bn": "শক্তিশালী করা",
+      "def": "To strengthen or support something.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "bolster"
+    },
+    {
+      "bn": "দুর্বল করা; ক্ষুণ্ন করা",
+      "def": "To weaken something gradually.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "undermine"
+    },
+    {
+      "bn": "বাধা দেওয়া",
+      "def": "To make it harder for something to happen.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "hinder"
+    },
+    {
+      "bn": "সহজ করা; সহায়তা করা",
+      "def": "To make a process easier.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "facilitate"
+    },
+    {
+      "bn": "বাস্তবায়ন করা",
+      "def": "To put a plan or decision into effect.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "implement"
+    },
+    {
+      "bn": "কার্যকর করা; বলবৎ করা",
+      "def": "To make people obey a law or rule.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "enforce"
+    },
+    {
+      "bn": "মেনে চলা",
+      "def": "To act as a rule or request asks.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "comply"
+    },
+    {
+      "bn": "লঙ্ঘন করা",
+      "def": "To break a law, rule or agreement.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "violate"
+    },
+    {
+      "bn": "নিরুৎসাহিত করা",
+      "def": "To discourage someone from doing something.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "deter"
+    },
+    {
+      "bn": "উসকে দেওয়া",
+      "def": "To cause a strong reaction, often anger.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "provoke"
+    },
+    {
+      "bn": "নিন্দা করা",
+      "def": "To say strongly that something is wrong.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "condemn"
+    },
+    {
+      "bn": "অঙ্গীকার করা",
+      "def": "To make a serious promise.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "pledge"
+    },
+    {
+      "bn": "আগে থেকে অনুমান করা",
+      "def": "To expect something to happen.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "anticipate"
+    },
+    {
+      "bn": "পূর্বাভাস দেওয়া",
+      "def": "To predict what will happen.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "forecast"
+    },
+    {
+      "bn": "প্রকাশ করা",
+      "def": "To make known something that was hidden.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "reveal"
+    },
+    {
+      "bn": "প্রকাশ করা",
+      "def": "To make secret information known.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "disclose"
+    },
+    {
+      "bn": "উন্মোচন করা",
+      "def": "To show or announce something new in public.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "unveil"
+    },
+    {
+      "bn": "শুরু করা; চালু করা",
+      "def": "To start something new.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "launch"
+    },
+    {
+      "bn": "উদ্বোধন করা",
+      "def": "To open something formally for the first time.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "inaugurate"
+    },
+    {
+      "bn": "স্থগিত করা",
+      "def": "To stop something temporarily.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "suspend"
+    },
+    {
+      "bn": "আবার শুরু করা",
+      "def": "To start again after a pause.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "resume"
+    },
+    {
+      "bn": "পিছিয়ে দেওয়া",
+      "def": "To delay something to a later time.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "postpone"
+    },
+    {
+      "bn": "দীর্ঘায়িত করা",
+      "def": "To make something last longer.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "prolong"
+    },
+    {
+      "bn": "কমে যাওয়া; হ্রাস পাওয়া",
+      "def": "To become smaller or worse.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "decline"
+    },
+    {
+      "bn": "ঘুরে দাঁড়ানো",
+      "def": "To recover after a fall.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "rebound"
+    },
+    {
+      "bn": "উন্নতি করা",
+      "def": "To grow or succeed strongly.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "thrive"
+    },
+    {
+      "bn": "সহ্য করা; টিকে থাকা",
+      "def": "To suffer through something difficult.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "endure"
+    },
+    {
+      "bn": "প্রতিরোধ করা; সহ্য করা",
+      "def": "To resist damage or pressure.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "withstand"
+    },
+    {
+      "bn": "ঘোষণা করা",
+      "def": "To make something known publicly.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "announce"
+    },
+    {
+      "bn": "ঘোষণা দেওয়া",
+      "def": "To state something officially.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "declare"
+    },
+    {
+      "bn": "প্রস্তাব দেওয়া",
+      "def": "To suggest a plan for others to consider.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "propose"
+    },
+    {
+      "bn": "অনুমোদন দেওয়া",
+      "def": "To agree to something officially.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "approve"
+    },
+    {
+      "bn": "দাবি করা",
+      "def": "To ask firmly for something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "demand"
+    },
+    {
+      "bn": "সতর্ক করা",
+      "def": "To tell someone of possible danger.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "warn"
+    },
+    {
+      "bn": "নিশ্চিত করা; আশ্বস্ত করা",
+      "def": "To tell someone firmly that something is true.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "assure"
+    },
+    {
+      "bn": "নিশ্চিত করা",
+      "def": "To say that something is true or will happen.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "confirm"
+    },
+    {
+      "bn": "অস্বীকার করা",
+      "def": "To say that something is not true.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "deny"
+    },
+    {
+      "bn": "স্বীকার করা",
+      "def": "To agree that something is true, often unwillingly.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "admit"
+    },
+    {
+      "bn": "দাবি করা",
+      "def": "To say that something is true without proof.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "claim"
+    },
+    {
+      "bn": "যুক্তি দেওয়া",
+      "def": "To give reasons for or against something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "argue"
+    },
+    {
+      "bn": "জোর দিয়ে বলা",
+      "def": "To demand firmly that something must happen.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "insist"
+    },
+    {
+      "bn": "আশা করা",
+      "def": "To think something will happen.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "expect"
+    },
+    {
+      "bn": "খোঁজা; চাওয়া",
+      "def": "To try to find or get something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "seek"
+    },
+    {
+      "bn": "লক্ষ্য করা",
+      "def": "To intend to achieve something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "aim"
+    },
+    {
+      "bn": "সিদ্ধান্ত নেওয়া",
+      "def": "To choose what to do.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "decide"
+    },
+    {
+      "bn": "সম্মত হওয়া",
+      "def": "To have the same opinion as someone.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "agree"
+    },
+    {
+      "bn": "অস্বীকার করা",
+      "def": "To say no to something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "refuse"
+    },
+    {
+      "bn": "অর্জন করা",
+      "def": "To succeed in reaching a goal.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "achieve"
+    },
+    {
+      "bn": "বাড়ানো; বৃদ্ধি পাওয়া",
+      "def": "To become larger in number or amount.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "increase"
+    },
+    {
+      "bn": "কমানো; হ্রাস পাওয়া",
+      "def": "To become smaller.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "decrease"
+    },
+    {
+      "bn": "উন্নত করা",
+      "def": "To make something better.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "improve"
+    },
+    {
+      "bn": "সম্প্রসারিত করা",
+      "def": "To make something larger.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "expand"
+    },
+    {
+      "bn": "কমানো",
+      "def": "To make something smaller.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "reduce"
+    },
+    {
+      "bn": "বাড়ানো; তোলা",
+      "def": "To increase something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "raise"
+    },
+    {
+      "bn": "বাড়িয়ে দেওয়া",
+      "def": "To increase something suddenly.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "boost"
+    },
+    {
+      "bn": "সমর্থন করা",
+      "def": "To help or agree with someone.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "support"
+    },
+    {
+      "bn": "বিরোধিতা করা",
+      "def": "To disagree with something strongly.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "oppose"
+    },
+    {
+      "bn": "সমালোচনা করা",
+      "def": "To say what is wrong with something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "criticise"
+    },
+    {
+      "bn": "দোষ দেওয়া",
+      "def": "To say someone is responsible for something bad.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "blame"
+    },
+    {
+      "bn": "অভিযুক্ত করা",
+      "def": "To say someone did something wrong.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "accuse"
+    },
+    {
+      "bn": "গ্রেপ্তার করা",
+      "def": "To seize someone by law.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "arrest"
+    },
+    {
+      "bn": "মুক্তি দেওয়া",
+      "def": "To set someone free.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "release"
+    },
+    {
+      "bn": "তদন্ত করা",
+      "def": "To examine something carefully to find the truth.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "investigate"
+    },
+    {
+      "bn": "নিয়োগ দেওয়া",
+      "def": "To choose someone for a job.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "appoint"
+    },
+    {
+      "bn": "নির্বাচিত করা",
+      "def": "To choose someone by voting.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "elect"
+    },
+    {
+      "bn": "বরখাস্ত করা",
+      "def": "To remove someone from a job.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "dismiss"
+    },
+    {
+      "bn": "পদত্যাগ করা",
+      "def": "To leave a job or position formally.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "resign"
+    },
+    {
+      "bn": "প্রতিষ্ঠা করা",
+      "def": "To start or create something that lasts.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "establish"
+    },
+    {
+      "bn": "সৃষ্টি করা",
+      "def": "To make something new.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "create"
+    },
+    {
+      "bn": "সরবরাহ করা",
+      "def": "To give something that is needed.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "provide"
+    },
+    {
+      "bn": "সরবরাহ করা",
+      "def": "To give goods that are needed.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "supply"
+    },
+    {
+      "bn": "বিনিয়োগ করা",
+      "def": "To put money into something for profit.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "invest"
+    },
+    {
+      "bn": "ধার নেওয়া",
+      "def": "To take money that must be paid back.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "borrow"
+    },
+    {
+      "bn": "আলোচনা করা",
+      "def": "To talk about something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "discuss"
+    },
+    {
+      "bn": "নিশ্চিত করা",
+      "def": "To make certain that something happens.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "ensure"
+    },
+    {
+      "bn": "সম্পূর্ণ করা",
+      "def": "To finish something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "complete"
+    },
+    {
+      "bn": "মন্ত্রী",
+      "def": "A senior member of the government.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "minister"
+    },
+    {
+      "bn": "রাষ্ট্রপতি; সভাপতি",
+      "def": "The head of a country or organisation.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "president"
+    },
+    {
+      "bn": "কর্মকর্তা",
+      "def": "A person in a position of authority.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "official"
+    },
+    {
+      "bn": "কর্তৃপক্ষ",
+      "def": "The power or right to control; an official body.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "authority"
+    },
+    {
+      "bn": "কমিটি",
+      "def": "A group chosen to deal with a matter.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "committee"
+    },
+    {
+      "bn": "পরিষদ",
+      "def": "A group that makes decisions for an area.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "council"
+    },
+    {
+      "bn": "অধিবেশন",
+      "def": "A meeting of a parliament or court.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "session"
+    },
+    {
+      "bn": "সভা",
+      "def": "When people gather to discuss something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "meeting"
+    },
+    {
+      "bn": "সম্মেলন",
+      "def": "A large meeting for discussion.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "conference"
+    },
+    {
+      "bn": "চুক্তি",
+      "def": "An arrangement between people or countries.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "agreement"
+    },
+    {
+      "bn": "চুক্তি",
+      "def": "An agreement, especially in business or politics.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "deal"
+    },
+    {
+      "bn": "চুক্তি",
+      "def": "A written legal agreement.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "contract"
+    },
+    {
+      "bn": "প্রকল্প",
+      "def": "A planned piece of work.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "project"
+    },
+    {
+      "bn": "কর্মসূচি",
+      "def": "A planned series of events or activities.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "programme"
+    },
+    {
+      "bn": "পরিকল্পনা",
+      "def": "An official plan or arrangement.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "scheme"
+    },
+    {
+      "bn": "নীতি",
+      "def": "A set of ideas or plans used as a basis for decisions.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "policy"
+    },
+    {
+      "bn": "কৌশল",
+      "def": "A plan to achieve a long-term aim.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "strategy"
+    },
+    {
+      "bn": "সংস্কার",
+      "def": "A change made to improve a system.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "reform"
+    },
+    {
+      "bn": "পদক্ষেপ",
+      "def": "An action taken to achieve a purpose.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "measure"
+    },
+    {
+      "bn": "সিদ্ধান্ত",
+      "def": "A choice made after thinking.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "decision"
+    },
+    {
+      "bn": "বিবৃতি",
+      "def": "Something said officially.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "statement"
+    },
+    {
+      "bn": "প্রতিবেদন",
+      "def": "A written account of something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "report"
+    },
+    {
+      "bn": "জরিপ",
+      "def": "A study of people's opinions or facts.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "survey"
+    },
+    {
+      "bn": "গবেষণা; পড়াশোনা",
+      "def": "Careful examination of a subject.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "study"
+    },
+    {
+      "bn": "তথ্য",
+      "def": "Facts and figures collected together.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "data"
+    },
+    {
+      "bn": "সংখ্যা",
+      "def": "A number, especially in statistics.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "figure"
+    },
+    {
+      "bn": "পরিমাণ",
+      "def": "How much there is of something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "amount"
+    },
+    {
+      "bn": "স্তর",
+      "def": "A position on a scale.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "level"
+    },
+    {
+      "bn": "হার",
+      "def": "A measure of how often or how much.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "rate"
+    },
+    {
+      "bn": "দাম",
+      "def": "The money needed to buy something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "price"
+    },
+    {
+      "bn": "খরচ",
+      "def": "The money needed to do or buy something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "cost"
+    },
+    {
+      "bn": "মূল্য",
+      "def": "How much something is worth.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "value"
+    },
+    {
+      "bn": "বাজার",
+      "def": "A place or system for buying and selling.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "market"
+    },
+    {
+      "bn": "খাত",
+      "def": "A part of the economy or society.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "sector"
+    },
+    {
+      "bn": "কারখানা",
+      "def": "A place where goods are made.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "factory"
+    },
+    {
+      "bn": "কোম্পানি",
+      "def": "A business organisation.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "company"
+    },
+    {
+      "bn": "শ্রমিক",
+      "def": "A person who works, especially physically.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "worker"
+    },
+    {
+      "bn": "নিয়োগকর্তা",
+      "def": "A person or company that employs people.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "employer"
+    },
+    {
+      "bn": "শ্রম",
+      "def": "Work, especially physical work.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "labour"
+    },
+    {
+      "bn": "কর্মসংস্থান",
+      "def": "Having a job.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "employment"
+    },
+    {
+      "bn": "বেতন",
+      "def": "Money paid monthly for work.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "salary"
+    },
+    {
+      "bn": "আয়",
+      "def": "Money received regularly.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "income"
+    },
+    {
+      "bn": "মুনাফা",
+      "def": "Money gained after costs.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "profit"
+    },
+    {
+      "bn": "ক্ষতি",
+      "def": "Money or advantage lost.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "loss"
+    },
+    {
+      "bn": "ঋণ",
+      "def": "Money that is owed.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "debt"
+    },
+    {
+      "bn": "ঋণ",
+      "def": "Money borrowed that must be repaid.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "loan"
+    },
+    {
+      "bn": "ঋণ; ধার",
+      "def": "Money lent, or trust in paying later.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "credit"
+    },
+    {
+      "bn": "কর",
+      "def": "Money paid to the government.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "tax"
+    },
+    {
+      "bn": "শুল্ক",
+      "def": "A tax on imported goods.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "duty"
+    },
+    {
+      "bn": "ফি",
+      "def": "Money paid for a service.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "fee"
+    },
+    {
+      "bn": "পুরস্কার",
+      "def": "Something given for achievement.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "award"
+    },
+    {
+      "bn": "সম্মান",
+      "def": "Great respect or a prize for respect.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "honour"
+    },
+    {
+      "bn": "অনুষ্ঠান",
+      "def": "A formal event.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "ceremony"
+    },
+    {
+      "bn": "স্বাস্থ্য",
+      "def": "The state of the body.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "health"
+    },
+    {
+      "bn": "রোগ",
+      "def": "An illness.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "disease"
+    },
+    {
+      "bn": "হাসপাতাল",
+      "def": "A place where sick people are treated.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "hospital"
+    },
+    {
+      "bn": "ডাক্তার",
+      "def": "A person who treats sick people.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "doctor"
+    },
+    {
+      "bn": "রোগী",
+      "def": "A person receiving medical treatment.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "patient"
+    },
+    {
+      "bn": "খাদ্য",
+      "def": "What people eat.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "food"
+    },
+    {
+      "bn": "পানি",
+      "def": "The clear liquid needed for life.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "water"
+    },
+    {
+      "bn": "বিদ্যুৎ",
+      "def": "Power that runs lights and machines.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "electricity"
+    },
+    {
+      "bn": "গ্যাস",
+      "def": "Fuel used for cooking and heating.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "gas"
+    },
+    {
+      "bn": "জ্বালানি",
+      "def": "Material burned for energy.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "fuel"
+    },
+    {
+      "bn": "পরিবহন",
+      "def": "Moving people or goods.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "transport"
+    },
+    {
+      "bn": "সড়ক",
+      "def": "A way for vehicles to travel.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "road"
+    },
+    {
+      "bn": "সেতু",
+      "def": "A structure over a river or road.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "bridge"
+    },
+    {
+      "bn": "বিমানবন্দর",
+      "def": "A place where planes take off and land.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "airport"
+    },
+    {
+      "bn": "বন্দর",
+      "def": "A place where ships load and unload.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "port"
+    },
+    {
+      "bn": "পর্যটন",
+      "def": "Travelling for pleasure and the industry around it.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "tourism"
+    },
+    {
+      "bn": "শিক্ষা",
+      "def": "Learning and teaching.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "education"
+    },
+    {
+      "bn": "বিদ্যালয়",
+      "def": "A place where children learn.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "school"
+    },
+    {
+      "bn": "কলেজ",
+      "def": "A place for higher education after school.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "college"
+    },
+    {
+      "bn": "বিশ্ববিদ্যালয়",
+      "def": "A place of higher education and research.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "university"
+    },
+    {
+      "bn": "শিক্ষার্থী",
+      "def": "A person who studies.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "student"
+    },
+    {
+      "bn": "শিক্ষক",
+      "def": "A person who teaches.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "teacher"
+    },
+    {
+      "bn": "পরীক্ষা",
+      "def": "A test of knowledge.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "examination"
+    },
+    {
+      "bn": "ফলাফল",
+      "def": "What happens because of something; exam outcome.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "result"
+    },
+    {
+      "bn": "ডিগ্রি",
+      "def": "A qualification from a university.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "degree"
+    },
+    {
+      "bn": "কোর্স",
+      "def": "A series of lessons on a subject.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "course"
+    },
+    {
+      "bn": "বিজ্ঞান",
+      "def": "Knowledge from studying nature.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "science"
+    },
+    {
+      "bn": "প্রযুক্তি",
+      "def": "Using science for practical purposes.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "technology"
+    },
+    {
+      "bn": "গণমাধ্যম",
+      "def": "Newspapers, TV and radio together.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "media"
+    },
+    {
+      "bn": "সমাজ",
+      "def": "People living together in a community.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "society"
+    },
+    {
+      "bn": "পরিবার",
+      "def": "A group of related people.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "family"
+    },
+    {
+      "bn": "শিশু",
+      "def": "A young person.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "child"
+    },
+    {
+      "bn": "নারী",
+      "def": "An adult female person.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "woman"
+    },
+    {
+      "bn": "যুবক; তরুণ",
+      "def": "Young people.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "youth"
+    },
+    {
+      "bn": "শহর",
+      "def": "A large town.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "city"
+    },
+    {
+      "bn": "জেলা",
+      "def": "An area of a country.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "district"
+    },
+    {
+      "bn": "অঞ্চল",
+      "def": "A large area of land.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "region"
+    },
+    {
+      "bn": "সীমান্ত",
+      "def": "The line between two countries.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "border"
+    },
+    {
+      "bn": "নদী",
+      "def": "A large stream of water.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "river"
+    },
+    {
+      "bn": "বন",
+      "def": "A large area of trees.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "forest"
+    },
+    {
+      "bn": "আবহাওয়া",
+      "def": "Rain, sun, wind and temperature.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "weather"
+    },
+    {
+      "bn": "বৃষ্টি",
+      "def": "Water falling from clouds.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "rain"
+    },
+    {
+      "bn": "ঝড়",
+      "def": "Very bad weather with strong wind.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "storm"
+    },
+    {
+      "bn": "ব্যাংক",
+      "def": "An organisation that keeps money and lends it.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "bank"
+    },
+    {
+      "bn": "রাষ্ট্র",
+      "def": "A country or its government.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "state"
+    },
+    {
+      "bn": "সহযোগিতা",
+      "def": "Working together.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "cooperation"
+    },
+    {
+      "bn": "রাজনৈতিক",
+      "def": "Relating to government and politics.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "political"
+    },
+    {
+      "bn": "মজুরি",
+      "def": "Money paid for work, usually daily or weekly.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "wage"
+    },
+    {
+      "bn": "সংকট",
+      "def": "A time of great danger or difficulty.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "crisis"
+    },
+    {
+      "bn": "বাণিজ্য",
+      "def": "The buying and selling of goods and services.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "trade"
+    },
+    {
+      "bn": "ন্যায়বিচার",
+      "def": "Fair treatment under the law.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "justice"
+    },
+    {
+      "bn": "অর্থায়ন; অর্থ",
+      "def": "The management of large amounts of money.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "finance"
+    },
+    {
+      "bn": "প্রবৃদ্ধি; বৃদ্ধি",
+      "def": "An increase in size, amount or value.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "growth"
+    },
+    {
+      "bn": "ঝুঁকি",
+      "def": "The chance that something bad may happen.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "risk"
+    },
+    {
+      "bn": "বিচার; মামলার শুনানি",
+      "def": "A formal examination of a case in court.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "trial"
+    },
+    {
+      "bn": "সর্বোচ্চ রেকর্ড",
+      "def": "The best or highest level ever reached.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "record"
+    },
+    {
+      "bn": "খসড়া",
+      "def": "An early version of a document or plan.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "draft"
+    },
+    {
+      "bn": "মূলধন",
+      "def": "Money or assets used to start or run a business.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "capital"
+    },
+    {
+      "bn": "বিনিময়",
+      "def": "The act of giving one thing and receiving another in return.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "exchange"
+    },
+    {
+      "bn": "অভিযান; কার্যক্রম",
+      "def": "A planned activity carried out by an organisation.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "operation"
+    },
+    {
+      "bn": "আলোচনা; দর-কষাকষি",
+      "def": "Talks aimed at reaching an agreement.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "negotiation"
+    },
+    {
+      "bn": "নিরাপত্তা",
+      "def": "Safety from danger or threat.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "security"
+    },
+    {
+      "bn": "শিল্প",
+      "def": "Businesses that make goods or provide services.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "industry"
+    },
+    {
+      "bn": "বিনিয়োগ",
+      "def": "Money spent to earn more money later.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "investment"
+    },
+    {
+      "bn": "উন্নয়ন",
+      "def": "Growth or progress over time.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "development"
+    },
+    {
+      "bn": "গবেষণা",
+      "def": "Careful study to find new facts.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "research"
+    },
+    {
+      "bn": "আর্থিক",
+      "def": "Connected with money and banking.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "financial"
+    },
+    {
+      "bn": "অর্থনৈতিক",
+      "def": "Connected with the economy or money.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "economic"
+    },
+    {
+      "bn": "গড়",
+      "def": "The usual or middle level of something.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "average"
+    },
+    {
+      "bn": "বার্ষিক",
+      "def": "Happening once every year.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "annual"
+    },
+    {
+      "bn": "মানবিক; মানুষের",
+      "def": "Connected with people.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "human"
+    },
+    {
+      "bn": "দায়ী; দায়িত্বশীল",
+      "def": "Having the duty to deal with something; causing something.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "responsible"
+    },
+    {
+      "bn": "সীমাবদ্ধ করা",
+      "def": "To keep something within a fixed amount.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "limit"
+    },
+    {
+      "bn": "বজায় রাখা",
+      "def": "To keep something in its present state.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "maintain"
+    },
+    {
+      "bn": "থাকা; অবশিষ্ট থাকা",
+      "def": "To stay in the same place or condition.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "remain"
+    },
+    {
+      "bn": "প্রভাবিত করা",
+      "def": "To have an effect on something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "affect"
+    },
+    {
+      "bn": "পৌঁছানো",
+      "def": "To arrive at a place or a level.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "reach"
+    },
+    {
+      "bn": "ব্যর্থ হওয়া",
+      "def": "To not succeed in doing something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "fail"
+    },
+    {
+      "bn": "পরিকল্পনা",
+      "def": "A detailed proposal for doing or achieving something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "plan"
+    },
+    {
+      "bn": "প্রধান; সর্বোচ্চ কর্মকর্তা",
+      "def": "The person with the highest rank or authority in a group or organisation.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "chief"
+    },
+    {
+      "bn": "উদ্যোগ",
+      "def": "A new plan or action taken to solve a problem or improve a situation.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "initiative"
+    },
+    {
+      "bn": "কমিশন",
+      "def": "An official group appointed to investigate something or to carry out a task.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "commission"
+    },
+    {
+      "bn": "নির্বাচন",
+      "def": "The process by which people vote to choose their leaders or representatives.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "election"
+    },
+    {
+      "bn": "নেতা",
+      "def": "A person who leads a group, an organisation or a country.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "leader"
+    },
+    {
+      "bn": "বুদ্ধিমত্তা",
+      "def": "The ability to learn, understand and think; used in 'artificial intelligence' for computer systems that can learn and reason.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "intelligence"
+    },
+    {
+      "bn": "আলোচনা",
+      "def": "A conversation in which people talk about a subject in detail.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "discussion"
+    },
+    {
+      "bn": "উপস্থিত থাকা; যোগ দেওয়া",
+      "def": "To be present at an event, a meeting or a class.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "attend"
+    },
+    {
+      "bn": "বক্তব্য দেওয়া; সম্বোধন করা",
+      "def": "To speak formally to a group of people about a subject.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "address"
+    },
+    {
+      "bn": "শক্তিশালী করা; জোরদার করা",
+      "def": "To make something stronger or more powerful.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "strengthen"
+    },
+    {
+      "bn": "প্রকাশ করা",
+      "def": "To make information available to the public, especially in print or online.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "publish"
+    },
+    {
+      "bn": "আন্তর্জাতিক",
+      "def": "Involving or relating to more than one country.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "international"
+    },
+    {
+      "bn": "চূড়ান্ত; শেষ",
+      "def": "Coming at the end; last, with nothing more to follow.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "final"
+    },
+    {
+      "bn": "কৃত্রিম",
+      "def": "Made by people, not natural; often used in 'artificial intelligence'.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "artificial"
+    },
+    {
+      "bn": "প্রতিষ্ঠান",
+      "def": "An organisation set up for a public, educational or social purpose.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "institution"
+    },
+    {
+      "bn": "ব্যবস্থাপনা",
+      "def": "The work of planning, organising and running an activity or organisation.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "management"
+    },
+    {
+      "bn": "সচিব",
+      "def": "A senior government official who runs a ministry or department; also a person who handles official work for an organisation.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "secretary"
+    },
+    {
+      "bn": "আদালত",
+      "def": "A place where legal cases are heard and decided by a judge.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "court"
+    },
+    {
+      "bn": "সম্পদ",
+      "def": "Something a country or organisation can use, such as money, land, energy or skilled people.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "resource"
+    },
+    {
+      "bn": "জ্বালানি; শক্তি",
+      "def": "Power from fuel, electricity or nature that makes machines and systems work.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "energy"
+    },
+    {
+      "bn": "চ্যালেঞ্জ",
+      "def": "A difficult problem or task that needs effort and skill to deal with.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "challenge"
+    },
+    {
+      "bn": "বিদেশি",
+      "def": "From or connected with another country, not your own.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "foreign"
+    },
+    {
+      "bn": "শিক্ষাগত",
+      "def": "Connected with education, study or a school or university.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "academic"
+    },
+    {
+      "bn": "বৈশ্বিক",
+      "def": "Covering or affecting the whole world.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "global"
+    },
+    {
+      "bn": "নির্বাহী",
+      "def": "Having the power to carry out decisions and run an organisation.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "executive"
+    },
+    {
+      "bn": "অতিরিক্ত",
+      "def": "Extra; more than the usual amount.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "additional"
+    },
+    {
+      "bn": "শুরু করা",
+      "def": "To start something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "begin"
+    },
+    {
+      "bn": "নিশ্চিত করা; সুরক্ষিত করা",
+      "def": "To get something, or to make it safe and certain.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "secure"
+    },
+    {
+      "bn": "উৎসাহিত করা",
+      "def": "To give someone confidence or support to do something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "encourage"
+    },
+    {
+      "bn": "প্রশাসন",
+      "def": "The work of running a government department, organisation or business; the people who do that work.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "administration"
+    },
+    {
+      "bn": "বেসামরিক; নাগরিক",
+      "def": "Relating to the ordinary citizens of a country, or to the civil service rather than the armed forces.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "civil"
+    },
+    {
+      "bn": "স্থানীয়",
+      "def": "Belonging to a particular place or area, not national or foreign.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "local"
+    },
+    {
+      "bn": "প্রধান; গুরুত্বপূর্ণ",
+      "def": "More important, larger or more serious than others of the same kind.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "major"
+    },
+    {
+      "bn": "জাতীয়",
+      "def": "Connected with a whole country, not with one part of it.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "national"
+    },
+    {
+      "bn": "সম্ভাব্য; সম্ভাবনাময়",
+      "def": "Possible in the future; having the ability to become something.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "potential"
+    },
+    {
+      "bn": "প্রতিরোধ করা; বাধা দেওয়া",
+      "def": "To stop something from happening.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "prevent"
+    },
+    {
+      "bn": "আগের; পূর্ববর্তী",
+      "def": "Happening or existing before the present time or event.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "previous"
+    },
+    {
+      "bn": "পেশাদার; পেশাগত",
+      "def": "Connected with a job that needs special training; done by a trained person as a paid job.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "professional"
+    },
+    {
+      "bn": "সরকারি; জনসাধারণের",
+      "def": "Relating to ordinary people in general, or provided by the government for everyone to use.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "public"
+    },
+    {
+      "bn": "নিয়ম",
+      "def": "An official instruction that says what you must or must not do.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "rule"
+    },
+    {
+      "bn": "বিশেষ",
+      "def": "Different from what is usual; for a particular purpose.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "special"
+    },
+    {
+      "bn": "ব্যক্তিগত; বেসরকারি",
+      "def": "Belonging to one person or group, not to the public; not run by the government.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "private"
+    },
+    {
+      "bn": "সাধারণ",
+      "def": "Affecting or involving most people or things; not special or detailed.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "general"
+    },
+    {
+      "bn": "চিকিৎসা",
+      "def": "Medical care given to someone who is ill or injured.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "treatment"
+    },
+    {
+      "bn": "বাজেয়াপ্ত করা; জব্দ করা",
+      "def": "To take possession of something by legal authority; to confiscate it.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "seized"
+    },
+    {
+      "bn": "বিভাগ; দপ্তর",
+      "def": "A part of a government, university or large organisation that deals with one kind of work.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "department"
+    },
+    {
+      "bn": "মন্ত্রণালয়",
+      "def": "A government department led by a minister.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "ministry"
+    },
+    {
+      "bn": "ব্যবসা; বাণিজ্য",
+      "def": "Buying and selling goods or services to earn money; also a company that does this.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "business"
+    },
+    {
+      "bn": "অনুমোদন; সম্মতি",
+      "def": "Agreement that something is good or allowed; official permission for something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "approval"
+    },
+    {
+      "bn": "সংঘ; সমিতি; সংস্থা",
+      "def": "A group of people or organisations joined together for a shared purpose.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "association"
+    },
+    {
+      "bn": "আবেদন; দরখাস্ত",
+      "def": "A formal written request, for example for a job, a place or permission.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "application"
+    },
+    {
+      "bn": "সংবিধান",
+      "def": "The set of basic laws by which a country is governed.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "constitution"
+    },
+    {
+      "bn": "নেতৃত্ব",
+      "def": "The quality or position of leading a group, organisation or country.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "leadership"
+    },
+    {
+      "bn": "রান্না-সংক্রান্ত; রন্ধনশিল্পের",
+      "def": "Connected with cooking or the art of preparing food.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "culinary"
+    },
+    {
+      "bn": "আইনগত; বৈধ",
+      "def": "Connected with the law; allowed by the law.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "legal"
+    },
+    {
+      "bn": "যৌথ; সম্মিলিত",
+      "def": "Done or shared by two or more people or groups together.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "joint"
+    },
+    {
+      "bn": "কার্যকর; ফলপ্রসূ",
+      "def": "Working well and producing the result that was wanted.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "effective"
+    },
+    {
+      "bn": "কেন্দ্রীয়; মূল",
+      "def": "In the middle, or most important, part of something; run by the main government.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "central"
+    },
+    {
+      "bn": "পাওয়া; গ্রহণ করা",
+      "def": "To get something that is given, sent or offered to you.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "receive"
+    },
+    {
+      "bn": "গড়ে তোলা; উন্নত করা; বিকাশ করা",
+      "def": "To grow or change into a more advanced or complete form; to build something up over time.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "develop"
+    },
+    {
+      "bn": "সম্প্রসারণ; বিস্তার",
+      "def": "An increase in size, amount or scope.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "expansion"
+    },
+    {
+      "bn": "সহায়তা; সাহায্য",
+      "def": "Help or support given to someone.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "assistance"
+    },
+    {
+      "bn": "প্রক্রিয়া; পদ্ধতি",
+      "def": "A series of actions or steps taken to achieve a result.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "process"
+    },
+    {
+      "bn": "সংখ্যাগরিষ্ঠতা; অধিকাংশ",
+      "def": "The larger number or part of a group.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "majority"
+    },
+    {
+      "bn": "কারিগরি; প্রযুক্তিগত",
+      "def": "Relating to the practical use of machines, methods or a particular skill.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "technical"
+    },
+    {
+      "bn": "স্বাধীন; স্বতন্ত্র",
+      "def": "Free from outside control; not depending on others.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "independent"
+    },
+    {
+      "bn": "অপরিহার্য; অত্যাবশ্যক",
+      "def": "Completely necessary; something that must exist or be done.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "essential"
+    },
+    {
+      "bn": "সর্বোচ্চ; পরম",
+      "def": "Highest in rank, power or authority.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "supreme"
+    },
+    {
+      "bn": "অর্জন করা; পাওয়া",
+      "def": "To get something, especially by making an effort.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "obtain"
+    },
+    {
+      "bn": "প্রতিশ্রুতি; অঙ্গীকার",
+      "def": "A promise to do something, or the state of being dedicated to it.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "commitment"
+    },
+    {
+      "bn": "পরামর্শ; আলোচনা",
+      "def": "A meeting or discussion to seek advice or exchange views before deciding.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "consultation"
+    },
+    {
+      "bn": "অবদান; অংশদান",
+      "def": "Something given to help achieve a purpose, or a part played in it.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "contribution"
+    },
+    {
+      "bn": "সমন্বয়",
+      "def": "The organisation of different parts or people so they work well together.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "coordination"
+    },
+    {
+      "bn": "স্বীকৃতি",
+      "def": "Acceptance that something is true, legal or important.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "recognition"
+    },
+    {
+      "bn": "অংশীজন; সংশ্লিষ্ট পক্ষ",
+      "def": "A person or group with an interest in something, such as a company or a decision.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "stakeholder"
+    },
+    {
+      "w": "social",
+      "bn": "সামাজিক",
+      "def": "Relating to society or to the way people live together.",
+      "diff": "Basic",
+      "pos": "Adjective"
+    },
+    {
+      "w": "information",
+      "bn": "তথ্য",
+      "def": "Facts or details about something.",
+      "diff": "Basic",
+      "pos": "Noun"
+    },
+    {
+      "w": "role",
+      "bn": "ভূমিকা",
+      "def": "The job or purpose that somebody or something has.",
+      "diff": "Basic",
+      "pos": "Noun"
+    },
+    {
+      "w": "include",
+      "bn": "অন্তর্ভুক্ত করা",
+      "def": "To have somebody or something as part of a group or whole.",
+      "diff": "Basic",
+      "pos": "Verb"
+    },
+    {
+      "w": "control",
+      "bn": "নিয়ন্ত্রণ",
+      "def": "The power to make somebody or something do what you want; the act of limiting or managing something.",
+      "diff": "Basic",
+      "pos": "Noun"
+    },
+    {
+      "w": "officer",
+      "bn": "কর্মকর্তা",
+      "def": "A person who holds a position of authority in an organisation.",
+      "diff": "Basic",
+      "pos": "Noun"
+    },
+    {
+      "w": "various",
+      "bn": "বিভিন্ন",
+      "def": "Several different kinds; of different types.",
+      "diff": "Basic",
+      "pos": "Adjective"
+    },
+    {
+      "w": "independence",
+      "bn": "স্বাধীনতা",
+      "def": "Freedom from being controlled by another country or organisation.",
+      "diff": "Basic",
+      "pos": "Noun"
+    },
+    {
+      "w": "request",
+      "bn": "অনুরোধ",
+      "def": "An act of asking for something politely or formally.",
+      "diff": "Basic",
+      "pos": "Noun"
+    },
+    {
+      "w": "position",
+      "bn": "অবস্থান; পদ",
+      "def": "The place where somebody or something is; a job in an organisation.",
+      "diff": "Basic",
+      "pos": "Noun"
+    },
+    {
+      "w": "community",
+      "bn": "সম্প্রদায়",
+      "def": "A group of people who live in the same place or share something.",
+      "diff": "Basic",
+      "pos": "Noun"
+    },
+    {
+      "w": "protect",
+      "bn": "রক্ষা করা",
+      "def": "To keep somebody or something safe from harm.",
+      "diff": "Basic",
+      "pos": "Verb"
+    },
+    {
+      "w": "allow",
+      "bn": "অনুমতি দেওয়া",
+      "def": "To give permission for something to happen.",
+      "diff": "Basic",
+      "pos": "Verb"
+    },
+    {
+      "w": "awareness",
+      "bn": "সচেতনতা",
+      "def": "Knowledge or understanding of something.",
+      "diff": "Basic",
+      "pos": "Noun"
+    },
+    {
+      "w": "diplomatic",
+      "bn": "কূটনৈতিক",
+      "def": "Relating to the work of keeping good relations between countries.",
+      "diff": "Basic",
+      "pos": "Adjective"
+    },
+    {
+      "bn": "উৎপাদন",
+      "def": "The process of making or growing something, especially in large quantities.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "production"
+    },
+    {
+      "bn": "সামরিক",
+      "def": "Relating to soldiers, the armed forces, or war.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "military"
+    },
+    {
+      "bn": "ঘোষণা",
+      "def": "A formal public statement about something that has happened or will happen.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "announcement"
+    },
+    {
+      "bn": "পরিবেশ",
+      "def": "The natural world around us, including the air, water and land; or the conditions in which something exists.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "environment"
+    },
+    {
+      "bn": "দক্ষতা; বিশেষজ্ঞতা",
+      "def": "Special skill or knowledge in a particular subject or activity.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "expertise"
+    },
+    {
+      "bn": "অস্থিতিশীলতা",
+      "def": "A situation in which things are likely to change suddenly and become worse.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "instability"
+    },
+    {
+      "bn": "আলাদা; পৃথক",
+      "def": "Different from others; not joined to or connected with something.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "separate"
+    },
+    {
+      "bn": "পরিদর্শন করা; দেখতে যাওয়া",
+      "def": "To go to a place for a short time, for example to meet someone or see something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "visit"
+    },
+    {
+      "bn": "নিয়োগ",
+      "def": "The act of choosing someone for a job or position; or an arrangement to meet someone at a particular time.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "appointment"
+    },
+    {
+      "bn": "গতি; অগ্রগতির ধারা",
+      "def": "The force that keeps something moving or developing after it has started.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "momentum"
+    },
+    {
+      "bn": "অনিশ্চয়তা",
+      "def": "A state of not knowing what will happen, or of doubting something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "uncertainty"
+    },
+    {
+      "bn": "অর্জন; সাফল্য",
+      "def": "Something that a person has done successfully through effort and skill.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "achievement"
+    },
+    {
+      "bn": "আনুষ্ঠানিক ঘোষণা",
+      "def": "A formal or official statement about something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "declaration"
+    },
+    {
+      "bn": "গুরুত্ব",
+      "def": "The quality of being important or valuable.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "importance"
+    },
+    {
+      "bn": "রিট",
+      "def": "A formal written order from a court telling someone to do or stop doing something.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "writ"
+    },
+    {
+      "bn": "বাস্তবায়ন",
+      "def": "The act of putting a plan, decision or system into effect.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "implementation"
+    },
+    {
+      "bn": "ভিত্তি; প্রতিষ্ঠা",
+      "def": "The base or groundwork on which something is built or established.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "foundation"
+    },
+    {
+      "bn": "কর্পোরেশন; নিগম",
+      "def": "A large company, or a group of people given legal power to act as one body, such as a city corporation.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "corporation"
+    },
+    {
+      "bn": "সংস্থা; সংগঠন",
+      "def": "A group of people organised for a particular purpose, such as a business, charity or government body.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "organisation"
+    },
+    {
+      "bn": "নির্মাণ",
+      "def": "The process of building something, such as a road, bridge or building.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "construction"
+    },
+    {
+      "bn": "সমাপ্তি",
+      "def": "The state of being finished, or the act of finishing something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "completion"
+    },
+    {
+      "bn": "আস্থা; বিশ্বাস",
+      "def": "Trust or belief in someone or something; also, belief in your own ability.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "confidence"
+    },
+    {
+      "bn": "সম্প্রসারণ",
+      "def": "Making something longer or larger, or extra time allowed for something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "extension"
+    },
+    {
+      "bn": "পরিচয়",
+      "def": "Who or what a person or thing is; the qualities that make someone different from others.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "identity"
+    },
+    {
+      "bn": "যোগাযোগ",
+      "def": "The act of sharing information, ideas or feelings with others, by speaking, writing or other means.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "communication"
+    },
+    {
+      "bn": "গন্তব্য",
+      "def": "The place where someone or something is going.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "destination"
+    },
+    {
+      "bn": "সুযোগ",
+      "def": "A chance to do something, or a situation in which it is possible to do something you want.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "opportunity"
+    },
+    {
+      "bn": "অগ্রাধিকার",
+      "def": "Something that is more important than other things and must be dealt with first.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "priority"
+    },
+    {
+      "bn": "দায়িত্ব",
+      "def": "A duty to do something or to take care of someone; being responsible for something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "responsibility"
+    },
+    {
+      "bn": "বিতরণ",
+      "def": "The act of giving or sharing things among people, or the way goods reach shops and customers.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "distribution"
+    },
+    {
+      "bn": "প্রয়োগ; কার্যকরকরণ",
+      "def": "Making sure that a law, rule or decision is followed.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "enforcement"
+    },
+    {
+      "bn": "প্রতিযোগিতা",
+      "def": "An event or situation in which people or groups try to do better than each other.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "competition"
+    },
+    {
+      "bn": "আন্দোলন; চলাচল",
+      "def": "A group of people working together for a shared political or social aim; also, the act of moving.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "movement"
+    },
+    {
+      "bn": "পৌরসভা",
+      "def": "A town or district that has its own local government; the local government body itself.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "municipality"
+    },
+    {
+      "bn": "মনোনয়ন",
+      "def": "The act of formally suggesting someone for a job, position or election.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "nomination"
+    },
+    {
+      "bn": "মূল্যায়ন",
+      "def": "The act of judging the value or quality of something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "evaluation"
+    },
+    {
+      "bn": "পদত্যাগ",
+      "def": "The act of leaving a job or position, usually by telling your employer formally.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "resignation"
+    },
+    {
+      "bn": "গণতন্ত্র",
+      "def": "A system of government in which the people choose their leaders by voting.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "democracy"
+    },
+    {
+      "bn": "অভিজ্ঞতা",
+      "def": "Knowledge or skill gained by doing something over time; also, something that happens to you.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "experience"
+    },
+    {
+      "bn": "মূল্যায়ন; নিরূপণ",
+      "def": "A careful judgement of how good or successful something is, often by testing.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "assessment"
+    },
+    {
+      "bn": "বিবেচনা",
+      "def": "Careful thought about something before deciding.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "consideration"
+    },
+    {
+      "bn": "উন্নতি; বৃদ্ধি",
+      "def": "The act of improving something or making it better or greater.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "enhancement"
+    },
+    {
+      "bn": "প্রমাণ; সাক্ষ্য",
+      "def": "Facts or information that show whether something is true.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "evidence"
+    },
+    {
+      "bn": "স্থায়ী",
+      "def": "Lasting for a long time or for ever; not temporary.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "permanent"
+    },
+    {
+      "bn": "ব্যবস্থা; আয়োজন",
+      "def": "A plan or preparation for something to happen; an agreement about how things will be done.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "arrangement"
+    },
+    {
+      "bn": "কর্মক্ষেত্র",
+      "def": "The place where people work, such as an office or factory.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "workplace"
+    },
+    {
+      "bn": "মর্যাদা",
+      "def": "The quality of being worthy of respect; self-respect.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "dignity"
+    },
+    {
+      "bn": "শ্রেষ্ঠত্ব; উৎকর্ষ",
+      "def": "The quality of being very good, better than others.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "excellence"
+    },
+    {
+      "bn": "পরিস্থিতি",
+      "def": "The state of things at a particular time, or the conditions in a place.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "situation"
+    },
+    {
+      "bn": "বাজেট",
+      "def": "A plan of how much money will be spent and earned in a period; the money itself.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "budget"
+    },
+    {
+      "bn": "মুদ্রা",
+      "def": "The money used in a country; also, the state of being current or widely used.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "currency"
+    },
+    {
+      "bn": "ব্যাংকিং",
+      "def": "The business of banks; the services banks provide for keeping and lending money.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "banking"
+    },
+    {
+      "bn": "পরিষদ; সমাবেশ",
+      "def": "A group of people who meet to make laws or decisions, such as a parliament; also, the act of putting parts together.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "assembly"
+    },
+    {
+      "bn": "প্রার্থী",
+      "def": "A person who is trying to be elected, or who is applying for a job or a place.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "candidate"
+    },
+    {
+      "bn": "লাইসেন্স; অনুমতিপত্র",
+      "def": "An official document that gives you permission to do something, such as drive or run a business.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "licence"
+    },
+    {
+      "bn": "ব্যর্থতা",
+      "def": "The state of not doing what is intended or expected; lack of success.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "failure"
+    },
+    {
+      "bn": "ঘটনা",
+      "def": "An event, often an unpleasant or unusual one.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "incident"
+    },
+    {
+      "bn": "উৎসব",
+      "def": "A day or period of celebration, often with special events and entertainment.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "festival"
+    },
+    {
+      "bn": "পরিচালক",
+      "def": "A person who is in charge of a company, organisation or department.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "director"
+    },
+    {
+      "bn": "সাবেক; প্রাক্তন",
+      "def": "Having been something in the past, but not now.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "former"
+    },
+    {
+      "bn": "বিভাগ; অংশ",
+      "def": "A separate part of a large organisation, country or group.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "division"
+    },
+    {
+      "bn": "প্রশিক্ষণ",
+      "def": "Teaching and learning the skills needed for a job or activity.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "training"
+    },
+    {
+      "bn": "প্যাকেজ; সমষ্টি",
+      "def": "A set of things offered or provided together, for example money, services or goods.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "package"
+    },
+    {
+      "bn": "জনসংখ্যা",
+      "def": "All the people who live in a particular place, or the total number of people there.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "population"
+    },
+    {
+      "bn": "জরুরি পরিস্থিতি; জরুরি অবস্থা",
+      "def": "A serious and unexpected situation that needs immediate action.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "emergency"
+    },
+    {
+      "bn": "অনুদান; বরাদ্দ",
+      "def": "An amount of money given by a government or organisation for a particular purpose.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "grant"
+    },
+    {
+      "bn": "মান; গুণগত মান",
+      "def": "How good or bad something is.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "quality"
+    },
+    {
+      "bn": "প্রাথমিক; প্রধান",
+      "def": "First in order, or most important.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "primary"
+    },
+    {
+      "bn": "প্রস্তাব",
+      "def": "A formal plan or suggestion put forward for people to consider and decide on.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "proposal"
+    },
+    {
+      "bn": "প্রতিষ্ঠান; ইনস্টিটিউট",
+      "def": "An organisation set up for education, research or a particular purpose.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "institute"
+    },
+    {
+      "bn": "সৃজনশীল",
+      "def": "Using imagination and original ideas to make something new.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "creative"
+    },
+    {
+      "bn": "ব্যবহারিক; বাস্তব",
+      "def": "Concerned with real situations and actions rather than ideas or theory.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "practical"
+    },
+    {
+      "bn": "কর্পোরেট; প্রতিষ্ঠানগত",
+      "def": "Relating to a large company or business organisation.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "corporate"
+    },
+    {
+      "bn": "প্রতিবন্ধিতা; অক্ষমতা",
+      "def": "A physical or mental condition that makes it harder for a person to do certain things.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "disability"
+    },
+    {
+      "bn": "শিল্প-সংক্রান্ত; শিল্পভিত্তিক",
+      "def": "Relating to industry, factories or the making of goods on a large scale.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "industrial"
+    },
+    {
+      "bn": "সমাধান করা; মীমাংসা করা",
+      "def": "To find a way to end a problem or disagreement.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "resolve"
+    },
+    {
+      "bn": "রাষ্ট্রদূত",
+      "def": "A country's most senior representative in another country.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "ambassador"
+    },
+    {
+      "bn": "সুবিধা; স্থাপনা",
+      "def": "A building, place or piece of equipment provided for a particular purpose.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "facility"
+    },
+    {
+      "bn": "কল্যাণ; মঙ্গল",
+      "def": "The health, comfort and happiness of people; help given to people in need.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "welfare"
+    },
+    {
+      "bn": "চেম্বার; সভাকক্ষ",
+      "def": "A body that represents the businesses of a place; also a large room used for formal meetings.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "chamber"
+    },
+    {
+      "bn": "ইকুইটি; ন্যায্যতা",
+      "def": "Shares or an ownership stake in a company; in general, fairness and justice.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "equity"
+    },
+    {
+      "bn": "সুরক্ষা; সংরক্ষণ",
+      "def": "Keeping somebody or something safe from harm or danger.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "protection"
+    },
+    {
+      "bn": "কৌশলগত",
+      "def": "Done as part of a long-term plan to achieve an important aim.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "strategic"
+    },
+    {
+      "bn": "অভিযান; প্রচারণা",
+      "def": "A series of planned actions to achieve a political, military or social aim.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "campaign"
+    },
+    {
+      "bn": "প্রতিযোগিতামূলক",
+      "def": "Involving strong competition; as good as or better than others of the same kind.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "competitive"
+    },
+    {
+      "bn": "সংলাপ; আলোচনা",
+      "def": "A conversation between people or groups to discuss a problem and try to agree.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "dialogue"
+    },
+    {
+      "bn": "বিপর্যয়; ধাক্কা",
+      "def": "Something that happens that delays progress or makes a situation worse.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "setback"
+    },
+    {
+      "bn": "বাতিল; বাতিলকরণ",
+      "def": "The act of deciding that something planned will not happen.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "cancellation"
+    },
+    {
+      "bn": "কনফেডারেশন; সংঘ",
+      "def": "A union of organisations or states that keep their own identity but work together.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "confederation"
+    },
+    {
+      "bn": "কাস্টমস; শুল্ক বিভাগ",
+      "def": "The government department that collects tax on goods brought into a country.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "customs"
+    },
+    {
+      "bn": "এড়িয়ে যাওয়া; ফাঁকি দেওয়া",
+      "def": "To avoid something you should do, especially by using a trick.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "evade"
+    },
+    {
+      "bn": "অন্তর্ভুক্তি",
+      "def": "The act of including somebody or something as part of a group.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "inclusion"
+    },
+    {
+      "bn": "উপস্থিতি",
+      "def": "Being in a place; the fact that somebody or something is there.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "presence"
+    },
+    {
+      "bn": "সম্ভাব্য; ভবিষ্যৎ",
+      "def": "Likely to be or become something in the future.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "prospective"
+    },
+    {
+      "bn": "নিয়ন্ত্রক; নিয়ন্ত্রণ-সংক্রান্ত",
+      "def": "Relating to the official rules that control an activity.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "regulatory"
+    },
+    {
+      "bn": "পরিসংখ্যান",
+      "def": "Numbers collected and studied to show facts about something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "statistics"
+    },
+    {
+      "bn": "কাঠামোগত",
+      "def": "Relating to the basic structure or organisation of something.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "structural"
+    },
+    {
+      "bn": "সন্দেহজনক",
+      "def": "Making you think something wrong or illegal is happening.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "suspicious"
+    },
+    {
+      "bn": "মূল; আসল",
+      "def": "Existing from the beginning; first or earliest; not a copy.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "original"
+    },
+    {
+      "bn": "প্রত্যয়িত; সত্যায়িত",
+      "def": "Formally confirmed as true or genuine, usually by an official signature or stamp.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "attested"
+    },
+    {
+      "bn": "অত্যাবশ্যক; অপরিহার্য",
+      "def": "Absolutely necessary for life or success; essential.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "vital"
+    },
+    {
+      "bn": "মিত্র; সহযোগী",
+      "def": "A country, group or person that supports and helps another, especially in war or politics.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "ally"
+    },
+    {
+      "bn": "দৃঢ়প্রতিজ্ঞ; অবিচল",
+      "def": "Firmly determined; not giving up.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "resolute"
+    },
+    {
+      "bn": "প্রগতিশীল; ক্রমবর্ধমান",
+      "def": "Favouring change and new ideas; developing gradually.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "progressive"
+    },
+    {
+      "bn": "সহজ করা; সরলীকরণ করা",
+      "def": "To make something easier to understand or do.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "simplify"
+    },
+    {
+      "bn": "অচলাবস্থা; জট",
+      "def": "A situation in which no progress can be made because the sides cannot agree.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "deadlock"
+    },
+    {
+      "bn": "স্থিতিশীলতা; স্থিরতা",
+      "def": "The state of being steady and not changing or moving.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "stability"
+    },
+    {
+      "bn": "সামঞ্জস্যপূর্ণ; ধারাবাহিক",
+      "def": "Always behaving or happening in the same way; in agreement with something.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "consistent"
+    },
+    {
+      "bn": "অভিন্ন; একরকম",
+      "def": "The same in all cases; not varying.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "uniform"
+    },
+    {
+      "bn": "সততা; অখণ্ডতা",
+      "def": "The quality of being honest and having strong moral principles.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "integrity"
+    },
+    {
+      "bn": "তাৎক্ষণিক; অবিলম্বে",
+      "def": "Happening at once, with no delay.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "immediate"
+    },
+    {
+      "bn": "উৎসাহব্যঞ্জক; আশাব্যঞ্জক",
+      "def": "Giving hope or confidence; making somebody feel more confident.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "encouraging"
+    },
+    {
+      "bn": "আশাপ্রদ; সম্ভাবনাময়",
+      "def": "Showing signs of being good or successful in the future.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "promising"
+    },
+    {
+      "bn": "অসাধারণ; অস্বাভাবিক",
+      "def": "Very unusual or remarkable; beyond what is ordinary.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "extraordinary"
+    },
+    {
+      "bn": "সংকীর্ণ; সরু",
+      "def": "Small in width; limited in range or amount.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "narrow"
+    },
+    {
+      "bn": "সীমিত; নিয়ন্ত্রিত",
+      "def": "Limited in size, amount or freedom.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "restricted"
+    },
+    {
+      "bn": "বিরোধ; বিতর্ক",
+      "def": "A serious disagreement or argument.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "dispute"
+    },
+    {
+      "bn": "জোট; মৈত্রী",
+      "def": "A formal agreement between countries or groups to work together.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "alliance"
+    },
+    {
+      "bn": "সংঘাত; দ্বন্দ্ব",
+      "def": "A serious disagreement or fight; a war.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "conflict"
+    },
+    {
+      "bn": "স্বায়ত্তশাসন; স্বাধীনতা",
+      "def": "The right of a group or person to govern itself; independence.",
+      "diff": "Intermediate",
+      "pos": "Noun",
+      "w": "autonomy"
+    },
+    {
+      "bn": "অসংখ্য; বহু",
+      "def": "Very many; existing in large numbers.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "numerous"
+    },
+    {
+      "bn": "বিলম্বিত; দেরিতে",
+      "def": "Happening later than expected or planned.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "delayed"
+    },
+    {
+      "bn": "নিষ্ক্রিয়; অচল",
+      "def": "Not active; not working or operating.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "inactive"
+    },
+    {
+      "bn": "পরিকল্পিত",
+      "def": "Decided in advance; arranged according to a plan.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "planned"
+    },
+    {
+      "bn": "বয়স্ক; প্রবীণ",
+      "def": "Old or ageing (used politely of old people).",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "elderly"
+    },
+    {
+      "bn": "অস্থায়ী; সাময়িক",
+      "def": "Lasting for a limited time only; not permanent.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "temporary"
+    },
+    {
+      "bn": "বন্ধুসুলভ; বন্ধুত্বপূর্ণ",
+      "def": "Kind and pleasant towards others; showing friendship.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "friendly"
+    },
+    {
+      "bn": "পরিচালনা করা; আচরণ করা",
+      "def": "To carry out or organise an activity; to behave in a particular way.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "conduct"
+    },
+    {
+      "bn": "দাখিল করা; জমা দেওয়া",
+      "def": "To officially present a document or case to an authority.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "file"
+    },
+    {
+      "bn": "উপস্থাপন করা; পেশ করা",
+      "def": "To show or offer something formally; to give a report.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "present"
+    },
+    {
+      "bn": "আলোচনা করে সমঝোতা করা; দর-কষাকষি করা",
+      "def": "To discuss something formally in order to reach an agreement.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "negotiate"
+    },
+    {
+      "bn": "শুরু করা; সূচনা করা",
+      "def": "To start something; to begin a process.",
+      "diff": "Intermediate",
+      "pos": "Verb",
+      "w": "initiate"
+    },
+    {
+      "bn": "আরোপ করা; চাপিয়ে দেওয়া",
+      "def": "To force a rule, tax or punishment on somebody.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "impose"
+    },
+    {
+      "bn": "সুপারিশ",
+      "def": "A suggestion that something is good or suitable; advice given formally.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "recommendation"
+    },
+    {
+      "bn": "বৃদ্ধি পাওয়া; ওঠা",
+      "def": "To go up; to increase in amount or level.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "rise"
+    },
+    {
+      "bn": "প্রশ্ন",
+      "def": "Something asked to find out information.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "question"
+    },
+    {
+      "bn": "প্রস্তুত করা; তৈরি করা",
+      "def": "To make ready for use or for an event.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "prepare"
+    },
+    {
+      "bn": "পরিচালনা করা; চালানো",
+      "def": "To run or control a business, machine or system.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "operate"
+    },
+    {
+      "bn": "মনোযোগ; কেন্দ্রবিন্দু",
+      "def": "The main point of attention or interest.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "focus"
+    },
+    {
+      "bn": "প্রচেষ্টা; উদ্যোগ",
+      "def": "A serious attempt to do something; hard work.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "effort"
+    },
+    {
+      "bn": "সরাসরি; প্রত্যক্ষ",
+      "def": "Straight, without anything in between.",
+      "diff": "Basic",
+      "pos": "Adjective",
+      "w": "direct"
+    },
+    {
+      "bn": "বর্ণনা করা",
+      "def": "To say what something or somebody is like.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "describe"
+    },
+    {
+      "bn": "সংকটপূর্ণ; সমালোচনামূলক",
+      "def": "Very serious or dangerous; expressing judgments about faults.",
+      "diff": "Intermediate",
+      "pos": "Adjective",
+      "w": "critical"
+    },
+    {
+      "bn": "চালিয়ে যাওয়া; অব্যাহত রাখা",
+      "def": "To keep happening or doing something without stopping.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "continue"
+    },
+    {
+      "bn": "ধারণ করা; নিয়ন্ত্রণে রাখা",
+      "def": "To hold something inside; to keep something harmful under control.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "contain"
+    },
+    {
+      "bn": "সংগ্রহ করা; আদায় করা",
+      "def": "To gather things together; to get money owed.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "collect"
+    },
+    {
+      "bn": "বন্ধ করা",
+      "def": "To shut something.",
+      "diff": "Basic",
+      "pos": "Verb",
+      "w": "close"
+    },
+    {
+      "bn": "পরিবর্তন",
+      "def": "The act of becoming different.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "change"
+    },
+    {
+      "bn": "বিল; খসড়া আইন",
+      "def": "A written proposal for a new law; a request for payment.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "bill"
+    },
+    {
+      "bn": "বিষয়; ব্যাপার",
+      "def": "An event or a matter of public interest; (plural) matters of government or business.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "affair"
+    },
+    {
+      "bn": "পদক্ষেপ; কাজ",
+      "def": "Something done to deal with a situation; the process of doing something.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "action"
+    },
+    {
+      "bn": "হিসাব; বিবরণ",
+      "def": "A record of money kept in a bank; a description of an event.",
+      "diff": "Basic",
+      "pos": "Noun",
+      "w": "account"
+    }
+  ]
+}
