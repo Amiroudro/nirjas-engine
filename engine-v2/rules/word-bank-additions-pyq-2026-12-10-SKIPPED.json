@@ -1,0 +1,518 @@
+[
+  {
+    "word": "conscientious",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "boisterous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "malignant",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "emigrant",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "omnivorous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "bibliophile",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "sonnet",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "adieu",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "slothful",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "wholeness",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "epitaph",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "genuflect",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "terse",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "widower",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "postscript",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "franchise",
+    "reason": "all article sentences use the film-series sense, not the tested meaning (right to vote / privilege); no vote-sense sentence found"
+  },
+  {
+    "word": "spendthrift",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "panegyric",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "verbose",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "stipulation",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "deleterious",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "tenuous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "limerick",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "append",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "initiative",
+    "reason": "already in live vocab_bank.json"
+  },
+  {
+    "word": "officialese",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "digression",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "extempore",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "impromptu",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "eulogy",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "pallbearer",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "musk",
+    "reason": "all 51 article sentences use \"Musk\" the person (Elon Musk), not the perfume substance; no substance-sense sentence found"
+  },
+  {
+    "word": "supersede",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "schizophrenia",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "heterogeneous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "fatuous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "fastidious",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "sententious",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "dupe",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "melee",
+    "reason": "only article sentence uses \"melee\" as an adjective (melee brawls), not the noun headword; no noun-use sentence found"
+  },
+  {
+    "word": "plaudit",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "approbation",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "abstruse",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "irresolute",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "whimsical",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "elusive",
+    "reason": "only article sentence found is truncated mid-quote; no clean usage sentence"
+  },
+  {
+    "word": "cursory",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "taciturn",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "blasphemous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "benevolence",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "espouse",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "flagitious",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "incorrigible",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "rebellious",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "augury",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "placate",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "assuage",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "nullify",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "centenarian",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "panacea",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "topiary",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "homogeneous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "minute",
+    "reason": "all article sentences use \"minute\" as the noun (time / football minute), not the adjective meaning \"tiny\""
+  },
+  {
+    "word": "ambiguous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "tonic",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "lethargy",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "cynical",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "gullible",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "revolt",
+    "reason": "only PYQ stem using the word is a proper-noun history question (the Indigo Revolt), not a usage example; no article sentence found"
+  },
+  {
+    "word": "promulgate",
+    "reason": "only real sentence found was a JSON fragment from an edition file; no clean usage sentence in PYQ stems or saved articles"
+  },
+  {
+    "word": "perpetual",
+    "reason": "only article sentence found was a concatenated headline dump, not a real sentence; no clean usage sentence"
+  },
+  {
+    "word": "everlasting",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "condemn",
+    "reason": "already in live vocab_bank.json"
+  },
+  {
+    "word": "revile",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "pitfall",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "audacious",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "frivolous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "contrite",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "unrepentant",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "mollify",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "infuriate",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "innocuous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "ameliorate",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "auspicious",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "jingoism",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "chauvinism",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "precinct",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "diplomatic",
+    "reason": "already in live vocab_bank.json"
+  },
+  {
+    "word": "garrulous",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "equilibrium",
+    "reason": "meaning and pos verified by PYQ, but no real complete example sentence found in PYQ stems or saved articles containing the base form"
+  },
+  {
+    "word": "hymn",
+    "reason": "too basic for Advanced (school-level word)"
+  },
+  {
+    "word": "competent",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "altitude",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "indifferent",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "superficial",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "sibling",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "millennium",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "arrogant",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "terrific",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "choir",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "proverb",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "mock",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "leisure",
+    "reason": "too basic for Advanced (spelling word only)"
+  },
+  {
+    "word": "parliament",
+    "reason": "too basic for Advanced (spelling word only)"
+  },
+  {
+    "word": "satellite",
+    "reason": "too basic for Advanced (spelling word only)"
+  },
+  {
+    "word": "questionnaire",
+    "reason": "too basic for Advanced (spelling word only)"
+  },
+  {
+    "word": "voluntary",
+    "reason": "too basic for Advanced (spelling word only)"
+  },
+  {
+    "word": "accelerate",
+    "reason": "too basic for Advanced (spelling word only)"
+  },
+  {
+    "word": "tsunami",
+    "reason": "too basic for Advanced (spelling word only)"
+  },
+  {
+    "word": "fascinating",
+    "reason": "too basic for Advanced (spelling word only)"
+  },
+  {
+    "word": "pneumonia",
+    "reason": "too basic for Advanced (spelling word only)"
+  },
+  {
+    "word": "ridiculous",
+    "reason": "too basic for Advanced (spelling word only)"
+  },
+  {
+    "word": "frequency",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "vital",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "protocol",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "breakthrough",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "dialect",
+    "reason": "too basic for Advanced"
+  },
+  {
+    "word": "denounce",
+    "reason": "meaning not verified by the PYQ question (appears only as a wrong option in 45th BCS Q59; correct answer is \"deny\")"
+  },
+  {
+    "word": "nepotism",
+    "reason": "meaning not verified by the PYQ question (appears only as a distractor option)"
+  },
+  {
+    "word": "perspicacity",
+    "reason": "meaning not verified by the PYQ question (appears only as a distractor option)"
+  },
+  {
+    "word": "permeable",
+    "reason": "meaning not verified by the PYQ question (appears only as a distractor option)"
+  },
+  {
+    "word": "effervescent",
+    "reason": "meaning not verified by the PYQ question (appears only as a distractor option)"
+  },
+  {
+    "word": "infiltrate",
+    "reason": "meaning not verified by the PYQ question (appears only as a distractor option)"
+  },
+  {
+    "word": "antithesis",
+    "reason": "meaning not verified by the PYQ question (appears only as a distractor option)"
+  },
+  {
+    "word": "sine die",
+    "reason": "Latin phrase, not a single-word headword"
+  },
+  {
+    "word": "prima facie",
+    "reason": "Latin phrase, not a single-word headword"
+  },
+  {
+    "word": "nouveau riche",
+    "reason": "phrase, not a single-word headword"
+  },
+  {
+    "word": "ulysses",
+    "reason": "proper noun (poem title), not vocabulary"
+  },
+  {
+    "word": "bcc",
+    "reason": "abbreviation, not vocabulary"
+  }
+]

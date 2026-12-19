@@ -1,0 +1,17 @@
+[
+ {"w": "social", "bn": "সামাজিক", "def": "Relating to society or to the way people live together.", "diff": "Basic", "pos": "Adjective"},
+ {"w": "information", "bn": "তথ্য", "def": "Facts or details about something.", "diff": "Basic", "pos": "Noun"},
+ {"w": "role", "bn": "ভূমিকা", "def": "The job or purpose that somebody or something has.", "diff": "Basic", "pos": "Noun"},
+ {"w": "include", "bn": "অন্তর্ভুক্ত করা", "def": "To have somebody or something as part of a group or whole.", "diff": "Intermediate", "pos": "Verb"},
+ {"w": "control", "bn": "নিয়ন্ত্রণ", "def": "The power to make somebody or something do what you want; the act of limiting or managing something.", "diff": "Intermediate", "pos": "Noun"},
+ {"w": "officer", "bn": "কর্মকর্তা", "def": "A person who holds a position of authority in an organisation.", "diff": "Basic", "pos": "Noun"},
+ {"w": "various", "bn": "বিভিন্ন", "def": "Several different kinds; of different types.", "diff": "Basic", "pos": "Adjective"},
+ {"w": "independence", "bn": "স্বাধীনতা", "def": "Freedom from being controlled by another country or organisation.", "diff": "Intermediate", "pos": "Noun"},
+ {"w": "request", "bn": "অনুরোধ", "def": "An act of asking for something politely or formally.", "diff": "Intermediate", "pos": "Noun"},
+ {"w": "position", "bn": "অবস্থান; পদ", "def": "The place where somebody or something is; a job in an organisation.", "diff": "Basic", "pos": "Noun"},
+ {"w": "community", "bn": "সম্প্রদায়", "def": "A group of people who live in the same place or share something.", "diff": "Basic", "pos": "Noun"},
+ {"w": "protect", "bn": "রক্ষা করা", "def": "To keep somebody or something safe from harm.", "diff": "Intermediate", "pos": "Verb"},
+ {"w": "allow", "bn": "অনুমতি দেওয়া", "def": "To give permission for something to happen.", "diff": "Intermediate", "pos": "Verb"},
+ {"w": "awareness", "bn": "সচেতনতা", "def": "Knowledge or understanding of something.", "diff": "Intermediate", "pos": "Noun"},
+ {"w": "diplomatic", "bn": "কূটনৈতিক", "def": "Relating to the work of keeping good relations between countries.", "diff": "Intermediate", "pos": "Adjective"}
+]

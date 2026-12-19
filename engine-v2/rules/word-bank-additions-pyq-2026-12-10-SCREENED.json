@@ -1,0 +1,1038 @@
+[
+  {
+    "w": "abundance",
+    "pos": "Noun",
+    "bn": "প্রাচুর্য",
+    "def": "A very large quantity of something; plenty",
+    "diff": "Advanced",
+    "example": "As a result, Bangladesh faces persistent challenges of water abundance during the monsoon and scarcity during the dry season, he said.",
+    "synonyms": [
+      "plenty"
+    ],
+    "antonyms": [
+      "dearth"
+    ],
+    "pyq_source": "40th BCS Preliminary Q124",
+    "exam_score": 4,
+    "collocations": [
+      "water abundance",
+      "abundance and scarcity"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "acclaim",
+    "pos": "Noun",
+    "bn": "প্রশংসা",
+    "def": "Enthusiastic public praise",
+    "diff": "Advanced",
+    "example": "Although some of his later film choices attracted criticism, Caine continued to appear in acclaimed productions, including \"Educating Rita\", \"Mona Lisa\", \"Hannah and Her Sisters\", and \"The Cider House Rules\".",
+    "synonyms": [
+      "praise"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director Q50",
+    "exam_score": 4,
+    "collocations": [
+      "acclaimed productions",
+      "acclaimed worldwide"
+    ],
+    "collocation_gap": false,
+    "inflected_example": true,
+    "bn_fixed": true
+  },
+  {
+    "w": "adulteration",
+    "pos": "Noun",
+    "bn": "ভেজাল",
+    "def": "The act of making something impure by adding inferior substances",
+    "diff": "Advanced",
+    "example": "Hands-on activities included DNA extraction, rocket-making, robotics, drone demonstrations and food adulteration detection.",
+    "synonyms": [],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Officer (General) 2022 Q43",
+    "exam_score": 4,
+    "collocations": [
+      "food adulteration",
+      "adulteration detection"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "alumnus",
+    "pos": "Noun",
+    "bn": "প্রাক্তন ছাত্র",
+    "def": "A former student of a school or university",
+    "diff": "Advanced",
+    "example": "During the programme, Md Nazmul Hasan, Head of Agent Banking at BRAC Bank and a 2022 FLPFI alumnus and Research Fellow, presented his research on the MSME financing gap in Bangladesh.",
+    "synonyms": [],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director (General) 2022 Q31",
+    "exam_score": 4,
+    "collocations": [
+      "FLPFI alumnus"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "apathy",
+    "pos": "Noun",
+    "bn": "উদাসীনতা",
+    "def": "Lack of interest or concern",
+    "diff": "Advanced",
+    "example": "The High Court took cognisance of the matter after a vernacular newspaper reported that the museum had fallen into disrepair due to alleged apathy of the government.",
+    "synonyms": [
+      "indifference"
+    ],
+    "antonyms": [
+      "initiative"
+    ],
+    "pyq_source": "36th BCS Preliminary Q51",
+    "exam_score": 4,
+    "collocations": [
+      "apathy of the government",
+      "throw off apathy"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "apprehension",
+    "pos": "Noun",
+    "bn": "আশঙ্কা, ভয়",
+    "def": "Fear that something bad is going to happen",
+    "diff": "Advanced",
+    "example": "Asked whether participants expressed concerns that the elections might not take place, Ziauddin said no such apprehension had emerged.",
+    "synonyms": [
+      "fright"
+    ],
+    "antonyms": [],
+    "pyq_source": "49th BCS Preliminary (Special) Q1",
+    "exam_score": 4,
+    "collocations": [
+      "apprehension had emerged"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "assent",
+    "pos": "Verb",
+    "bn": "সম্মতি দেওয়া",
+    "def": "To agree to something, especially after consideration",
+    "diff": "Advanced",
+    "example": "After reviewing the revised contract, the board members decided to assent to the terms.",
+    "synonyms": [
+      "agree"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director (2026) Q17",
+    "exam_score": 4,
+    "collocations": [
+      "assent to the terms",
+      "presidential assent"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "autocratic",
+    "pos": "Adjective",
+    "bn": "স্বৈরাচারী",
+    "def": "Ruling with absolute power; authoritarian",
+    "diff": "Advanced",
+    "example": "He also said fallen autocratic forces would never be allowed to return to power in Bangladesh.",
+    "synonyms": [
+      "authoritarian"
+    ],
+    "antonyms": [],
+    "pyq_source": "33rd BCS Preliminary Q65",
+    "exam_score": 4,
+    "collocations": [
+      "autocratic forces",
+      "autocratic rule"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "bemoan",
+    "pos": "Verb",
+    "bn": "আক্ষেপ করা, বিলাপ করা",
+    "def": "To lament or complain about something",
+    "diff": "Advanced",
+    "example": "And the German-Israeli Society bemoaned \"a dark day for democracy\".",
+    "synonyms": [
+      "lament"
+    ],
+    "antonyms": [],
+    "pyq_source": "Combined 9 Bank Officer (General) Q28",
+    "exam_score": 4,
+    "collocations": [
+      "bemoan a dark day"
+    ],
+    "collocation_gap": true,
+    "inflected_example": true
+  },
+  {
+    "w": "benign",
+    "pos": "Adjective",
+    "bn": "ক্ষতিকর নয়, মৃদু",
+    "def": "Not harmful; mild and favourable",
+    "diff": "Advanced",
+    "example": "BMI Resarch analysts said the market appeared to be struggling for direction, caught between a relatively benign near-term supply picture and considerable risks to regional crude flows.",
+    "synonyms": [
+      "gentle"
+    ],
+    "antonyms": [
+      "malignant"
+    ],
+    "pyq_source": "48th BCS Preliminary (Special) Q27",
+    "exam_score": 4,
+    "collocations": [
+      "benign supply picture",
+      "relatively benign"
+    ],
+    "collocation_gap": false,
+    "bn_fixed": true
+  },
+  {
+    "w": "besmirch",
+    "pos": "Verb",
+    "bn": "কলঙ্কিত করা",
+    "def": "To damage someone's reputation; to stain",
+    "diff": "Advanced",
+    "example": "By writing the slanderous article, the journalist tried to besmirch the politician.",
+    "synonyms": [
+      "tarnish"
+    ],
+    "antonyms": [],
+    "pyq_source": "Combined 5 Bank Officer (Cash) 2022 Q24",
+    "exam_score": 4,
+    "collocations": [
+      "besmirch the politician"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "brawl",
+    "pos": "Noun",
+    "bn": "মারামারি, হাতাহাতি",
+    "def": "A noisy, rough fight",
+    "diff": "Advanced",
+    "example": "SIX people have been injured after a huge 50-man brawl between rival Bangladeshi political factions broke out on a quiet London street.",
+    "synonyms": [
+      "melee"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director Q30",
+    "exam_score": 4,
+    "collocations": [
+      "50-man brawl"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "coercive",
+    "pos": "Adjective",
+    "bn": "জবরদস্তিমূলক",
+    "def": "Using force or threats to make someone do something",
+    "diff": "Advanced",
+    "example": "The second was institutional inertia in market governance: longstanding weaknesses that allowed market power, coercive rent extraction, and opportunistic markups to amplify cost increases.",
+    "synonyms": [
+      "forceful"
+    ],
+    "antonyms": [
+      "gentle"
+    ],
+    "pyq_source": "Combined 11 Bank Senior Officer (General) Q1",
+    "exam_score": 4,
+    "collocations": [
+      "coercive rent extraction"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "cognizant",
+    "pos": "Adjective",
+    "bn": "সচেতন, অবগত",
+    "def": "Aware of something; knowing about it",
+    "diff": "Advanced",
+    "example": "Anika was cognizant of the dangers of fire juggling, but she tried it anyway and burnt herself quite badly.",
+    "synonyms": [
+      "aware"
+    ],
+    "antonyms": [],
+    "pyq_source": "Combined 5 Bank Officer (Cash) 2022 Q31",
+    "exam_score": 4,
+    "collocations": [
+      "cognizant of the dangers"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "controversy",
+    "pos": "Noun",
+    "bn": "বিতর্ক, মতবিরোধ",
+    "def": "A public disagreement or argument about something",
+    "diff": "Advanced",
+    "example": "A Facebook post celebrating his son’s HSC success has sparked controversy over Chuadanga district Jatiyatabadi Chhatra Dal president Shahjahan Khan Mia’s continued leadership of a student political organisation.",
+    "synonyms": [
+      "dispute"
+    ],
+    "antonyms": [
+      "unanimity"
+    ],
+    "pyq_source": "47th BCS Preliminary Q55",
+    "exam_score": 4,
+    "collocations": [
+      "spark controversy",
+      "controversy over"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "counterfeit",
+    "pos": "Adjective",
+    "bn": "জাল, নকল",
+    "def": "Fake; made to look like the real thing",
+    "diff": "Advanced",
+    "example": "He called for greater transparency in electricity pricing and stronger market oversight to prevent the sale of substandard and counterfeit solar products.",
+    "synonyms": [
+      "fake"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director (General) 2022 Q50",
+    "exam_score": 4,
+    "collocations": [
+      "counterfeit solar products",
+      "substandard and counterfeit"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "coveted",
+    "pos": "Adjective",
+    "bn": "আকাঙ্ক্ষিত",
+    "def": "Greatly desired by many people",
+    "diff": "Advanced",
+    "example": "The Daily Star and building technology and ideas (bti) jointly honoured Syeda Anisa Murshed with the coveted Stellar Women title in the Corporate category, in recognition of her remarkable professional journey and achievements.",
+    "synonyms": [
+      "desired"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director (2026) Q6",
+    "exam_score": 4,
+    "collocations": [
+      "coveted title",
+      "coveted award"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "dearth",
+    "pos": "Noun",
+    "bn": "অভাব, ঘাটতি",
+    "def": "A scarcity or lack of something",
+    "diff": "Advanced",
+    "example": "There is no dearth of reasons to be worried.",
+    "synonyms": [
+      "scarcity"
+    ],
+    "antonyms": [
+      "abundance"
+    ],
+    "pyq_source": "40th BCS Preliminary Q124",
+    "exam_score": 4,
+    "collocations": [
+      "dearth of reasons"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "discreet",
+    "pos": "Adjective",
+    "bn": "বিচক্ষণ, সতর্ক",
+    "def": "Careful and prudent, especially to avoid embarrassment",
+    "diff": "Advanced",
+    "example": "The manager promised to handle the employee complaint in a discreet manner.",
+    "synonyms": [
+      "prudent"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director (2026) Q18",
+    "exam_score": 4,
+    "collocations": [
+      "discreet manner"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "dissemination",
+    "pos": "Noun",
+    "bn": "প্রচার, বিতরণ",
+    "def": "The act of spreading information widely",
+    "diff": "Advanced",
+    "example": "Its findings were presented at a dissemination event at CIRDAP in Dhaka on Sunday.",
+    "synonyms": [],
+    "antonyms": [],
+    "pyq_source": "Combined 9 Bank Officer (General) Q48",
+    "exam_score": 4,
+    "collocations": [
+      "dissemination event"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "diverse",
+    "pos": "Adjective",
+    "bn": "বিভিন্ন, বৈচিত্র্যময়",
+    "def": "Showing a great deal of variety",
+    "diff": "Advanced",
+    "example": "Philosophical problems arise when people ask question that, though very diverse, have certain characteristics in common.",
+    "synonyms": [
+      "varied"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Officer (General) 2022 Q34",
+    "exam_score": 4,
+    "collocations": [
+      "very diverse"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "enact",
+    "pos": "Verb",
+    "bn": "আইন প্রণয়ন করা",
+    "def": "To make a bill into law",
+    "diff": "Advanced",
+    "example": "He noted that from the very day the 1972 Constitution came into force, the authority to enact laws equivalent to ordinances or acts of parliament through executive orders was abolished in Bangladesh.",
+    "synonyms": [
+      "pass"
+    ],
+    "antonyms": [
+      "repeal"
+    ],
+    "pyq_source": "31st BCS Preliminary Q23",
+    "exam_score": 4,
+    "collocations": [
+      "enact laws"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "esoteric",
+    "pos": "Adjective",
+    "bn": "গূঢ়, দুর্বোধ্য",
+    "def": "Understood only by a small group of people with special knowledge",
+    "diff": "Advanced",
+    "example": "I had hoped the seminar would attract a large audience, but the information was too esoteric for wide appeal.",
+    "synonyms": [
+      "obscure"
+    ],
+    "antonyms": [
+      "simple"
+    ],
+    "pyq_source": "Bangladesh Bank Assistant Director (2026) Q14",
+    "exam_score": 4,
+    "collocations": [
+      "esoteric information",
+      "too esoteric for wide appeal"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "euphemism",
+    "pos": "Noun",
+    "bn": "শিষ্ট ভাষা, কোমল শব্দ",
+    "def": "A mild word used instead of one that is offensive or unpleasant",
+    "diff": "Advanced",
+    "example": "For three years, the world was asked to look away from Gaza through a fog of bureaucratic euphemisms.",
+    "synonyms": [],
+    "antonyms": [],
+    "pyq_source": "38th BCS Preliminary Q54",
+    "exam_score": 4,
+    "collocations": [
+      "bureaucratic euphemisms"
+    ],
+    "collocation_gap": true,
+    "inflected_example": true
+  },
+  {
+    "w": "grievance",
+    "pos": "Noun",
+    "bn": "অভিযোগ",
+    "def": "A complaint about something unfair",
+    "diff": "Advanced",
+    "example": "Grievance resolution is a key area of the Witness Foundation's Building a Fair and Just Migration System project under Promoting Effective, Responsive and Inclusive (PERI) Governance in Bangladesh programme.",
+    "synonyms": [
+      "complaint"
+    ],
+    "antonyms": [],
+    "pyq_source": "Combined 7 Bank Officer (Cash) Q42",
+    "exam_score": 4,
+    "collocations": [
+      "grievance resolution"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "inadvertent",
+    "pos": "Adjective",
+    "bn": "অনিচ্ছাকৃত",
+    "def": "Unintentional; done without meaning to",
+    "diff": "Advanced",
+    "example": "He said he did not know whether the inclusion of names from the earlier statement was an inadvertent mistake, the result of confusion or driven by some other motive.",
+    "synonyms": [
+      "unintended"
+    ],
+    "antonyms": [],
+    "pyq_source": "Combined 8 Bank Officer (General) 2022 Q24",
+    "exam_score": 4,
+    "collocations": [
+      "inadvertent mistake",
+      "inadvertently exposing"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "inclement",
+    "pos": "Adjective",
+    "bn": "প্রতিকূল, কঠোর",
+    "def": "(of weather) severe, stormy and unpleasant",
+    "diff": "Advanced",
+    "example": "Braving inclement weather, students attend examinations and classes at the city's educational institutions on Thursday.",
+    "synonyms": [
+      "rough"
+    ],
+    "antonyms": [],
+    "pyq_source": "47th BCS Preliminary Q47",
+    "exam_score": 4,
+    "collocations": [
+      "inclement weather",
+      "brave inclement weather"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "intricate",
+    "pos": "Adjective",
+    "bn": "জটিল",
+    "def": "Very complex, with many small details",
+    "diff": "Advanced",
+    "example": "During the Mughal era, Benarasi sarees became celebrated for their luxurious fabrics, intricate patterns and elaborate use of gold and silver zari.",
+    "synonyms": [
+      "complex"
+    ],
+    "antonyms": [
+      "straightforward"
+    ],
+    "pyq_source": "Bangladesh Bank Officer (General) 2022 Q30",
+    "exam_score": 4,
+    "collocations": [
+      "intricate patterns"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "intrusion",
+    "pos": "Noun",
+    "bn": "অনুপ্রবেশ",
+    "def": "An unwanted entry into a place or situation",
+    "diff": "Advanced",
+    "example": "Bangladesh faces growing threats from cyclones, floods, river erosion, rising sea levels and saltwater intrusion into freshwater sources.",
+    "synonyms": [],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director Q49",
+    "exam_score": 4,
+    "collocations": [
+      "saltwater intrusion"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "irrevocable",
+    "pos": "Adjective",
+    "bn": "অপরিবর্তনীয়",
+    "def": "Unable to be changed or taken back",
+    "diff": "Advanced",
+    "example": "Irrevocable powers of attorney were subsequently executed in favour of Sukanta Kasari, Shamsul Alam Rana and Advocate Mohammad Solaiman without any financial transactions to facilitate the sale and transfer of the property.",
+    "synonyms": [
+      "final"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Officer (General) 2022 Q42",
+    "exam_score": 4,
+    "collocations": [
+      "irrevocable powers of attorney"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "laconic",
+    "pos": "Adjective",
+    "bn": "সংক্ষিপ্তভাষী",
+    "def": "Using very few words",
+    "diff": "Advanced",
+    "example": "The coach was famous for laconic press conferences, often answering with a simple nod.",
+    "synonyms": [
+      "concise"
+    ],
+    "antonyms": [
+      "verbose"
+    ],
+    "pyq_source": "Bangladesh Bank Assistant Director (2026) Q15",
+    "exam_score": 4,
+    "collocations": [
+      "laconic press conferences"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "liability",
+    "pos": "Noun",
+    "bn": "দায়, ঋণ",
+    "def": "A debt or obligation; something one is legally responsible for",
+    "diff": "Advanced",
+    "example": "\"We calculated our liability in accordance with the applicable Bangladesh Bank guidelines, under which the interest rate came to approximately 8%.",
+    "synonyms": [
+      "debt"
+    ],
+    "antonyms": [
+      "assets"
+    ],
+    "pyq_source": "30th BCS Preliminary Q23",
+    "exam_score": 4,
+    "collocations": [
+      "calculate liability",
+      "outstanding liability"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "malevolent",
+    "pos": "Adjective",
+    "bn": "বিদ্বেষপূর্ণ, ক্ষতিকর",
+    "def": "Wishing harm to others; evil",
+    "diff": "Advanced",
+    "example": "The Firebird is rarely seen as a malevolent entity that causes harm.",
+    "synonyms": [
+      "evil"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director (2026) Q5",
+    "exam_score": 4,
+    "collocations": [
+      "malevolent entity"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "manoeuvre",
+    "pos": "Noun",
+    "bn": "কৌশল, চাল",
+    "def": "A clever or skilful move or plan",
+    "diff": "Advanced",
+    "example": "\"I would like to tell those who want to create an anarchic situation in the country that no provocation, subversive activity or political manoeuvre will be able to divert Bangladesh from its goals,\" he said.",
+    "synonyms": [],
+    "antonyms": [],
+    "pyq_source": "Janata Bank Officer (Rural Credit) 2025 Q31",
+    "exam_score": 4,
+    "collocations": [
+      "political manoeuvre",
+      "dangerous manoeuvres"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "mimic",
+    "pos": "Verb",
+    "bn": "অনুকরণ করা",
+    "def": "To imitate someone's speech or behaviour",
+    "diff": "Advanced",
+    "example": "And we are not about to stop attempting, and gloriously failing, to mimic that slow, drawling Cockney voice anytime soon.",
+    "synonyms": [],
+    "antonyms": [],
+    "pyq_source": "Combined 7 Bank Officer (Cash) Q44",
+    "exam_score": 4,
+    "collocations": [
+      "mimic a voice"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "mutiny",
+    "pos": "Noun",
+    "bn": "বিদ্রোহ",
+    "def": "A revolt against authority, especially by soldiers or sailors",
+    "diff": "Advanced",
+    "example": "Hasinur accused the Awami League of being formed to destroy the army, citing the BDR mutiny as evidence.",
+    "synonyms": [
+      "revolt"
+    ],
+    "antonyms": [],
+    "pyq_source": "Combined 8 Bank Officer (General) 2022 Q19",
+    "exam_score": 4,
+    "collocations": [
+      "BDR mutiny"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "nebulous",
+    "pos": "Adjective",
+    "bn": "অস্পষ্ট, ঝাপসা",
+    "def": "Unclear, vague and hard to define",
+    "diff": "Advanced",
+    "example": "Select the word that cannot be replaced for the word underlined in the sentence “The speaker’s address about a career is a little nebulous at this point”.",
+    "synonyms": [
+      "vague"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director Q47",
+    "exam_score": 4,
+    "collocations": [
+      "nebulous address",
+      "a little nebulous"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "oblige",
+    "pos": "Verb",
+    "bn": "বাধ্য করা",
+    "def": "To compel someone to do something, especially by law or rule",
+    "diff": "Advanced",
+    "example": "India and Indonesia are among the \"limited\" countries where Meta says it is obliged to restrict content automatically and at scale under local law.",
+    "synonyms": [],
+    "antonyms": [],
+    "pyq_source": "32nd BCS Preliminary (Special) Q40",
+    "exam_score": 4,
+    "collocations": [
+      "obliged to restrict",
+      "obliged to remain"
+    ],
+    "collocation_gap": false,
+    "inflected_example": true,
+    "bn_fixed": true
+  },
+  {
+    "w": "obscure",
+    "pos": "Adjective",
+    "bn": "অস্পষ্ট, দুর্বোধ্য",
+    "def": "Not clear or hard to understand; little-known",
+    "diff": "Advanced",
+    "example": "AI models are increasingly being used to ferret out previously obscure vulnerabilities in widely used software and autonomously power cyber intrusions, developments that have already caused ripples of disruption across the web.",
+    "synonyms": [
+      "abstruse"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director (2026) Q14",
+    "exam_score": 4,
+    "collocations": [
+      "obscure vulnerabilities"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "panoramic",
+    "pos": "Adjective",
+    "bn": "মনোরম, বিস্তৃত দৃশ্যের",
+    "def": "Giving a wide, scenic view of an area",
+    "diff": "Advanced",
+    "example": "It has a panoramic view of the cosmos, and its rapid survey speeds offer the opportunity for scientists to study the universe as never before, with wide-field surveys examining its structure, composition and evolution.",
+    "synonyms": [
+      "scenic"
+    ],
+    "antonyms": [],
+    "pyq_source": "44th BCS Preliminary Q63",
+    "exam_score": 4,
+    "collocations": [
+      "panoramic view"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "periphery",
+    "pos": "Noun",
+    "bn": "প্রান্ত, পরিধি",
+    "def": "The outer edge or marginal area of something",
+    "diff": "Advanced",
+    "example": "Societies living in the periphery are always ignored.",
+    "synonyms": [
+      "margin"
+    ],
+    "antonyms": [],
+    "pyq_source": "35th BCS Preliminary Q167",
+    "exam_score": 4,
+    "collocations": [
+      "live in the periphery",
+      "societies in the periphery"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "pernicious",
+    "pos": "Adjective",
+    "bn": "ক্ষতিকর, ধ্বংসাত্মক",
+    "def": "Harmful and destructive, especially in a gradual way",
+    "diff": "Advanced",
+    "example": "Spreading false rumors online has a pernicious influence on public trust.",
+    "synonyms": [
+      "harmful"
+    ],
+    "antonyms": [
+      "beneficial"
+    ],
+    "pyq_source": "Bangladesh Bank Assistant Director (2026) Q13",
+    "exam_score": 4,
+    "collocations": [
+      "pernicious influence"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "philanthropy",
+    "pos": "Noun",
+    "bn": "মানবপ্রেম, দানশীলতা",
+    "def": "Love of humanity, shown by giving money and help to others",
+    "diff": "Advanced",
+    "example": "\"Buffett certainly set a different pace for philanthropy in the modern era,\" said Brian Mulberry, chief market strategist at Zacks Investment Management, adding that he never sought influence in return for his giving.",
+    "synonyms": [
+      "charity"
+    ],
+    "antonyms": [],
+    "pyq_source": "39th BCS Preliminary (Special) Q29",
+    "exam_score": 4,
+    "collocations": [
+      "pace for philanthropy",
+      "philanthropy in the modern era"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "pragmatic",
+    "pos": "Adjective",
+    "bn": "বাস্তববাদী",
+    "def": "Practical; dealing with problems in a realistic way",
+    "diff": "Advanced",
+    "example": "\"She is talented, she's passionate, but she's also pragmatic.",
+    "synonyms": [
+      "practical"
+    ],
+    "antonyms": [],
+    "pyq_source": "NTRCA 18th Teacher Registration - School Level Q54",
+    "exam_score": 4,
+    "collocations": [
+      "describe as pragmatic"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "precedence",
+    "pos": "Noun",
+    "bn": "অগ্রাধিকার",
+    "def": "The condition of being more important than something else; priority",
+    "diff": "Advanced",
+    "example": "In this governing model, the public staging of power often takes precedence over the mechanics of presidential responsibility.",
+    "synonyms": [],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director Q41",
+    "exam_score": 4,
+    "collocations": [
+      "takes precedence over"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "proviso",
+    "pos": "Noun",
+    "bn": "শর্ত",
+    "def": "A condition attached to an agreement or contract",
+    "diff": "Advanced",
+    "example": "The draft also proposes deleting the reference to \"ST-3\" or an equivalent short-term credit rating from the eligibility requirements under Rule 3(1)(e) of the existing rules, while keeping the related proviso unchanged.",
+    "synonyms": [
+      "stipulation"
+    ],
+    "antonyms": [],
+    "pyq_source": "37th BCS Preliminary Q109",
+    "exam_score": 4,
+    "collocations": [
+      "related proviso"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "relinquish",
+    "pos": "Verb",
+    "bn": "ছেড়ে দেওয়া, ত্যাগ করা",
+    "def": "To give up something, especially unwillingly",
+    "diff": "Advanced",
+    "example": "France's refusal to relinquish its colony sparked the First Indochina War, which ended in the humiliating French defeat at Dien Bien Phu in May 1954.",
+    "synonyms": [
+      "yield"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director Q48",
+    "exam_score": 4,
+    "collocations": [
+      "relinquish its colony",
+      "relinquish power"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "reluctance",
+    "pos": "Noun",
+    "bn": "অনিচ্ছা",
+    "def": "Unwillingness to do something",
+    "diff": "Advanced",
+    "example": "But when the government applies indirect pressure by creating obstacles in financial transactions and also shows a reluctance towards implementing social safety nets in the area, questions of ‘equity’ come to the forefront.",
+    "synonyms": [
+      "unwillingness"
+    ],
+    "antonyms": [
+      "alacrity"
+    ],
+    "pyq_source": "Combined 11 Bank Senior Officer (General) Q20",
+    "exam_score": 4,
+    "collocations": [
+      "show reluctance",
+      "reluctance towards implementing"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "repeal",
+    "pos": "Verb",
+    "bn": "বাতিল করা",
+    "def": "To officially cancel a law",
+    "diff": "Advanced",
+    "example": "A Senate bill has already been introduced to repeal the measures.",
+    "synonyms": [
+      "abolish"
+    ],
+    "antonyms": [
+      "enact"
+    ],
+    "pyq_source": "31st BCS Preliminary Q23",
+    "exam_score": 4,
+    "collocations": [
+      "repeal the measures",
+      "repeal the Affordable Care Act"
+    ],
+    "collocation_gap": false
+  },
+  {
+    "w": "revere",
+    "pos": "Verb",
+    "bn": "গভীর শ্রদ্ধা করা",
+    "def": "To respect and admire someone deeply",
+    "diff": "Advanced",
+    "example": "Buffett, a revered figure on Wall Street, had many a time likened AI to the development of nuclear weapons, saying the technology could hand bad actors new ways of defrauding people and advances would be impossible to undo.",
+    "synonyms": [
+      "respect"
+    ],
+    "antonyms": [],
+    "pyq_source": "Bangladesh Bank Assistant Director Q50",
+    "exam_score": 4,
+    "collocations": [
+      "revered figure"
+    ],
+    "collocation_gap": true,
+    "inflected_example": true
+  },
+  {
+    "w": "sporadic",
+    "pos": "Adjective",
+    "bn": "বিক্ষিপ্ত, মাঝে মাঝে ঘটে এমন",
+    "def": "Occurring irregularly and in scattered places",
+    "diff": "Advanced",
+    "example": "He said India had demonstrated resilience amid two ongoing wars, an oil price shock, uncertainties surrounding tariffs and global trading opportunities, disruptions to sea routes and sporadic attacks affecting air travel.",
+    "synonyms": [
+      "scattered"
+    ],
+    "antonyms": [],
+    "pyq_source": "31st BCS Preliminary Q21",
+    "exam_score": 4,
+    "collocations": [
+      "sporadic attacks"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "suppress",
+    "pos": "Verb",
+    "bn": "দমন করা",
+    "def": "To put an end to something by force; to hold back",
+    "diff": "Advanced",
+    "example": "\"We must remain alert and vigilant until we can suppress those conspiring against the country and break the fangs of their conspiracies,\" he said while addressing a public rally at Mokamtola High School ground in Bogura today (5 December).",
+    "synonyms": [
+      "quash"
+    ],
+    "antonyms": [
+      "promulgate"
+    ],
+    "pyq_source": "Combined 8 Bank Officer (General) 2022 Q30",
+    "exam_score": 4,
+    "collocations": [
+      "suppress those conspiring"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "tenacious",
+    "pos": "Adjective",
+    "bn": "দৃঢ়প্রতিজ্ঞ, নাছোড়বান্দা",
+    "def": "Holding firmly to something; persistent and determined",
+    "diff": "Advanced",
+    "example": "The investigative journalist was tenacious in her quest to uncover the truth behind the scandal.",
+    "synonyms": [
+      "persistent"
+    ],
+    "antonyms": [
+      "irresolute"
+    ],
+    "pyq_source": "Bangladesh Bank Assistant Director (2026) Q16",
+    "exam_score": 4,
+    "collocations": [
+      "tenacious in her quest"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "ubiquitous",
+    "pos": "Adjective",
+    "bn": "সর্বব্যাপী",
+    "def": "Present everywhere at the same time",
+    "diff": "Advanced",
+    "example": "The World Health Organisation has described PAH as \"ubiquitous pollutants\", some of which can be carcinogenic.",
+    "synonyms": [
+      "widespread"
+    ],
+    "antonyms": [],
+    "pyq_source": "Combined 5 Bank Officer (Cash) 2025 Q6",
+    "exam_score": 4,
+    "collocations": [
+      "ubiquitous pollutants"
+    ],
+    "collocation_gap": true
+  },
+  {
+    "w": "unanimity",
+    "pos": "Noun",
+    "bn": "সর্বসম্মতি",
+    "def": "Complete agreement among everyone",
+    "diff": "Advanced",
+    "example": "With no requirement for unanimity in European Council votes, Sanchez was unable to block migration policy he opposed.",
+    "synonyms": [
+      "agreement"
+    ],
+    "antonyms": [
+      "controversy"
+    ],
+    "pyq_source": "47th BCS Preliminary Q55",
+    "exam_score": 4,
+    "collocations": [
+      "requirement for unanimity"
+    ],
+    "collocation_gap": true
+  }
+]

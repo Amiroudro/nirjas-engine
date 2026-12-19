@@ -1,0 +1,1845 @@
+{
+  "added": [
+    {
+      "w": "abundance",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "acclaim",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": true
+    },
+    {
+      "w": "alumnus",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "apathy",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "apprehension",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "assent",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "bemoan",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": true
+    },
+    {
+      "w": "benign",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "besmirch",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "brawl",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "cognizant",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "controversy",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "counterfeit",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "dearth",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "discreet",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "dissemination",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "diverse",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "esoteric",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "grievance",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "inadvertent",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "inclement",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "intricate",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "intrusion",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "irrevocable",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "laconic",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "liability",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "malevolent",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "manoeuvre",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "mimic",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "mutiny",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "nebulous",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "oblige",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": true
+    },
+    {
+      "w": "obscure",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "periphery",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "pernicious",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "philanthropy",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "pragmatic",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "precedence",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "proviso",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "relinquish",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "reluctance",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "repeal",
+      "exam_score": 4,
+      "collocation_gap": false,
+      "inflected_example": false
+    },
+    {
+      "w": "revere",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": true
+    },
+    {
+      "w": "sporadic",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "suppress",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "tenacious",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "ubiquitous",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    },
+    {
+      "w": "unanimity",
+      "exam_score": 4,
+      "collocation_gap": true,
+      "inflected_example": false
+    }
+  ],
+  "blocked": [
+    {
+      "w": "adulteration",
+      "reason": "no IPA from Free Dictionary API; Bangla phonetic cannot be derived honestly"
+    },
+    {
+      "w": "autocratic",
+      "reason": "no IPA from Free Dictionary API; Bangla phonetic cannot be derived honestly"
+    },
+    {
+      "w": "coercive",
+      "reason": "no IPA from Free Dictionary API; Bangla phonetic cannot be derived honestly"
+    },
+    {
+      "w": "coveted",
+      "reason": "no IPA from Free Dictionary API; Bangla phonetic cannot be derived honestly"
+    },
+    {
+      "w": "enact",
+      "reason": "no IPA from Free Dictionary API; Bangla phonetic cannot be derived honestly"
+    },
+    {
+      "w": "euphemism",
+      "reason": "no synonyms from PYQ, Free Dictionary API, or Datamuse"
+    },
+    {
+      "w": "panoramic",
+      "reason": "no IPA from Free Dictionary API; Bangla phonetic cannot be derived honestly"
+    },
+    {
+      "w": "seize",
+      "reason": "no gate entry — word left OUT of the merged bank until the gate judges it"
+    }
+  ],
+  "renamed": [
+    {
+      "old": "seized",
+      "new": "seize",
+      "reason": "past-tense verb headword; base form per Rudro's rule and the bank's base-form precedent (bn/def already describe 'seize')"
+    }
+  ],
+  "gate_killed": [
+    {
+      "w": "governance",
+      "reason": "family root 'govern' in top3000/top1500"
+    },
+    {
+      "w": "liquidity",
+      "reason": "family root 'liquid' in top3000/top1500"
+    },
+    {
+      "w": "pension",
+      "reason": "family root 'pen' in top3000/top1500"
+    },
+    {
+      "w": "climate",
+      "reason": "in TOP_3000, zipf 4.71 >= 4.6, no hard sense"
+    },
+    {
+      "w": "significant",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "launch",
+      "reason": "in TOP_3000, zipf 4.69 >= 4.6, no hard sense"
+    },
+    {
+      "w": "demand",
+      "reason": "in TOP_3000, zipf 4.84 >= 4.6, no hard sense"
+    },
+    {
+      "w": "claim",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "expect",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "seek",
+      "reason": "in TOP_3000, zipf 4.61 >= 4.6, no hard sense"
+    },
+    {
+      "w": "decide",
+      "reason": "in TOP_3000, zipf 4.78 >= 4.6, no hard sense"
+    },
+    {
+      "w": "agree",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "increase",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "improve",
+      "reason": "in TOP_3000, zipf 4.79 >= 4.6, no hard sense"
+    },
+    {
+      "w": "reduce",
+      "reason": "in TOP_3000, zipf 4.73 >= 4.6, no hard sense"
+    },
+    {
+      "w": "raise",
+      "reason": "in TOP_3000, zipf 4.75 >= 4.6, no hard sense"
+    },
+    {
+      "w": "support",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "blame",
+      "reason": "in TOP_3000, zipf 4.63 >= 4.6, no hard sense"
+    },
+    {
+      "w": "release",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "create",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "provide",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "supply",
+      "reason": "in TOP_3000, zipf 4.81 >= 4.6, no hard sense"
+    },
+    {
+      "w": "discuss",
+      "reason": "in TOP_3000, zipf 4.66 >= 4.6, no hard sense"
+    },
+    {
+      "w": "ensure",
+      "reason": "in TOP_3000, zipf 4.70 >= 4.6, no hard sense"
+    },
+    {
+      "w": "complete",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "minister",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "president",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "official",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "authority",
+      "reason": "family root 'author' in top3000/top1500"
+    },
+    {
+      "w": "committee",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "council",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "meeting",
+      "reason": "family root 'meet' in top3000/top1500"
+    },
+    {
+      "w": "conference",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "agreement",
+      "reason": "family root 'agree' in top3000/top1500"
+    },
+    {
+      "w": "deal",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "contract",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "project",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "policy",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "strategy",
+      "reason": "in TOP_3000, zipf 4.74 >= 4.6, no hard sense"
+    },
+    {
+      "w": "decision",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "statement",
+      "reason": "family root 'state' in top3000/top1500"
+    },
+    {
+      "w": "report",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "survey",
+      "reason": "in TOP_3000, zipf 4.69 >= 4.6, no hard sense"
+    },
+    {
+      "w": "study",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "data",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "figure",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "amount",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "level",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "rate",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "price",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "cost",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "value",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "market",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "sector",
+      "reason": "in TOP_3000, zipf 4.66 >= 4.6, no hard sense"
+    },
+    {
+      "w": "company",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "labour",
+      "reason": "in TOP_3000, zipf 4.70 >= 4.6, no hard sense"
+    },
+    {
+      "w": "employment",
+      "reason": "family root 'employ' in top3000/top1500"
+    },
+    {
+      "w": "income",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "profit",
+      "reason": "in TOP_3000, zipf 4.70 >= 4.6, no hard sense"
+    },
+    {
+      "w": "loss",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "debt",
+      "reason": "in TOP_3000, zipf 4.69 >= 4.6, no hard sense"
+    },
+    {
+      "w": "loan",
+      "reason": "in TOP_3000, zipf 4.68 >= 4.6, no hard sense"
+    },
+    {
+      "w": "credit",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "tax",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "award",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "health",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "disease",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "hospital",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "patient",
+      "reason": "in TOP_3000, zipf 4.77 >= 4.6, no hard sense"
+    },
+    {
+      "w": "food",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "water",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "electricity",
+      "reason": "family root 'electric' in top3000/top1500"
+    },
+    {
+      "w": "gas",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "fuel",
+      "reason": "in TOP_3000, zipf 4.72 >= 4.6, no hard sense"
+    },
+    {
+      "w": "transport",
+      "reason": "in TOP_3000, zipf 4.68 >= 4.6, no hard sense"
+    },
+    {
+      "w": "road",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "bridge",
+      "reason": "in TOP_3000, zipf 4.77 >= 4.6, no hard sense"
+    },
+    {
+      "w": "airport",
+      "reason": "in TOP_3000, zipf 4.84 >= 4.6, no hard sense"
+    },
+    {
+      "w": "port",
+      "reason": "in TOP_3000, zipf 4.73 >= 4.6, no hard sense"
+    },
+    {
+      "w": "education",
+      "reason": "family root 'educate' in top3000/top1500"
+    },
+    {
+      "w": "school",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "college",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "university",
+      "reason": "family root 'universe' in top3000/top1500"
+    },
+    {
+      "w": "student",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "teacher",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "examination",
+      "reason": "family root 'examine' in top3000/top1500"
+    },
+    {
+      "w": "result",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "degree",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "course",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "science",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "technology",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "media",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "society",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "family",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "child",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "woman",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "youth",
+      "reason": "in TOP_3000, zipf 4.75 >= 4.6, no hard sense"
+    },
+    {
+      "w": "city",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "district",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "region",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "border",
+      "reason": "in TOP_3000, zipf 4.70 >= 4.6, no hard sense"
+    },
+    {
+      "w": "river",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "forest",
+      "reason": "in TOP_3000, zipf 4.70 >= 4.6, no hard sense"
+    },
+    {
+      "w": "weather",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "rain",
+      "reason": "in TOP_3000, zipf 4.71 >= 4.6, no hard sense"
+    },
+    {
+      "w": "storm",
+      "reason": "in TOP_3000, zipf 4.66 >= 4.6, no hard sense"
+    },
+    {
+      "w": "bank",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "state",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "political",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "crisis",
+      "reason": "in TOP_3000, zipf 4.62 >= 4.6, no hard sense"
+    },
+    {
+      "w": "trade",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "justice",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "finance",
+      "reason": "family root 'fine' in top3000/top1500"
+    },
+    {
+      "w": "growth",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "risk",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "trial",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "record",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "capital",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "exchange",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "operation",
+      "reason": "family root 'operate' in top3000/top1500"
+    },
+    {
+      "w": "security",
+      "reason": "family root 'secure' in top3000/top1500"
+    },
+    {
+      "w": "industry",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "investment",
+      "reason": "family root 'invest' in top3000/top1500"
+    },
+    {
+      "w": "development",
+      "reason": "family root 'develop' in top3000/top1500"
+    },
+    {
+      "w": "research",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "financial",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "economic",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "average",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "annual",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "human",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "responsible",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "limit",
+      "reason": "in TOP_3000, zipf 4.70 >= 4.6, no hard sense"
+    },
+    {
+      "w": "maintain",
+      "reason": "in TOP_3000, zipf 4.65 >= 4.6, no hard sense"
+    },
+    {
+      "w": "remain",
+      "reason": "in TOP_3000, zipf 4.83 >= 4.6, no hard sense"
+    },
+    {
+      "w": "reach",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "fail",
+      "reason": "in TOP_3000, zipf 4.61 >= 4.6, no hard sense"
+    },
+    {
+      "w": "plan",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "chief",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "commission",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "election",
+      "reason": "family root 'elect' in top3000/top1500"
+    },
+    {
+      "w": "leader",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "intelligence",
+      "reason": "family root 'intelligent' in top3000/top1500 [Hard sense: 'intelligence agency/report' — secret state information, distinct from the ability to learn and think.]"
+    },
+    {
+      "w": "discussion",
+      "reason": "family root 'discuss' in top3000/top1500"
+    },
+    {
+      "w": "address",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "international",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "final",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "institution",
+      "reason": "family root 'institute' in top3000/top1500"
+    },
+    {
+      "w": "management",
+      "reason": "family root 'manage' in top3000/top1500"
+    },
+    {
+      "w": "secretary",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "court",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "energy",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "challenge",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "foreign",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "global",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "executive",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "additional",
+      "reason": "family root 'addition' in top3000/top1500"
+    },
+    {
+      "w": "begin",
+      "reason": "in TOP_3000, zipf 4.84 >= 4.6, no hard sense"
+    },
+    {
+      "w": "administration",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "civil",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "local",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "major",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "national",
+      "reason": "family root 'nation' in top3000/top1500"
+    },
+    {
+      "w": "potential",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "prevent",
+      "reason": "in TOP_3000, zipf 4.79 >= 4.6, no hard sense"
+    },
+    {
+      "w": "previous",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "professional",
+      "reason": "family root 'profession' in top3000/top1500"
+    },
+    {
+      "w": "public",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "rule",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "special",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "private",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "general",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "treatment",
+      "reason": "family root 'treat' in top3000/top1500"
+    },
+    {
+      "w": "department",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "business",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "association",
+      "reason": "family root 'associate' in top3000/top1500"
+    },
+    {
+      "w": "application",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "leadership",
+      "reason": "in TOP_3000, zipf 4.77 >= 4.6, no hard sense"
+    },
+    {
+      "w": "legal",
+      "reason": "family root 'leg' in top3000/top1500"
+    },
+    {
+      "w": "effective",
+      "reason": "family root 'effect' in top3000/top1500"
+    },
+    {
+      "w": "central",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "receive",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "develop",
+      "reason": "in TOP_3000, zipf 4.75 >= 4.6, no hard sense"
+    },
+    {
+      "w": "assistance",
+      "reason": "family root 'assist' in top3000/top1500"
+    },
+    {
+      "w": "process",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "majority",
+      "reason": "family root 'major' in top3000/top1500"
+    },
+    {
+      "w": "technical",
+      "reason": "in TOP_3000, zipf 4.75 >= 4.6, no hard sense"
+    },
+    {
+      "w": "independent",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "essential",
+      "reason": "in TOP_3000, zipf 4.61 >= 4.6, no hard sense"
+    },
+    {
+      "w": "commitment",
+      "reason": "family root 'commit' in top3000/top1500"
+    },
+    {
+      "w": "contribution",
+      "reason": "family root 'contribute' in top3000/top1500"
+    },
+    {
+      "w": "social",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "information",
+      "reason": "family root 'inform' in top3000/top1500"
+    },
+    {
+      "w": "role",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "include",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "control",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "officer",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "various",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "independence",
+      "reason": "family root 'independent' in top3000/top1500"
+    },
+    {
+      "w": "request",
+      "reason": "in TOP_3000, zipf 4.76 >= 4.6, no hard sense"
+    },
+    {
+      "w": "position",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "community",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "protect",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "allow",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "awareness",
+      "reason": "family root 'aware' in top3000/top1500"
+    },
+    {
+      "w": "production",
+      "reason": "family root 'product' in top3000/top1500"
+    },
+    {
+      "w": "military",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "announcement",
+      "reason": "family root 'announce' in top3000/top1500"
+    },
+    {
+      "w": "environment",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "separate",
+      "reason": "in TOP_3000, zipf 4.83 >= 4.6, no hard sense"
+    },
+    {
+      "w": "visit",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "achievement",
+      "reason": "family root 'achieve' in top3000/top1500"
+    },
+    {
+      "w": "declaration",
+      "reason": "family root 'declare' in top3000/top1500"
+    },
+    {
+      "w": "importance",
+      "reason": "family root 'import' in top3000/top1500"
+    },
+    {
+      "w": "foundation",
+      "reason": "family root 'found' in top3000/top1500"
+    },
+    {
+      "w": "corporation",
+      "reason": "family root 'corporate' in top3000/top1500"
+    },
+    {
+      "w": "organisation",
+      "reason": "family root 'organ' in top3000/top1500"
+    },
+    {
+      "w": "construction",
+      "reason": "family root 'construct' in top3000/top1500"
+    },
+    {
+      "w": "completion",
+      "reason": "family root 'complete' in top3000/top1500"
+    },
+    {
+      "w": "confidence",
+      "reason": "family root 'confident' in top3000/top1500 [Hard sense: 'vote of/no-confidence' — a parliamentary motion, a specific constitutional term distinct from trust or self-belief.]"
+    },
+    {
+      "w": "identity",
+      "reason": "in TOP_3000, zipf 4.65 >= 4.6, no hard sense"
+    },
+    {
+      "w": "communication",
+      "reason": "family root 'communicate' in top3000/top1500"
+    },
+    {
+      "w": "opportunity",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "priority",
+      "reason": "family root 'prior' in top3000/top1500"
+    },
+    {
+      "w": "responsibility",
+      "reason": "family root 'responsible' in top3000/top1500"
+    },
+    {
+      "w": "distribution",
+      "reason": "family root 'distribute' in top3000/top1500"
+    },
+    {
+      "w": "competition",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "movement",
+      "reason": "family root 'move' in top3000/top1500"
+    },
+    {
+      "w": "evaluation",
+      "reason": "family root 'evaluate' in top3000/top1500"
+    },
+    {
+      "w": "experience",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "assessment",
+      "reason": "family root 'assess' in top3000/top1500"
+    },
+    {
+      "w": "consideration",
+      "reason": "family root 'consider' in top3000/top1500"
+    },
+    {
+      "w": "enhancement",
+      "reason": "family root 'enhance' in top3000/top1500"
+    },
+    {
+      "w": "evidence",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "arrangement",
+      "reason": "family root 'arrange' in top3000/top1500"
+    },
+    {
+      "w": "excellence",
+      "reason": "family root 'excellent' in top3000/top1500"
+    },
+    {
+      "w": "situation",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "budget",
+      "reason": "in TOP_3000, zipf 4.82 >= 4.6, no hard sense"
+    },
+    {
+      "w": "banking",
+      "reason": "family root 'bank' in top3000/top1500"
+    },
+    {
+      "w": "candidate",
+      "reason": "in TOP_3000, zipf 4.66 >= 4.6, no hard sense"
+    },
+    {
+      "w": "failure",
+      "reason": "in TOP_3000, zipf 4.72 >= 4.6, no hard sense"
+    },
+    {
+      "w": "festival",
+      "reason": "in TOP_3000, zipf 4.72 >= 4.6, no hard sense"
+    },
+    {
+      "w": "director",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "former",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "division",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "training",
+      "reason": "family root 'train' in top3000/top1500"
+    },
+    {
+      "w": "population",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "grant",
+      "reason": "in TOP_3000, zipf 4.67 >= 4.6, no hard sense"
+    },
+    {
+      "w": "quality",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "primary",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "institute",
+      "reason": "in TOP_3000, zipf 4.80 >= 4.6, no hard sense"
+    },
+    {
+      "w": "creative",
+      "reason": "in TOP_3000, zipf 4.60 >= 4.6, no hard sense"
+    },
+    {
+      "w": "corporate",
+      "reason": "in TOP_3000, zipf 4.64 >= 4.6, no hard sense"
+    },
+    {
+      "w": "industrial",
+      "reason": "in TOP_3000, zipf 4.71 >= 4.6, no hard sense"
+    },
+    {
+      "w": "protection",
+      "reason": "family root 'protect' in top3000/top1500"
+    },
+    {
+      "w": "campaign",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "inclusion",
+      "reason": "family root 'include' in top3000/top1500"
+    },
+    {
+      "w": "presence",
+      "reason": "family root 'present' in top3000/top1500"
+    },
+    {
+      "w": "prospective",
+      "reason": "family root 'prospect' in top3000/top1500"
+    },
+    {
+      "w": "original",
+      "reason": "family root 'origin' in top3000/top1500"
+    },
+    {
+      "w": "progressive",
+      "reason": "family root 'progress' in top3000/top1500"
+    },
+    {
+      "w": "stability",
+      "reason": "family root 'stable' in top3000/top1500"
+    },
+    {
+      "w": "encouraging",
+      "reason": "family root 'encourage' in top3000/top1500"
+    },
+    {
+      "w": "promising",
+      "reason": "family root 'promise' in top3000/top1500"
+    },
+    {
+      "w": "conflict",
+      "reason": "in TOP_3000, zipf 4.64 >= 4.6, no hard sense"
+    },
+    {
+      "w": "numerous",
+      "reason": "in TOP_3000, zipf 4.65 >= 4.6, no hard sense"
+    },
+    {
+      "w": "delayed",
+      "reason": "family root 'delay' in top3000/top1500"
+    },
+    {
+      "w": "planned",
+      "reason": "family root 'plan' in top3000/top1500"
+    },
+    {
+      "w": "friendly",
+      "reason": "family root 'friend' in top3000/top1500"
+    },
+    {
+      "w": "file",
+      "reason": "in TOP_3000, zipf 4.75 >= 4.6, no hard sense"
+    },
+    {
+      "w": "present",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "recommendation",
+      "reason": "family root 'recommend' in top3000/top1500"
+    },
+    {
+      "w": "rise",
+      "reason": "in TOP_3000, zipf 4.81 >= 4.6, no hard sense"
+    },
+    {
+      "w": "question",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "focus",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "effort",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "direct",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "continue",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "close",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "change",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "bill",
+      "reason": "in TOP_1500"
+    },
+    {
+      "w": "action",
+      "reason": "family root 'act' in top3000/top1500"
+    },
+    {
+      "w": "account",
+      "reason": "in TOP_1500"
+    }
+  ],
+  "gate_demoted": [
+    {
+      "w": "export",
+      "reason": "in TOP_3000, zipf 4.24 < 4.6"
+    },
+    {
+      "w": "import",
+      "reason": "in TOP_3000, zipf 4.10 < 4.6"
+    },
+    {
+      "w": "poverty",
+      "reason": "in TOP_3000, zipf 4.46 < 4.6"
+    },
+    {
+      "w": "unemployment",
+      "reason": "in TOP_3000, zipf 4.22 < 4.6"
+    },
+    {
+      "w": "pollution",
+      "reason": "in TOP_3000, zipf 4.20 < 4.6"
+    },
+    {
+      "w": "vaccine",
+      "reason": "in TOP_3000, zipf 4.00 < 4.6"
+    },
+    {
+      "w": "disaster",
+      "reason": "in TOP_3000, zipf 4.39 < 4.6"
+    },
+    {
+      "w": "relief",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'debt/tax relief' — remission or reduction of what is owed, distinct from comfort or help after a disaster.]"
+    },
+    {
+      "w": "crucial",
+      "reason": "in TOP_3000, zipf 4.28 < 4.6"
+    },
+    {
+      "w": "reveal",
+      "reason": "in TOP_3000, zipf 4.43 < 4.6"
+    },
+    {
+      "w": "decline",
+      "reason": "in TOP_3000, zipf 4.40 < 4.6"
+    },
+    {
+      "w": "announce",
+      "reason": "in TOP_3000, zipf 4.26 < 4.6"
+    },
+    {
+      "w": "declare",
+      "reason": "in TOP_3000, zipf 4.05 < 4.6"
+    },
+    {
+      "w": "propose",
+      "reason": "in TOP_3000, zipf 3.99 < 4.6"
+    },
+    {
+      "w": "approve",
+      "reason": "in TOP_3000, zipf 4.08 < 4.6"
+    },
+    {
+      "w": "warn",
+      "reason": "in TOP_3000, zipf 4.02 < 4.6"
+    },
+    {
+      "w": "confirm",
+      "reason": "in TOP_3000, zipf 4.40 < 4.6"
+    },
+    {
+      "w": "deny",
+      "reason": "in TOP_3000, zipf 4.34 < 4.6"
+    },
+    {
+      "w": "admit",
+      "reason": "in TOP_3000, zipf 4.58 < 4.6"
+    },
+    {
+      "w": "argue",
+      "reason": "in TOP_3000, zipf 4.46 < 4.6"
+    },
+    {
+      "w": "insist",
+      "reason": "in TOP_3000, zipf 4.03 < 4.6"
+    },
+    {
+      "w": "aim",
+      "reason": "in TOP_3000, zipf 4.51 < 4.6"
+    },
+    {
+      "w": "refuse",
+      "reason": "in TOP_3000, zipf 4.39 < 4.6"
+    },
+    {
+      "w": "achieve",
+      "reason": "in TOP_3000, zipf 4.57 < 4.6"
+    },
+    {
+      "w": "decrease",
+      "reason": "in TOP_3000, zipf 4.17 < 4.6"
+    },
+    {
+      "w": "expand",
+      "reason": "in TOP_3000, zipf 4.35 < 4.6"
+    },
+    {
+      "w": "oppose",
+      "reason": "in TOP_3000, zipf 3.94 < 4.6"
+    },
+    {
+      "w": "accuse",
+      "reason": "in TOP_3000, zipf 3.71 < 4.6"
+    },
+    {
+      "w": "arrest",
+      "reason": "in TOP_3000, zipf 4.55 < 4.6"
+    },
+    {
+      "w": "investigate",
+      "reason": "in TOP_3000, zipf 4.31 < 4.6"
+    },
+    {
+      "w": "elect",
+      "reason": "in TOP_3000, zipf 4.03 < 4.6"
+    },
+    {
+      "w": "dismiss",
+      "reason": "in TOP_3000, zipf 3.85 < 4.6"
+    },
+    {
+      "w": "establish",
+      "reason": "in TOP_3000, zipf 4.46 < 4.6"
+    },
+    {
+      "w": "invest",
+      "reason": "in TOP_3000, zipf 4.32 < 4.6"
+    },
+    {
+      "w": "borrow",
+      "reason": "in TOP_3000, zipf 4.00 < 4.6"
+    },
+    {
+      "w": "session",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'parliamentary/court session' — the institutional sitting (adhibeshan), a technical term in news and exams.]"
+    },
+    {
+      "w": "programme",
+      "reason": "in TOP_3000, zipf 4.57 < 4.6"
+    },
+    {
+      "w": "scheme",
+      "reason": "in TOP_3000, zipf 4.57 < 4.6"
+    },
+    {
+      "w": "measure",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'take measures (austerity/safety measures)' — government policy steps, distinct from measuring a size or amount.]"
+    },
+    {
+      "w": "factory",
+      "reason": "in TOP_3000, zipf 4.55 < 4.6"
+    },
+    {
+      "w": "worker",
+      "reason": "in TOP_3000, zipf 4.43 < 4.6"
+    },
+    {
+      "w": "employer",
+      "reason": "in TOP_3000, zipf 4.22 < 4.6"
+    },
+    {
+      "w": "salary",
+      "reason": "in TOP_3000, zipf 4.36 < 4.6"
+    },
+    {
+      "w": "duty",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'import/customs duty' — a tax on imported goods, a specific fiscal sense distinct from moral duty.]"
+    },
+    {
+      "w": "fee",
+      "reason": "in TOP_3000, zipf 4.51 < 4.6"
+    },
+    {
+      "w": "honour",
+      "reason": "in TOP_3000, zipf 4.37 < 4.6"
+    },
+    {
+      "w": "ceremony",
+      "reason": "in TOP_3000, zipf 4.42 < 4.6"
+    },
+    {
+      "w": "tourism",
+      "reason": "in TOP_3000, zipf 4.28 < 4.6"
+    },
+    {
+      "w": "wage",
+      "reason": "in TOP_3000, zipf 4.44 < 4.6"
+    },
+    {
+      "w": "draft",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'bank draft' — a banking payment instrument; also 'draft bill/constitution', a legislative text, distinct from a rough version.]"
+    },
+    {
+      "w": "affect",
+      "reason": "in TOP_3000, zipf 4.59 < 4.6"
+    },
+    {
+      "w": "attend",
+      "reason": "in TOP_3000, zipf 4.55 < 4.6"
+    },
+    {
+      "w": "publish",
+      "reason": "in TOP_3000, zipf 4.10 < 4.6"
+    },
+    {
+      "w": "artificial",
+      "reason": "in TOP_3000, zipf 4.24 < 4.6"
+    },
+    {
+      "w": "resource",
+      "reason": "in TOP_3000, zipf 4.39 < 4.6"
+    },
+    {
+      "w": "academic",
+      "reason": "in TOP_3000, zipf 4.57 < 4.6"
+    },
+    {
+      "w": "secure",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'secured loan; secure funding' — a banking term (a loan backed by collateral) and the formal 'obtain' sense, distinct from merely safe.]"
+    },
+    {
+      "w": "encourage",
+      "reason": "in TOP_3000, zipf 4.45 < 4.6"
+    },
+    {
+      "w": "approval",
+      "reason": "in TOP_3000, zipf 4.50 < 4.6"
+    },
+    {
+      "w": "obtain",
+      "reason": "in TOP_3000, zipf 4.40 < 4.6"
+    },
+    {
+      "w": "appointment",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'appointment (to a post); appointment letter' — official selection for a job, distinct from an arrangement to meet someone.]"
+    },
+    {
+      "w": "destination",
+      "reason": "in TOP_3000, zipf 4.24 < 4.6"
+    },
+    {
+      "w": "permanent",
+      "reason": "in TOP_3000, zipf 4.57 < 4.6"
+    },
+    {
+      "w": "currency",
+      "reason": "in TOP_3000, zipf 4.37 < 4.6"
+    },
+    {
+      "w": "licence",
+      "reason": "in TOP_3000, zipf 3.97 < 4.6"
+    },
+    {
+      "w": "incident",
+      "reason": "in TOP_3000, zipf 4.54 < 4.6"
+    },
+    {
+      "w": "package",
+      "reason": "in TOP_3000, zipf 4.46 < 4.6"
+    },
+    {
+      "w": "emergency",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'state of emergency' — a formal legal/constitutional declaration, distinct from an everyday urgent situation.]"
+    },
+    {
+      "w": "proposal",
+      "reason": "in TOP_3000, zipf 4.47 < 4.6"
+    },
+    {
+      "w": "practical",
+      "reason": "in TOP_3000, zipf 4.48 < 4.6"
+    },
+    {
+      "w": "resolve",
+      "reason": "in TOP_3000, zipf 4.17 < 4.6"
+    },
+    {
+      "w": "facility",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'credit/loan facility' — a banking arrangement to borrow, distinct from a building or place provided for a purpose.]"
+    },
+    {
+      "w": "competitive",
+      "reason": "in TOP_3000, zipf 4.57 < 4.6"
+    },
+    {
+      "w": "dialogue",
+      "reason": "in TOP_3000, zipf 4.29 < 4.6"
+    },
+    {
+      "w": "vital",
+      "reason": "in TOP_3000, zipf 4.38 < 4.6"
+    },
+    {
+      "w": "consistent",
+      "reason": "in TOP_3000, zipf 4.48 < 4.6"
+    },
+    {
+      "w": "uniform",
+      "reason": "in TOP_3000, zipf 4.33 < 4.6"
+    },
+    {
+      "w": "immediate",
+      "reason": "in TOP_3000, zipf 4.52 < 4.6"
+    },
+    {
+      "w": "extraordinary",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'extraordinary session/meeting' — a specially called parliamentary session, a fixed institutional term.]"
+    },
+    {
+      "w": "narrow",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'narrow majority/margin' — a small election winning margin, distinct from physical width.]"
+    },
+    {
+      "w": "elderly",
+      "reason": "in TOP_3000, zipf 4.15 < 4.6"
+    },
+    {
+      "w": "temporary",
+      "reason": "in TOP_3000, zipf 4.48 < 4.6"
+    },
+    {
+      "w": "conduct",
+      "reason": "in TOP_3000, zipf 4.52 < 4.6"
+    },
+    {
+      "w": "impose",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'impose a ban/sanction/tax' — the fixed collocation for forcing a rule or penalty (calibration: true).]"
+    },
+    {
+      "w": "prepare",
+      "reason": "in TOP_3000, zipf 4.55 < 4.6"
+    },
+    {
+      "w": "operate",
+      "reason": "in TOP_3000, zipf 4.50 < 4.6"
+    },
+    {
+      "w": "describe",
+      "reason": "in TOP_3000, zipf 4.56 < 4.6"
+    },
+    {
+      "w": "critical",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'critical juncture/condition' — a decisive, crisis-point sense tested in exams (calibration: true).]"
+    },
+    {
+      "w": "contain",
+      "reason": "in TOP_3000, zipf 4.50 < 4.6"
+    },
+    {
+      "w": "collect",
+      "reason": "in TOP_3000, zipf 4.37 < 4.6"
+    },
+    {
+      "w": "affair",
+      "reason": "in TOP_3000 but hard sense [Hard sense: 'foreign/current affairs; affairs of state' — (plural) matters of government or business, distinct from a single event or matter.]"
+    }
+  ],
+  "gate_counts": {
+    "KEEP": 236,
+    "DEMOTE": 91,
+    "KILL": 282
+  },
+  "bank_words_before": 554,
+  "bank_words_after": 320,
+  "enrichment_words": 320,
+  "seize_fix": {
+    "reason": "merge renamed 'seized'->'seize' before the gate check, so 'seize' had no gate entry and was left out while enrichment kept 'seized' (bank 319 vs enrichment 320)",
+    "gate": "'seize' added as KEEP",
+    "bank": "'seize' added (Basic, Verb, from re-graded 'seized')",
+    "enrichment": "'seized' entry replaced with proper 'seize' entry (IPA /si:z/, phonetic সীজ, verbatim base-form collocations)",
+    "bank_words_after_fix": 320,
+    "enrichment_words_after_fix": 320
+  }
+}

@@ -1,0 +1,380 @@
+[
+ {
+  "bn": "মূল; আসল",
+  "def": "Existing from the beginning; first or earliest; not a copy.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "original"
+ },
+ {
+  "bn": "প্রত্যয়িত; সত্যায়িত",
+  "def": "Formally confirmed as true or genuine, usually by an official signature or stamp.",
+  "diff": "Advanced",
+  "pos": "Adjective",
+  "w": "attested"
+ },
+ {
+  "bn": "অত্যাবশ্যক; অপরিহার্য",
+  "def": "Absolutely necessary for life or success; essential.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "vital"
+ },
+ {
+  "bn": "মিত্র; সহযোগী",
+  "def": "A country, group or person that supports and helps another, especially in war or politics.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "ally"
+ },
+ {
+  "bn": "দৃঢ়প্রতিজ্ঞ; অবিচল",
+  "def": "Firmly determined; not giving up.",
+  "diff": "Advanced",
+  "pos": "Adjective",
+  "w": "resolute"
+ },
+ {
+  "bn": "প্রগতিশীল; ক্রমবর্ধমান",
+  "def": "Favouring change and new ideas; developing gradually.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "progressive"
+ },
+ {
+  "bn": "সহজ করা; সরলীকরণ করা",
+  "def": "To make something easier to understand or do.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "simplify"
+ },
+ {
+  "bn": "অচলাবস্থা; জট",
+  "def": "A situation in which no progress can be made because the sides cannot agree.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "deadlock"
+ },
+ {
+  "bn": "স্থিতিশীলতা; স্থিরতা",
+  "def": "The state of being steady and not changing or moving.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "stability"
+ },
+ {
+  "bn": "সামঞ্জস্যপূর্ণ; ধারাবাহিক",
+  "def": "Always behaving or happening in the same way; in agreement with something.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "consistent"
+ },
+ {
+  "bn": "অভিন্ন; একরকম",
+  "def": "The same in all cases; not varying.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "uniform"
+ },
+ {
+  "bn": "সততা; অখণ্ডতা",
+  "def": "The quality of being honest and having strong moral principles.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "integrity"
+ },
+ {
+  "bn": "তাৎক্ষণিক; অবিলম্বে",
+  "def": "Happening at once, with no delay.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "immediate"
+ },
+ {
+  "bn": "উৎসাহব্যঞ্জক; আশাব্যঞ্জক",
+  "def": "Giving hope or confidence; making somebody feel more confident.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "encouraging"
+ },
+ {
+  "bn": "আশাপ্রদ; সম্ভাবনাময়",
+  "def": "Showing signs of being good or successful in the future.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "promising"
+ },
+ {
+  "bn": "অসাধারণ; অস্বাভাবিক",
+  "def": "Very unusual or remarkable; beyond what is ordinary.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "extraordinary"
+ },
+ {
+  "bn": "সংকীর্ণ; সরু",
+  "def": "Small in width; limited in range or amount.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "narrow"
+ },
+ {
+  "bn": "সীমিত; নিয়ন্ত্রিত",
+  "def": "Limited in size, amount or freedom.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "restricted"
+ },
+ {
+  "bn": "বিরোধ; বিতর্ক",
+  "def": "A serious disagreement or argument.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "dispute"
+ },
+ {
+  "bn": "জোট; মৈত্রী",
+  "def": "A formal agreement between countries or groups to work together.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "alliance"
+ },
+ {
+  "bn": "সংঘাত; দ্বন্দ্ব",
+  "def": "A serious disagreement or fight; a war.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "conflict"
+ },
+ {
+  "bn": "স্বায়ত্তশাসন; স্বাধীনতা",
+  "def": "The right of a group or person to govern itself; independence.",
+  "diff": "Advanced",
+  "pos": "Noun",
+  "w": "autonomy"
+ },
+ {
+  "bn": "অসংখ্য; বহু",
+  "def": "Very many; existing in large numbers.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "numerous"
+ },
+ {
+  "bn": "বিলম্বিত; দেরিতে",
+  "def": "Happening later than expected or planned.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "delayed"
+ },
+ {
+  "bn": "নিষ্ক্রিয়; অচল",
+  "def": "Not active; not working or operating.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "inactive"
+ },
+ {
+  "bn": "পরিকল্পিত",
+  "def": "Decided in advance; arranged according to a plan.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "planned"
+ },
+ {
+  "bn": "বয়স্ক; প্রবীণ",
+  "def": "Old or ageing (used politely of old people).",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "elderly"
+ },
+ {
+  "bn": "অস্থায়ী; সাময়িক",
+  "def": "Lasting for a limited time only; not permanent.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "temporary"
+ },
+ {
+  "bn": "বন্ধুসুলভ; বন্ধুত্বপূর্ণ",
+  "def": "Kind and pleasant towards others; showing friendship.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "friendly"
+ },
+ {
+  "bn": "পরিচালনা করা; আচরণ করা",
+  "def": "To carry out or organise an activity; to behave in a particular way.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "conduct"
+ },
+ {
+  "bn": "দাখিল করা; জমা দেওয়া",
+  "def": "To officially present a document or case to an authority.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "file"
+ },
+ {
+  "bn": "উপস্থাপন করা; পেশ করা",
+  "def": "To show or offer something formally; to give a report.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "present"
+ },
+ {
+  "bn": "আলোচনা করে সমঝোতা করা; দর-কষাকষি করা",
+  "def": "To discuss something formally in order to reach an agreement.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "negotiate"
+ },
+ {
+  "bn": "শুরু করা; সূচনা করা",
+  "def": "To start something; to begin a process.",
+  "diff": "Advanced",
+  "pos": "Verb",
+  "w": "initiate"
+ },
+ {
+  "bn": "আরোপ করা; চাপিয়ে দেওয়া",
+  "def": "To force a rule, tax or punishment on somebody.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "impose"
+ },
+ {
+  "bn": "সুপারিশ",
+  "def": "A suggestion that something is good or suitable; advice given formally.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "recommendation"
+ },
+ {
+  "bn": "বৃদ্ধি পাওয়া; ওঠা",
+  "def": "To go up; to increase in amount or level.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "rise"
+ },
+ {
+  "bn": "প্রশ্ন; প্রশ্ন করা",
+  "def": "Something asked to find out information; to ask questions about something.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "question"
+ },
+ {
+  "bn": "প্রস্তুত করা; তৈরি করা",
+  "def": "To make ready for use or for an event.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "prepare"
+ },
+ {
+  "bn": "পরিচালনা করা; চালানো",
+  "def": "To run or control a business, machine or system.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "operate"
+ },
+ {
+  "bn": "মনোযোগ; কেন্দ্রবিন্দু",
+  "def": "The main point of attention or interest; to give attention to one thing.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "focus"
+ },
+ {
+  "bn": "প্রচেষ্টা; উদ্যোগ",
+  "def": "A serious attempt to do something; hard work.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "effort"
+ },
+ {
+  "bn": "সরাসরি; প্রত্যক্ষ",
+  "def": "Straight, without anything in between; to guide or control.",
+  "diff": "Intermediate",
+  "pos": "Adjective",
+  "w": "direct"
+ },
+ {
+  "bn": "বর্ণনা করা",
+  "def": "To say what something or somebody is like.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "describe"
+ },
+ {
+  "bn": "সংকটপূর্ণ; সমালোচনামূলক",
+  "def": "Very serious or dangerous; expressing judgments about faults.",
+  "diff": "Advanced",
+  "pos": "Adjective",
+  "w": "critical"
+ },
+ {
+  "bn": "চালিয়ে যাওয়া; অব্যাহত রাখা",
+  "def": "To keep happening or doing something without stopping.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "continue"
+ },
+ {
+  "bn": "ধারণ করা; নিয়ন্ত্রণে রাখা",
+  "def": "To hold something inside; to keep something harmful under control.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "contain"
+ },
+ {
+  "bn": "সংগ্রহ করা; আদায় করা",
+  "def": "To gather things together; to get money owed.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "collect"
+ },
+ {
+  "bn": "বন্ধ করা; ঘনিষ্ঠ",
+  "def": "To shut something; near in distance or relationship.",
+  "diff": "Intermediate",
+  "pos": "Verb",
+  "w": "close"
+ },
+ {
+  "bn": "পরিবর্তন",
+  "def": "The act of becoming different; to become different.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "change"
+ },
+ {
+  "bn": "বিল; খসড়া আইন",
+  "def": "A written proposal for a new law; a request for payment.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "bill"
+ },
+ {
+  "bn": "বিষয়; ব্যাপার",
+  "def": "An event or a matter of public interest; (plural) matters of government or business.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "affair"
+ },
+ {
+  "bn": "পদক্ষেপ; কাজ",
+  "def": "Something done to deal with a situation; the process of doing something.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "action"
+ },
+ {
+  "bn": "হিসাব; বিবরণ",
+  "def": "A record of money kept in a bank; a description of an event.",
+  "diff": "Intermediate",
+  "pos": "Noun",
+  "w": "account"
+ }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "w": "abjure",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "alacrity",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "antidote",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "articulate",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "craven",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "deformation",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "disparate",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "eloquent",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "equivocal",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "fright",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "frugal",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "hibernate",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "inhibit",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "lament",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "loquacious",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "magnanimous",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "obfuscate",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "perfunctory",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "plethora",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "ponder",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "pusillanimous",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "sagacious",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "suffrage",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "transitory",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "vicissitude",
+    "reason": "no real usage sentence — PYQ stem only names the word; Rudro's rule requires the meaning used in a sentence",
+    "stage": "stem"
+  },
+  {
+    "w": "alluring",
+    "reason": "example fails usable_para — only 7 words ('The new offer of job was alluring.'); Rudro's rule needs a real >=8-word sentence",
+    "stage": "screen"
+  },
+  {
+    "w": "ambulatory",
+    "reason": "score 3 — single old Bank test (Combined 8 Bank 2022), medical sense, too marginal to be worth a daily slot",
+    "stage": "screen"
+  },
+  {
+    "w": "authoritarian",
+    "reason": "family rule — adjective form of 'authority', and 'authority' is in the Oxford 3000; a form of an easier word dies",
+    "stage": "screen"
+  },
+  {
+    "w": "dormant",
+    "reason": "score 3 — single old Bank test (Combined 7 Bank), science sense, too marginal to be worth a daily slot",
+    "stage": "screen"
+  },
+  {
+    "w": "exponentially",
+    "reason": "score 3 — tested once in an old paper (35th BCS), maths adverb, too marginal as a recurring test item",
+    "stage": "screen"
+  },
+  {
+    "w": "hereditary",
+    "reason": "example fails usable_para — only 4 words ('Depression is often hereditary.'); Rudro's rule needs a real >=8-word sentence",
+    "stage": "screen"
+  },
+  {
+    "w": "menacing",
+    "reason": "score 3 — tested once in an old paper (32nd BCS Special), common adjective, unlikely to recur as a test item",
+    "stage": "screen"
+  },
+  {
+    "w": "preserve",
+    "reason": "Oxford 3000 — 'preserve' is in the top 3000 (verified in the real list); Rudro's rule kills top-3000 words first",
+    "stage": "screen"
+  },
+  {
+    "w": "rarity",
+    "reason": "family rule — noun form of 'rare', and 'rare' is in the Oxford 3000; a form of an easier word dies",
+    "stage": "screen"
+  },
+  {
+    "w": "reminiscence",
+    "reason": "only example is a programme-listing headline ('Reminiscences and poetry readings'), not a usable sentence; Rudro's rule never keeps a headline-only example",
+    "stage": "screen"
+  },
+  {
+    "w": "sacred",
+    "reason": "example fails usable_para — only 7 words and a quoted fragment ('Research is not necessarily a sacred exercise.')",
+    "stage": "screen"
+  },
+  {
+    "w": "yield",
+    "reason": "example uses the boring 'produce' meaning ('yield new clues') while the entry claims the hard 'give up' meaning — hard def attached to a boring example",
+    "stage": "screen"
+  }
+]
