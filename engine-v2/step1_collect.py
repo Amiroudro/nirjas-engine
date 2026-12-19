@@ -1119,25 +1119,54 @@ def _within_window(a, b):
     return abs(pa - pb) <= CLUSTER_WINDOW
 
 
+def _profile(item):
+    text = _compare_text(item)
+    title = common.norm_bangla(item.get("title") or "").casefold()
+    words = frozenset(re.findall(r"[a-z]{3,}|[\u0980-\u09e3\u09f0-\u09ff]{3,}", title))
+    numbers = frozenset(re.findall(r"\d+(?:[.,]\d+)*", title))
+    direction = frozenset(re.findall(
+        r"\b(?:not|denies|rejects|falls|rises|cuts|raises|wins|loses)\b|"
+        r"(?<![\u0980-\u09ff])(?:না|নেই|বাড়ল|কমল|প্রত্যাখ্যান)(?![\u0980-\u09ff])", title))
+    return (common.parse_pubdate(item.get("published") or ""),
+            [common.ngrams(text, n) for n in (3, 4, 5)],
+            _numbers(text), _names(item.get("title") or ""), words, numbers, direction)
+
+
+def _same_event(left, right):
+    day, grams, nums, names, words, figures, direction = left
+    other, other_grams, other_nums, other_names, other_words, amounts, intent = right
+    if day and other and abs(day - other) > CLUSTER_WINDOW:
+        return False
+    # Keep competing reports in the review pool, even with identical boilerplate.
+    if (figures and amounts and figures != amounts) or direction != intent:
+        return False
+    # Same specific headline in a different order, with unrelated feed teasers.
+    if (len(words) >= 6 and words == other_words and figures == amounts
+            and (figures or len(words) >= 8)):
+        return True
+    boosted = not nums.isdisjoint(other_nums) or not names.isdisjoint(other_names)
+    floor = SIMILARITY_THRESHOLD - (SHARED_TOKEN_BOOST if boosted else 0)
+    remaining = 3 * floor
+    for n, (a, b) in enumerate(zip(grams, other_grams)):
+        common_size = len(a & b)
+        remaining -= common_size / max(1, len(a) + len(b) - common_size)
+        if remaining > 2 - n + 1e-12:
+            return False
+    return remaining <= 1e-12
+
+
 def cluster_articles(items):
-    """Greedy clustering in collection order. Each item joins the
-    first existing cluster whose representative (first member) is
-    similar enough AND within 48 hours; otherwise it starts a new
-    cluster. Returns a list of clusters (lists of item dicts)."""
-    clusters = []
+    """Greedy representative matching, with one normalisation pass per item."""
+    clusters, representatives = [], []
     for item in items:
-        placed = False
-        for cluster in clusters:
-            rep = cluster[0]
-            if not _within_window(item, rep):
-                continue
-            score, _ = _similarity(item, rep)
-            if score >= SIMILARITY_THRESHOLD:
-                cluster.append(item)
-                placed = True
+        profile = _profile(item)
+        for i, representative in enumerate(representatives):
+            if _same_event(profile, representative):
+                clusters[i].append(item)
                 break
-        if not placed:
+        else:
             clusters.append([item])
+            representatives.append(profile)
     return clusters
 
 

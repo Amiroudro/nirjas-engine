@@ -47,6 +47,8 @@ import unicodedata
 from datetime import date as _date, timedelta
 from pathlib import Path
 
+import number_context
+
 # ---------------------------------------------------------------------------
 # Step 5 quote check.
 # Uses step5_check.quote_in_text when available (the real Step 5(a)
@@ -278,7 +280,7 @@ def _distractors(fact, topic):
 
 
 
-_NUMBER_TOKEN_RE = re.compile(r"[0-9\u09E6-\u09EF][0-9\u09E6-\u09EF,]*(?:\.[0-9\u09E6-\u09EF]+)?")
+_NUMBER_TOKEN_RE = number_context.NUMBER
 
 
 def _blank_number_in_quote(quote, value):
@@ -299,7 +301,7 @@ def _blank_number_in_quote(quote, value):
             continue
         if num == target:
             hits.append(m)
-    if len(hits) != 1:
+    if len(hits) != 1 or number_context.fragment(quote, value):
         return None
     h = hits[0]
     # The number is part of a year range ('2026-27', '২০২৬-২৭')
@@ -362,6 +364,11 @@ def _stem_is_negative(stem):
 
 
 def _extract_facts(item):
+    return [f for f in _raw_facts(item)
+            if not number_context.fragment(f["quote"], f["value"])]
+
+
+def _raw_facts(item):
     """Normalise an item's facts to Step 4 shape.
 
     Prefers item["facts"] (structured). Otherwise derives facts from

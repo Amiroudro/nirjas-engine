@@ -115,6 +115,9 @@ _APPROVAL_VERBS = [
     "form", "establishes", "established", "establish", "appoints",
     "appointed", "appoint", "elects", "elected", "grants", "granted",
     "grant", "releases", "released", "release",
+    # Completed acts only. Bare অনুমোদন can be a request or proposal.
+    "অনুমোদিত", "অনুমোদন করেছে", "অনুমোদন দিয়েছে", "অনুমোদন পেল",
+    "স্বাক্ষরিত", "সই হয়েছে", "সই করেছে", "পাস হয়েছে", "গৃহীত",
 ]
 # Verbs that make a Support-only hit concrete enough for score 2.
 _ACTION_VERBS = _APPROVAL_VERBS + [
@@ -127,6 +130,7 @@ _ACTION_VERBS = _APPROVAL_VERBS + [
     "introduce", "proposes", "proposed", "propose", "submits",
     "submitted", "submit", "begins", "begin", "starts", "start",
     "opens", "opened", "open", "wins", "won", "win",
+    "ঘোষণা করেছে", "চালু হয়েছে", "প্রস্তাব দিয়েছে", "বাড়িয়েছে", "কমিয়েছে",
 ]
 # Statement-only verbs: a minister saying something, with no number
 # and no decision, is reject (RULES.md edge rule).
@@ -143,6 +147,7 @@ _DECISION_NOUNS = [
     "announcement", "approval", "law", "commission", "reform",
     "election", "appointment", "directives", "আদালতের নির্দেশ",
     "অধ্যাদেশ", "আইন", "নীতি", "বাজেট", "চুক্তি",
+    "সিদ্ধান্ত", "নির্দেশনা", "পরিকল্পনা", "কর্মসূচি", "মুদ্রানীতি", "সংস্কার",
 ]
 # Crime / accident vocabulary (Step 2 deprioritise terms + "crime").
 # Bangla case/crime terms added 2026-11-15: the PA Bangla sitemap
@@ -358,7 +363,12 @@ def _term_re(term):
         # also "policies") so real headlines are not missed on plurals.
         core = term
         suffix = ""
-        if len(term) >= 4 and not term.endswith("s"):
+        if re.search(r"[\u0980-\u09ff]", term):
+            core = _norm(term)
+            # Keep word boundaries. Do not turn আইন into আইনজীবী or ব্যাংক into ব্যাংকিং.
+            if len(core) >= 3 and term not in _APPROVAL_VERBS + _ACTION_VERBS:
+                suffix = r"(?:গুলো|গুলি|সমূহ|টি)?(?:দের|এর|ের|র|কে|তে|ে|য়|য়)?"
+        elif len(term) >= 4 and not term.endswith("s"):
             if len(term) >= 2 and term.endswith("y") \
                     and term[-2] not in "aeiou":
                 core, suffix = term[:-1], r"(?:y|ies)"
@@ -384,6 +394,12 @@ def _iter_matches(text_norm, term):
 
 
 def _contains(text_norm, term):
+    if term in _APPROVAL_VERBS and re.search(r"[\u0980-\u09ff]", term):
+        for hit in _term_re(term).finditer(text_norm):
+            tail = text_norm[hit.end():].lstrip()
+            if not re.match(r"(?:না|হয়নি|হয়নি|হবে|হতে|হলো না|নয়|নয়|কি)(?:\s|[।?!,]|$)", tail):
+                return True
+        return False
     return _term_re(term).search(text_norm) is not None
 
 
@@ -633,7 +649,9 @@ def _months_ago(months, now):
 def _sentences(text):
     """Sentence spans of `text` (kept as slices, so quotes stay verbatim)."""
     spans = []
-    for m in re.finditer(r"[^.!?\n।]+(?:[.!?।]+|$)", text):
+    # Decimal points stay inside the sentence, including Bengali figures.
+    # A newline also terminates an unpunctuated attribution.
+    for m in re.finditer(r"(?:[^.!?\n।]|(?<=\d)\.(?=\d))+(?:[.!?।]+|(?=\n)|$)", text):
         s = m.group(0)
         if s.strip():
             spans.append((m.start(), m.end()))
@@ -852,7 +870,8 @@ def _score3(head_norm, text_norm, matches):
     if _has_any(head_norm, _TREATY_TERMS) and _has_any(
             head_norm, ["signed", "signs", "sign", "approved", "approves",
                         "ratified", "ratifies", "ratify", "reached",
-                        "sealed", "concluded"]):
+                        "sealed", "concluded", "সই হয়েছে", "সই করেছে",
+                        "স্বাক্ষরিত", "অনুমোদিত", "অনুমোদন করেছে"]):
         for tid in ("INT-REL", "INT-ORG"):
             if tid in head_strong:
                 return (tid, "treaty signed/approved")
@@ -932,6 +951,9 @@ def _decide_main(article, allow_opinion=False, word_cap=200):
 
     crime = _has_any(text_norm, _CRIME_TERMS)
     instrument = _has_any(text_norm, _INSTRUMENT_TERMS)
+    # A parliamentary debate with the law minister is a governance story.
+    if _contains(head_norm, "সংসদ") and _contains(head_norm, "আইনমন্ত্রী"):
+        instrument = True
     # A crime/accident story is kept ONLY if it produced an instrument.
     # Disaster carve-out: a named disaster is ENV/SCI, not crime, even
     # if it carries a crime word. Narrow list (see _DISASTER_TERMS):
@@ -1192,6 +1214,7 @@ def _verifiable_sentences(body_text, matches):
     of (sentence, short_quote)."""
     out = []
     terms = [term for m in matches.values() for term, _ in m["terms"]]
+    seen = set()
     for start, end in _sentences(body_text or ""):
         seg = body_text[start:end].strip()
         if not seg or not _has_digit(_norm(seg)):
@@ -1200,7 +1223,9 @@ def _verifiable_sentences(body_text, matches):
         hit = _has_any(seg_norm, terms) or bool(
             re.search(r"\b[A-Z][a-z]{2,}(?:\s+[A-Z][a-z]{2,})+\b", seg))
         if hit:
-            out.append((seg, _short_quote(seg)))
+            if seg_norm not in seen:
+                seen.add(seg_norm)
+                out.append((seg, _short_quote(seg)))
     return out
 
 
@@ -1467,7 +1492,9 @@ def decide(article, allow_opinion=False):
                 d["body_chars"] = 0
                 return d
             art2 = dict(article)
-            art2["summary"] = article["body_text"][:4000]
+            # Equal word budget across scripts. The old character slice
+            # truncated Bangla reports earlier than the 800-word rule.
+            art2["summary"] = " ".join(body.split()[:800])
             legacy = _decide_main(art2, allow_opinion=allow_opinion,
                                   word_cap=800)
             dims, quotes, n_verif = _dimensions(article, body, legacy)

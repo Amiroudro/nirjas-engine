@@ -50,7 +50,7 @@ _NUMBER_RE = re.compile(r"\d[\d,]*(?:\.\d+)?")
 _TOKEN_RE = re.compile(r"[a-z]+|[\u0980-\u09e3\u09f0-\u09ff]+")
 _NEGATIVE_RE = re.compile(
     r"(?:\b(?:no|not|never|denied|denies|without)\b"
-    r"|(?:^|\s)(?:না|নয়|নয়|নেই|নি)(?:\s|[।.]|$))")
+    r"|(?:^|\s)(?:না|নয়|নয়|নেই|নি|হয়নি|হয়নি|করেনি|দেয়নি|দেয়নি|পায়নি|পায়নি)(?:\s|[।.]|$))")
 _STOP = frozenset(
     "the and for with from that this will have has had are was were "
     "been after before over under into about says said".split())
@@ -72,10 +72,12 @@ def figures(text):
 
 def host_family(url):
     """Registrable-ish host family: www/en/bn prefixes stripped."""
-    host = (urlparse(url or "").hostname or "").lower()
-    for prefix in ("www.", "en.", "bn."):
-        if host.startswith(prefix):
-            host = host[len(prefix):]
+    try:
+        host = (urlparse(url or "").hostname or "").lower().rstrip(".")
+    except (TypeError, ValueError):
+        return ""
+    while host.startswith(("www.", "en.", "bn.", "m.", "bangla.", "english.")):
+        host = host.partition(".")[2]
     return host
 
 
@@ -130,7 +132,13 @@ def _figures_near(a, b):
         x, y = float(a), float(b)
     except ValueError:
         return False
-    return abs(x - y) <= max(0.5, 0.01 * max(abs(x), abs(y)))
+    # Distinct integers (including years and seat counts) never round
+    # into one another. Only compare a rounded integer to a decimal.
+    if x == y:
+        return True
+    if x.is_integer() == y.is_integer():
+        return False
+    return abs(x - y) < 0.5 and abs(x - y) <= 0.01 * max(abs(x), abs(y))
 
 
 def _figure_relation(claim_figs, evidence_figs):
@@ -160,6 +168,29 @@ def _aligned(overlap, ratio):
             or (overlap >= LONG_OVERLAP and ratio >= LONG_RATIO))
 
 
+_MOVES = (
+    (r"\b(?:rise[sn]?|rose|rising|increase[ds]?|raised?|raises|grew|grows?)\b|বেড়েছে|বেড়েছে|বৃদ্ধি|বাড়ল",
+     r"\b(?:falls?|fell|falling|decrease[ds]?|cuts?|cutting|decline[ds]?|dropped)\b|কমেছে|কমল|হ্রাস"),
+    (r"\b(?:approved?|approves|accepted|accepts)\b|অনুমোদিত",
+     r"\b(?:reject(?:ed)?|rejects|refused|refuses)\b|প্রত্যাখ্যান"),
+)
+
+
+def _opposite(a, b):
+    # Mixed movements in one report are ambiguous. Only flag a
+    # one-directional pair that actually reverses a claim.
+    for up, down in _MOVES:
+        lhs = bool(re.search(up, a, re.I)) - bool(re.search(down, a, re.I))
+        if lhs and lhs == bool(re.search(down, b, re.I)) - bool(re.search(up, b, re.I)):
+            return True
+    return False
+
+
+def _copy_key(text):
+    text = unicodedata.normalize("NFC", (text or "").casefold().translate(_BN_DIGITS))
+    return tuple(re.findall(r"\d+(?:[.,]\d+)*|[a-z]+|[\u0980-\u09e3]+|[%$]", text))
+
+
 def check_story(headline, anchors, own_urls, evidence_index):
     """Advisory verdict for one story against indexed evidence.
 
@@ -181,7 +212,7 @@ def check_story(headline, anchors, own_urls, evidence_index):
         claim_figures |= claim_figs
         claim_neg = bool(_NEGATIVE_RE.search(
             (claim_text or "").casefold()))
-        claim_norm = " ".join((claim_text or "").casefold().split())
+        claim_norm = _copy_key(claim_text)
         for family, name, url, rows in evidence_index or []:
             if family in own_families:
                 continue
@@ -190,15 +221,22 @@ def check_story(headline, anchors, own_urls, evidence_index):
                 ratio = overlap / max(1, min(len(anchor), len(toks)))
                 if not _aligned(overlap, ratio):
                     continue
-                if " ".join(text.casefold().split()) == claim_norm:
+                if _copy_key(text) == claim_norm:
                     continue  # verbatim syndication != confirmation
                 best_overlap = max(best_overlap, overlap)
                 entry = {"host": family, "source": name, "url": url,
                          "overlap": overlap, "ratio": round(ratio, 3),
                          "anchor": label}
                 relation = _figure_relation(claim_figs, figs)
+                # Weak disagreement is uncertainty, never corroboration.
+                reversed_claim = neg != claim_neg or _opposite(claim_text, text)
+                if overlap < CONFLICT_MIN_OVERLAP and reversed_claim:
+                    continue
+                entry["reason"] = ("negation" if reversed_claim else
+                                   "figures" if relation == "conflict" else
+                                   "shared_figures" if relation == "match" else "wording")
                 if overlap >= CONFLICT_MIN_OVERLAP and (
-                        neg != claim_neg or relation == "conflict"):
+                        reversed_claim or relation == "conflict"):
                     conflicts.setdefault(family, entry)
                 elif relation in ("match", "neutral"):
                     corroborated.setdefault(family, entry)

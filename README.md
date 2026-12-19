@@ -1,5 +1,7 @@
 # Nirjas Engine — current working engine (handover 2026-12-19)
 
+[19 December upgrade report, test results and release checklist](RELEASE_2026-12-19.md)
+
 This is the **real, working** Nirjas daily newspaper-study edition engine, pushed
 2026-12-19 at Rudro's explicit order so GPT Codex (or any collaborator) can work
 with it completely. It replaces/coexists with earlier experimental code in this
@@ -67,14 +69,14 @@ Current edition shape: **30 stories / 20 words / 10 phrases / 25 MCQs / 5 revisi
   publishes at a time.
 - **Secrets never in repo:** no keystore, credentials, tokens, .env.
 
-## Known limits (2026-12-19)
+## Original handover limits (2026-12-19, before this upgrade)
 - Convert success ~20%: 30 stories reached via pool scale + headline
   fallbacks + maybe-promotion, not composer quality. English-source Bengali is
   template-grade and needs an eye-read/hand-repair pass before claiming clean.
 - Bengali scoring cap in step 3 (BN keep pool starved) and near-singleton
   story clustering are the next root fixes.
-- Engine does not yet publish declared payload SHA-256 hashes in the index
-  (app honours them when present).
+- The handover publisher omitted payload hashes. This revision adds both
+  hashes to newly published index entries.
 - 4 headline-only publishers staged disabled; 5 honestly blocked; 3 stale;
   1 dead (The Business Post). See publisher routes report.
 - Archive Bengali repair: Nov 7–13 done (449→0 flags); Nov 1–6, Nov 14–30,

@@ -59,6 +59,7 @@ v1 tracker.
 """
 import argparse
 import json
+import hashlib
 import os
 import re
 import shutil
@@ -1261,6 +1262,17 @@ def _v2_run_counter(live_index, republish=False):
     return is_first_v2, new_count, rule
 
 
+def published_digests(canonical, bundled, day):
+    result = {}
+    for prefix, key in (("data", "sha256"), ("bn", "bn_sha256")):
+        name = f"{prefix}-{day}.json"
+        payload = (canonical / name).read_bytes()
+        if payload != (bundled / name).read_bytes():
+            raise ValueError(f"Refusing to index unequal edition copies: {name}")
+        result[key] = hashlib.sha256(payload).hexdigest()
+    return result
+
+
 def run_publish(date_str, run_dir, staging_dir, editions_dir,
                 app_editions_dir, tracker_md, republish=False):
     run_dir = Path(run_dir)
@@ -1415,6 +1427,11 @@ def run_publish(date_str, run_dir, staging_dir, editions_dir,
     staged_entry["status"] = "published"
     staged_entry["coverage"] = expected_cov
     staged_entry["sources"] = len(src_urls)
+    # Hash the final UTF-8 files, including the reviewer and trailing newline.
+    # Never carry forward a staged digest after a same-day correction.
+    for alias in ("payload_sha256", "sha256_bn"):
+        staged_entry.pop(alias, None)
+    staged_entry.update(published_digests(editions_dir, app_editions_dir, date_str))
     if is_first_v2:
         staged_entry["review"] = (
             f"v2 gate 16/16 passed; published after approval by "

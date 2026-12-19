@@ -1483,6 +1483,26 @@ def _build_vocabulary(en_story, ctx):
                     "example": example,
                     "synonyms": syn,
                     "antonyms": ant})
+    # Fill free slots only with edition terms that actually occur in
+    # the rendered report. Preserve the original English sentence.
+    present = {row["word"].casefold() for row in out}
+    lines = list(en_story.get("what_happened") or []) + [en_story.get("summary", "")]
+    for word in words:
+        if len(out) >= 5:
+            break
+        head = clean(word.get("Headword / phrase", ""))
+        meaning = clean(word.get("Bangla meaning", ""))
+        if len(head) < 4 or not meaning or head.casefold() in present:
+            continue
+        pattern = re.compile(r"(?<![\w-])" + re.escape(head) + r"(?![\w-])", re.I)
+        example = next((line.strip() for line in lines
+                        if isinstance(line, str) and 25 <= len(line.strip()) <= 320
+                        and pattern.search(line) and head.lower() in line.lower()), None)
+        if example:
+            syn, ant = _enrichment_words(enrichment.get(head.lower()), head)
+            out.append({"word": head, "meaning_bn": meaning, "example": example,
+                        "synonyms": syn, "antonyms": ant})
+            present.add(head.casefold())
     notes.append(f"vocabulary: {len(out)} matched edition word(s) "
                  f"({len(exact)} by headline, {len(by_url)} by URL)")
     return out, notes

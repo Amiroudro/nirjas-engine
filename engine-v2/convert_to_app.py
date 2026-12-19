@@ -58,6 +58,8 @@ except ImportError:  # imported from another cwd: engine-v2 dir is HERE
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import learning_module
 
+import number_context
+
 try:
     import sentence_composer as sc
 except ImportError:  # imported from another cwd: engine-v2 dir is HERE
@@ -1404,13 +1406,18 @@ def build_story_fields(item, article, day_iso, items_by_id):
                     qb = _qb3
             if qe in seen_questions or qb in seen_questions:
                 continue
+        orig = number_context.supporting_line(ve, orig_en.get(fi),
+            en_by_fi.get(fi), _fq if not sc.is_bn_text(_fq) else "")
+        orig_bn = number_context.supporting_line(vb, bn_by_fi.get(fi),
+            _fq if sc.is_bn_text(_fq) else "")
+        if not orig or not orig_bn:
+            notes.append(f"omitted card {fi}: no matching sentence in both languages")
+            continue
         seen_questions.add((qe, ve))
         seen_questions.add((qb, vb))
         seen_questions.add(qe)
         seen_questions.add(qb)
         seen_labels.add(le.strip().lower())
-        orig = orig_en.get(fi, "") or en_by_fi.get(fi, "") or ve
-        orig_bn = bn_by_fi.get(fi, "") or vb
         key_facts.append({"label": qe, "value": ve, "original": orig})
         bn_key_facts.append({"label": qb, "value": vb,
                              "original": orig_bn})
@@ -1425,7 +1432,7 @@ def build_story_fields(item, article, day_iso, items_by_id):
                       "original": f"Published on {pub_en}."}]
         bn_key_facts = [{"label": "এটি কবে প্রকাশিত হয়েছে?",
                          "value": bn_sanitise(event_date),
-                         "original": bn_one}]
+                         "original": bn_sanitise(f"প্রকাশিত {event_date}।")}]
         notes.append("key_facts fell back to the publication date: "
                      "no quantity facts")
 
@@ -1498,6 +1505,8 @@ def build_story_fields(item, article, day_iso, items_by_id):
             why_qa = q
             continue
         qq, aa = clean(q.get("question", "")), clean(q.get("answer", ""))
+        if number_context.fragment(q.get("source_quote", ""), aa):
+            continue
         if not qq or not aa or "<" in qq or ">" in qq or "<" in aa or ">" in aa:
             continue
         if len(exam_qa_en) < 2:
@@ -1515,41 +1524,34 @@ def build_story_fields(item, article, day_iso, items_by_id):
     # --- recall cards: blank the value in its complete sentence
     # (EN) / the Bangla number in the composed sentence (BN).
     # Max 2 each. The cloze is a complete sentence, the answer is
-    # one value with one unit — never a fragment, never two units.
+    # one whole number. Leave units visible in the sentence.
     recall_en, recall_bn = [], []
-    for fi, s in en_sents:
-        if len(recall_en) >= 2:
-            break
-        ve = val_en.get(fi, "")
-        if ve and ve in s:
-            recall_en.append({"cloze": s.replace(ve, "______", 1),
-                              "answer": ve})
-        else:
-            # Never blank part of a hyphenated code or name
-            # ('Kishoreganj-3', 'CX-667'): the number there is not
-            # the answer.
-            m = re.search(r"\d[\d,]*(?:\.\d+)?", s)
-            if m and not (m.start() > 0 and
-                          s[m.start() - 1] == "-") and not (
-                    m.end() < len(s) and s[m.end()] == "-"):
-                num = m.group(0)
-                recall_en.append({"cloze": s.replace(num, "______", 1),
-                                  "answer": num})
-    for fi, s in bn_sents:
-        if len(recall_bn) >= 2:
-            break
-        vb = val_bn.get(fi, "")
-        if vb and vb in s:
-            recall_bn.append({"cloze": s.replace(vb, "______", 1),
-                              "answer": vb})
-        else:
-            m = re.search(r"[০-৯][০-৯,]*(?:\.[০-৯]+)?", s)
-            if m and not (m.start() > 0 and
-                          s[m.start() - 1] == "-") and not (
-                    m.end() < len(s) and s[m.end()] == "-"):
-                recall_bn.append(
-                    {"cloze": s[:m.start()] + "______" + s[m.end():],
-                     "answer": m.group(0)})
+    for sentences, values, dest in ((en_sents, val_en, recall_en),
+                                    (bn_sents, val_bn, recall_bn)):
+        for fi, sentence in sentences:
+            card = number_context.recall_card(sentence, values.get(fi, ""))
+            if card and card not in dest:
+                dest.append(card)
+            if len(dest) == 2:
+                break
+
+    # Prefer a complete same-language sentence over a mixed-script stem.
+    # Retain the authored fallback if the source offers no replacement.
+    for rows, cards, bengali in ((exam_qa_en, recall_en, False),
+                                 (exam_qa_bn, recall_bn, True)):
+        for i, row in enumerate(rows):
+            if (_bn_dominant(row["q"]) == bengali and
+                    (bengali or not _BN_SCRIPT_RE.search(row["q"]))):
+                continue
+            for card in cards:
+                cloze = card["cloze"]
+                if _bn_dominant(cloze) != bengali or any(
+                        cloze in existing["q"] for existing in rows):
+                    continue
+                prompt = ("শূন্যস্থানে কোন সংখ্যাটি বসবে?" if bengali
+                          else "Which number fills the blank?")
+                rows[i] = {"q": f"{cloze} — {prompt}", "a": card["answer"]}
+                break
 
     # --- why_it_matters.
     # EN: the one-liner as a complete sentence + the exam carry-line.
@@ -2127,6 +2129,19 @@ def build_ca_mcq(no, story_id, mcq, letter):
         quote = quote[:300].rstrip() + "…"
     explanation = f"Correct answer: {key_text}. Source: {quote}"
     why = (mcq.get("why_wrong", {}) or {}).get("ক", "")
+    # Explain a numeric cloze with its own unit and surrounding text.
+    # Only complete a single blank that exactly reconstructs source text.
+    stem = clean(mcq.get("stem", ""))
+    if (stem.count("______") == 1 and _bn_dominant(stem)
+            and re.search(r"\d", key_text) and len(stem) <= 180
+            and not re.search(r"[<>]", stem + key_text)):
+        cloze = stem.split("— শূন্যস্থানে", 1)[0].strip()
+        complete = cloze.replace("______", key_text)
+        if complete not in quote and len(number_context.numbers(key_text)) == 1:
+            token = number_context.NUMBER.search(key_text).group()
+            complete = cloze.replace("______", token)
+        if complete and complete in quote:
+            why = f"সঠিক উত্তর {key_text}। সম্পূর্ণ বাক্যটি হলো — {complete}"
     return {
         "no": no, "section": "Current Affairs",
         "question": clean(mcq.get("stem", "")),
@@ -2478,6 +2493,9 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
         kept_facts, removed = [], []
         for _f in _it.get("facts_en", []) or []:
             _q = clean(_f.get("quote", ""))
+            if number_context.fragment(_q, _f.get("value")):
+                removed.append(("partial-amount", _q[:70]))
+                continue
             if _is_phone_fact(_f):
                 removed.append(("phone-footer", _q[:70]))
                 continue
@@ -2551,6 +2569,8 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
             _q = clean(_f.get("quote", ""))
             if _is_phone_fact(_f) or _qnorm(_q) in shared or \
                     len(_q) < 20:
+                continue
+            if number_context.fragment(_q, _f.get("value")):
                 continue
             _kept.append(_f)
         _it["facts_en"] = _kept
@@ -2655,6 +2675,8 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
                     break
                 continue
             try:
+                if not item.get("facts_en"):
+                    raise ValueError("story failed per-story quality check: no intact facts")
                 en, bn, notes = build_story_fields(
                     item, by_id.get(item["id"], {}), day_iso,
                     items_by_id)
@@ -3102,6 +3124,17 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
         "stories": stories_bn,
         "mcqs": {str(m["no"]): m["_bn"] for m in mcqs},
     }
+    # Optional advisory only. Use final story order after replacements,
+    # and never promote a comparison to an attributed primary source.
+    try:
+        from study_brief import attach
+        report["study_brief"] = attach(stories_en, kept_news_items, articles)
+        log(f"study brief: {report['study_brief']}")
+    except Exception as exc:
+        for row in stories_en:
+            row.pop("study_brief", None)
+        report["notes"].append(f"Study brief unavailable: {type(exc).__name__}")
+
     # --- staging index: copy the live index, append the new entry ------
     live_index = load_json(Path(editions_dir) / "index.json"
                            if editions_dir else EDITIONS_DIR / "index.json")
@@ -3398,7 +3431,7 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
         ["story.figures (EN)", "value+unit per fact, else first number in the quote; fallback publication date"],
         ["story.sources", "v2 page item sources (name+url), headline = story headline"],
         ["story.one_liner (EN)", "first fact quote as a complete gist sentence (never truncated; validated -- see gist_sentence/validate_one_liner); Bengali-source stories reuse the Bengali gist (no English sentence exists in the run data for them)"],
-        ["story.key_facts (EN)", "facts_en: label = 'what' (<=12 words), value = value+unit or fact date or first number, original = verbatim quote"],
+        ["story.key_facts (EN)", "facts_en: label = 'what' (<=12 words), value = value+unit or fact date or first number, original = supporting sentence with matching number"],
         ["story.what_happened (EN)", "one bullet per facts_en quote"],
         ["story.exam_qa (EN)", "filtered v2 Q&A for the story (HTML dropped, why-QA excluded, exactly 2 -- renovated-archive standard)"],
         ["story.recall_cards (EN)", "first 2 facts with values: value blanked in its quote; editorial: 2 mechanical cards (main argument + publication) from the summary sentence + source — learning_module.editorial_recall_cards"],
