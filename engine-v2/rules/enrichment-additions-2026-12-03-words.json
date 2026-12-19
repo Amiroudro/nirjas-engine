@@ -1,0 +1,140 @@
+{
+  "words": {
+    "administration": {
+      "ipa": "/ədˌmɪn.ɪˈstreɪ.ʃən/",
+      "bangla_phonetic": "অ্যাডমিনিস্ট্রেশন",
+      "synonyms": "conduct; governance; governing; management; organisation; supervision",
+      "antonyms": "No direct antonym",
+      "word_family": "administration; administrations",
+      "collocations": "of public administration has published; the public administration ministry has",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "civil": {
+      "ipa": "/ˈsɪv.əl/",
+      "bangla_phonetic": "সিভিল",
+      "synonyms": "civic; civilian",
+      "antonyms": "rude; uncivil",
+      "word_family": "civil; civilly",
+      "collocations": "to various civil service cadres; 46th bangladesh civil service; 50th bangladesh civil service",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "local": {
+      "ipa": "/ˈləʊ.kəl/",
+      "bangla_phonetic": "লোকাল",
+      "synonyms": "community; homegrown; native",
+      "antonyms": "general; central; national",
+      "word_family": "local; locals; locally",
+      "collocations": "local time; to hold local government elections",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "major": {
+      "ipa": "/ˈmeɪ.dʒə/",
+      "bangla_phonetic": "মেজর",
+      "synonyms": "better; great; outstanding",
+      "antonyms": "minor",
+      "word_family": "major; majors",
+      "collocations": "passed through major roads and; signal any major political shift; major general",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json; items-2026-12-01.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "national": {
+      "ipa": "/ˈnæʃ.ən.əl/",
+      "bangla_phonetic": "ন্যাশনাল",
+      "synonyms": "domestic; federal; general; home; interior; internal",
+      "antonyms": "local; international",
+      "word_family": "national; nationals; nationally",
+      "collocations": "entering the national parliament in; of the national assembly of",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "potential": {
+      "ipa": "/pəˈten.ʃəl/",
+      "bangla_phonetic": "পোটেনশিয়াল",
+      "synonyms": "likely; possible; prospective; latent",
+      "antonyms": "existent; actual",
+      "word_family": "potential; potentials; potentially",
+      "collocations": "and his potential partners won; than 300 potential entrepreneurs attended",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "prevent": {
+      "ipa": "/prəˈvent/",
+      "bangla_phonetic": "প্রিভেন্ট",
+      "synonyms": "forbid; forestall; keep; preclude",
+      "antonyms": "allow; permit; let",
+      "word_family": "prevent; prevents; prevented; preventing",
+      "collocations": "to prevent the assets; barriers that prevent persons with",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "previous": {
+      "ipa": "/ˈpriː.vi.əs/",
+      "bangla_phonetic": "প্রিভিয়াস",
+      "synonyms": "former; late; old",
+      "antonyms": "No direct antonym",
+      "word_family": "previous; previously",
+      "collocations": "in the previous general election; during the previous 17 years",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "professional": {
+      "ipa": "/prəˈfeʃ.ən.əl/",
+      "bangla_phonetic": "প্রফেশনাল",
+      "synonyms": "expert; master; paid; pro",
+      "antonyms": "amateur; unprofessional; nonprofessional",
+      "word_family": "professional; professionals; professionally",
+      "collocations": "skills and professional preparedness; shared his professional experiences and; his severing professional ties with",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json; items-2026-12-01.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "public": {
+      "ipa": "/ˈpʌb.lɪk/",
+      "bangla_phonetic": "পাবলিক",
+      "synonyms": "common; community; national; open; state",
+      "antonyms": "private",
+      "word_family": "public; publicly",
+      "collocations": "ministry of public administration has; the bangladesh public service commission; by the public service commission",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "rule": {
+      "ipa": "/ruːl/",
+      "bangla_phonetic": "রুল",
+      "synonyms": "convention; decree; formula; pattern",
+      "antonyms": "No direct antonym",
+      "word_family": "rule; rules",
+      "collocations": "rule of law; rule 5(2) of",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "special": {
+      "ipa": "/ˈspeʃ.əl/",
+      "bangla_phonetic": "স্পেশাল",
+      "synonyms": "especial; exceptional; extra; extraordinary; limited; particular",
+      "antonyms": "No direct antonym",
+      "word_family": "special; specials; specially",
+      "collocations": "special branch; present as special guest; attended as special guest, while",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "private": {
+      "ipa": "/ˈpraɪ.vət/",
+      "bangla_phonetic": "প্রাইভেট",
+      "synonyms": "confidential; individual; personal; secret; secluded",
+      "antonyms": "public",
+      "word_family": "private; privately",
+      "collocations": "public and private banks are; public and private universities, underscoring; government and private secondary schools",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json; items-2026-12-02.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "general": {
+      "ipa": "/ˈdʒen.ər.əl/",
+      "bangla_phonetic": "জেনারেল",
+      "synonyms": "broad; generic; typical",
+      "antonyms": "particular; specific; local",
+      "word_family": "general; generally",
+      "collocations": "the previous general election in; inspector general of police",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    },
+    "treatment": {
+      "ipa": "/ˈtriːt.mənt/",
+      "bangla_phonetic": "ট্রিটমেন্ট",
+      "synonyms": "handling",
+      "antonyms": "No direct antonym",
+      "word_family": "treatment; treatments",
+      "collocations": "to specialised treatment under the; for advanced treatment; expand specialised treatment for neurological",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-03 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json); hand-checked 2026-12-03 (phonetic, synonyms, collocations corrected)"
+    }
+  },
+  "phrases": {}
+}

@@ -1,0 +1,14 @@
+{
+  "words": {
+    "seized": {
+      "ipa": "/siːzd/",
+      "bangla_phonetic": "সীজড",
+      "synonyms": "confiscate; commandeer; grasp; grip",
+      "antonyms": "No direct antonym",
+      "word_family": "seize; seizure; seizing",
+      "collocations": "worth tk48.38cr seized at dhaka; officials have seized 29.5kg of; gold paste seized in bangladesh",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked 2026-12-03 (phonetic fixed, arrogate/clasp dropped as wrong/weak sense, word family completed); collocations are verbatim windows from recent kept stories (items-2026-12-03.json)"
+    }
+  },
+  "phrases": {}
+}

@@ -1,0 +1,148 @@
+{
+ "words": {
+  "aviation": {
+   "ipa": "/eɪviˈeɪʃən/",
+   "bangla_phonetic": "এভিয়েশন",
+   "synonyms": "air travel",
+   "antonyms": "No direct antonym",
+   "word_family": "aviation",
+   "collocations": "civil aviation and tourism; country's major aviation infrastructure project",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-10.json)"
+  },
+  "terminal": {
+   "ipa": "/ˈtɚmɪnəl/",
+   "bangla_phonetic": "টার্মিনাল",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "terminal; terminals; terminally",
+   "collocations": "mooring container terminal; chittagong container terminal; sea gateway terminal",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json)",
+   "enrichment_gap": "no usable synonyms from Free Dictionary API / Datamuse (returned synonyms were for a different sense and were dropped in hand-check)"
+  },
+  "conservation": {
+   "ipa": "/ˌkɑnsə(ɹ)ˈveɪʃən/",
+   "bangla_phonetic": "কনসারভেশন",
+   "synonyms": "preservation; conservancy",
+   "antonyms": "No direct antonym",
+   "word_family": "conservation; conservations",
+   "collocations": "capital conservation buffer; wildlife conservation; conservation and management",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-16.json)"
+  },
+  "gazette": {
+   "ipa": "/ɡəˈzɛt/",
+   "bangla_phonetic": "গেজেট",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "gazette; gazettes; gazetting; gazetted",
+   "collocations": "gazette notification; bangladesh gazette",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-10.json; items-2026-12-16.json)",
+   "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse"
+  },
+  "hostage": {
+   "ipa": "/ˈhɒstɪdʒ/",
+   "bangla_phonetic": "হস্টেজ",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "hostage; hostages",
+   "collocations": "people hostage; took 251 hostage; taken hostage",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-16.json)",
+   "enrichment_gap": "no usable synonyms from Free Dictionary API / Datamuse (returned synonyms were for a different sense and were dropped in hand-check)"
+  },
+  "machinery": {
+   "ipa": "/məˈʃiːnəɹi/",
+   "bangla_phonetic": "মেশিনারি",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "machinery; machineries",
+   "collocations": "capital machinery imports; machinery and equipment; install machinery",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-16.json)",
+   "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse"
+  },
+  "migration": {
+   "ipa": "/maɪˈɡɹeɪʃ(ə)n/",
+   "bangla_phonetic": "মাইগ্রেশন",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "migration; migrations",
+   "collocations": "un migration network; migration loans",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-10.json)",
+   "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse"
+  },
+  "optimism": {
+   "ipa": "/ˈɒptɪmɪzəm/",
+   "bangla_phonetic": "অপ্টিমিজম",
+   "synonyms": "",
+   "antonyms": "pessimism",
+   "word_family": "optimism; optimisms",
+   "collocations": "investor optimism; expressed optimism that",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-16.json)",
+   "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse"
+  },
+  "terrorism": {
+   "ipa": "/ˈtɛɹəɹɪzəm/",
+   "bangla_phonetic": "টেররিজম",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "terrorism; terrorisms",
+   "collocations": "forms of terrorism; terrorism and violence",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-16.json)",
+   "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse"
+  },
+  "tolerance": {
+   "ipa": "/ˈtɒləɹəns/",
+   "bangla_phonetic": "টলারান্স",
+   "synonyms": "permissiveness",
+   "antonyms": "intolerance; unpermissiveness",
+   "word_family": "tolerance; tolerances",
+   "collocations": "zero tolerance policy",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-16.json)"
+  },
+  "venture": {
+   "ipa": "/ˈvɛn.t͡ʃə/",
+   "bangla_phonetic": "ভেঞ্চার",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "venture; ventures; venturing; ventured",
+   "collocations": "joint venture partners; joint venture agreements",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-16.json)",
+   "enrichment_gap": "no usable synonyms from Free Dictionary API / Datamuse (returned synonyms were for a different sense and were dropped in hand-check)"
+  },
+  "acquisition": {
+   "ipa": "/æ.kwɪ.ˈzɪ.ʃən/",
+   "bangla_phonetic": "অ্যাকুইজিশন",
+   "synonyms": "accession; procurement",
+   "antonyms": "No direct antonym",
+   "word_family": "acquisition; acquisitions",
+   "collocations": "acquisition of modexus; largest overseas acquisition",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-10.json)"
+  },
+  "concession": {
+   "ipa": "/kənˈsɛʃən/",
+   "bangla_phonetic": "কনসেশন",
+   "synonyms": "franchise",
+   "antonyms": "No direct antonym",
+   "word_family": "concession; concessions",
+   "collocations": "15-year concession agreement; under the concession agreement",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-10.json; items-2026-12-16.json)"
+  },
+  "disrupt": {
+   "ipa": "/dɪsˈɹʌpt/",
+   "bangla_phonetic": "ডিসরাপ্ট",
+   "synonyms": "interrupt; break up",
+   "antonyms": "No direct antonym",
+   "word_family": "disrupt; disrupts; disrupted; disrupting",
+   "collocations": "could disrupt ldc economies; could disrupt otp verification; could disrupt mfs services",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-10.json; items-2026-12-16.json)"
+  },
+  "violation": {
+   "ipa": "/ˌvaɪəˈleɪʃən/",
+   "bangla_phonetic": "ভায়োলেশন",
+   "synonyms": "transgression",
+   "antonyms": "No direct antonym",
+   "word_family": "violation; violations",
+   "collocations": "in violation of",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-17 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-16.json)"
+  }
+ },
+ "phrases": {}
+}

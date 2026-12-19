@@ -1,0 +1,143 @@
+{
+ "words": {
+  "social": {
+   "ipa": "/ˈsəʊ.ʃəl/",
+   "bangla_phonetic": "সোশ্যাল",
+   "synonyms": "cultural; friendly; gregarious; interpersonal",
+   "antonyms": "unsocial",
+   "word_family": "social; socially",
+   "collocations": "has dismissed social media claims; on the social media site",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "information": {
+   "ipa": "/ˌɪn.fəˈmeɪ.ʃən/",
+   "bangla_phonetic": "ইনফরমেশন",
+   "synonyms": "data; info",
+   "antonyms": "No direct antonym",
+   "word_family": "information",
+   "collocations": "telecommunications and information technology; aiub organises information fair 2026",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "role": {
+   "ipa": "/ˈrəʊl/",
+   "bangla_phonetic": "রোল",
+   "synonyms": "character; function; office; part; persona; purpose",
+   "antonyms": "No direct antonym",
+   "word_family": "role; roles",
+   "collocations": "khaleda zia's role in expanding; an important role in supporting; a significant role in advancing",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "include": {
+   "ipa": "/ɪnˈkluːd/",
+   "bangla_phonetic": "ইনক্লুড",
+   "synonyms": "admit; let in",
+   "antonyms": "omit; exclude; leave out",
+   "word_family": "include; includes; including; included",
+   "collocations": "other signatories include microsoft",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "control": {
+   "ipa": "/kənˈtrəʊl/",
+   "bangla_phonetic": "কন্ট্রোল",
+   "synonyms": "manage; rule",
+   "antonyms": "unrestraint",
+   "word_family": "control; controls",
+   "collocations": "blaze under control; on measles control and prevention; give democrats control of congress",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json; items-2026-12-05.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "officer": {
+   "ipa": "/ˈɒf.ɪ.sə/",
+   "bangla_phonetic": "অফিসার",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "officer; officers",
+   "collocations": "chief revenue officer; chief financial officer",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)",
+   "enrichment_gap": "no sense-correct synonyms from Free Dictionary API / Datamuse (noun sense, a person in authority; both sources list only verb senses: conduct; direct; manage)"
+  },
+  "various": {
+   "ipa": "/ˈveə.ri.əs/",
+   "bangla_phonetic": "ভেরিয়াস",
+   "synonyms": "diverse; manifold; miscellaneous; multifarious; sundry",
+   "antonyms": "No direct antonym",
+   "word_family": "various; variously",
+   "collocations": "highlighted its various investment activities; total for various violations",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "independence": {
+   "ipa": "/ˌɪn.dɪˈpen.dəns/",
+   "bangla_phonetic": "ইনডিপেনডেন্স",
+   "synonyms": "independency",
+   "antonyms": "No direct antonym",
+   "word_family": "independence",
+   "collocations": "economic independence; victory of independence; declaration of independence",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "request": {
+   "ipa": "/rɪˈkwest/",
+   "bangla_phonetic": "রিকোয়েস্ট",
+   "synonyms": "asking; demand; petition",
+   "antonyms": "No direct antonym",
+   "word_family": "request; requests; requested; requesting",
+   "collocations": "to a request for comment",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "position": {
+   "ipa": "/pəˈzɪʃ.ən/",
+   "bangla_phonetic": "পজিশন",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "position; positions; positioned; positioning",
+   "collocations": "in the position he has; its previous position of demanding",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)",
+   "enrichment_gap": "no usable synonyms from Free Dictionary API / Datamuse (both sources list only stead; stell)"
+  },
+  "community": {
+   "ipa": "/kəˈmjuː.nə.ti/",
+   "bangla_phonetic": "কমিউনিটি",
+   "synonyms": "public; residential area; residential district",
+   "antonyms": "No direct antonym",
+   "word_family": "community; communities",
+   "collocations": "recruit 100,000 community health; to recruit community health",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "protect": {
+   "ipa": "/prəˈtekt/",
+   "bangla_phonetic": "প্রটেক্ট",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "protect; protects; protected; protecting",
+   "collocations": "rights to protect climate-displaced people's; working to protect bangladesh's interests",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json; items-2026-12-05.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)",
+   "enrichment_gap": "no usable synonyms from Free Dictionary API / Datamuse (both sources list only bergh; beshield)"
+  },
+  "allow": {
+   "ipa": "/əˈlaʊ/",
+   "bangla_phonetic": "অ্যালাউ",
+   "synonyms": "admit; concede; let",
+   "antonyms": "refuse; prevent; deny; forbid; proscribe",
+   "word_family": "allow; allows; allowed; allowing",
+   "collocations": "legislation would allow india; provision would allow survivors",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "awareness": {
+   "ipa": "/əˈweə.nəs/",
+   "bangla_phonetic": "অ্যাওয়ারনেস",
+   "synonyms": "consciousness; knowledge; wakefulness",
+   "antonyms": "No direct antonym",
+   "word_family": "awareness",
+   "collocations": "to raise awareness of rti",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "diplomatic": {
+   "ipa": "/ˌdɪp.ləˈmæt.ɪk/",
+   "bangla_phonetic": "ডিপ্লোম্যাটিক",
+   "synonyms": "diplomatical; politic; statesmanlike; statesmanly",
+   "antonyms": "undiplomatic",
+   "word_family": "diplomatic",
+   "collocations": "china froze diplomatic relations with; anniversary of diplomatic relations",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-05 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-03.json); hand-checked 2026-12-05 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  }
+ },
+ "phrases": {}
+}

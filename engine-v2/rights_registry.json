@@ -1,0 +1,1755 @@
+{
+  "schema_version": 1,
+  "note": "Rights registry skeleton. These records are NOT licences and claim no permission: every host below has no permission on record. A future approved record must name the actual licence/agreement in basis. Hosts not listed have no record and evaluate fail-closed (denied).",
+  "generated_from": "engine-v2/tools/check_routes.py ROUTES (wired routes + Bing discovery hosts), 2026-12-19",
+  "records": [
+    {
+      "host": "bangladeshpost.net",
+      "name": "Bangladesh Post",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "banglatribune.com",
+      "name": "Bangla Tribune",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "bdnews24.com",
+      "name": "bdnews24",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "bssnews.net",
+      "name": "BSS",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "daily-sun.com",
+      "name": "Daily Sun",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "dailyasianage.com",
+      "name": "The Asian Age",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "dailyinqilab.com",
+      "name": "Inqilab",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "dailynayadiganta.com",
+      "name": "Naya Diganta",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "deshrupantor.com",
+      "name": "Desh Rupantor",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "dhakapost.com",
+      "name": "Dhaka Post",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "dhakatribune.com",
+      "name": "Dhaka Tribune",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "en.ittefaq.com.bd",
+      "name": "Ittefaq English",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "en.prothomalo.com",
+      "name": "Prothom Alo English",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "ittefaq.com.bd",
+      "name": "Ittefaq",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "jagonews24.com",
+      "name": "Jago News 24",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "kalbela.com",
+      "name": "Kalbela",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "newagebd.net",
+      "name": "New Age",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "newsbangla24.com",
+      "name": "NewsBangla24",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "observerbd.com",
+      "name": "The Daily Observer",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "rtvonline.com",
+      "name": "RTV Online",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "samakal.com",
+      "name": "Samakal",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "sarabangla.net",
+      "name": "Sarabangla",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "shomoyeralo.com",
+      "name": "Shomoyer Alo",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "tbsnews.net",
+      "name": "The Business Standard",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "thebangladeshtoday.com",
+      "name": "The Bangladesh Today",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "thedailystar.net",
+      "name": "The Daily Star",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "thefinancialexpress.com.bd",
+      "name": "The Financial Express",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "unb.com.bd",
+      "name": "UNB",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.ajkerpatrika.com",
+      "name": "Ajker Patrika",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.banglatribune.com",
+      "name": "Bangla Tribune",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.bd-pratidin.com",
+      "name": "Bangladesh Pratidin",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.bing.com",
+      "name": "Bing News (discovery layer)",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.bonikbarta.net",
+      "name": "Bonik Barta",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.bssnews.net",
+      "name": "BSS",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.daily-bangladesh.com",
+      "name": "Daily Bangladesh",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.dailyamardesh.com",
+      "name": "Amar Desh",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.dainikazadi.net",
+      "name": "Daily Azadi",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.dhakatribune.com",
+      "name": "Dhaka Tribune",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.jagonews24.com",
+      "name": "Jago News 24",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.jugantor.com",
+      "name": "Jugantor",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.kalerkantho.com",
+      "name": "Kaler Kantho",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.newagebd.net",
+      "name": "New Age",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.prothomalo.com",
+      "name": "Prothom Alo Bangla",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.sonalisangbad.com",
+      "name": "Sonali Sangbad",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.tbsnews.net",
+      "name": "The Business Standard",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    },
+    {
+      "host": "www.thedailystar.net",
+      "name": "The Daily Star",
+      "status": "no_permission_on_record",
+      "basis": "none -- no licence or publisher permission on record; edition carries own summaries with attribution and direct source links",
+      "reviewed_at": "2026-12-19T00:39:32+06:00",
+      "operations": {
+        "discovery": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "metadata": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "excerpt_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "full_text_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "translation": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "image_storage": {
+          "allowed": false,
+          "status": "not_approved"
+        },
+        "republication": {
+          "allowed": false,
+          "status": "not_approved"
+        }
+      },
+      "notes": "Route health in SOURCES.md is technical reachability only, never permission. Record created 2026-12-19 as a fail-closed skeleton; not enforced in the collector (enforcement is Rudro's decision)."
+    }
+  ]
+}

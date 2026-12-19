@@ -1,0 +1,80 @@
+{
+  "words": {},
+  "phrases": {
+    "far right": {
+      "collocations": "polls with far right in sight; expected to rule with far right; and the far right ended prime",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-30.json; items-2026-12-01.json)",
+      "usage": "News; politics reporting"
+    },
+    "deputy commissioner": {
+      "collocations": "metropolitan police deputy commissioner (media) afzal; bogura deputy commissioner and district magistrate; by rajshahi deputy commissioner kazi shahidul",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-29.json)",
+      "usage": "News; government reporting"
+    },
+    "capital restructuring": {
+      "collocations": "for bank capital restructuring in a; share purchases for capital restructuring in listed; ensure that capital restructuring initiatives approved",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-29.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "msme financing": {
+      "collocations": "workshop on msme financing challenges bangladesh; gap in msme financing in bangladesh; on the msme financing gap in",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-30.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "executive committee": {
+      "collocations": "newly elected executive committee for the; the 20th executive committee election 2026; executive committee chairman md anwarul haque",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-29.json)",
+      "usage": "News reporting"
+    },
+    "family welfare": {
+      "collocations": "health and family welfare ma muhit; health and family welfare , according; health and family welfare minister sardar",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json)",
+      "usage": "News; health reporting"
+    },
+    "parliamentary election": {
+      "collocations": "the 13th parliamentary election , he; by the next parliamentary election , due; the next parliamentary election , due in",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json)",
+      "usage": "News; politics reporting"
+    },
+    "land management": {
+      "collocations": "complexities in land management the minister; under the land management automation project; and citizen-friendly land management system, he",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-29.json)",
+      "usage": "News; government reporting"
+    },
+    "inclusive banking": {
+      "collocations": "training on disability-inclusive banking; attitudinal barriers: inclusive banking for persons; on disability-inclusive banking prime bank",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-30.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "computer science": {
+      "collocations": "department of computer science and engineering; departments of computer science and engineering; faculty of computer science and artificial",
+      "provenance": "auto-drafted 2026-12-02 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-12-01.json)",
+      "usage": "News reporting"
+    },
+    "written examination": {
+      "collocations": "and the written examination was held; thereafter, the written examination was held in; declared eligible for the written examination",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-12-01.json)",
+      "usage": "News reporting"
+    },
+    "member of parliament": {
+      "collocations": "alam majnu, member of parliament for feni-1; a former member of parliament , seeking",
+      "provenance": "auto-drafted 2026-12-02 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-12-01.json)",
+      "usage": "News; politics reporting"
+    },
+    "city corporation": {
+      "collocations": "of chattogram city corporation , attended; included bogura city corporation administrator mr; tax and city corporation holding tax",
+      "provenance": "auto-drafted 2026-12-02 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json; items-2026-12-01.json)",
+      "usage": "News reporting"
+    },
+    "essential commodities": {
+      "collocations": "to boost trade in essential commodities; supply of essential commodities , ensuring; supply of essential commodities . trading",
+      "provenance": "hand-checked 2026-12-02 (collocation windows + usage labels corrected from real quotes); collocations are verbatim windows from recent kept stories (items-2026-11-30.json; items-2026-12-01.json)",
+      "usage": "News reporting"
+    },
+    "vice-chairman": {
+      "collocations": "present were vice-chairman a s; ncc bank vice-chairman abdus salam; important goal. vice-chairman abdus salam",
+      "provenance": "auto-drafted 2026-12-02 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json)",
+      "usage": "News reporting"
+    }
+  }
+}

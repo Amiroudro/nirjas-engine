@@ -1,0 +1,80 @@
+{
+  "words": {},
+  "phrases": {
+    "loan recovery": {
+      "collocations": "assigns additional loan recovery duties to; assigned additional loan recovery responsibilities, according; up default loan recovery bangladesh bank",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-12-01.json)",
+      "usage": "News reporting"
+    },
+    "banking sector": {
+      "collocations": "runaway costs banking sector losses, stubborn; of 2026. banking sector losses, stubborn; profit the banking sector dealt the",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "civil service": {
+      "collocations": "50th bangladesh civil service (bcs) candidates; th bangladesh civil service (bcs) candidates; to various civil service cadres based",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json)",
+      "usage": "News reporting"
+    },
+    "public service commission": {
+      "collocations": "given the public service commission (psc) a; given the public service commission; the bangladesh public service commission (psc), to",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json)",
+      "usage": "News; government reporting"
+    },
+    "data security": {
+      "collocations": "privacy and data security amid the; privacy and data security in the; privacy and data security risks across",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-12-01.json)",
+      "usage": "News reporting"
+    },
+    "digital privacy": {
+      "collocations": "seminar on digital privacy and data; awareness of digital privacy and data; data protection, digital privacy and the",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-12-01.json)",
+      "usage": "News reporting"
+    },
+    "cancer screening": {
+      "collocations": "importance of cancer screening , early; national breast cancer screening guideline for; a breast cancer screening programme in",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json)",
+      "usage": "News reporting"
+    },
+    "general secretary": {
+      "collocations": "patwary as general secretary , according; was elected general secretary with 286; was elected general secretary with votes",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json)",
+      "usage": "News reporting"
+    },
+    "public administration": {
+      "collocations": "ministry of public administration has published; their the public administration ministry has; bcs) examinations. public administration ministry has",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-30.json)",
+      "usage": "News reporting"
+    },
+    "letter of credit": {
+      "collocations": "of local letter of credit (lc) messages; profits.” a letter of credit (lc) is",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-12-01.json)",
+      "usage": "News reporting"
+    },
+    "risk management": {
+      "collocations": "on strengthening risk management in banking; bank's board risk management committee, attended; on evolving risk management framework mercantile",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json)",
+      "usage": "News reporting"
+    },
+    "classified loan": {
+      "collocations": "mounting classified loans; due to mounting classified loans",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json); extractor missed it because the phrase ends the sentence, hand-fixed from the quote",
+      "usage": "News reporting"
+    },
+    "securities and exchange commission": {
+      "collocations": "the bangladesh securities and exchange commission (prohibition of; the bangladesh securities and exchange commission (bsec) has; banks. bangladesh securities and exchange commission (bsec) has",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json)",
+      "usage": "News; legal and banking reporting"
+    },
+    "medical college": {
+      "collocations": "of chattogram medical college hospital and; and dhaka medical college hospital within; at dhaka medical college hospital (dmch",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-30.json; items-2026-12-01.json)",
+      "usage": "News reporting"
+    },
+    "trade deal": {
+      "collocations": "signs 5-year trade deal with pakistan; signs year trade deal with pakistan; if a trade deal is finalised",
+      "provenance": "auto-drafted 2026-12-01 -- hand-checked 2026-12-01; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json; items-2026-12-01.json)",
+      "usage": "News; economy and trade reporting"
+    }
+  }
+}

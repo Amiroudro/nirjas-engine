@@ -1,0 +1,96 @@
+{
+  "phrases": {},
+  "words": {
+    "director": {
+      "antonyms": "No direct antonym",
+      "bangla_phonetic": "ডিরেক্টর",
+      "collocations": "hospital director brigadier general; deputy director for sylhet; director of caritas bangladesh",
+      "ipa": "/dɪˈrek.tə/",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04, hand-checked 2026-12-04; collocations are verbatim windows from recent kept stories (items-2026-12-04.json)",
+      "synonyms": "manager",
+      "word_family": "director; directors"
+    },
+    "division": {
+      "antonyms": "No direct antonym",
+      "bangla_phonetic": "ডিভিশন",
+      "collocations": "deputy director for sylhet division; cabinet division notification dated; high court division had not",
+      "ipa": "/dɪˈvɪʒ.ən/",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04, hand-checked 2026-12-04; collocations are verbatim windows from recent kept stories (items-2026-12-04.json)",
+      "synonyms": "part; section; subdivision",
+      "word_family": "division; divisions"
+    },
+    "emergency": {
+      "antonyms": "No direct antonym",
+      "bangla_phonetic": "ইমার্জেন্সি",
+      "collocations": "emergency powers and recognition; at an emergency general meeting",
+      "ipa": "/ɪˈmɜː.dʒən.si/",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04, hand-checked 2026-12-04; collocations are verbatim windows from recent kept stories (items-2026-12-04.json)",
+      "synonyms": "exigency",
+      "word_family": "emergency; emergencies"
+    },
+    "former": {
+      "antonyms": "latter",
+      "bangla_phonetic": "ফরমার",
+      "collocations": "current and former internationals demand; went to former icc judge; epstein's former personal lawyer",
+      "ipa": "/ˈfɔː.mə/",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04, hand-checked 2026-12-04; collocations are verbatim windows from recent kept stories (items-2026-12-04.json)",
+      "synonyms": "erstwhile; previous; sometime",
+      "word_family": "former; formerly"
+    },
+    "grant": {
+      "antonyms": "No direct antonym",
+      "bangla_phonetic": "গ্র্যান্ট",
+      "collocations": "$50 million grant from the; world bank grant",
+      "ipa": "/ɡrɑːnt/",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04, hand-checked 2026-12-04; collocations are verbatim windows from recent kept stories (items-2026-12-04.json)",
+      "synonyms": "award",
+      "word_family": "grant; grants; granted; granting"
+    },
+    "package": {
+      "antonyms": "No direct antonym",
+      "bangla_phonetic": "প্যাকেজ",
+      "collocations": "contentious three-bill package, approved by the lower house; $350mn adb package to support; package comprises a $300 million",
+      "ipa": "/ˈpæk.ɪdʒ/",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04, hand-checked 2026-12-04; collocations are verbatim windows from recent kept stories (items-2026-12-04.json); 1 collocation window corrected 2026-12-08 (non-verbatim artefact -> clean verbatim window)",
+      "synonyms": "bundle",
+      "word_family": "package; packages; packaging; packaged"
+    },
+    "population": {
+      "antonyms": "No direct antonym",
+      "bangla_phonetic": "পপুলেশন",
+      "collocations": "essential to reflect population changes; when the population was 548",
+      "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse",
+      "ipa": "/ˌpɒp.jʊˈleɪ.ʃən/",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04, hand-checked 2026-12-04; collocations are verbatim windows from recent kept stories (items-2026-12-04.json); 1 collocation window corrected 2026-12-08 (non-verbatim artefact -> clean verbatim window)",
+      "synonyms": "",
+      "word_family": "population; populations"
+    },
+    "primary": {
+      "antonyms": "secondary",
+      "bangla_phonetic": "প্রাইমারি",
+      "collocations": "60,000 government primary school teachers; strengthen primary healthcare and nutrition; 60,000 primary teachers, while strengthening management skills",
+      "ipa": "/ˈpraɪ.mə.ri/",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04, hand-checked 2026-12-04; collocations are verbatim windows from recent kept stories (items-2026-12-04.json); 1 collocation window corrected 2026-12-08 (non-verbatim artefact -> clean verbatim window)",
+      "synonyms": "basic; chief; elementary",
+      "word_family": "primary; primaries"
+    },
+    "quality": {
+      "antonyms": "No direct antonym",
+      "bangla_phonetic": "কোয়ালিটি",
+      "collocations": "equitable access to quality, modern and inclusive education; quality primary healthcare for every; improve the quality of primary",
+      "ipa": "/ˈkwɒl.ɪ.ti/",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04, hand-checked 2026-12-04; collocations are verbatim windows from recent kept stories (items-2026-12-04.json); 1 collocation window corrected 2026-12-08 (non-verbatim artefact -> clean verbatim window)",
+      "synonyms": "calibre; character",
+      "word_family": "quality; qualities"
+    },
+    "training": {
+      "antonyms": "No direct antonym",
+      "bangla_phonetic": "ট্রেনিং",
+      "collocations": "women receiving training in home-based; arrange needs-based training for displaced; professional development training",
+      "ipa": "/ˈtreɪ.nɪŋ/",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04, hand-checked 2026-12-04; collocations are verbatim windows from recent kept stories (items-2026-12-04.json)",
+      "synonyms": "education; preparation",
+      "word_family": "training; trainings"
+    }
+  }
+}

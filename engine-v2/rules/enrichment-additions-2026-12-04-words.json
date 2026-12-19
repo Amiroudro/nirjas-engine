@@ -1,0 +1,142 @@
+{
+ "words": {
+  "department": {
+   "ipa": "/dɪˈpɑːt.mənt/",
+   "bangla_phonetic": "ডিপার্টমেন্ট",
+   "synonyms": "section; ministry",
+   "antonyms": "No direct antonym",
+   "word_family": "department; departments",
+   "collocations": "the department of social services; and policy department in june; within the football department would be",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "ministry": {
+   "ipa": "/ˈmɪn.ɪ.stri/",
+   "bangla_phonetic": "মিনিস্ট্রি",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "ministry; ministries",
+   "collocations": "a separate ministry of agriculture; religious affairs ministry sources; ministry of foreign affairs",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)",
+   "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse"
+  },
+  "business": {
+   "ipa": "/ˈbɪz.nəs/",
+   "bangla_phonetic": "বিজনেস",
+   "synonyms": "business concern; business enterprise; commercial enterprise",
+   "antonyms": "No direct antonym",
+   "word_family": "business; businesses",
+   "collocations": "feature a business forum where; and promote business partnerships, it; expansion of business operations across",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "approval": {
+   "ipa": "/əˈpruː.vəl/",
+   "bangla_phonetic": "অ্যাপ্রুভাল",
+   "synonyms": "approbation; blessing; commendation; sanction",
+   "antonyms": "disapproval",
+   "word_family": "approval; approvals",
+   "collocations": "gave final approval to the; final in-principle approval to the",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "association": {
+   "ipa": "/əˌsəʊ.siˈeɪ.ʃən/",
+   "bangla_phonetic": "অ্যাসোসিয়েশন",
+   "synonyms": "affiliation; connection",
+   "antonyms": "No direct antonym",
+   "word_family": "association; associations",
+   "collocations": "the cricket association of nepal; american alumni association is a; american alumni association (aaa) has",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "application": {
+   "ipa": "/ˌæp.lɪˈkeɪ.ʃən/",
+   "bangla_phonetic": "অ্যাপ্লিকেশন",
+   "synonyms": "",
+   "antonyms": "No direct antonym",
+   "word_family": "application; applications",
+   "collocations": "following an application by the; entrepreneur programme application deadline to",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)",
+   "enrichment_gap": "no sense-correct synonyms from Free Dictionary API / Datamuse (request sense; both sources list only the computing sense: app; program; software)"
+  },
+  "constitution": {
+   "ipa": "/ˌkɒn.stɪˈtjuː.ʃən/",
+   "bangla_phonetic": "কনস্টিটিউশন",
+   "synonyms": "fundamental law; organic law",
+   "antonyms": "No direct antonym",
+   "word_family": "constitution; constitutions",
+   "collocations": "of the constitution allows the; the constitution (132nd amendment) bill; amend its constitution in accordance",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "leadership": {
+   "ipa": "/ˈliː.də.ʃɪp/",
+   "bangla_phonetic": "লিডারশিপ",
+   "synonyms": "leading",
+   "antonyms": "No direct antonym",
+   "word_family": "leadership",
+   "collocations": "marketing, brand leadership and portfolio; the fletcher leadership program for; developing military leadership, professional knowledge",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "culinary": {
+   "ipa": "/ˈkʌl.ɪ.nə.ri/",
+   "bangla_phonetic": "কুলিনারি",
+   "synonyms": "cooking",
+   "antonyms": "No direct antonym",
+   "word_family": "culinary",
+   "collocations": "celebrate bangladeshi culinary and cultural",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "legal": {
+   "ipa": "/ˈliː.ɡəl/",
+   "bangla_phonetic": "লিগ্যাল",
+   "synonyms": "judicial; lawful; legitimate; statutory; valid",
+   "antonyms": "illegal",
+   "word_family": "legal; legally",
+   "collocations": "to promote legal research; sent a legal notice on; election-related legal disputes",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "joint": {
+   "ipa": "/dʒɔɪnt/",
+   "bangla_phonetic": "জয়েন্ট",
+   "synonyms": "combined; concerted; cooperative; mutual; shared",
+   "antonyms": "separate",
+   "word_family": "joint; jointly",
+   "collocations": "attends a joint press conference; requested a joint meeting with; joint press statement with",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "effective": {
+   "ipa": "/ɪˈfek.tɪv/",
+   "bangla_phonetic": "ইফেক্টিভ",
+   "synonyms": "effectual; efficacious; efficient; operative",
+   "antonyms": "ineffective; ineffectual",
+   "word_family": "effective; effectively; effectiveness",
+   "collocations": "speedy and effective trials of; commercial director, effective november 2026; grade-1 rank, effective from the",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "central": {
+   "ipa": "/ˈsen.trəl/",
+   "bangla_phonetic": "সেন্ট্রাল",
+   "synonyms": "dominant; main; principal",
+   "antonyms": "peripheral; local",
+   "word_family": "central; centrally",
+   "collocations": "right into central government for; the central bank's foreign exchange reserves; central executive council",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "receive": {
+   "ipa": "/rɪˈsiːv/",
+   "bangla_phonetic": "রিসিভ",
+   "synonyms": "get; have; obtain",
+   "antonyms": "No direct antonym",
+   "word_family": "receive; receives; receiving; received",
+   "collocations": "will also receive a grant; bangladesh could receive a further; plaza outlets receive a protection",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  },
+  "develop": {
+   "ipa": "/dɪˈvel.əp/",
+   "bangla_phonetic": "ডেভেলপ",
+   "synonyms": "evolve; grow; modernise",
+   "antonyms": "No direct antonym",
+   "word_family": "develop; develops; developed; developing; development",
+   "collocations": "aims to develop women leaders; young people develop in-demand skills; partners to develop research-driven financing",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-04 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-01.json; items-2026-12-02.json; items-2026-12-03.json); hand-checked 2026-12-04 (phonetic, IPA, synonyms, word family, collocations corrected)"
+  }
+ },
+ "phrases": {}
+}

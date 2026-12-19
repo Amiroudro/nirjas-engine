@@ -1,0 +1,279 @@
+{
+  "words": {
+    "proposal": {
+      "ipa": "/prəˈpəʊ.zəl/",
+      "bangla_phonetic": "প্রোপোজাল",
+      "synonyms": "proffer; tender; overture",
+      "antonyms": "No direct antonym",
+      "word_family": "proposal; proposals",
+      "collocations": "over how the proposal had been handled; approved a proposal on Wednesday to force the release; The committee also approved a proposal to buy one cargo",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)"
+    },
+    "institute": {
+      "ipa": "/ˈɪn.stɪ.tjuːt/",
+      "bangla_phonetic": "ইনস্টিটিউট",
+      "synonyms": "institution; academy",
+      "antonyms": "No direct antonym",
+      "word_family": "institute; institutes",
+      "collocations": "Norwegian Nobel Institute constitutes the secretariat; Global Einstein Institute Dhaka stresses equal opportunities; Global Einstein Institute Dhaka marked International and National Disability Day 2026",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "creative": {
+      "ipa": "/kriˈeɪ.tɪv/",
+      "bangla_phonetic": "ক্রিয়েটিভ",
+      "synonyms": "inventive; original",
+      "antonyms": "uncreative",
+      "word_family": "creative; creatively",
+      "collocations": "exhibition featuring creative interpretations of; a showcase of fashion and creative expression; school of creative design and",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)"
+    },
+    "practical": {
+      "ipa": "/ˈpræk.tɪ.kəl/",
+      "bangla_phonetic": "প্র্যাকটিক্যাল",
+      "synonyms": "applied; functional; realistic",
+      "antonyms": "impractical",
+      "word_family": "practical; practicals; practically",
+      "collocations": "research-based and practical support from; student exchanges, practical training and; gaps in research, practical education and preparation",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "corporate": {
+      "ipa": "/ˈkɔː.pər.ət/",
+      "bangla_phonetic": "কর্পোরেট",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "corporate; corporates; corporately",
+      "collocations": "bring companies’ corporate social responsibility funds into the university; a corporate law adviser and professor; Sonali Bank wins gold at ICMAB Best Corporate Award",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)",
+      "enrichment_gap": "no sense-correct synonyms from Free Dictionary API / Datamuse (both sources list only the 'of a body' senses: bodied; corporal; corporeal; embodied; incarnate)"
+    },
+    "disability": {
+      "ipa": "/ˌdɪs.əˈbɪl.ə.ti/",
+      "bangla_phonetic": "ডিসঅ্যাবিলিটি",
+      "synonyms": "inability; incapacity",
+      "antonyms": "No direct antonym",
+      "word_family": "disability; disabilities",
+      "collocations": "awareness about disability and demonstrate; and national disability day 2026; 28th national disability day with",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)"
+    },
+    "industrial": {
+      "ipa": "/ɪnˈdʌs.tri.əl/",
+      "bangla_phonetic": "ইনডাস্ট্রিয়াল",
+      "synonyms": "manufacturing",
+      "antonyms": "nonindustrial",
+      "word_family": "industrial; industrials; industrially",
+      "collocations": "industrial and commercial activities around the Matarbari deep-sea port; top 10 exporting industrial groups; with private-sector industrial organisations were",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "resolve": {
+      "ipa": "/rɪˈzɒlv/",
+      "bangla_phonetic": "রিজলভ",
+      "synonyms": "solve; settle",
+      "antonyms": "No direct antonym",
+      "word_family": "resolve; resolves; resolving; resolved",
+      "collocations": "help resolve disputes while protecting the dignity; We will explore ways to address and resolve these challenges; million to resolve a class-action",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "ambassador": {
+      "ipa": "/æmˈbæs.ə.də/",
+      "bangla_phonetic": "অ্যামবাসাডর",
+      "synonyms": "envoy; diplomat",
+      "antonyms": "No direct antonym",
+      "word_family": "ambassador; ambassadors",
+      "collocations": "the US ambassador to the United Nations; Danish Ambassador to Bangladesh Christian Brix Møller; European Union ambassador to Bangladesh",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "facility": {
+      "ipa": "/fəˈsɪl.ɪ.ti/",
+      "bangla_phonetic": "ফ্যাসিলিটি",
+      "synonyms": "installation",
+      "antonyms": "No direct antonym",
+      "word_family": "facility; facilities",
+      "collocations": "a joint-venture drone manufacturing facility in Bogura; the facility's soft opening in October 2023; a $60 million credit facility will be created",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "welfare": {
+      "ipa": "/ˈwel.feə/",
+      "bangla_phonetic": "ওয়েলফেয়ার",
+      "synonyms": "wellbeing; social security",
+      "antonyms": "No direct antonym",
+      "word_family": "welfare",
+      "collocations": "Ministry of Health and Family Welfare Joint Secretary; Social Welfare, Agriculture and Religious Affairs; monitoring critical infrastructure and public welfare",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "chamber": {
+      "ipa": "/ˈtʃeɪm.bə/",
+      "bangla_phonetic": "চেম্বার",
+      "synonyms": "hall; assembly",
+      "antonyms": "No direct antonym",
+      "word_family": "chamber; chambers",
+      "collocations": "the Bangladesh-Thailand Chamber of Commerce; a six-member delegation from the Chinese college to the chamber's office; from his chamber in the",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "equity": {
+      "ipa": "/ˈek.wɪ.ti/",
+      "bangla_phonetic": "ইকুইটি",
+      "synonyms": "fairness",
+      "antonyms": "inequity; unfairness",
+      "word_family": "equity; equities",
+      "collocations": "realised and verified new equity investments of at least $1 million; Bangladesh-focused equity fund was",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)"
+    },
+    "protection": {
+      "ipa": "/prəˈtek.ʃən/",
+      "bangla_phonetic": "প্রোটেকশন",
+      "synonyms": "security; safeguarding",
+      "antonyms": "No direct antonym",
+      "word_family": "protection; protections",
+      "collocations": "offers legal protection to LGBTQ people; Consumer Rights Protection Act, and; the safety, protection and access",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "strategic": {
+      "ipa": "/strəˈtiː.dʒɪk/",
+      "bangla_phonetic": "স্ট্র্যাটেজিক",
+      "synonyms": "planned; calculated",
+      "antonyms": "No direct antonym",
+      "word_family": "strategic; strategically",
+      "collocations": "described how strategic investment and public-private cooperation; the country's strategic deterrent since the early years; explained how strategic investments and",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "campaign": {
+      "ipa": "/kæmˈpeɪn/",
+      "bangla_phonetic": "ক্যাম্পেইন",
+      "synonyms": "crusade; drive",
+      "antonyms": "No direct antonym",
+      "word_family": "campaign; campaigns; campaigned; campaigning",
+      "collocations": "an imminent US bombing campaign in Yemen; implemented as an emergency campaign; The campaign will publicise social safety net benefits",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "competitive": {
+      "ipa": "/kəmˈpet.ɪ.tɪv/",
+      "bangla_phonetic": "কম্পিটিটিভ",
+      "synonyms": "aggressive; combative",
+      "antonyms": "noncompetitive",
+      "word_family": "competitive; competitively; competitiveness",
+      "collocations": "and globally competitive green industries; for remaining competitive in the; oversight of competitive sports, including",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "dialogue": {
+      "ipa": "/ˈdaɪ.ə.lɒɡ/",
+      "bangla_phonetic": "ডায়ালগ",
+      "synonyms": "discussion; conversation",
+      "antonyms": "No direct antonym",
+      "word_family": "dialogue; dialogues",
+      "collocations": "attended the dialogue at the; at a dialogue session at; in the dialogue alongside jamaat",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "setback": {
+      "ipa": "/ˈset.bæk/",
+      "bangla_phonetic": "সেটব্যাক",
+      "synonyms": "blow; reversal",
+      "antonyms": "No direct antonym",
+      "word_family": "setback; setbacks",
+      "collocations": "in a setback for caretaker Prime Minister Christopher Luxon; The cancellation is the latest setback in the CPA's efforts; recount in setback for national",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)"
+    },
+    "cancellation": {
+      "ipa": "/ˌkæn.səˈleɪ.ʃən/",
+      "bangla_phonetic": "ক্যানসেলেশন",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "cancellation; cancellations",
+      "collocations": "the potential cancellation of their licences; The cancellation is the latest setback in the CPA's efforts; demanding Sayem's reinstatement and cancellation of the appointment",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)",
+      "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse"
+    },
+    "confederation": {
+      "ipa": "/kənˌfed.əˈreɪ.ʃən/",
+      "bangla_phonetic": "কনফেডারেশন",
+      "synonyms": "alliance; confederacy; federation; league",
+      "antonyms": "No direct antonym",
+      "word_family": "confederation; confederations",
+      "collocations": "global head of green energy export at the Confederation of Danish Industry",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)"
+    },
+    "customs": {
+      "ipa": "/ˈkʌs.təmz/",
+      "bangla_phonetic": "কাস্টমস",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "customs",
+      "collocations": "Customs officials have detected an alleged attempt; around Tk69.18 lakh in customs duties by importing 44.52 tonnes",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)",
+      "enrichment_gap": "no sense-correct synonyms from Free Dictionary API / Datamuse (sources list only the tax senses: custom; customs duty; impost)"
+    },
+    "evade": {
+      "ipa": "/ɪˈveɪd/",
+      "bangla_phonetic": "ইভেইড",
+      "synonyms": "dodge; avoid",
+      "antonyms": "No direct antonym",
+      "word_family": "evade; evades; evading; evaded",
+      "collocations": "to evade around Tk69.18 lakh in customs duties; attempts to evade around Tk 70 lakh in customs duties",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)"
+    },
+    "inclusion": {
+      "ipa": "/ɪnˈkluː.ʒən/",
+      "bangla_phonetic": "ইনক্লুশন",
+      "synonyms": "incorporation",
+      "antonyms": "exclusion",
+      "word_family": "inclusion; inclusions",
+      "collocations": "the circular inclusion and recycling; for disability inclusion remained largely; ensure the inclusion of children",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "presence": {
+      "ipa": "/ˈprez.əns/",
+      "bangla_phonetic": "প্রেজেন্স",
+      "synonyms": "attendance",
+      "antonyms": "absence",
+      "word_family": "presence; presences",
+      "collocations": "in the presence of representatives; the accused's presence today, the; a strong presence in three",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "prospective": {
+      "ipa": "/prəˈspek.tɪv/",
+      "bangla_phonetic": "প্রসপেক্টিভ",
+      "synonyms": "expected; future; likely; potential",
+      "antonyms": "retrospective",
+      "word_family": "prospective; prospectively",
+      "collocations": "with the prospective investor, such; process for prospective organ donors; submit evidence of communication with the prospective investor",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)"
+    },
+    "regulatory": {
+      "ipa": "/ˈreɡ.jə.lə.tri/",
+      "bangla_phonetic": "রেগুলেটরি",
+      "synonyms": "supervisory",
+      "antonyms": "No direct antonym",
+      "word_family": "regulatory",
+      "collocations": "Bangladesh Energy Regulatory Commission Act; Bangladesh Energy Regulatory Commission (BERC; lack dedicated regulatory standards and",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "statistics": {
+      "ipa": "/stəˈtɪs.tɪks/",
+      "bangla_phonetic": "স্ট্যাটিসটিকস",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "statistics",
+      "collocations": "analysing export statistics for the; Bureau of Statistics (BBS), Mahbub; Bureau of Statistics (BBS) surveys",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)",
+      "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse"
+    },
+    "structural": {
+      "ipa": "/ˈstrʌk.tʃər.əl/",
+      "bangla_phonetic": "স্ট্রাকচারাল",
+      "synonyms": "organisational; fundamental",
+      "antonyms": "No direct antonym",
+      "word_family": "structural; structurally",
+      "collocations": "structural reforms, higher; the updated structural macroeconometric model; sector's longstanding structural weaknesses and",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json); no IPA from Free Dictionary API — standard British IPA hand-supplied; synonyms hand-corrected 2026-12-08 (auto-draft gave wrong-sense forms)"
+    },
+    "suspicious": {
+      "ipa": "/səˈspɪʃ.əs/",
+      "bangla_phonetic": "সাসপিশাস",
+      "synonyms": "doubtful; questionable",
+      "antonyms": "No direct antonym",
+      "word_family": "suspicious; suspiciously; suspiciousness",
+      "collocations": "six containers suspicious and sent; marked as suspicious and sent",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-08, hand-checked 2026-12-08; collocations are verbatim windows from recent kept stories (items-2026-12-04/05/06/07.json)"
+    }
+  },
+  "phrases": {}
+}

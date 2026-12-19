@@ -1,0 +1,366 @@
+{
+ "count": 24,
+ "pairs": [
+  {
+   "a": "IMF",
+   "answer": "Berlin",
+   "b": "Washington, D.C.",
+   "c": "Transparency International",
+   "distractors": [
+    "New York",
+    "Geneva",
+    "Paris"
+   ],
+   "id": "analogy-01",
+   "relation": "organisation : headquarters city",
+   "source": "§A (TI \"Berlin-based\", CPI 2024); imf entry (IMF HQ Washington DC)",
+   "stem": "IMF : Washington, D.C. :: Transparency International : ?"
+  },
+  {
+   "a": "Shakespeare",
+   "answer": "Ulysses",
+   "b": "The Merchant of Venice",
+   "c": "James Joyce",
+   "distractors": [
+    "Odyssey",
+    "Hamlet",
+    "Dubliners"
+   ],
+   "id": "analogy-02",
+   "relation": "author : work",
+   "source": "§F word 42 (Shylock); search 2026-12-09 (Joyce, Ulysses 1922)",
+   "stem": "Shakespeare : The Merchant of Venice :: James Joyce : ?"
+  },
+  {
+   "a": "Homer",
+   "answer": "Ulysses",
+   "b": "Odyssey",
+   "c": "James Joyce",
+   "distractors": [
+    "Iliad",
+    "The Merchant of Venice",
+    "Dubliners"
+   ],
+   "id": "analogy-03",
+   "relation": "author : work",
+   "source": "Search 2026-12-09 (Odyssey = Homer; Ulysses = Joyce 1922)",
+   "stem": "Homer : Odyssey :: James Joyce : ?"
+  },
+  {
+   "a": "EPI",
+   "answer": "1983",
+   "b": "1979",
+   "c": "NCTB",
+   "distractors": [
+    "1979",
+    "2004",
+    "1971"
+   ],
+   "id": "analogy-04",
+   "relation": "programme/board : year launched/established",
+   "source": "§C (EPI 7 Apr 1979); §B (NCTB Ordinance 1983)",
+   "stem": "EPI : 1979 :: NCTB : ?"
+  },
+  {
+   "a": "SSC",
+   "answer": "Class XII",
+   "b": "Class X",
+   "c": "HSC",
+   "distractors": [
+    "Class X",
+    "Class V",
+    "Class VIII"
+   ],
+   "id": "analogy-05",
+   "relation": "exam : class at which taken",
+   "source": "§B (SSC end of X, HSC end of XII)",
+   "stem": "SSC : Class X :: HSC : ?"
+  },
+  {
+   "a": "Boro",
+   "answer": "monsoon (rainy) season",
+   "b": "dry season",
+   "c": "Aman",
+   "distractors": [
+    "dry season",
+    "winter",
+    "summer"
+   ],
+   "id": "analogy-06",
+   "relation": "rice crop : season",
+   "source": "§D (Boro dry-season irrigated; Aman monsoon, rain-fed)",
+   "stem": "Boro : dry season :: Aman : ?"
+  },
+  {
+   "a": "DGHS",
+   "answer": "family planning",
+   "b": "health services",
+   "c": "DGFP",
+   "distractors": [
+    "health services",
+    "statistics",
+    "agricultural extension"
+   ],
+   "id": "analogy-07",
+   "relation": "directorate : mandate",
+   "source": "§C (DGHS health; DGFP family planning)",
+   "stem": "DGHS : health services :: DGFP : ?"
+  },
+  {
+   "a": "CPI",
+   "answer": "World Bank",
+   "b": "Transparency International",
+   "c": "WGI",
+   "distractors": [
+    "Transparency International",
+    "IMF",
+    "ADB"
+   ],
+   "id": "analogy-08",
+   "relation": "index : publisher",
+   "source": "§A (CPI = TI; WGI = World Bank)",
+   "stem": "CPI : Transparency International :: WGI : ?"
+  },
+  {
+   "a": "ACC",
+   "answer": "1983",
+   "b": "2004",
+   "c": "NCTB",
+   "distractors": [
+    "2004",
+    "1979",
+    "1971"
+   ],
+   "id": "analogy-09",
+   "relation": "institution : establishing-act year",
+   "source": "§A (ACC Act 2004); §B (NCTB Ordinance 1983)",
+   "stem": "ACC : 2004 :: NCTB : ?"
+  },
+  {
+   "a": "Primary",
+   "answer": "2 years",
+   "b": "5 years",
+   "c": "Higher secondary",
+   "distractors": [
+    "5 years",
+    "3 years",
+    "8 years"
+   ],
+   "id": "analogy-10",
+   "relation": "school stage : duration",
+   "source": "§B (5-3-2-2 structure)",
+   "stem": "Primary : 5 years :: Higher secondary : ?"
+  },
+  {
+   "a": "University",
+   "answer": "Bangladesh Bank",
+   "b": "UGC",
+   "c": "Bank",
+   "distractors": [
+    "UGC",
+    "BSEC",
+    "BBS"
+   ],
+   "id": "analogy-11",
+   "relation": "institution : regulator",
+   "source": "§B (UGC regulates universities); bangladesh-bank entry (BB regulates banks)",
+   "stem": "University : UGC :: Bank : ?"
+  },
+  {
+   "a": "Community clinic",
+   "answer": "upazila",
+   "b": "union",
+   "c": "Upazila Health Complex",
+   "distractors": [
+    "union",
+    "district",
+    "division"
+   ],
+   "id": "analogy-12",
+   "relation": "facility : administrative level",
+   "source": "§C (CCs at union/village level; UHC at upazila)",
+   "stem": "Community clinic : union :: Upazila Health Complex : ?"
+  },
+  {
+   "a": "BBS",
+   "answer": "agricultural extension",
+   "b": "statistics",
+   "c": "DAE",
+   "distractors": [
+    "statistics",
+    "family planning",
+    "health services"
+   ],
+   "id": "analogy-13",
+   "relation": "agency : function",
+   "source": "§D (BBS statistics; DAE extension under Ministry of Agriculture)",
+   "stem": "BBS : statistics :: DAE : ?"
+  },
+  {
+   "a": "Transparency",
+   "answer": "answerability (being answerable to the public)",
+   "b": "free flow of information",
+   "c": "Accountability",
+   "distractors": [
+    "participation",
+    "rule of law",
+    "consensus"
+   ],
+   "id": "analogy-14",
+   "relation": "governance value : definition",
+   "source": "§A (UNDP definitions)",
+   "stem": "Transparency : free flow of information :: Accountability : ?"
+  },
+  {
+   "a": "CPI",
+   "answer": "−2.5 to +2.5",
+   "b": "0–100 scale",
+   "c": "WGI",
+   "distractors": [
+    "0 to 100",
+    "0 to 10",
+    "1 to 5"
+   ],
+   "id": "analogy-15",
+   "relation": "index : measurement scale",
+   "source": "§A (CPI 0–100; WGI −2.5 to +2.5, WHO/WB)",
+   "stem": "CPI : 0–100 scale :: WGI : ?"
+  },
+  {
+   "a": "Eye",
+   "answer": "hear",
+   "b": "see",
+   "c": "Ear",
+   "distractors": [
+    "see",
+    "smell",
+    "taste"
+   ],
+   "id": "analogy-16",
+   "relation": "organ : sense",
+   "source": "Definitional",
+   "stem": "Eye : see :: Ear : ?"
+  },
+  {
+   "a": "Bird",
+   "answer": "swim",
+   "b": "fly",
+   "c": "Fish",
+   "distractors": [
+    "fly",
+    "run",
+    "crawl"
+   ],
+   "id": "analogy-17",
+   "relation": "creature : characteristic movement",
+   "source": "Definitional",
+   "stem": "Bird : fly :: Fish : ?"
+  },
+  {
+   "a": "Book",
+   "answer": "write",
+   "b": "read",
+   "c": "Pen",
+   "distractors": [
+    "read",
+    "draw",
+    "erase"
+   ],
+   "id": "analogy-18",
+   "relation": "object : characteristic action",
+   "source": "Definitional",
+   "stem": "Book : read :: Pen : ?"
+  },
+  {
+   "a": "Hot",
+   "answer": "night",
+   "b": "cold",
+   "c": "Day",
+   "distractors": [
+    "cold",
+    "morning",
+    "evening"
+   ],
+   "id": "analogy-19",
+   "relation": "word : opposite",
+   "source": "Definitional",
+   "stem": "Hot : cold :: Day : ?"
+  },
+  {
+   "a": "King",
+   "answer": "woman",
+   "b": "queen",
+   "c": "Man",
+   "distractors": [
+    "queen",
+    "boy",
+    "girl"
+   ],
+   "id": "analogy-20",
+   "relation": "masculine : feminine",
+   "source": "Definitional",
+   "stem": "King : queen :: Man : ?"
+  },
+  {
+   "a": "Doctor",
+   "answer": "student",
+   "b": "patient",
+   "c": "Teacher",
+   "distractors": [
+    "patient",
+    "client",
+    "customer"
+   ],
+   "id": "analogy-21",
+   "relation": "professional : person served",
+   "source": "Definitional",
+   "stem": "Doctor : patient :: Teacher : ?"
+  },
+  {
+   "a": "Square",
+   "answer": "3 sides",
+   "b": "4 sides",
+   "c": "Triangle",
+   "distractors": [
+    "4 sides",
+    "5 sides",
+    "6 sides"
+   ],
+   "id": "analogy-22",
+   "relation": "shape : number of sides",
+   "source": "Definitional",
+   "stem": "Square : 4 sides :: Triangle : ?"
+  },
+  {
+   "a": "Kilogram",
+   "answer": "length",
+   "b": "weight",
+   "c": "Metre",
+   "distractors": [
+    "weight",
+    "time",
+    "temperature"
+   ],
+   "id": "analogy-23",
+   "relation": "unit : quantity measured",
+   "source": "Definitional",
+   "stem": "Kilogram : weight :: Metre : ?"
+  },
+  {
+   "a": "Cow",
+   "answer": "puppy",
+   "b": "calf",
+   "c": "Dog",
+   "distractors": [
+    "calf",
+    "kitten",
+    "lamb"
+   ],
+   "id": "analogy-24",
+   "relation": "animal : its young",
+   "source": "Definitional",
+   "stem": "Cow : calf :: Dog : ?"
+  }
+ ],
+ "source": "Phase 1 pack engine-enrichment-pack-ethics-edu-2026-12-09.md (2026-12-09); headwords from ~/workspace/pyq-bank/analysis/exam-vocabulary.json; meanings verified against the Free Dictionary API (dictionaryapi.dev) 2026-12-09, 5 API misses verified by web search the same day (see pack §H)."
+}

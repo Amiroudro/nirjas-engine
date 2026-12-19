@@ -1,0 +1,30 @@
+{
+  "phrases": {
+    "white house": {
+      "collocations": "Trump to sign energy permitting bill tomorrow, White House official says; The White House and CISA did not return messages seeking comment; A White House spokeswoman did not say whether Trump intended to sign the bill",
+      "provenance": "hand-checked 2026-12-06; collocations are verbatim windows from recent kept stories (items-2026-12-04.json); collocation windows cleaned 2026-12-08 (non-verbatim artefacts -> clean verbatim windows)",
+      "usage": "News reporting"
+    },
+    "equal opportunities": {
+      "collocations": "Global Einstein Institute Dhaka stresses equal opportunities for children; Speakers at the ceremony emphasised equal opportunities, inclusive education; They need respect, quality education and equal opportunities",
+      "provenance": "hand-checked 2026-12-06; collocations are verbatim windows from recent kept stories (items-2026-12-04.json; items-2026-12-05.json); collocation windows cleaned 2026-12-08 (non-verbatim artefacts -> clean verbatim windows)",
+      "usage": "News reporting"
+    },
+    "air force": {
+      "collocations": "members of the Bangladesh Army, Navy and Air Force; a Bangladesh Air Force drone manufacturing plant; boarded a Bangladesh Air Force aircraft for Bogura",
+      "provenance": "hand-checked 2026-12-06; collocations are verbatim windows from recent kept stories (items-2026-12-04.json; items-2026-12-06.json); collocation windows cleaned 2026-12-08 (non-verbatim artefacts -> clean verbatim windows)",
+      "usage": "News reporting"
+    },
+    "healthcare services": {
+      "collocations": "A free mobile health camp provided healthcare services to 269 people; 87 pregnant women received maternal healthcare services; Primary and secondary healthcare services must also be strengthened",
+      "provenance": "hand-checked 2026-12-06; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); collocation windows cleaned 2026-12-08 (non-verbatim artefacts -> clean verbatim windows)",
+      "usage": "News; social reporting"
+    },
+    "world record": {
+      "collocations": "men's 100 metres backstroke world record on day two; American swimmer Claire Curzan set another world record; Frenchman Leon Marchand shattered the men's 400 metres individual medley world record",
+      "provenance": "hand-checked 2026-12-06; collocations are verbatim windows from recent kept stories (items-2026-12-04.json; items-2026-12-06.json); collocation windows cleaned 2026-12-08 (non-verbatim artefacts -> clean verbatim windows)",
+      "usage": "News reporting"
+    }
+  },
+  "words": {}
+}

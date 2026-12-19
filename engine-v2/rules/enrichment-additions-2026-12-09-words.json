@@ -1,0 +1,495 @@
+{
+  "words": {
+    "original": {
+      "ipa": "/əˈɹɪdʒnəl/",
+      "bangla_phonetic": "অরিজিনাল",
+      "synonyms": "initial; prototype",
+      "antonyms": "unoriginal",
+      "word_family": "original; originals; originally; originalness",
+      "collocations": "the original resolution approved; original resolution",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "attested": {
+      "ipa": "/əˈtɛstɪd/",
+      "bangla_phonetic": "অ্যাটেস্টেড",
+      "synonyms": "authenticated; avowed; documented; genuine; sworn",
+      "antonyms": "No direct antonym",
+      "word_family": "attested; attestedly",
+      "collocations": "scanned attested copy of; attested copy",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "vital": {
+      "ipa": "/ˈvaɪt̬əl/",
+      "bangla_phonetic": "ভাইটাল",
+      "synonyms": "crucial; necessary; significant",
+      "antonyms": "No direct antonym",
+      "word_family": "vital; vitals; vitales; vitally; vitalness",
+      "collocations": "plays a vital role in; vital role",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "ally": {
+      "ipa": "/ˈælaɪ/",
+      "bangla_phonetic": "অ্যালাই",
+      "synonyms": "",
+      "antonyms": "enemy; foe",
+      "word_family": "ally; allies; allied; allying",
+      "collocations": "long-time political ally; political ally",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found).",
+      "enrichment_gap": "no IPA from Free Dictionary API"
+    },
+    "resolute": {
+      "ipa": "/ˈɹɛ.zəˌl(j)uːt/",
+      "bangla_phonetic": "রেজোলিউট",
+      "synonyms": "decisive; determined; firm",
+      "antonyms": "irresolute",
+      "word_family": "resolute; resolutely; resoluteness",
+      "collocations": "resolute, steadfast",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "progressive": {
+      "ipa": "/pɹəˈɡɹɛsɪv/",
+      "bangla_phonetic": "প্রোগ্রেসিভ",
+      "synonyms": "advanced; advancing",
+      "antonyms": "regressive; conservative",
+      "word_family": "progressive; progressives; progressively; progressiveness",
+      "collocations": "progressive congresswoman",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "simplify": {
+      "ipa": "/ˈsɪmpləfaɪ/",
+      "bangla_phonetic": "সিমপ্লিফাই",
+      "synonyms": "reduce",
+      "antonyms": "perplex; complicate",
+      "word_family": "simplify; simplifies; simplified; simplifying",
+      "collocations": "working to simplify investment procedures; simplify investment procedures",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "deadlock": {
+      "ipa": "/ˈdɛdlɒk/",
+      "bangla_phonetic": "ডেডলক",
+      "synonyms": "impasse; stalemate; standstill",
+      "antonyms": "No direct antonym",
+      "word_family": "deadlock; deadlocks; deadlocked; deadlocking",
+      "collocations": "deadlock deepens; three-year deadlock over",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "stability": {
+      "ipa": "/stəˈbɪlɪti/",
+      "bangla_phonetic": "স্ট্যাবিলিটি",
+      "synonyms": "constancy; stableness",
+      "antonyms": "instability; inconstancy; unstableness",
+      "word_family": "stability; stabilities",
+      "collocations": "restoring administrative stability; financial system stability; relative stability",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "consistent": {
+      "ipa": "/kənˈsɪstənt/",
+      "bangla_phonetic": "কনসিস্টেন্ট",
+      "synonyms": "coherent; concordant",
+      "antonyms": "inconsistent",
+      "word_family": "consistent; consistently",
+      "collocations": "secure a consistent supply of; consistent supply",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "uniform": {
+      "ipa": "/ˈjuːnɪfɔːm/",
+      "bangla_phonetic": "ইউনিফর্ম",
+      "synonyms": "invariable; regular",
+      "antonyms": "multiform; differentiated",
+      "word_family": "uniform; uniforms; uniformed; uniforming; uniformly; uniformness",
+      "collocations": "establish a uniform policy for; uniform policy",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "integrity": {
+      "ipa": "/ɪnˈtɛɡɹəti/",
+      "bangla_phonetic": "ইন্টেগ্রিটি",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "integrity; integrities",
+      "collocations": "fairness, dedication, integrity and accountability; the port's integrity; integrity-based training",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "immediate": {
+      "ipa": "/ɪˈmiːdɪət/",
+      "bangla_phonetic": "ইমিডিয়েট",
+      "synonyms": "instant",
+      "antonyms": "No direct antonym",
+      "word_family": "immediate; immediates; immediately; immediateness",
+      "collocations": "the immediate consequence; the immediate withdrawal of; immediate lower post",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "encouraging": {
+      "ipa": "/ɪnˈkʌɹɪd͡ʒɪŋ/",
+      "bangla_phonetic": "এনকারেজিং",
+      "synonyms": "embolden",
+      "antonyms": "discouraging",
+      "word_family": "encouraging; encouragingly",
+      "collocations": "an encouraging development; encouraging members to",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "promising": {
+      "ipa": "/ˈpɹɒmɪsɪŋ/",
+      "bangla_phonetic": "প্রমিসিং",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "promising; promisingly",
+      "collocations": "promising fields; a promising market for; promising products",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "extraordinary": {
+      "ipa": "/ɪksˈtɹɔː(ɹ)dɪnəɹi/",
+      "bangla_phonetic": "এক্সট্রঅর্ডিনারি",
+      "synonyms": "exceptional; noteworthy; outstanding; unparalleled",
+      "antonyms": "ordinary",
+      "word_family": "extraordinary; extraordinaries",
+      "collocations": "at an extraordinary general meeting; extraordinary general meeting",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "narrow": {
+      "ipa": "/ˈnæɹəʊ/",
+      "bangla_phonetic": "ন্যারো",
+      "synonyms": "constrict; constricting; constrictive",
+      "antonyms": "broad; wide; widen",
+      "word_family": "narrow; narrows; narrowed; narrowing; narrowly; narrowness",
+      "collocations": "narrow lead over; the city's narrow roads",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "restricted": {
+      "ipa": "/ɹɪˈstɹɪktɪd/",
+      "bangla_phonetic": "রেস্ট্রিক্টেড",
+      "synonyms": "limit",
+      "antonyms": "unrestricted",
+      "word_family": "restricted; restrictedly; restrictedness",
+      "collocations": "restricted people's ability; restricted to motorcycles; not restricted by",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "dispute": {
+      "ipa": "/ˈdɪs.pjuːt/",
+      "bangla_phonetic": "ডিসপিউট",
+      "synonyms": "challenge; conflict; difference",
+      "antonyms": "No direct antonym",
+      "word_family": "dispute; disputes; disputing; disputed; disputation",
+      "collocations": "time-bound dispute resolution; dispute resolution",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "alliance": {
+      "ipa": "/əˈlaɪ.əns/",
+      "bangla_phonetic": "অ্যালায়েন্স",
+      "synonyms": "union; coalition; confederation; league",
+      "antonyms": "nonalignment",
+      "word_family": "alliance; alliances",
+      "collocations": "seeks alliance with; 11-party opposition alliance; seven-party alliance",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "conflict": {
+      "ipa": "/kənˈflɪkt/",
+      "bangla_phonetic": "কনফ্লিক্ট",
+      "synonyms": "difference; difference of opinion; dispute",
+      "antonyms": "No direct antonym",
+      "word_family": "conflict; conflicts; conflicted; conflicting",
+      "collocations": "amid conflict; civil conflict",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "autonomy": {
+      "ipa": "/ɑˈtɑnəmi/",
+      "bangla_phonetic": "অটোনমি",
+      "synonyms": "sovereignty",
+      "antonyms": "No direct antonym",
+      "word_family": "autonomy; autonomies",
+      "collocations": "financial autonomy; autonomy over loan",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "numerous": {
+      "ipa": "/ˈnjuːməɹəs/",
+      "bangla_phonetic": "নিউমেরাস",
+      "synonyms": "many; multiple",
+      "antonyms": "No direct antonym",
+      "word_family": "numerous; numerously; numerousness",
+      "collocations": "numerous equations",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "delayed": {
+      "ipa": "/dəˈleɪd/",
+      "bangla_phonetic": "ডিলেইড",
+      "synonyms": "hold-up; adjourn",
+      "antonyms": "expedited",
+      "word_family": "delayed",
+      "collocations": "long-delayed terminal; appointment repeatedly delayed; delayed child marriage",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "inactive": {
+      "ipa": "/ɪnˈæktɪv/",
+      "bangla_phonetic": "ইনঅ্যাকটিভ",
+      "synonyms": "dormant; dull; idle",
+      "antonyms": "active",
+      "word_family": "inactive; inactively; inactiveness; inactivation",
+      "collocations": "be considered inactive",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "planned": {
+      "ipa": "/plænd/",
+      "bangla_phonetic": "প্ল্যান্ড",
+      "synonyms": "designed",
+      "antonyms": "unplanned",
+      "word_family": "planned",
+      "collocations": "planned in upazilas; training centres planned across",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "elderly": {
+      "ipa": "/ˈɛldəli/",
+      "bangla_phonetic": "এল্ডারলি",
+      "synonyms": "aged; old; older; senior",
+      "antonyms": "No direct antonym",
+      "word_family": "elderly; elderlies",
+      "collocations": "elderly parents",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "temporary": {
+      "ipa": "/ˈtɛmpəɹi/",
+      "bangla_phonetic": "টেমপোরারি",
+      "synonyms": "",
+      "antonyms": "lasting; permanent",
+      "word_family": "temporary; temporaries",
+      "collocations": "temporary possession of; temporary limits on; temporary relief",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "friendly": {
+      "ipa": "/ˈfɹɛndli/",
+      "bangla_phonetic": "ফ্রেন্ডলি",
+      "synonyms": "affable; amiable; amicable",
+      "antonyms": "hostile; unfriendly",
+      "word_family": "friendly; friendlies",
+      "collocations": "friendly country; friendly relationship; moscow-friendly alternative",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "conduct": {
+      "ipa": "/ˈkɒndʌkt/",
+      "bangla_phonetic": "কন্ডাক্ট",
+      "synonyms": "bearing; behavior; behaviour",
+      "antonyms": "No direct antonym",
+      "word_family": "conduct; conducts; conducted; conducting",
+      "collocations": "conduct fair, peaceful and impartial elections; conduct feasibility studies; conduct further training",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "file": {
+      "ipa": "/faɪl/",
+      "bangla_phonetic": "ফাইল",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "file; files; filing; filed",
+      "collocations": "filed bill of entry; file photo",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "present": {
+      "ipa": "/pɹəˈzɛnt/",
+      "bangla_phonetic": "প্রেজেন্ট",
+      "synonyms": "",
+      "antonyms": "absent",
+      "word_family": "present; presents; presented; presenting; presently; presentness; presentment",
+      "collocations": "also present; present as special; must be present to fulfil",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "negotiate": {
+      "ipa": "/nəˈɡəʊ.ʃi.eɪt/",
+      "bangla_phonetic": "নেগোশিয়েট",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "negotiate; negotiates; negotiating; negotiated",
+      "collocations": "negotiations through diplomatic channels; water-sharing negotiations",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found).",
+      "enrichment_gap": "no collocation in recent kept stories"
+    },
+    "initiate": {
+      "ipa": "/ɪˈnɪʃieɪt/",
+      "bangla_phonetic": "ইনিশিয়েট",
+      "synonyms": "broach; induct",
+      "antonyms": "No direct antonym",
+      "word_family": "initiate; initiates; initiating; initiated",
+      "collocations": "to initiate discussions on; cannot initiate an independent",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found).",
+      "enrichment_gap": "no IPA from Free Dictionary API"
+    },
+    "impose": {
+      "ipa": "/ɪmˈpəʊz/",
+      "bangla_phonetic": "ইমপোজ",
+      "synonyms": "enforce; inflict; levy",
+      "antonyms": "No direct antonym",
+      "word_family": "impose; imposes; imposing; imposed",
+      "collocations": "impose fines on; impose further fines",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "recommendation": {
+      "ipa": "/ˌɹɛkəmənˈdeɪʃən/",
+      "bangla_phonetic": "রেকমেন্ডেশন",
+      "synonyms": "testimonial",
+      "antonyms": "No direct antonym",
+      "word_family": "recommendation; recommendations",
+      "collocations": "investor's recommendation; under the recommendation; on the recommendation of",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "rise": {
+      "ipa": "/ɹaɪs/",
+      "bangla_phonetic": "রাইজ",
+      "synonyms": "arise; climb; go up; increase",
+      "antonyms": "decline; drop; fall; wane",
+      "word_family": "rise; rises; rising",
+      "collocations": "pay would rise",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "question": {
+      "ipa": "/ˈkwɛstjən/",
+      "bangla_phonetic": "কোয়েশ্চেন",
+      "synonyms": "doubt; issue; enquiry; inquiry; interrogation; query",
+      "antonyms": "answer",
+      "word_family": "question; questions; questioned; questioning",
+      "collocations": "a critical question",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "prepare": {
+      "ipa": "/pɹɪˈpɛə/",
+      "bangla_phonetic": "প্রিপেয়ার",
+      "synonyms": "ready",
+      "antonyms": "No direct antonym",
+      "word_family": "prepare; prepares; preparing; prepared; preparation",
+      "collocations": "prepare effective strategies; prepare a recovery; prepare development project",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "operate": {
+      "ipa": "/ˈɒpəɹeɪt/",
+      "bangla_phonetic": "অপারেট",
+      "synonyms": "control; engage; function",
+      "antonyms": "malfunction",
+      "word_family": "operate; operates; operating; operated",
+      "collocations": "operate the patenga; operate and compete",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "focus": {
+      "ipa": "/ˈfəʊ.kəs/",
+      "bangla_phonetic": "ফোকাস",
+      "synonyms": "concentrate; focal point",
+      "antonyms": "No direct antonym",
+      "word_family": "focus; focuses; focused; focusing",
+      "collocations": "focus particularly on; focus not only; into focus",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "effort": {
+      "ipa": "/ˈɛfət/",
+      "bangla_phonetic": "এফর্ট",
+      "synonyms": "struggle",
+      "antonyms": "No direct antonym",
+      "word_family": "effort; efforts; efforting",
+      "collocations": "international diplomatic effort aimed at; every possible effort to prevent",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "direct": {
+      "ipa": "/d(a)ɪˈɹɛkt/",
+      "bangla_phonetic": "ডাইরেক্ট",
+      "synonyms": "explicit; immediate",
+      "antonyms": "indirect",
+      "word_family": "direct; directs; directed; directing; directly; directness",
+      "collocations": "direct supply agreements; foreign direct investment",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "describe": {
+      "ipa": "/dəˈskɹaɪb/",
+      "bangla_phonetic": "ডেসক্রাইব",
+      "synonyms": "depict; portray; report",
+      "antonyms": "No direct antonym",
+      "word_family": "describe; describes; describing; described",
+      "collocations": "describe self-governing arbitration",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "critical": {
+      "ipa": "/ˈkɹɪtɪkəl/",
+      "bangla_phonetic": "ক্রিটিক্যাল",
+      "synonyms": "",
+      "antonyms": "noncritical",
+      "word_family": "critical; critically; criticalness",
+      "collocations": "critical question; critical minerals",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "continue": {
+      "ipa": "/kənˈtɪnjuː/",
+      "bangla_phonetic": "কন্টিনিউ",
+      "synonyms": "carry on; go on; proceed; resume; keep; keep on",
+      "antonyms": "cease; stop; give up; quit; discontinue",
+      "word_family": "continue; continues; continuing; continued; continuation",
+      "collocations": "continue the water; continue to believe",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "contain": {
+      "ipa": "/kənˈteɪn/",
+      "bangla_phonetic": "কনটেইন",
+      "synonyms": "enclose; comprise; embody; incorporate; control",
+      "antonyms": "No direct antonym",
+      "word_family": "contain; contains; contained; containing; containment",
+      "collocations": "contain imported inflation; contain any provision",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "collect": {
+      "ipa": "/kəˈlɛkt/",
+      "bangla_phonetic": "কালেক্ট",
+      "synonyms": "gather",
+      "antonyms": "distribute; spread",
+      "word_family": "collect; collects; collected; collecting",
+      "collocations": "collect the necessary; collect a security; collect and transport",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "close": {
+      "ipa": "/kləʊz/",
+      "bangla_phonetic": "ক্লোজ",
+      "synonyms": "shut; close off; close up",
+      "antonyms": "open; open up",
+      "word_family": "close; closes; closing; closed; closely; closeness",
+      "collocations": "close to the; close public-private cooperation; close family relationships",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "change": {
+      "ipa": "/tʃeɪndʒ/",
+      "bangla_phonetic": "চেইঞ্জ",
+      "synonyms": "transformation; transition; alter; modify",
+      "antonyms": "remain; stay",
+      "word_family": "change; changes; changing; changed",
+      "collocations": "change bloc; technological change",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "bill": {
+      "ipa": "/bɪl/",
+      "bangla_phonetic": "বিল",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "bill; bills; billed; billing",
+      "collocations": "bill of entry; electricity bill payments",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "affair": {
+      "ipa": "/əˈfɛə/",
+      "bangla_phonetic": "অ্যাফেয়ার",
+      "synonyms": "concern; matter",
+      "antonyms": "No direct antonym",
+      "word_family": "affair; affairs; affaires",
+      "collocations": "foreign affairs; minister for foreign affairs",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found).",
+      "enrichment_gap": "no collocation in recent kept stories"
+    },
+    "action": {
+      "ipa": "/ˈæk.ʃən/",
+      "bangla_phonetic": "অ্যাকশন",
+      "synonyms": "deed",
+      "antonyms": "inaction; inactivity; inactiveness",
+      "word_family": "action; actions; actioned; actioning",
+      "collocations": "collective action needed to; further action against; take further action",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    },
+    "account": {
+      "ipa": "/ə.ˈkaʊnt/",
+      "bangla_phonetic": "অ্যাকাউন্ট",
+      "synonyms": "explanation",
+      "antonyms": "No direct antonym",
+      "word_family": "account; accounts; accounted; accounting",
+      "collocations": "account for 90.5%; current account deficit",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), hand-checked and corrected 2026-12-09; collocations are verbatim windows from recent kept stories (items-2026-12-08/09.json), trimmed to clean phrases. IPA for ally/initiate hand-supplied (API returned no entry); collocations for negotiate/affair taken from kept-story windows (no auto collocation was found)."
+    }
+  },
+  "phrases": {}
+}

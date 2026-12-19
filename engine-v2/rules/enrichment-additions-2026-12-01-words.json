@@ -1,0 +1,140 @@
+{
+  "words": {
+    "plan": {
+      "ipa": "/plæn/",
+      "bangla_phonetic": "প্ল্যান",
+      "synonyms": "design; programme; project",
+      "antonyms": "No direct antonym",
+      "word_family": "plan; plans; planes; planed; planing",
+      "collocations": "joint action plan for 2023-2028",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "chief": {
+      "ipa": "/tʃiːf/",
+      "bangla_phonetic": "চিফ",
+      "synonyms": "boss; head",
+      "antonyms": "No direct antonym",
+      "word_family": "chief; chiefs; chiefly",
+      "collocations": "as the chief guest at; attended as chief guest",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "initiative": {
+      "ipa": "/ɪˈnɪʃ.ə.tɪv/",
+      "bangla_phonetic": "ইনিশিয়েটিভ",
+      "synonyms": "enterprise; first step",
+      "antonyms": "No direct antonym",
+      "word_family": "initiative; initiatives; initiatively",
+      "collocations": "a historic initiative of pm",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "commission": {
+      "ipa": "/kəˈmɪʃ.ən/",
+      "bangla_phonetic": "কমিশন",
+      "synonyms": "committee; government body",
+      "antonyms": "No direct antonym",
+      "word_family": "commission; commissions; commissioned; commissioning",
+      "collocations": "zealand's electoral commission after the; request the commission to allocate",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "election": {
+      "ipa": "/ɪˈlek.ʃən/",
+      "bangla_phonetic": "ইলেকশন",
+      "synonyms": "vote; ballot; poll",
+      "antonyms": "No direct antonym",
+      "word_family": "election; elections",
+      "collocations": "13th parliamentary election; presidential runoff election; next parliamentary election",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "leader": {
+      "ipa": "/ˈliː.də/",
+      "bangla_phonetic": "লিডার",
+      "synonyms": "chief; head; guide",
+      "antonyms": "follower",
+      "word_family": "leader; leaders; leaderly",
+      "collocations": "mohila league leader dies, mother; murdering bnp leader nurul islam; second vox leader santiago abascal",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "intelligence": {
+      "ipa": "/ɪnˈtel.ɪ.dʒəns/",
+      "bangla_phonetic": "ইন্টেলিজেন্স",
+      "synonyms": "brightness; intellect; wit",
+      "antonyms": "stupidity",
+      "word_family": "intelligence; intelligences; intelligencing; intelligenced",
+      "collocations": "super intelligence; artificial intelligence",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "discussion": {
+      "ipa": "/dɪˈskʌʃ.ən/",
+      "bangla_phonetic": "ডিসকাশন",
+      "synonyms": "discourse; give-and-take; debate",
+      "antonyms": "No direct antonym",
+      "word_family": "discussion; discussions",
+      "collocations": "an awareness discussion and clean-up; addressing a discussion as the",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "attend": {
+      "ipa": "/əˈtend/",
+      "bangla_phonetic": "অ্যাটেন্ড",
+      "synonyms": "go to; be present",
+      "antonyms": "miss",
+      "word_family": "attend; attends; attended; attending; attendment",
+      "collocations": "and would attend if the; encouraged to attend before the; will not attend monday’s scheduled",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-30.json; items-2026-12-01.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "address": {
+      "ipa": "/əˈdres/",
+      "bangla_phonetic": "অ্যাড্রেস",
+      "synonyms": "speak to; lecture",
+      "antonyms": "No direct antonym",
+      "word_family": "address; addresses; addressed; addressing",
+      "collocations": "year to address the growing; whom to address this situation",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "strengthen": {
+      "ipa": "/ˈstreŋ.θən/",
+      "bangla_phonetic": "স্ট্রেংদেন",
+      "synonyms": "fortify; beef up",
+      "antonyms": "weaken",
+      "word_family": "strengthen; strengthens; strengthened; strengthening",
+      "collocations": "agreed to strengthen their partnership; officers to strengthen the recovery; officers to strengthen the sonali",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "publish": {
+      "ipa": "/ˈpʌb.lɪʃ/",
+      "bangla_phonetic": "পাবলিশ",
+      "synonyms": "disclose; make known; post",
+      "antonyms": "No direct antonym",
+      "word_family": "publish; publishes; published; publishing; publishment",
+      "collocations": "ultimatum to publish final results; ultimatum to publish the final; arrangements to publish the results",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "international": {
+      "ipa": "/ˌɪn.təˈnæʃ.ən.əl/",
+      "bangla_phonetic": "ইন্টারন্যাশনাল",
+      "synonyms": "external; foreign; global; multinational",
+      "antonyms": "national",
+      "word_family": "international; internationals; internationally",
+      "collocations": "his 21-year international career is; skilled employment, international projects and; at the international mother language",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "final": {
+      "ipa": "/ˈfaɪ.nəl/",
+      "bangla_phonetic": "ফাইনাল",
+      "synonyms": "last; closing; concluding",
+      "antonyms": "No direct antonym",
+      "word_family": "final; finals; finally",
+      "collocations": "published the final list of; deputies gave final approval to",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    },
+    "artificial": {
+      "ipa": "/ˌɑː.tɪˈfɪʃ.əl/",
+      "bangla_phonetic": "আর্টিফিশিয়াল",
+      "synonyms": "man-made; fake; imitation",
+      "antonyms": "natural",
+      "word_family": "artificial; artificials; artificially; artificialness",
+      "collocations": "artificial intelligence; use of artificial intelligence; held under artificial intelligence, robotics",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-01 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-29.json; items-2026-11-30.json); hand-checked 2026-12-01 (phonetic, synonyms, collocations corrected)"
+    }
+  },
+  "phrases": {}
+}

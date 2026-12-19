@@ -1,0 +1,80 @@
+{
+  "words": {},
+  "phrases": {
+    "islamic banks": {
+      "collocations": "remittances through Islamic banks; Islamic banks brought in remittances",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "imported goods": {
+      "collocations": "price of imported goods; value of imported goods",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; trade and economy reporting"
+    },
+    "textbook distribution": {
+      "collocations": "free textbook distribution programme; launch free textbook distribution",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; education reporting"
+    },
+    "technical assistance": {
+      "collocations": "consultancy, technical assistance or similar service fees",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "authorised dealer": {
+      "collocations": "authorised dealer (AD) banks",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; banking and foreign-exchange reporting"
+    },
+    "law minister": {
+      "collocations": "former law minister; law minister pledges zero tolerance",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; law and politics reporting"
+    },
+    "acting president": {
+      "collocations": "acting president pardons",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; politics reporting"
+    },
+    "charge sheet": {
+      "collocations": "submitted the charge sheet against; supplementary charge sheet",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; law and court reporting"
+    },
+    "climate resilience": {
+      "collocations": "engineering for climate resilience; investment and climate resilience",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-10.json; items-2026-12-16.json)",
+      "usage": "News; environment and climate reporting"
+    },
+    "enforced disappearances": {
+      "collocations": "zero tolerance for enforced disappearances; killings and enforced disappearances",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; human rights reporting"
+    },
+    "extrajudicial killings": {
+      "collocations": "policy against extrajudicial killings; enforced disappearances, extrajudicial killings",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; human rights reporting"
+    },
+    "financial institutions": {
+      "collocations": "banks and financial institutions",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-10.json; items-2026-12-16.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "financial literacy": {
+      "collocations": "financial literacy boosts savings; financial literacy interventions",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "intellectual property": {
+      "collocations": "digital trade, intellectual property and customs",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; trade reporting"
+    },
+    "revenue shortfall": {
+      "collocations": "despite a revenue shortfall of more than",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
+      "usage": "News; economy and fiscal reporting"
+    }
+  }
+}

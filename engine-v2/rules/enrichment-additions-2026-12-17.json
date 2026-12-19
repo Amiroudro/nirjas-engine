@@ -1,0 +1,80 @@
+{
+ "words": {},
+ "phrases": {
+  "home minister": {
+   "collocations": "home minister salahuddin ahmed",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; politics reporting"
+  },
+  "political party": {
+   "collocations": "a political party whose activities have been banned; representation in political party committees",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-10.json), trimmed to clean phrases.",
+   "usage": "News; politics reporting"
+  },
+  "director general": {
+   "collocations": "director general of the department; director general of bangladesh",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-16.json), trimmed to clean phrases.",
+   "usage": "News; government and administration reporting"
+  },
+  "child marriage": {
+   "collocations": "child marriage remains a; caused by child marriage; delayed child marriage",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; society reporting"
+  },
+  "growth forecast": {
+   "collocations": "cuts growth forecast to 1%; economic growth forecast",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; economy reporting"
+  },
+  "financial statements": {
+   "collocations": "audited financial statements for 2025; audited financial statements",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-16.json), trimmed to clean phrases.",
+   "usage": "News; banking and finance reporting"
+  },
+  "capital adequacy ratio": {
+   "collocations": "capital adequacy ratio (CRAR); a capital adequacy ratio below the",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; banking and finance reporting"
+  },
+  "block market": {
+   "collocations": "block market floor; block market trades; block market trade floor",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; capital market reporting"
+  },
+  "corporate governance": {
+   "collocations": "corporate governance rules",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; business and finance reporting"
+  },
+  "digital banking": {
+   "collocations": "retail banking, digital banking",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; banking and finance reporting"
+  },
+  "remittance governance": {
+   "collocations": "stronger remittance governance",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; banking and economy reporting"
+  },
+  "waste collection": {
+   "collocations": "modernise waste collection",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; environment and city reporting"
+  },
+  "revenue share": {
+   "collocations": "raise revenue share from 15%",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; economy reporting"
+  },
+  "overall inflation": {
+   "collocations": "overall inflation declined; overall inflation rate",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; economy reporting"
+  },
+  "corruption case": {
+   "collocations": "ACC corruption case; a corruption case filed by",
+   "provenance": "collocations hand-checked and corrected 2026-12-17; collocations are verbatim windows from recent kept stories (items-2026-12-09.json), trimmed to clean phrases.",
+   "usage": "News; legal reporting"
+  }
+ }
+}

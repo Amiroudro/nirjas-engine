@@ -1,0 +1,685 @@
+{
+  "words": {},
+  "phrases": {
+    "death toll": {
+      "collocations": "the official death toll from the; the official death toll from five; measles: death toll reaches 1318",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "artificial intelligence": {
+      "collocations": "servants in artificial intelligence shenzhen meeting; cooperation in artificial intelligence , polar; train their artificial intelligence models. new",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "health services": {
+      "collocations": "general of health services (dghs), the; 3.13%, the health services division 3.94%; general of health services (dghs). of",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; social reporting"
+    },
+    "press release": {
+      "collocations": "to the press release . session; to the press release . hawlader; to the press release . tournament",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "big tech": {
+      "collocations": "lure us big tech cop31 ai; lure us big tech in defence; lure us big tech an activist",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-18.json; items-2026-11-19.json)",
+      "usage": "News reporting"
+    },
+    "foreign minister": {
+      "collocations": "vietnam’s deputy foreign minister dang hoang; giang, malaysia’s foreign minister mohamad bin; hasan, thailand’s foreign minister sihasak phuangketkeow",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; politics reporting"
+    },
+    "nuclear power": {
+      "collocations": "as 33rd nuclear power nation: faqir; as rd nuclear power nation: faqir; world's 33rd nuclear power country through",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "solar power": {
+      "collocations": "development of solar power and battery; development of solar power and the; 130mw sonagazi solar power project in",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "united nations": {
+      "collocations": "from the united nations development programme; his the united nations environment programme's; adaptation finance. united nations environment programme's",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "energy security": {
+      "collocations": "leaders discussing energy security , food; to discuss energy security , trade; country's long-term energy security . it",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-18.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "foreign debt": {
+      "collocations": "ulama movement foreign debt triples in; bangladesh's economy? foreign debt triples in; british raj foreign debt triples in",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-21.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "local government": {
+      "collocations": "the ● local government division: 20.74; percent ● local government division the; low the local government division recorded",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "exchange rate": {
+      "collocations": "on the exchange rate . bangladesh; stabilise the exchange rate . bangladesh; the european exchange rate mechanism. only",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-19.json)",
+      "usage": "News reporting"
+    },
+    "market access": {
+      "collocations": "wider russian market access for exports; for greater market access for bangladeshi; utilising duty-free market access , while",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-26.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "climate action": {
+      "collocations": "to strengthen climate action across asia; implementers of climate action rather than; the young climate action network (youcan",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "world bank": {
+      "collocations": "said a world bank report cited; in pakistan. world bank report cited; bangladesh seeks world bank support for",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "power plant": {
+      "collocations": "rooppur nuclear power plant (rnpp) to; rooppur nuclear power plant 's first; rooppur nuclear power plant construction project",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "national grid": {
+      "collocations": "to the national grid for about; to the national grid , describing; to the national grid began for",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "commerce minister": {
+      "collocations": "garments (rmg), commerce minister khandakar abdul; tops list: commerce minister bangladesh imports; tops list: commerce minister the minister",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json)",
+      "usage": "News; politics reporting"
+    },
+    "warning signal": {
+      "collocations": "coast distant warning signal no. 2; bay distant warning signal no. issued; advised distant warning signal no. 2",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "south china sea": {
+      "collocations": "to follow south china sea declaration until; in the south china sea until a; to conclude south china sea code of",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json)",
+      "usage": "News reporting"
+    },
+    "grid connection": {
+      "collocations": "maiden nat'l grid connection tomorrow the; closer to grid connection rooppur nuclear; closer to grid connection bangladesh's first",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "development programme": {
+      "collocations": "bangladesh’s annual development programme (adp) has; government's annual development programme (adp) fell; united nations development programme (undp) to",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "developed countries": {
+      "collocations": "calls on developed countries to announce; of least developed countries (ldcs) on; the least developed countries spent 22.3%",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json)",
+      "usage": "News reporting"
+    },
+    "general assembly": {
+      "collocations": "the un general assembly unanimously approved; for the general assembly approved it; 29 october. general assembly approved it",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "air pollution": {
+      "collocations": "such as air pollution and microplastics; level of air pollution . according; estimates that air pollution causes around",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-19.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "civil war": {
+      "collocations": "in a civil war since april; in a civil war since russian; in sudan's civil war so far",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "fossil fuel": {
+      "collocations": "calls for fossil fuel phaseout, at; divisions over fossil fuel use dominated; calls for fossil fuel exit in",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json; items-2026-11-21.json)",
+      "usage": "News reporting"
+    },
+    "regulatory authority": {
+      "collocations": "atomic energy regulatory authority (baera) to; atomic energy regulatory authority however, with; development and regulatory authority (idra) office",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "international crimes": {
+      "collocations": "before the international crimes tribunal today; to the international crimes tribunal in; to the international crimes ziaul arrived",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "secondary education": {
+      "collocations": "primary and secondary education , china; acceleration in secondary education (laise) project; and modernise secondary education . government",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-19.json)",
+      "usage": "News; social reporting"
+    },
+    "foreign affairs": {
+      "collocations": "secretary of foreign affairs ma. vietnam’s; faridul islam; foreign affairs state minister; against israeli foreign affairs minister penny",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json; items-2026-11-18.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "data centres": {
+      "collocations": "target overseas data centres used by; to overseas data centres in countries; use those data centres to access",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "chief guest": {
+      "collocations": "spoke as chief guest at a; as the chief guest . zubaida; as the chief guest and inaugurated",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json)",
+      "usage": "News reporting"
+    },
+    "international convention": {
+      "collocations": "expo at international convention city bashundhara; the philippine international convention center in; at the international convention centre in",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "mineral resources": {
+      "collocations": "energy and mineral resources anindya islam; energy and mineral resources aninda islam; energy and mineral resources division to",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-19.json; items-2026-11-27.json)",
+      "usage": "News reporting"
+    },
+    "national parliament": {
+      "collocations": "bhaban, the national parliament building in; bhaban, the national parliament excited to; in the national parliament building. meeting",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-19.json)",
+      "usage": "News; politics reporting"
+    },
+    "air defence": {
+      "collocations": "saying its air defence forces brought; ​ministry said air defence forces had; the patriot air defence system to",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "international court": {
+      "collocations": "of the international court of justice; highly anticipated international court of justice; as the international court of justice",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-19.json)",
+      "usage": "News; legal reporting"
+    },
+    "armed forces": {
+      "collocations": "when myanmar's armed forces launched an; armed forces symbol of; of bangladesh's armed forces was inextricably",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json; items-2026-11-21.json)",
+      "usage": "News reporting"
+    },
+    "security forces": {
+      "collocations": "​by myanmar's security forces against the; committed myanmar security forces killed thousands; genocide. myanmar security forces killed thousands",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "energy sector": {
+      "collocations": "bangladesh's renewable energy sector faces a; bangladesh's renewable energy sector \", organised; the renewable energy sector by 2035",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "economic cooperation": {
+      "collocations": "the asia-pacific economic cooperation (apec) economic; november asia-pacific economic cooperation summit in; upcoming asia-pacific economic cooperation (apec) summit",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "executive director": {
+      "collocations": "ashiqur rahman, executive director of bangladesh; founder and executive director of youcan; spokesperson and executive director arief hossain",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-19.json)",
+      "usage": "News reporting"
+    },
+    "cyclonic storm": {
+      "collocations": "very severe cyclonic storm by friday; as severe cyclonic storm akvan moves; by severe cyclonic storm akvan. around",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-19.json; items-2026-11-20.json)",
+      "usage": "News reporting"
+    },
+    "meteorological department": {
+      "collocations": "the bangladesh meteorological department has said; the bangladesh meteorological department (bmd) has; bengal. bangladesh meteorological department (bmd) has",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-17.json; items-2026-11-19.json)",
+      "usage": "News reporting"
+    },
+    "liberation war": {
+      "collocations": "the 1971 liberation war . he; the 1971 liberation war and the; contribution to liberation war on eve",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-21.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "refugee camp": {
+      "collocations": "ruling from refugee camp \"praise be; at a refugee camp in cox's; cox’s bazar refugee camp , alongside",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json)",
+      "usage": "News reporting"
+    },
+    "early detection": {
+      "collocations": "cancers, ensure early detection and effective; cancer prevention, early detection and affordable; seminar on early detection , prevention",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json; items-2026-11-21.json)",
+      "usage": "News reporting"
+    },
+    "chief justice": {
+      "collocations": "chief justice presents sc; to president chief justice zubayer rahman; on tuesday. chief justice zubayer rahman",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; legal reporting"
+    },
+    "security council": {
+      "collocations": "united nations security council since the; for un security council trump-led board; for un security council report says",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-19.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "gdp growth": {
+      "collocations": "audit finds gdp growth ‘discrepancies’ imf; average real gdp growth rose from; data inflated gdp growth numbers in",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json)",
+      "usage": "News reporting"
+    },
+    "agricultural loans": {
+      "collocations": "disbursement of agricultural loans bangladesh bank; to disburse agricultural loans to small; disbursement of agricultural loans it says",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json)",
+      "usage": "News reporting"
+    },
+    "middle east": {
+      "collocations": "war, the middle east conflict, political; the stalemated middle east war, with; and the middle east were living",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-18.json; items-2026-11-20.json)",
+      "usage": "News reporting"
+    },
+    "host communities": {
+      "collocations": "belonged to host communities living near; belonged to host communities he said; refugees and host communities . he",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json)",
+      "usage": "News reporting"
+    },
+    "breast cancer": {
+      "collocations": "aiub holds breast cancer awareness seminar; attended a breast cancer awareness seminar; titled \" breast cancer awareness: early",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-21.json)",
+      "usage": "News reporting"
+    },
+    "military crackdown": {
+      "collocations": "the ensuing military crackdown in 2017; a 2017 military crackdown drove more; the 2017 military crackdown , holding",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json)",
+      "usage": "News reporting"
+    },
+    "directorate general": {
+      "collocations": "to the directorate general of health; year, india's directorate general of foreign; from the directorate general of health",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "trilateral meeting": {
+      "collocations": "of a trilateral meeting in shenzhen; a high-stakes trilateral meeting with donald; attend a trilateral meeting on the",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-19.json; items-2026-11-20.json)",
+      "usage": "News reporting"
+    },
+    "bilateral meeting": {
+      "collocations": "attend a bilateral meeting on the; during a bilateral meeting with diana; for a bilateral meeting at kylin",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json; items-2026-11-20.json)",
+      "usage": "News reporting"
+    },
+    "bilateral trade": {
+      "collocations": "titled \"bangladesh's bilateral trade and export; trade diplomacy, bilateral trade agreements and; and diversify bilateral trade . bangladesh",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-22.json; items-2026-11-26.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "climate deal": {
+      "collocations": "fuels from climate deal a symbolic; to agree climate deal in chaotic; eu rejects climate deal cop31 president",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json; items-2026-11-23.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "energy reforms": {
+      "collocations": "sweeping tax, energy reforms could lift; tax, energy reforms could lift; for tax, energy reforms could lift",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json; items-2026-11-21.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "cancer risk": {
+      "collocations": "rising bladder cancer risk : study; epa, a cancer risk index ranging; about breast cancer risk factors, early",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-21.json)",
+      "usage": "News reporting"
+    },
+    "clearance operations": {
+      "collocations": "during (2017) clearance operations is supported; so-called “ clearance operations ” in; the 2017 clearance operations . court",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json)",
+      "usage": "News reporting"
+    },
+    "oil prices": {
+      "collocations": "oil prices set for; ⁠weigh on oil prices , as; sales soybean oil prices rise by",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-22.json; items-2026-11-28.json)",
+      "usage": "News reporting"
+    },
+    "awareness seminar": {
+      "collocations": "breast cancer awareness seminar on early; breast cancer awareness seminar at the; breast cancer awareness seminar the aiub",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-21.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "foreign investment": {
+      "collocations": "million in foreign investment . baraka; to attract foreign investment without creating; heavily on foreign investment , which",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-17.json; items-2026-11-21.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "human trafficking": {
+      "collocations": "rescued during human trafficking attempt in; by a human trafficking gang with; from a human trafficking gang's hideout",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-23.json)",
+      "usage": "News reporting"
+    },
+    "fossil fuels": {
+      "collocations": "divided over fossil fuels they must; to exit fossil fuels cop31 summit; to exit fossil fuels // copy",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-17.json)",
+      "usage": "News reporting"
+    },
+    "climate change conference": {
+      "collocations": "the un climate change conference (cop31) in; united nations climate change conference (cop31) in; united nations climate change conference . displaying",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-15.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "paris agreement": {
+      "collocations": "the 2015 paris agreement . they; the 2015 paris agreement to try; the 2015 paris agreement . however",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-22.json)",
+      "usage": "News reporting"
+    },
+    "climate talks": {
+      "collocations": "of cop31 climate talks in turkey; the cop31 climate talks from november; in un climate talks came in",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-21.json; items-2026-11-22.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "extreme weather": {
+      "collocations": "accompanied by extreme weather events this; lack meanwhile, extreme weather events, including; deadly. meanwhile, extreme weather events, including",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-22.json)",
+      "usage": "News reporting"
+    },
+    "secretary general": {
+      "collocations": "club bangladesh secretary general prof amm; babunagari and secretary general allama sajedur; bnp acting secretary general ruhul kabir",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json; items-2026-11-22.json; items-2026-11-23.json)",
+      "usage": "News reporting"
+    },
+    "un security council": {
+      "collocations": "report for un security council trump-led board; report for un security council report says; of the un security council following a",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-19.json; items-2026-11-20.json)",
+      "usage": "News; foreign-affairs reporting"
+    },
+    "climate diplomacy": {
+      "collocations": "for multilateral climate diplomacy . last; can climate diplomacy build on; for un climate diplomacy were the",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-22.json; items-2026-11-24.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "strategic partnership": {
+      "collocations": "chapter in strategic partnership : envoy; asean-china comprehensive strategic partnership for 2026-2030; a broader strategic partnership . european",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-23.json; items-2026-11-24.json)",
+      "usage": "News reporting"
+    },
+    "non-tariff barriers": {
+      "collocations": "port complications, non-tariff barriers , transport; port complexities, non-tariff barriers , transportation; tariff and non-tariff barriers to exports",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-22.json; items-2026-11-25.json)",
+      "usage": "News reporting"
+    },
+    "trade diplomacy": {
+      "collocations": "urge stronger trade diplomacy to boost; for stronger trade diplomacy , bilateral",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-22.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "good agricultural practices": {
+      "collocations": "adoption of good agricultural practices are holding; adoption of good agricultural practices experts have; adoption of good agricultural practices (gap) as",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-22.json)",
+      "usage": "News reporting"
+    },
+    "plenary session": {
+      "collocations": "chairs a plenary session during the; leaving the plenary session at the; during the plenary session at the",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-23.json)",
+      "usage": "News reporting"
+    },
+    "deputy prime minister": {
+      "collocations": "xanana gusmao, deputy prime minister of cambodia; by malaysian deputy prime minister ahmad zahid; it's pakistan's deputy prime minister and foreign",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-21.json; items-2026-11-23.json)",
+      "usage": "News; politics reporting"
+    },
+    "global south": {
+      "collocations": "help the global south avoid 257; help the global south the collapse; ai, stronger global south voices and",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-24.json; items-2026-11-25.json)",
+      "usage": "News reporting"
+    },
+    "managing director": {
+      "collocations": "alamgir hossain, managing director of citizens; bank's deputy managing director mohammad shahadat; chandra debnath, managing director , and",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json)",
+      "usage": "News reporting"
+    },
+    "nuclear power plant": {
+      "collocations": "of rooppur nuclear power plant (rnpp) to; grid rooppur nuclear power plant 's first; tuesday. rooppur nuclear power plant 's first",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "climate investment": {
+      "collocations": "from the climate investment funds. written; uk discuss climate investment , rohingya; under the climate investment funds (cif",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-24.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "across the country": {
+      "collocations": "healthcare facilities across the country in the; to hospitals across the country in the; at hospitals across the country . total",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "rooftop solar": {
+      "collocations": "a national rooftop solar programme and; a national rooftop solar programme solar; caab) approved rooftop solar systems for",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "trial basis": {
+      "collocations": "on a trial basis , supplying; grid on trial basis rooppur nuclear; grid on trial basis the first",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "coastal regions": {
+      "collocations": "change in coastal regions : moyeen; people in coastal regions . local; division and coastal regions . in",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-22.json; items-2026-11-24.json)",
+      "usage": "News reporting"
+    },
+    "social media": {
+      "collocations": "views across social media platforms, including; losses and social media restrictions bangladesh; orders interim social media restrictions for",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-24.json)",
+      "usage": "News reporting"
+    },
+    "fish production": {
+      "collocations": "for higher fish production , exports; for increased fish production and exports",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-23.json)",
+      "usage": "News reporting"
+    },
+    "prolonged conflict": {
+      "collocations": "costs of prolonged conflict despite what; costs of prolonged conflict pakistan's dar; costs of prolonged conflict i think",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-23.json)",
+      "usage": "News reporting"
+    },
+    "final results": {
+      "collocations": "50th bcs final results pending, awaiting; th bcs final results pending, awaiting; bpsc), the final results of the",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-24.json)",
+      "usage": "News reporting"
+    },
+    "active satellites": {
+      "collocations": "than 15,000 active satellites orbiting below; more than active satellites orbiting below; than 20,000 active satellites now circle",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-22.json)",
+      "usage": "News reporting"
+    },
+    "export receipts": {
+      "collocations": "bangladesh's export receipts from germany; fy26 bangladesh's export receipts from germany; november). bangladesh's export receipts from germany",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-25.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "cold storage": {
+      "collocations": "solar-powered cold storage can cut; using solar-powered cold storage facilities to; need solar-powered cold storage can cut",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-25.json)",
+      "usage": "News reporting"
+    },
+    "un peacekeeping": {
+      "collocations": "role in un peacekeeping ambassador khan; role in un peacekeeping irene khan; role in un peacekeeping bangladesh's permanent",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-25.json)",
+      "usage": "News reporting"
+    },
+    "fiscal year": {
+      "collocations": "the 2026-27 fiscal year , following; the 2026-27 fiscal year . bangladesh’s; the 2026-27 fiscal year , from",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "hybrid vehicles": {
+      "collocations": "of chinese hybrid vehicles the eu; and other hybrid vehicles to the; october that hybrid vehicles from china",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-25.json)",
+      "usage": "News reporting"
+    },
+    "dengue cases": {
+      "collocations": "number of dengue cases reported nationwide; number of dengue cases reported across; number of dengue cases requiring hospital",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-19.json; items-2026-11-22.json)",
+      "usage": "News reporting"
+    },
+    "aman paddy": {
+      "collocations": "satkhira, damaging aman paddy , mustard; in with aman paddy selling for; losses. with aman paddy selling for",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-23.json)",
+      "usage": "News reporting"
+    },
+    "average inflation": {
+      "collocations": "2025, annual average inflation fell from; summarises their average inflation rates and; yet its average inflation rate has",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-19.json; items-2026-11-25.json)",
+      "usage": "News reporting"
+    },
+    "harvest losses": {
+      "collocations": "cut post- harvest losses : mintoo; reduce post- harvest losses and maintain",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-25.json)",
+      "usage": "News reporting"
+    },
+    "economic package": {
+      "collocations": "$1.62 billion economic package , one; with a economic package , one; announces $1.62b economic package for flood-hit",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-24.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "political parties": {
+      "collocations": "discussions with political parties ahead of; called on political parties to remain; called on political parties “it is",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-17.json; items-2026-11-24.json)",
+      "usage": "News reporting"
+    },
+    "clean energy": {
+      "collocations": "transition towards clean energy . bangladesh; the china's clean energy exports last; air. china's clean energy exports last",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-24.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "non-performing loans": {
+      "collocations": "classified as non-performing loans (npls), accounting; financial-sector irregularities, non-performing loans , and; burden of non-performing loans . however",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-15.json; items-2026-11-24.json)",
+      "usage": "News reporting"
+    },
+    "courtesy call": {
+      "collocations": "paid a courtesy call on him; during the courtesy call following the; during a courtesy call by international",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json; items-2026-11-27.json)",
+      "usage": "News; legal reporting"
+    },
+    "gender-based violence": {
+      "collocations": "partners see gender-based violence as critical; learning on gender-based violence . french; activism against gender-based violence (november 25-december",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-26.json)",
+      "usage": "News reporting"
+    },
+    "humanitarian assistance": {
+      "collocations": "mediation and humanitarian assistance . five-point; sustained international humanitarian assistance , including; providing prompt humanitarian assistance and technical",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json; items-2026-11-24.json)",
+      "usage": "News reporting"
+    },
+    "unfair trade practices": {
+      "collocations": "rectify alleged unfair trade practices . separately; section 301 unfair trade practices probe. latest; eight-month section unfair trade practices probe the",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-26.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "water sharing": {
+      "collocations": "1996 ganges water sharing treaty set; the ganges water sharing treaty, due; the ganges water sharing treaty before",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-20.json; items-2026-11-23.json)",
+      "usage": "News; environment and energy reporting"
+    },
+    "deputy speaker": {
+      "collocations": "strengthen scrutiny deputy speaker kayser kamal; by 2030. deputy speaker kayser kamal; deputy speaker calls for",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-27.json)",
+      "usage": "News reporting"
+    },
+    "cabinet committee": {
+      "collocations": "plants the cabinet committee on government; power plants. cabinet committee on government; of the cabinet committee on government",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-27.json)",
+      "usage": "News; politics reporting"
+    },
+    "livestock sector": {
+      "collocations": "livestock sector will become; of the livestock sector . at; tk 30,000 livestock sector will become",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-27.json)",
+      "usage": "News reporting"
+    },
+    "direct procurement": {
+      "collocations": "involving the direct procurement of vaccines; through the direct procurement method to; through the direct procurement method under",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-27.json)",
+      "usage": "News reporting"
+    },
+    "wage board": {
+      "collocations": "amazon satellites wage board postpones today's; minimum wages wage board postpones 's; wage board meeting to",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-17.json; items-2026-11-27.json)",
+      "usage": "News reporting"
+    },
+    "trade bloc": {
+      "collocations": "pacific trade bloc , asean; pacific rim trade bloc , asean; will pacific trade bloc , asean",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-27.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "export earners": {
+      "collocations": "top non-rmg export earners of bangladesh; epb) non-rmg export earners / non-rmg; news non-rmg export earners / non-rmg",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-27.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "air quality": {
+      "collocations": "today as air quality turns hazardous; by swiss-based air quality monitoring organisation; showed dhaka’s air quality index (aqi",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "estimated cost": {
+      "collocations": "at an estimated cost of tk1,888.10; had an estimated cost of tk2,338.39; at an estimated cost of tk1,908.80",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-26.json; items-2026-11-27.json)",
+      "usage": "News reporting"
+    },
+    "new tariffs": {
+      "collocations": "trump proposes new tariffs on 14; to 20pc new tariffs on 14; to pc new tariffs on 14",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-26.json)",
+      "usage": "News reporting"
+    },
+    "parliamentary committees": {
+      "collocations": "deals with parliamentary committees and stipulates; about making parliamentary committees effective and; addition, three parliamentary committees and one",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-19.json; items-2026-11-27.json)",
+      "usage": "News; politics reporting"
+    },
+    "standing committees": {
+      "collocations": "make parliamentary standing committees more independent; must appoint standing committees from among; must appoint standing committees from \"no",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-27.json)",
+      "usage": "News reporting"
+    },
+    "trade fair": {
+      "collocations": "three-day international trade fair , the; the old trade fair ground in; the old trade fair grounds in",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-27.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "refugee response": {
+      "collocations": "inclusive rohingya refugee response “among the; inclusive rohingya refugee response un women; inclusive rohingya refugee response yet they",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-27.json)",
+      "usage": "News reporting"
+    },
+    "heart disease": {
+      "collocations": "deaths from heart disease and heart; from stroke, heart disease , chronic; kidney and heart disease hospital project",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json; items-2026-11-19.json; items-2026-11-26.json)",
+      "usage": "News reporting"
+    },
+    "violence against women": {
+      "collocations": "the 2024 violence against women survey, conducted; crisis. 2024 violence against women survey, conducted; respond to violence against women and girls",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-26.json; items-2026-11-27.json)",
+      "usage": "News reporting"
+    },
+    "women and girls": {
+      "collocations": "faced by women and girls prevents them; half are women and girls , and; half are women and girls the signing",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-26.json; items-2026-11-27.json)",
+      "usage": "News reporting"
+    },
+    "excess industrial capacity": {
+      "collocations": "– over excess industrial capacity , with; said was excess industrial capacity that these; calls structural excess industrial capacity . the",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-26.json; items-2026-11-27.json; items-2026-11-28.json)",
+      "usage": "News reporting"
+    },
+    "trading partners": {
+      "collocations": "on 14 trading partners to fight; 14 major trading partners , including; 14 major trading partners including china",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-26.json; items-2026-11-28.json)",
+      "usage": "News reporting"
+    },
+    "us president": {
+      "collocations": "ai chips us president donald trump; 24, 2026. us president donald trump; shenzhen, where us president donald trump",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    },
+    "fuel prices": {
+      "collocations": "conflict, rising fuel prices and sharp; as jet fuel prices surged. the; drives up fuel prices , and",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-28.json)",
+      "usage": "News reporting"
+    },
+    "readymade garments": {
+      "collocations": "of bangladeshi readymade garments , pharmaceuticals; of bangladeshi readymade garments he made; products, including readymade garments , textiles",
+      "provenance": "auto-drafted 2026-11-30 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-11-14.json)",
+      "usage": "News reporting"
+    }
+  }
+}

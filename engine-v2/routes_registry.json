@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "note": "Legitimate routes only (RSS/sitemap/news-sitemap/section/API/Bing aggregator), robots-compliant, honest UA, NO bot-protection bypass/UA spoofing/CAPTCHA/proxy tricks. Enabled 2026-12-19: 12 routes live-tested by the route probe (9 direct incl. 2 upgrades + 2 fuller routes for already-wired papers, 3 Bing additions), each failure-isolated with its own timeout, collected in parallel across hosts. Staged enabled=false: 4 slug/ID-only or headline-only routes behind the weekly route check. Blocked publishers (Pratidin, Kaler Kantho, Jaijaidin, Banglanews24, Karatoa) have no legitimate route and stay out. Route health is reachability only, never permission (see rights_registry.json).",
+  "routes": [
+    {
+      "name": "Amar Sangbad",
+      "host": "www.amarsangbad.com",
+      "kind": "news-sitemap",
+      "url": "https://www.amarsangbad.com/sitemaps/news-sitemap.xml",
+      "enabled": true,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; titles+dates, bodies fetch"
+    },
+    {
+      "name": "Dinkal Digital",
+      "host": "www.dinkaldigital.com",
+      "kind": "news-sitemap",
+      "url": "https://www.dinkaldigital.com/sitemap/news-sitemap.xml",
+      "enabled": true,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; titles+dates, bodies fetch"
+    },
+    {
+      "name": "Dainik Bangla",
+      "host": "www.dainikbangla.com.bd",
+      "kind": "news-sitemap",
+      "url": "https://www.dainikbangla.com.bd/news-sitemap.xml",
+      "enabled": true,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; titles, bodies fetch; robots disallows /amp/*, not used"
+    },
+    {
+      "name": "The Sangbad",
+      "host": "sangbad.net",
+      "kind": "news-sitemap",
+      "url": "https://sangbad.net/sitemaps/post-sitemap.xml",
+      "enabled": true,
+      "timeout": 20,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; post-sitemap titles newest-first, daily batch, bodies fetch"
+    },
+    {
+      "name": "Sarabangla",
+      "host": "sarabangla.net",
+      "kind": "rss",
+      "url": "https://sarabangla.net/sitemap.rss",
+      "enabled": true,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; upgrade Bing-only to direct RSS, bodies fetch"
+    },
+    {
+      "name": "NewsBangla24",
+      "host": "www.newsbangla24.com",
+      "kind": "news-sitemap",
+      "url": "https://www.newsbangla24.com/news-sitemap.xml",
+      "enabled": true,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; upgrade Bing-only to direct; crawl-delay 10s honoured per host; flaky first try, isolated"
+    },
+    {
+      "name": "Dainik Purbokone",
+      "host": "dainikpurbokone.net",
+      "kind": "api",
+      "url": "https://dainikpurbokone.net/wp-json/wp/v2/posts?per_page=50&_fields=link,date,title,excerpt",
+      "enabled": true,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; WP REST public API, titles+dates, bodies fetch, Chattogram regional"
+    },
+    {
+      "name": "The Daily Star",
+      "host": "www.thedailystar.net",
+      "kind": "news-sitemap",
+      "url": "https://www.thedailystar.net/googlenews.xml",
+      "enabled": true,
+      "timeout": 20,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; fuller googlenews.xml route in addition to wired section/sitemap; partial-read salvage + one truncation retry"
+    },
+    {
+      "name": "The Business Standard",
+      "host": "www.tbsnews.net",
+      "kind": "news-sitemap",
+      "url": "https://www.tbsnews.net/googlenews.xml",
+      "enabled": true,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; fuller googlenews.xml route in addition to wired sitemap; crawl-delay 10s honoured per host"
+    },
+    {
+      "name": "Risingbd",
+      "host": "www.bing.com",
+      "kind": "bing",
+      "url": "https://www.bing.com/news/search?q=site%3Arisingbd.com&format=rss",
+      "enabled": true,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; Bing aggregator addition; body 403 headline-only, excluded from body steps by no-body drop"
+    },
+    {
+      "name": "Alokito Bangladesh",
+      "host": "www.bing.com",
+      "kind": "bing",
+      "url": "https://www.bing.com/news/search?q=site%3Aalokitobangladesh.com&format=rss",
+      "enabled": true,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; Bing aggregator addition; bodies fetch"
+    },
+    {
+      "name": "Bonik Barta",
+      "host": "www.bing.com",
+      "kind": "bing",
+      "url": "https://www.bing.com/news/search?q=site%3Abonikbarta.com&format=rss",
+      "enabled": true,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; Bing site:bonikbarta.com English edition; bodies fetch"
+    },
+    {
+      "name": "Manabzamin",
+      "host": "www.mzamin.com",
+      "kind": "sitemap",
+      "url": "https://www.mzamin.com/post-sitemap.xml",
+      "enabled": false,
+      "timeout": 20,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; STAGED: slug-only titles, newest in tail of size-capped file; enable after weekly check + tail handling verified"
+    },
+    {
+      "name": "Sangram",
+      "host": "dailysangram.com",
+      "kind": "sitemap",
+      "url": "https://dailysangram.com/sitemap/{YYYY-MM-DD}.xml",
+      "enabled": false,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; STAGED: daily sitemap pattern, slug-only titles; pattern expansion implemented, enable after weekly check"
+    },
+    {
+      "name": "Amader Shomoy",
+      "host": "dainikamadershomoy.com",
+      "kind": "sitemap",
+      "url": "https://dainikamadershomoy.com/sitemaps/{YYYY-MM}.xml",
+      "enabled": false,
+      "timeout": 20,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; STAGED: monthly sitemap, ID URLs headline from body only, huge bodies; enable after weekly check"
+    },
+    {
+      "name": "Barta24",
+      "host": "barta24.com",
+      "kind": "sitemap",
+      "url": "https://barta24.com/bangla-sitemap/sitemap-daily-{YYYY-MM-DD}.xml",
+      "enabled": false,
+      "timeout": 15,
+      "provenance": "live-tested 2026-12-19 00:44-01:15 Asia/Dhaka route probe (~/workspace/publisher-routes-2026-12-19/REPORT.md): robots-compliant, honest UA, no bypass; STAGED: daily sitemap pattern, headline-only JS shell body; weakest, enable only if headline-only value proven"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "words": {
+    "collaboration": {
+      "ipa": "/kəˌlæbəˈɹeɪʃən/",
+      "bangla_phonetic": "কোল্যাবোরেশন",
+      "synonyms": "coaction",
+      "antonyms": "No direct antonym",
+      "word_family": "collaboration; collaborations",
+      "collocations": "in collaboration with; promote collaboration across sectors; industry collaboration",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json; items-2026-12-09.json)"
+    },
+    "convention": {
+      "ipa": "/kənˈvɛn.ʃən/",
+      "bangla_phonetic": "কনভেনশন",
+      "synonyms": "convening; conventionality",
+      "antonyms": "unconventionality",
+      "word_family": "convention; conventions",
+      "collocations": "UN convention on; convention centre",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json; items-2026-12-09.json)"
+    },
+    "equivalent": {
+      "ipa": "/ɪˈkwɪvələnt/",
+      "bangla_phonetic": "ইকুইভ্যালেন্ট",
+      "synonyms": "equal; like; same",
+      "antonyms": "unequal; unlike",
+      "word_family": "equivalent; equivalents; equivalently",
+      "collocations": "equivalent positions; equivalent rank; twenty-foot equivalent units",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json)"
+    },
+    "expatriate": {
+      "ipa": "/ɛksˈpeɪ.tɹi.ɪt/",
+      "bangla_phonetic": "এক্সপ্যাট্রিয়েট",
+      "synonyms": "émigré",
+      "antonyms": "repatriate",
+      "word_family": "expatriate; expatriates; expatriating; expatriated",
+      "collocations": "expatriate remittances; expatriate voters; expatriate Bangladeshis",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json)"
+    },
+    "incentive": {
+      "ipa": "/ɪnˈsɛntɪv/",
+      "bangla_phonetic": "ইনসেন্টিভ",
+      "synonyms": "bonus; inducement",
+      "antonyms": "deterrence; disincentive",
+      "word_family": "incentive; incentives; incentively",
+      "collocations": "cash incentive; incentive loans",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json)"
+    },
+    "metropolitan": {
+      "ipa": "/mɛtɹəˈpɒlɪtən/",
+      "bangla_phonetic": "মেট্রোপলিটান",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "metropolitan; metropolitans",
+      "collocations": "Dhaka Metropolitan Sessions Judge; Dhaka Metropolitan Police",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json)",
+      "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse"
+    },
+    "personnel": {
+      "ipa": "",
+      "bangla_phonetic": "",
+      "synonyms": "force",
+      "antonyms": "No direct antonym",
+      "word_family": "personnel; personnels",
+      "collocations": "coast guard personnel; deployed personnel",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-09.json; items-2026-12-10.json)",
+      "enrichment_gap": "no usable IPA from Free Dictionary API (returned /-el/); bangla phonetic left empty with it"
+    },
+    "custody": {
+      "ipa": "/ˈkʌstədiː/",
+      "bangla_phonetic": "কাস্টডি",
+      "synonyms": "detention; hold",
+      "antonyms": "No direct antonym",
+      "word_family": "custody; custodies",
+      "collocations": "police custody; in legal custody; in their custody",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json)"
+    },
+    "ecosystem": {
+      "ipa": "/ˈiːkəʊˌsɪstəm/",
+      "bangla_phonetic": "ইকোসিস্টেম",
+      "synonyms": "",
+      "antonyms": "No direct antonym",
+      "word_family": "ecosystem; ecosystems",
+      "collocations": "financial ecosystem analysis; ecosystem developments",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json; items-2026-12-10.json)",
+      "enrichment_gap": "no synonyms from Free Dictionary API / Datamuse"
+    },
+    "incorporate": {
+      "ipa": "/ɪŋˈkɔɹpɚe(ɪ)t/",
+      "bangla_phonetic": "ইনকর্পোরেট",
+      "synonyms": "comprise; contain; integrate",
+      "antonyms": "disintegrate",
+      "word_family": "incorporate; incorporates; incorporating; incorporated",
+      "collocations": "to incorporate artificial intelligence; measures to incorporate ramps",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json)"
+    },
+    "infectious": {
+      "ipa": "",
+      "bangla_phonetic": "",
+      "synonyms": "contagious",
+      "antonyms": "noninfectious",
+      "word_family": "infectious; infectiously; infectiousness",
+      "collocations": "infectious diseases; Infectious Diseases Hospital",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json; items-2026-12-09.json)",
+      "enrichment_gap": "no IPA from Free Dictionary API"
+    },
+    "maintenance": {
+      "ipa": "/ˈmeɪnt(ə)nəns/",
+      "bangla_phonetic": "মেইনটেন্যান্স",
+      "synonyms": "care; upkeep; sustainment",
+      "antonyms": "No direct antonym",
+      "word_family": "maintenance; maintenances",
+      "collocations": "operation and maintenance agreement; maintenance crews; regular maintenance",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json; items-2026-12-09.json)"
+    },
+    "maritime": {
+      "ipa": "/ˈmæ.ɹɪˌtaɪm/",
+      "bangla_phonetic": "ম্যারিটাইম",
+      "synonyms": "coastal; marine; nautical",
+      "antonyms": "No direct antonym",
+      "word_family": "maritime; maritimes",
+      "collocations": "maritime sector; maritime stakeholders",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-09.json)"
+    },
+    "mechanism": {
+      "ipa": "/ˈmɛkənɪzm/",
+      "bangla_phonetic": "মেকানিজম",
+      "synonyms": "mechanics",
+      "antonyms": "No direct antonym",
+      "word_family": "mechanism; mechanisms",
+      "collocations": "water sharing mechanism; pricing mechanism; recruitment mechanism",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json; items-2026-12-10.json)"
+    },
+    "resolution": {
+      "ipa": "/ˌɹɛzəˈluːʃ(ə)n/",
+      "bangla_phonetic": "রেজোলিউশন",
+      "synonyms": "answer; declaration; resolve",
+      "antonyms": "irresolution; irresoluteness",
+      "word_family": "resolution; resolutions",
+      "collocations": "special resolution; resolution of complaints",
+      "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-16 -- hand-checked 2026-12-16 (phonetic cleaned, collocations trimmed to clean verbatim phrases, wrong-sense synonyms dropped); collocations are verbatim windows from recent kept stories (items-2026-12-08.json; items-2026-12-10.json)"
+    }
+  },
+  "phrases": {}
+}

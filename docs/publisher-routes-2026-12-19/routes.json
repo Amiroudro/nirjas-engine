@@ -1,0 +1,3453 @@
+{
+ "probed_at": "2026-12-19 00:44-01:15 Asia/Dhaka",
+ "ua": "Nirjas-Collector/2.0 (+https://github.com/Amiroudro/nirjas-editions; free daily news collector; robots-compliant)",
+ "method": "robots.txt first, declared sitemaps, feed/news-sitemap/sitemap patterns, WP REST, homepage feed-link discovery, Bing News RSS site: aggregator; stop-origin on 403; serial per host, crawl-delay honoured; 10s timeout; 1 body sample max per publisher; no UA spoofing/bypass",
+ "counts": {
+  "collecting-direct": 23,
+  "collecting-bing": 23,
+  "blocked": 5,
+  "stale": 3,
+  "dead": 1
+ },
+ "total_publishers": 55,
+ "routes": [
+  {
+   "name": "The Daily Star",
+   "domain": "www.thedailystar.net",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://www.thedailystar.net/googlenews.xml",
+   "robots_status": "200; 57 rules for */Nirjas; disallow=['/core/', '/profiles/', '/README.md', '/composer/Metapackage/README.txt', '/composer/Plugin/ProjectMessage/README.md', '/composer/Plugin/Scaffold/README.md', '/composer/Plugin/VendorHardening/README.txt', '/composer/Template/README.txt']...; crawl-delay=None; sitemaps=['https://www.thedailystar.net/sitemap.xml', 'https://www.thedailystar.net/googlenews.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 134,
+   "latest_item_age_h": 0.1,
+   "articles_per_day_est": 113,
+   "body_available": "partial",
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 2683,
+    "bn_chars": 10,
+    "err": "partial-read IncompleteRead (72664B salvaged)",
+    "url": "https://www.thedailystar.net/news/world/news/trump-issues-first-2nd-term-vetoes-4070181"
+   },
+   "language": "en",
+   "our_wired_before": "direct+bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "When all seemed lost, we held on to each other",
+    "Survivors speak",
+    "Jatra performance, rural fair halted after objections in Kushtia"
+   ],
+   "notes": "NEW direct route: robots-declared googlenews.xml. Connection drops mid-body (IncompleteRead) but partial salvage yielded 13 items once, 134 on retry — collector MUST salvage partial reads. Wired 2026 child sitemap is truncated-head only (latest in salvaged head 279h old); rss.xml stale (3 items). Body sample IncompleteRead 0B once, 200 another run: bodies flaky, retry needed.",
+   "alternative_coverage": "Bing site:thedailystar.net fresh (12 items, 8.1h) already wired",
+   "attempts": [
+    {
+     "url": "https://www.thedailystar.net/sitemaps/2026/sitemap-2026-1.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 1500000,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 3000,
+     "latest_age_h": 279.3
+    },
+    {
+     "url": "https://www.thedailystar.net/sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 0,
+     "err": "partial-read IncompleteRead (0B salvaged)",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.thedailystar.net/googlenews.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 0,
+     "err": "partial-read IncompleteRead (0B salvaged)",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.thedailystar.net/feed",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.thedailystar.net/news_sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.thedailystar.net/news-sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.thedailystar.net/rss.xml",
+     "http": 200,
+     "ctype": "application/rss+xml; charset=utf-8",
+     "bytes": 126610,
+     "err": null,
+     "final": null,
+     "kind": "rss",
+     "items": 6,
+     "latest_age_h": 4808.1
+    },
+    {
+     "url": "https://www.thedailystar.net/rss",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "RemoteDisconnected: Remote end closed connection without response",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.thedailystar.net/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 2000,
+     "err": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "name": "The Business Standard",
+   "domain": "www.tbsnews.net",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://www.tbsnews.net/googlenews.xml",
+   "robots_status": "200; 69 rules for */Nirjas; disallow=['/includes/', '/misc/', '/modules/', '/profiles/', '/scripts/', '/themes/', '/CHANGELOG.txt', '/cron.php']...; crawl-delay=10.0; sitemaps=['https://www.tbsnews.net/sitemap.xml', 'https://www.tbsnews.net/bangla/googlenews.xml', 'https://www.tbsnews.net/bangla/sitemap.xml', 'https://www.tbsnews.net/googlenews.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": 10.0,
+   "http_status": 200,
+   "items_seen": 284,
+   "latest_item_age_h": 0.5,
+   "articles_per_day_est": 114,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 5680,
+    "bn_chars": 3787,
+    "url": "https://www.tbsnews.net/bangla/bangladesh/news-details-580261"
+   },
+   "language": "en",
+   "our_wired_before": "direct+bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "পলিমার্কেটে হাসিনার দেশে ফেরা নিয়ে কোটি টাকার জুয়া: ডিসেম্বরের মধ্যে ফেরার সম্ভাবনা ৯%",
+    "হোটেলের বিকল্প হিসেবে ঢাকায় জনপ্রিয় হচ্ছে সার্ভিসড অ্যাপার্টমেন্ট",
+    "রাশিয়ার সঙ্গে দূরত্ব বাড়িয়ে কেন যুক্তরাষ্ট্রের দিকে ঝুঁকছে তুরস্ক?"
+   ],
+   "notes": "Robots-declared googlenews.xml (EN) + bangla/googlenews.xml both fresh; better than wired sitemap-index children. robots crawl-delay=10s must be honoured. rss.xml exists but stale.",
+   "alternative_coverage": "Bangla edition https://www.tbsnews.net/bangla/googlenews.xml also declared+fresh (137 items, 60/24h); Bing wired",
+   "attempts": [
+    {
+     "url": "https://www.tbsnews.net/sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 2117,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 15
+    },
+    {
+     "url": "https://www.tbsnews.net/sitemaps/2026/sitemap-2026-2.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 1500000,
+     "err": null,
+     "via": "sitemap-index child"
+    },
+    {
+     "url": "https://www.tbsnews.net/bangla/googlenews.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 62648,
+     "err": null,
+     "final": null,
+     "kind": "news-sitemap",
+     "items": 137,
+     "latest_age_h": 1.7
+    }
+   ]
+  },
+  {
+   "name": "Dhaka Tribune",
+   "domain": "www.dhakatribune.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Adhakatribune.com&format=rss",
+   "robots_status": "robots.txt HTTP 403 HTTP 403",
+   "robots_http": 403,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 16.5,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1130,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.dhakatribune.com/feature/tech/427897/google-to-pay-1-billion-fine-over-ai-use-in"
+   },
+   "language": "en",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Google to pay $1B fine over AI use in schools",
+    "Dollar market under pressure despite $1.3bn injection",
+    "Sick children, scarce beds as winter intensifies"
+   ],
+   "notes": "Direct blocked: robots.txt itself 403, /news_sitemap.xml 403 (stop-origin). Article body 403. Headline/link/date via Bing only.",
+   "alternative_coverage": "Bing site:dhakatribune.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.dhakatribune.com/feed",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 1736,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.dhakatribune.com/news_sitemap.xml",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 530,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "The Financial Express",
+   "domain": "thefinancialexpress.com.bd",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Athefinancialexpress.com.bd&format=rss",
+   "robots_status": "200; 3 rules for */Nirjas; disallow=['/api/']; crawl-delay=None; sitemaps=['https://thefinancialexpress.com.bd/sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 16.8,
+   "articles_per_day_est": 12,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 5565,
+    "bn_chars": 0,
+    "err": "partial-read IncompleteRead (48596B salvaged)",
+    "url": "https://today.thefinancialexpress.com.bd/last-page/winter-vegetable-prices-ease-slightly-remain-unusually-high-1797618465"
+   },
+   "language": "en",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Winter vegetable prices ease slightly, remain unusually high",
+    "Swelling LNG subsidy makes inroads into other budgetary funds",
+    "BB dissolves Padma Bank’s board, appoints administrator"
+   ],
+   "notes": "No feed endpoints (404s); sitemap.xml IncompleteRead 0B then RemoteDisconnected on retry; homepage 200 partial. Article bodies fetch (today. subdomain, partial salvage).",
+   "alternative_coverage": "Bing site:thefinancialexpress.com.bd (wired); TBS/Bonik Barta for business coverage",
+   "attempts": [
+    {
+     "url": "https://thefinancialexpress.com.bd/sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml",
+     "bytes": 0,
+     "err": "partial-read IncompleteRead (0B salvaged)",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://thefinancialexpress.com.bd/feed",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://thefinancialexpress.com.bd/news_sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://thefinancialexpress.com.bd/news-sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://thefinancialexpress.com.bd/rss.xml",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://thefinancialexpress.com.bd/rss",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://thefinancialexpress.com.bd/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 2000,
+     "err": "HTTP 404"
+    },
+    {
+     "url": "https://thefinancialexpress.com.bd/",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 561402,
+     "err": "partial-read IncompleteRead (568560B salvaged)",
+     "via": "homepage discovery",
+     "feed_links": [],
+     "title": "The Financial Express | First Financial Daily of Bangladesh"
+    }
+   ]
+  },
+  {
+   "name": "Prothom Alo English",
+   "domain": "en.prothomalo.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "rss",
+   "type": "rss",
+   "route_url": "https://en.prothomalo.com/feed",
+   "robots_status": "200; 5 rules for */Nirjas; disallow=['/shell.html', '/api/auth/', '/api/comments/get_comments_json', '/story/*/element/']; crawl-delay=None; sitemaps=['https://en.prothomalo.com/sitemap.xml', 'https://en.prothomalo.com/news_sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 3,
+   "latest_item_age_h": 1.8,
+   "articles_per_day_est": ">=3 (feed capped at 3)",
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 1721,
+    "bn_chars": 11,
+    "url": "https://en.prothomalo.com/photo/bangladesh/grrnwonh6c"
+   },
+   "language": "en",
+   "our_wired_before": "direct+bing",
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "Wired /feed re-verified but only 3 items — daily sitemap child is the fuller route (no titles, slug only).",
+   "alternative_coverage": "Daily sitemap child via robots index (30 items, 1.7h); Bing wired",
+   "attempts": [
+    {
+     "url": "https://en.prothomalo.com/sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 2383,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 17
+    },
+    {
+     "url": "https://en.prothomalo.com/sitemap/sitemap-daily-2026-12-18.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 33809,
+     "err": null,
+     "via": "sitemap-index child"
+    }
+   ]
+  },
+  {
+   "name": "Prothom Alo Bangla",
+   "domain": "www.prothomalo.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "rss",
+   "type": "rss",
+   "route_url": "https://www.prothomalo.com/feed",
+   "robots_status": "200; 5 rules for */Nirjas; disallow=['/shell.html', '/api/auth/', '/api/comments/get_comments_json', '/story/*/element/']; crawl-delay=None; sitemaps=['https://www.prothomalo.com/sitemap.xml', 'https://www.prothomalo.com/news_sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 36,
+   "latest_item_age_h": 0.7,
+   "articles_per_day_est": 35,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 975874,
+    "bn_chars": 41307,
+    "url": "https://www.prothomalo.com/world/usa/8aofevh7vj"
+   },
+   "language": "bn",
+   "our_wired_before": "direct",
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "Wired routes re-verified fresh.",
+   "alternative_coverage": "Daily sitemap child (206 items, 0.5h)",
+   "attempts": [
+    {
+     "url": "https://www.prothomalo.com/sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 9820,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 70
+    },
+    {
+     "url": "https://www.prothomalo.com/sitemap/sitemap-daily-2026-12-18.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 152605,
+     "err": null,
+     "via": "sitemap-index child"
+    }
+   ]
+  },
+  {
+   "name": "Jugantor",
+   "domain": "www.jugantor.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://www.jugantor.com/news_sitemap.xml",
+   "robots_status": "200; 2 rules for */Nirjas; disallow=['/ajax/']; crawl-delay=None; sitemaps=['https://www.jugantor.com/sitemap.xml', 'https://www.jugantor.com/news_sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 378,
+   "latest_item_age_h": 0.5,
+   "articles_per_day_est": 259,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1130,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.jugantor.com/country-news/1200851"
+   },
+   "language": "bn",
+   "our_wired_before": "direct",
+   "in_astra_53": true,
+   "sample_titles": [
+    "হাজার বছরের ঐতিহ্য ফেরাতে সরকার উদ্যোগ নিয়েছে: সংস্কৃতিমন্ত্রী",
+    "মালয়েশিয়ায় বাংলাদেশিদের দুঃস্বপ্নের এক বছর",
+    "কাইল্লা পলাশের ইন্টারনেট অফিসে পাঁচ রাউন্ড গুলি"
+   ],
+   "notes": "News sitemap fresh (378-500 items partial salvage, 259/24h) but article bodies 403 — headline/title/date only, as already known (0/407).",
+   "alternative_coverage": "Cross-check same events via Amar Desh/Ajker Patrika bodies",
+   "attempts": [
+    {
+     "url": "https://www.jugantor.com/sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 365,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 3
+    },
+    {
+     "url": "https://www.jugantor.com/news_sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 161981,
+     "err": "partial-read IncompleteRead (211812B salvaged)",
+     "via": "sitemap-index child"
+    }
+   ]
+  },
+  {
+   "name": "Bangladesh Sangbad Sangstha (BSS)",
+   "domain": "www.bssnews.net",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Abssnews.net&format=rss",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=[]",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 8.0,
+   "articles_per_day_est": 10,
+   "body_available": false,
+   "body_evidence": {
+    "text_chars": 0,
+    "bn_chars": 0,
+    "err": "RemoteDisconnected: Remote end closed connection without response",
+    "url": "https://www.bssnews.net/law-and-court/458134"
+   },
+   "language": "bn/en",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Banned Jubo League presidium member Khaled Shawkat sent to jail",
+    "Govt initiatives to revive old tradition: Nitay",
+    "Rizvi mourns death of former secretary, noted lyricist Asafuddowla"
+   ],
+   "notes": "Direct: /feed connection closed, news sitemap 403 stop-origin; body 403/disconnect. Verification-only via Bing as wired.",
+   "alternative_coverage": "Bing site:bssnews.net (wired); UNB for agency copy",
+   "attempts": [
+    {
+     "url": "https://www.bssnews.net/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Bangladesh Pratidin",
+   "domain": "www.bd-pratidin.com",
+   "status": "blocked",
+   "collecting": false,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Abd-pratidin.com&format=rss",
+   "robots_status": "robots.txt HTTP 403 HTTP 403",
+   "robots_http": 403,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 7841.6,
+   "articles_per_day_est": 0,
+   "body_available": false,
+   "body_evidence": {
+    "text_chars": 0,
+    "bn_chars": 0,
+    "err": "RemoteDisconnected: Remote end closed connection without response",
+    "url": "https://en.bd-pratidin.com/international/2025/11/27/51589"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "Hong Kong fire: Death toll rises to 55",
+    "Ferry disaster in southern Philippines leaves 15 dead",
+    "Traffic Rules Violation: 3559 cases filed in past two days"
+   ],
+   "notes": "robots.txt 403; /feed 403 stop-origin; Bing latest ~327 days old (site: query returns ancient items). Publisher blocks automation as policy — no legitimate route found.",
+   "alternative_coverage": "Same national coverage via Jugantor/Amar Desh/Ajker Patrika; no legitimate Pratidin-specific aggregator found",
+   "attempts": [
+    {
+     "url": "https://www.bd-pratidin.com/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Kaler Kantho",
+   "domain": "www.kalerkantho.com",
+   "status": "blocked",
+   "collecting": false,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Akalerkantho.com&format=rss",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=['https://www.kalerkantho.com/sitemap.xml', 'https://www.kalerkantho.com/daily-sitemap/sitemap-section.xml', 'https://www.kalerkantho.com/topic.xml', 'https://www.kalerkantho.com/division.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 3370.8,
+   "articles_per_day_est": 0,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 125,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.kalerkantho.com/online/national/2026/06/28/1703905"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "২ কোটি ৫৫ লাখ শিশুকে ভিটামিন ‘এ’ ক্যাপসুল খাওয়ানো হবে ...",
+    "India now revokes visa for BD actor Gazi Noor after Ferdous",
+    "আটঘরিয়ায় ছাদে পানি নিষ্কাশনের সময় বিদ্যুৎস্পৃষ্টে যুবকের ..."
+   ],
+   "notes": "robots.txt declares sitemaps but sitemap.xml itself 403 (stop-origin, other declared sitemaps not hammered); Bing latest ~140 days old; body 403.",
+   "alternative_coverage": "National coverage via other Bangla dailies; no legitimate Kaler Kantho aggregator route",
+   "attempts": [
+    {
+     "url": "https://www.kalerkantho.com/sitemap.xml",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Ittefaq",
+   "domain": "www.ittefaq.com.bd",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Aittefaq.com.bd&format=rss",
+   "robots_status": "robots.txt HTTP None RemoteDisconnected: Remote end closed connection without response",
+   "robots_http": null,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 12.7,
+   "articles_per_day_est": 7,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1130,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://en.ittefaq.com.bd/19269/crypto-thefts-soar-past-9bn-to-new-high"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Crypto thefts soar past $9bn to new high, researchers say",
+    "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "Bangladesh takes another step to get power from urban waste"
+   ],
+   "notes": "robots.txt connection closed; /feed 404, news sitemap 403; body (en subdomain) 403.",
+   "alternative_coverage": "Bing site:ittefaq.com.bd (wired)",
+   "attempts": [
+    {
+     "url": "https://www.ittefaq.com.bd/feed",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 1736,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.ittefaq.com.bd/news_sitemap.xml",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Samakal",
+   "domain": "samakal.com",
+   "status": "stale",
+   "collecting": false,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Asamakal.com&format=rss",
+   "robots_status": "robots.txt HTTP 403 HTTP 403",
+   "robots_http": 403,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 105.4,
+   "articles_per_day_est": 0,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 121,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://samakal.com/crime/article/385784/%E0%A6%A4%E0%A6%BE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%AB-%E0%A6%B8%E0%A6%BE%E0%A6%89%E0%A6%B0%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%B0%E0%A6%B9%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%9F-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%96%E0%A7%8B%E0%A6%B2%E0%A7%87%E0%A6%A8%E0%A6%BF"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "তাহসিফ সাউরির মৃত্যুরহস্যের জট এখনও খোলেনি",
+    "জিম্মি বিজিবি সদস্যের ভিডিও বার্তা / আমরা সুস্থ আছি",
+    "বাংলাদেশ-ভারত সম্পর্কে অস্বস্তি থাকলেও সংঘাতের আশঙ্কা নেই: জাহেদ ..."
+   ],
+   "notes": "robots.txt 403; /feed 403 stop-origin; body 403. Bing site: latest 105h, path-qualified site:samakal.com/bangladesh latest 58h — aggregator index lags >2 days, not daily-grade.",
+   "alternative_coverage": "Bing path query as slow supplement only; national coverage via other dailies",
+   "attempts": [
+    {
+     "url": "https://samakal.com/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Janakantha",
+   "domain": "www.dailyjanakantha.com",
+   "status": "stale",
+   "collecting": false,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Adailyjanakantha.com&format=rss",
+   "robots_status": "robots.txt HTTP 403 HTTP 403",
+   "robots_http": 403,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 88.8,
+   "articles_per_day_est": 0,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1130,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.dailyjanakantha.com/bangladesh/news/919925"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "কেএনএফের দায় নেবে না বম জনগোষ্ঠী, জিম্মিদের মুক্ত করতে কমিটি গঠন",
+    "বাংলাদেশ দলের নতুন কোচ জোনাথন ট্রট",
+    "দেশ টিভির কার্যালয় থেকে সাবেক জ্যেষ্ঠ সচিব আবু আলম শহীদ খান আটক"
+   ],
+   "notes": "robots.txt 403; /feed 403; body 403. Bing latest 89-91h (site: and path query) — stale aggregator coverage only.",
+   "alternative_coverage": "National coverage via other Bangla dailies",
+   "attempts": [
+    {
+     "url": "https://www.dailyjanakantha.com/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Manabzamin",
+   "domain": "www.mzamin.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "sitemap",
+   "type": "sitemap",
+   "route_url": "https://www.mzamin.com/post-sitemap.xml",
+   "robots_status": "200; 6 rules for */Nirjas; disallow=['/app/', '/bin/', '/lib/', '/starTrip/', '/tmp/', '/uploads/']; crawl-delay=None; sitemaps=['https://www.mzamin.com/sitemap.php']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": "3000 (capped read)",
+   "latest_item_age_h": 0.8,
+   "articles_per_day_est": 93,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 9469,
+    "bn_chars": 7625,
+    "url": "https://www.mzamin.com/"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "NEW direct route (was not wired; body/robots check was pending since 2026-12-09 — now done: robots allows, article body 200 with Bengali text). No titles in sitemap (slug in URL). Size-capped read; newest items are in the tail — collector should stream/tail or accept head+date filter. NEVER use its /news-sitemap.xml (leaks PHP source, known).",
+   "alternative_coverage": "—",
+   "attempts": [
+    {
+     "url": "https://www.mzamin.com/post-sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 1117294,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 3000,
+     "latest_age_h": 0.8
+    }
+   ]
+  },
+  {
+   "name": "Naya Diganta",
+   "domain": "www.dailynayadiganta.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Adailynayadiganta.com&format=rss",
+   "robots_status": "robots.txt HTTP None RemoteDisconnected: Remote end closed connection without response",
+   "robots_http": null,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 8.5,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "text_chars": 0,
+    "bn_chars": 0,
+    "err": "RemoteDisconnected: Remote end closed connection without response",
+    "url": "https://www.dailynayadiganta.com/post/country/1079711"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "নড়াইলে আ’লীগ নেতাকে ধরতে গিয়ে হামলার শিকার হয়ে ৫ ডিবি সদস্য আহত ...",
+    "সৃজনশীল অর্থনীতি বিকাশে শিল্পীদের পাশে শিল্প মন্ত্রণালয় ও বিসিক ...",
+    "চেনা মুখের নৃশংসতায় উদ্বেগ"
+   ],
+   "notes": "Every direct request: connection closed without response (robots, feed, sitemaps, homepage, body). Bing fresh.",
+   "alternative_coverage": "Bing site:dailynayadiganta.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.dailynayadiganta.com/feed",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "RemoteDisconnected: Remote end closed connection without response",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.dailynayadiganta.com/news_sitemap.xml",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "RemoteDisconnected: Remote end closed connection without response",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.dailynayadiganta.com/news-sitemap.xml",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "RemoteDisconnected: Remote end closed connection without response",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.dailynayadiganta.com/sitemap.xml",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "RemoteDisconnected: Remote end closed connection without response",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.dailynayadiganta.com/rss.xml",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "RemoteDisconnected: Remote end closed connection without response",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.dailynayadiganta.com/rss",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "RemoteDisconnected: Remote end closed connection without response",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.dailynayadiganta.com/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+     "url": "https://www.dailynayadiganta.com/",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "RemoteDisconnected: Remote end closed connection without response",
+     "via": "homepage discovery"
+    }
+   ]
+  },
+  {
+   "name": "Inqilab",
+   "domain": "dailyinqilab.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Adailyinqilab.com&format=rss",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=['https://www.dailyinqilab.com/news-sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 9.8,
+   "articles_per_day_est": 12,
+   "body_available": "partial",
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 5959,
+    "bn_chars": 15,
+    "url": "https://en.dailyinqilab.com/hadis-struggle-must-be-upheld-in-the-call-for-national-unity-nahid-islam/"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Hadi’s Struggle Must Be Upheld in the Call for National Unity: Nahid Islam",
+    "R-4 Meeting in Berlin: T&#252;rkiye, Pakistan, Egypt, and Saudi Arabia Discuss On Resolving Middle East Crisis",
+    "Seeking Presidential Clemency the Only Legal Option for Hasina to Avoid the Death Penalty: Law Minister"
+   ],
+   "notes": "Robots declares www.dailyinqilab.com/news-sitemap.xml but it 403s (bare host too). English-edition article body fetched 200; Bangla body untested. Bing items are English edition.",
+   "alternative_coverage": "Bing site:dailyinqilab.com (wired)",
+   "attempts": [
+    {
+     "url": "https://dailyinqilab.com/news-sitemap.xml",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Bonik Barta",
+   "domain": "www.bonikbarta.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Abonikbarta.com&format=rss",
+   "robots_status": "200; 11 rules for */Nirjas; disallow=['/*.json', '/analytics.json', '/current-visitors.json', '/cgi-bin/', '/cdn-cgi/', '/register/', '/login/', '/register']...; crawl-delay=None; sitemaps=['https://bonikbarta.com/sitemap.xml', 'https://en.bonikbarta.com/sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 27.0,
+   "articles_per_day_est": "0 in last 24h; ~12 per 1-2 days",
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 454,
+    "bn_chars": 249,
+    "url": "https://bonikbarta.com/categories"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "Direct: SPA shell on every feed path ('No page found'); declared sitemap.xml has only 4 section URLs (categories/topics/polls/home), no articles. NEW aggregator route: Bing site:bonikbarta.com returns fresh English-edition items (27h) — previously only bonikbarta.net was tried (stale since 2024). English article body 200. Bangla edition still has no legitimate machine route.",
+   "alternative_coverage": "TBS + Financial Express for business/economy coverage",
+   "attempts": [
+    {
+     "url": "https://www.bonikbarta.com/sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml",
+     "bytes": 3517,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 4,
+     "latest_age_h": -0.0
+    },
+    {
+     "url": "https://www.bonikbarta.com/feed",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 50432,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "No page found!!"
+    },
+    {
+     "url": "https://www.bonikbarta.com/news_sitemap.xml",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 50432,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "No page found!!"
+    },
+    {
+     "url": "https://www.bonikbarta.com/news-sitemap.xml",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 50421,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "No page found!!"
+    },
+    {
+     "url": "https://www.bonikbarta.com/rss.xml",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 50305,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "No page found!!"
+    },
+    {
+     "url": "https://www.bonikbarta.com/rss",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 50432,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "No page found!!"
+    },
+    {
+     "url": "https://www.bonikbarta.com/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 50368,
+     "err": null
+    }
+   ]
+  },
+  {
+   "name": "Desh Rupantor",
+   "domain": "www.deshrupantor.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Adeshrupantor.com&format=rss",
+   "robots_status": "robots.txt HTTP 403 HTTP 403",
+   "robots_http": 403,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 8.9,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "text_chars": 0,
+    "bn_chars": 0,
+    "err": "RemoteDisconnected: Remote end closed connection without response",
+    "url": "https://www.deshrupantor.com/743584/%E0%A6%95%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%87-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%93"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "কুষ্টিয়ায় বিরোধিতার মুখে বন্ধ হলো গ্রামীণ মেলা ও সাংস্কৃতিক ...",
+    "কুষ্টিয়া সরকারি বালিকা উচ্চ বিদ্যালয়ের দেড়শ বছর পূর্তি ও ...",
+    "টেকনাফে দুই নারীর পাকস্থলী থেকে ৫ হাজার ইয়াবা উদ্ধার!"
+   ],
+   "notes": "robots.txt 403; /feed 404, news sitemap 403; body 403/disconnect.",
+   "alternative_coverage": "Bing site:deshrupantor.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.deshrupantor.com/feed",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 1690,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.deshrupantor.com/news_sitemap.xml",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Ajker Patrika",
+   "domain": "www.ajkerpatrika.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://www.ajkerpatrika.com/news-sitemap.xml",
+   "robots_status": "200; 9 rules for */Nirjas; disallow=['/cgi-bin/', '/cdn-cgi/', '/register/', '/login/', '/register', '/login', '/api/', '/*?_rsc=']; crawl-delay=None; sitemaps=['https://www.ajkerpatrika.com/sitemap.xml', 'https://www.ajkerpatrika.com/news-sitemap.xml', 'https://www.ajkerpatrika.com/sitemap-categories.xml', 'https://www.ajkerpatrika.com/sitemap-static.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 639,
+   "latest_item_age_h": 1.5,
+   "articles_per_day_est": 220,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 7075,
+    "bn_chars": 5943,
+    "url": "https://www.ajkerpatrika.com/international/usa-canada/ajppyv2vmcvky"
+   },
+   "language": "bn",
+   "our_wired_before": "direct",
+   "in_astra_53": true,
+   "sample_titles": [
+    "কিউবায় সামরিক অভিযানের প্রস্তুতি নিচ্ছে যুক্তরাষ্ট্র",
+    "চাচার সঙ্গে সীমানা নিয়ে বিরোধ, সংঘর্ষে প্রাণ গেল ভাতিজার",
+    "নারায়ণগঞ্জে ২২৬ ইটভাটার ২২৫টিই অবৈধ: পরিবেশ অধিদপ্তর"
+   ],
+   "notes": "Wired news sitemap re-verified: 639 items, 220/24h, bodies fetch.",
+   "alternative_coverage": "",
+   "attempts": [
+    {
+     "url": "https://www.ajkerpatrika.com/sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 864,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 8
+    },
+    {
+     "url": "https://www.ajkerpatrika.com/sitemap/2026-12-13.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 100349,
+     "err": null,
+     "via": "sitemap-index child"
+    },
+    {
+     "url": "https://www.ajkerpatrika.com/news-sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 276468,
+     "err": null,
+     "final": null,
+     "kind": "news-sitemap",
+     "items": 639,
+     "latest_age_h": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Kalbela",
+   "domain": "www.kalbela.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Akalbela.com&format=rss",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=[]",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 8.9,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1130,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.kalbela.com/politics/362687"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "সাবেক সচিব মোহাম্মদ আসাফুদ্দৌলার মৃত্যুতে রিজভীর শোক",
+    "দুই দিনের মধ্যে প্রকাশ হবে মেডিকেল ভর্তি পরীক্ষার ফল ...",
+    "সিলেটে তাহরিকে খাতমে নুবুওয়্যাত সম্মেলন"
+   ],
+   "notes": "/feed 403 stop-origin; body 403. Robots.txt 200 with no rules — block is WAF, not robots.",
+   "alternative_coverage": "Bing site:kalbela.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.kalbela.com/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Jaijaidin",
+   "domain": "www.jaijaidinbd.com",
+   "status": "blocked",
+   "collecting": false,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Ajaijaidinbd.com&format=rss",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=[]",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 0,
+   "latest_item_age_h": null,
+   "articles_per_day_est": null,
+   "body_available": null,
+   "body_evidence": {},
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "/feed 403 stop-origin; Bing site: 0 items. No legitimate route.",
+   "alternative_coverage": "National coverage via other Bangla dailies",
+   "attempts": [
+    {
+     "url": "https://www.jaijaidinbd.com/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 1913,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Sangram",
+   "domain": "dailysangram.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "sitemap",
+   "type": "sitemap",
+   "route_url": "https://dailysangram.com/sitemap/{YYYY-MM-DD}.xml",
+   "robots_status": "200; 2 rules for */Nirjas; disallow=['', '/cgi-bin/']; crawl-delay=None; sitemaps=['https://www.dailysangram.com/sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 85,
+   "latest_item_age_h": 2.1,
+   "articles_per_day_est": 85,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 7110,
+    "bn_chars": 5397,
+    "url": "https://dailysangram.com/bangladesh/capital/iJxtPrNNuaUB0brC/"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "NEW direct route (robots check was pending — now done: robots allows, body 200 Bengali). Daily-child sitemap pattern: fetch today+yesterday (Dhaka) — at 00:44 Dhaka today's file is near-empty, yesterday's held 85. No titles (slug only).",
+   "alternative_coverage": "—",
+   "attempts": [
+    {
+     "url": "https://dailysangram.com/sitemap/2026-12-19.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 172,
+     "err": null,
+     "final": null,
+     "kind": "sitemap"
+    },
+    {
+     "url": "https://dailysangram.com/sitemap/2026-12-18.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 31631,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 85,
+     "latest_age_h": 2.1
+    }
+   ]
+  },
+  {
+   "name": "Amar Desh",
+   "domain": "www.dailyamardesh.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://www.dailyamardesh.com/news-sitemap.xml",
+   "robots_status": "200; 6 rules for */Nirjas; disallow=['/cgi-bin/', '/cdn-cgi/', '/register', '/login', '/api/']; crawl-delay=None; sitemaps=['https://www.dailyamardesh.com/sitemap.xml', 'https://www.dailyamardesh.com/news-sitemap.xml', 'https://www.dailyamardesh.com/category-sitemap.xml', 'https://www.dailyamardesh.com/region-sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 211,
+   "latest_item_age_h": 0.2,
+   "articles_per_day_est": 207,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 4418,
+    "bn_chars": 3583,
+    "url": "https://www.dailyamardesh.com/world/amdlfgtvkh9iy"
+   },
+   "language": "bn",
+   "our_wired_before": "direct",
+   "in_astra_53": true,
+   "sample_titles": [
+    "শতাব্দীপ্রাচীন হাউস অব লর্ডস বিলুপ্তির ঘোষণা ব্রিটিশ প্রধানমন্ত্রীর",
+    "রাসূলের জীবনাদর্শ ছড়িয়ে দিতে সীরাত কুইজ, পুরস্কারে কোরআন-হাদিসের বাণী",
+    "টপ নিউজ: ‘র/ক্ত পিপাসা মেটেনি আ. লীগের, হাসিনার সামনে পথ কেবল প্রাণভিক্ষা চাওয়া’"
+   ],
+   "notes": "Wired news sitemap re-verified: 211 items, 207/24h, bodies fetch.",
+   "alternative_coverage": "",
+   "attempts": [
+    {
+     "url": "https://www.dailyamardesh.com/sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 4562,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 48
+    },
+    {
+     "url": "https://www.dailyamardesh.com/news-sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 88927,
+     "err": null,
+     "via": "sitemap-index child"
+    }
+   ]
+  },
+  {
+   "name": "Amar Sangbad",
+   "domain": "www.amarsangbad.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://www.amarsangbad.com/sitemaps/news-sitemap.xml",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=['https://www.amarsangbad.com/sitemap.xml', 'https://www.amarsangbad.com/sitemaps/news-sitemap.xml', 'https://www.amarsangbad.com/sitemaps/topic-sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 50,
+   "latest_item_age_h": 6.2,
+   "articles_per_day_est": "50 (window cap)",
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 6225,
+    "bn_chars": 5030,
+    "url": "https://www.amarsangbad.com/bangladesh/news/368388"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "ওয়াপদা রোডে কাইল্লা পলাশের ইন্টারনেট অফিসে গুলি, লক্ষ্য দুই কর্মচারী",
+    "সিরিয়া-ইসরায়েল উত্তেজনা কমাতে মধ্যস্থতায় আগ্রহী ট্রাম্প",
+    "জরুরি চিকিৎসা ও আইসিইউ সেবা বাড়ানোর তাগিদ রাষ্ট্রপতির"
+   ],
+   "notes": "NEW direct route (body/robots check pending since 2026-12-09 — now done). Robots-declared news sitemap, titles+dates, bodies fetch.",
+   "alternative_coverage": "—",
+   "attempts": [
+    {
+     "url": "https://www.amarsangbad.com/sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml",
+     "bytes": 8062,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 53
+    },
+    {
+     "url": "https://www.amarsangbad.com/sitemaps/news-sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml",
+     "bytes": 21004,
+     "err": null,
+     "via": "sitemap-index child"
+    }
+   ]
+  },
+  {
+   "name": "Dinkal Digital",
+   "domain": "www.dinkaldigital.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://www.dinkaldigital.com/sitemap/news-sitemap.xml",
+   "robots_status": "200; 10 rules for */Nirjas; disallow=['/admin', '/aws', '/cdn', '/function', '/lib', '/template', '/templates', '/private/']...; crawl-delay=None; sitemaps=['https://www.dinkaldigital.com/sitemap.xml', 'https://www.dinkaldigital.com/sitemap/news-sitemap.xml', 'https://www.dinkaldigital.com/sitemap/category-sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 100,
+   "latest_item_age_h": 2.0,
+   "articles_per_day_est": 20,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 1917,
+    "bn_chars": 1165,
+    "url": "https://www.dinkaldigital.com/country_news/NWS28731"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "বগুড়ায় দুই সাংবাদিকের চিকিৎসার খোঁজ নিলেন বিএসইউএস নেতা",
+    "শাহজালালের তৃতীয় টার্মিনালে বাড়ছে বিমানের ফ্লাইট",
+    "দেশের সার্বভৌমত্ব রক্ষায় কোনো ছাড় নয়, ষড়যন্ত্রের জবাব দেওয়া হবে: পররাষ্ট্র প্রতিমন্ত্রী"
+   ],
+   "notes": "NEW direct route. Robots-declared news sitemap under /sitemap/; titles+dates; body 200.",
+   "alternative_coverage": "—",
+   "attempts": [
+    {
+     "url": "https://www.dinkaldigital.com/sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 300,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 2
+    },
+    {
+     "url": "https://www.dinkaldigital.com/sitemap/news-sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 63330,
+     "err": null,
+     "via": "sitemap-index child"
+    }
+   ]
+  },
+  {
+   "name": "Share Biz",
+   "domain": "www.sharebiz.net",
+   "status": "stale",
+   "collecting": false,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Asharebiz.net&format=rss",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=[]",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 70.8,
+   "articles_per_day_est": 0,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 7968,
+    "bn_chars": 6584,
+    "url": "https://www.sharebiz.net/national/news/180029"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "বিজয় দিবসে জাতীয় স্মৃতিসৌধে জনতার ঢল, ফুল দিয়ে শহীদদের শ্রদ্ধা",
+    "একটি কিনলেই আরেকটি ফ্রি! ‘বাই ওয়ান গেট ওয়ান’ অফারের আসল রহস্য কী?",
+    "শীতের বাজারে চাঙা নারায়ণগঞ্জের অর্থনীতি"
+   ],
+   "notes": "No feed/sitemap endpoints (404/HTML); homepage 200 server-rendered, article body 200 — a section/homepage link-extraction route is technically possible but fragile and title/date would need page parsing; not recommended as a feed. Bing latest 71h stale.",
+   "alternative_coverage": "TBS/Bonik Barta (Bing) for market coverage; Bing site:sharebiz.net as stale supplement",
+   "attempts": [
+    {
+     "url": "https://www.sharebiz.net/feed",
+     "http": 200,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 31385,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": ""
+    },
+    {
+     "url": "https://www.sharebiz.net/news_sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=iso-8859-1",
+     "bytes": 196,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.sharebiz.net/news-sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=iso-8859-1",
+     "bytes": 196,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.sharebiz.net/sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=iso-8859-1",
+     "bytes": 196,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.sharebiz.net/rss.xml",
+     "http": 404,
+     "ctype": "text/html; charset=iso-8859-1",
+     "bytes": 196,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.sharebiz.net/rss",
+     "http": 200,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 276,
+     "err": null,
+     "final": "http://www.sharebiz.net/rss/",
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "Share Biz"
+    },
+    {
+     "url": "https://www.sharebiz.net/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+     "http": 404,
+     "ctype": "text/html; charset=iso-8859-1",
+     "bytes": 196,
+     "err": "HTTP 404"
+    },
+    {
+     "url": "https://www.sharebiz.net/",
+     "http": 200,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 49504,
+     "err": null,
+     "via": "homepage discovery",
+     "feed_links": [],
+     "title": "শেয়ার বিজ – সৃজনের পথে উন্নত স্বদেশ :: Share Biz"
+    }
+   ]
+  },
+  {
+   "name": "The Business Post",
+   "domain": "www.businesspostbd.com",
+   "status": "dead",
+   "collecting": false,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Abusinesspostbd.com&format=rss",
+   "robots_status": "200; 0 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=[]",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 0,
+   "latest_item_age_h": null,
+   "articles_per_day_est": null,
+   "body_available": null,
+   "body_evidence": {},
+   "language": "en",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "Domain redirects to hosting provider (toshost.com) — parked/dead. Bing 0 items. Astra's disabled flag is correct.",
+   "alternative_coverage": "TBS/Financial Express/Bonik Barta for business coverage",
+   "attempts": [
+    {
+     "url": "https://www.businesspostbd.com/feed",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 365006,
+     "err": null,
+     "final": "https://toshost.com/",
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "TOSHOST, DDoS-Protected Enterprise &amp; Managed Hosting",
+     "feed_links": [
+      "https://toshost.com/blog/rss.xml"
+     ]
+    },
+    {
+     "url": "https://www.businesspostbd.com/news_sitemap.xml",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 365006,
+     "err": null,
+     "final": "https://toshost.com/",
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "TOSHOST, DDoS-Protected Enterprise &amp; Managed Hosting",
+     "feed_links": [
+      "https://toshost.com/blog/rss.xml"
+     ]
+    },
+    {
+     "url": "https://www.businesspostbd.com/news-sitemap.xml",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 365006,
+     "err": null,
+     "final": "https://toshost.com/",
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "TOSHOST, DDoS-Protected Enterprise &amp; Managed Hosting",
+     "feed_links": [
+      "https://toshost.com/blog/rss.xml"
+     ]
+    },
+    {
+     "url": "https://www.businesspostbd.com/sitemap.xml",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 365006,
+     "err": null,
+     "final": "https://toshost.com/",
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "TOSHOST, DDoS-Protected Enterprise &amp; Managed Hosting",
+     "feed_links": [
+      "https://toshost.com/blog/rss.xml"
+     ]
+    },
+    {
+     "url": "https://www.businesspostbd.com/rss.xml",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 365006,
+     "err": null,
+     "final": "https://toshost.com/",
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "TOSHOST, DDoS-Protected Enterprise &amp; Managed Hosting",
+     "feed_links": [
+      "https://toshost.com/blog/rss.xml"
+     ]
+    },
+    {
+     "url": "https://www.businesspostbd.com/rss",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 365006,
+     "err": null,
+     "final": "https://toshost.com/",
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "TOSHOST, DDoS-Protected Enterprise &amp; Managed Hosting",
+     "feed_links": [
+      "https://toshost.com/blog/rss.xml"
+     ]
+    },
+    {
+     "url": "https://www.businesspostbd.com/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 365006,
+     "err": null
+    },
+    {
+     "url": "https://www.businesspostbd.com/",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 365006,
+     "err": null,
+     "via": "homepage discovery",
+     "feed_links": [
+      "https://toshost.com/blog/rss.xml"
+     ],
+     "title": "TOSHOST, DDoS-Protected Enterprise &amp; Managed Hosting"
+    }
+   ]
+  },
+  {
+   "name": "Daily Sun",
+   "domain": "www.daily-sun.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Adaily-sun.com&format=rss",
+   "robots_status": "200; 2 rules for */Nirjas; disallow=['/ajax/*']; crawl-delay=None; sitemaps=['https://www.daily-sun.com/sitemap.xml', 'https://www.daily-sun.com/news_sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 16.9,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1012,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.daily-sun.com/world/915490/magnitude-7-2-quake-strikes-off-north-japan"
+   },
+   "language": "en",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Magnitude 7.2 quake strikes off north Japan",
+    "40 gold bars recovered from Biman staffer’s shoes",
+    "BIMSTEC secretary general makes farewell visit to Nepal"
+   ],
+   "notes": "Declared sitemaps: connection closed; rss.xml 403; body 403/disconnect.",
+   "alternative_coverage": "Bing site:daily-sun.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.daily-sun.com/sitemap.xml",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "The Daily Observer",
+   "domain": "www.observerbd.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Aobserverbd.com&format=rss",
+   "robots_status": "robots.txt HTTP 403 HTTP 403",
+   "robots_http": 403,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 9.6,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1130,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.observerbd.com/news/614467"
+   },
+   "language": "en",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Blasts, bus fire in Manikganj; 2 injured",
+    "Schools bypass fee rules, parents pay the price",
+    "Parametric ins limps despite huge potential"
+   ],
+   "notes": "robots.txt 403; /feed 403; body disconnect.",
+   "alternative_coverage": "Bing site:observerbd.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.observerbd.com/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 1856,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Bangladesh Post",
+   "domain": "www.bangladeshpost.net",
+   "robots_status": "200; User-agent: * Disallow: (empty); Crawl-delay: 30",
+   "robots_http": 200,
+   "crawl_delay_s": 30,
+   "language": "en",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Tarique Rahman’s India visit discussed for early 2027"
+   ],
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 3366
+   },
+   "attempts": [
+    {
+     "url": "https://www.bangladeshpost.net/robots.txt",
+     "http": 200
+    },
+    {
+     "url": "https://www.bangladeshpost.net/feed",
+     "http": 404
+    },
+    {
+     "url": "https://www.bangladeshpost.net/news_sitemap.xml",
+     "http": 404
+    }
+   ],
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Abangladeshpost.net&format=rss",
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 9.4,
+   "articles_per_day_est": 12,
+   "body_available": true,
+   "notes": "robots.txt crawl-delay=30s — direct probing/collection is expensive by publisher request; /feed and /news_sitemap.xml 404. Bing fresh; article body 200 (fetched after honouring 30s delay). Keep Bing route; do not direct-crawl.",
+   "alternative_coverage": "Bing site:bangladeshpost.net (wired)"
+  },
+  {
+   "name": "The Bangladesh Today",
+   "domain": "thebangladeshtoday.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "rss",
+   "type": "rss",
+   "route_url": "https://thebangladeshtoday.com/feed",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=['']; crawl-delay=None; sitemaps=['https://thebangladeshtoday.com/sitemap_index.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 10,
+   "latest_item_age_h": 4.7,
+   "articles_per_day_est": 1,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 6661,
+    "bn_chars": 0,
+    "url": "https://thebangladeshtoday.com/bangladesh/2026/12/18/40603"
+   },
+   "language": "en",
+   "our_wired_before": "direct",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Algerian embassy in Dhaka celebrates World Arabic Language Day",
+    "Md. Humayun Kabir Khan (Himu) nominated for SAARC Youth Icon Awards",
+    "India rescuers find miners&#039; bodies after blast, taking death toll to 33"
+   ],
+   "notes": "Wired /feed re-verified (10 items, latest 4.8h, only 1 in 24h — low cadence). Bodies fetch.",
+   "alternative_coverage": "",
+   "attempts": [
+    {
+     "url": "https://thebangladeshtoday.com/sitemap_index.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 1478,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 9
+    },
+    {
+     "url": "https://thebangladeshtoday.com/post-sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 270448,
+     "err": null,
+     "via": "sitemap-index child"
+    },
+    {
+     "url": "https://thebangladeshtoday.com/feed",
+     "http": 200,
+     "ctype": "application/rss+xml; charset=UTF-8",
+     "bytes": 44535,
+     "err": null,
+     "final": null,
+     "kind": "rss",
+     "items": 10,
+     "latest_age_h": 4.7
+    }
+   ]
+  },
+  {
+   "name": "bdnews24.com",
+   "domain": "bdnews24.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://bdnews24.com/news_sitemap.xml",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=['/cdn-cgi/']; crawl-delay=None; sitemaps=['https://bdnews24.com/sitemap.xml', 'https://bdnews24.com/news_sitemap.xml', 'https://bdnews24.com/sitemap/sitemap-section.xml', 'https://sitemaps.bdnews24.com/en/2009.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": "10 (partial salvage)",
+   "latest_item_age_h": 0.6,
+   "articles_per_day_est": ">=10",
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 0,
+    "bn_chars": 0,
+    "err": "partial-read IncompleteRead (0B salvaged)",
+    "url": "https://bdnews24.com/bangladesh/0ztl9o2aab"
+   },
+   "language": "bn/en",
+   "our_wired_before": "direct+bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Crude bombs strike near Cox’s Bazar offices",
+    "Rapid secretary reshuffles disrupt administration: experts",
+    "Gaza aid curbs persist under new Israeli government"
+   ],
+   "notes": "Wired news sitemap: connection drops mid-body; partial salvage got 10 fresh items one run, 0 bytes another — salvage + retry + Bing fallback essential. Bodies fetch (partial salvage).",
+   "alternative_coverage": "Bing site:bdnews24.com (wired)",
+   "attempts": [
+    {
+     "url": "https://bdnews24.com/sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=utf-8",
+     "bytes": 4308,
+     "err": "partial-read IncompleteRead (4308B salvaged)",
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 32
+    },
+    {
+     "url": "https://bdnews24.com/sitemap/sitemap-daily-2026-12-18.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=utf-8",
+     "bytes": 0,
+     "err": "partial-read IncompleteRead (0B salvaged)",
+     "via": "sitemap-index child"
+    },
+    {
+     "url": "https://bdnews24.com/news_sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=utf-8",
+     "bytes": 6573,
+     "err": "partial-read IncompleteRead (6581B salvaged)",
+     "final": null,
+     "kind": "news-sitemap",
+     "items": 10,
+     "latest_age_h": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Banglanews24",
+   "domain": "www.banglanews24.com",
+   "status": "blocked",
+   "collecting": false,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Abanglanews24.com&format=rss",
+   "robots_status": "200; 2 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=['https://www.banglanews24.com/sitemap.xml', 'https://www.banglanews24.com//daily-sitemap/sitemap-section.xml', 'https://www.banglanews24.com/topic.xml', 'https://www.banglanews24.com/division.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 4,
+   "latest_item_age_h": 14542.1,
+   "articles_per_day_est": 0,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1130,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.banglanews24.com/national/news/bd/1072117.details"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "নাজমা হত্যা: যাবজ্জীবন সাজাপ্রাপ্ত আসামি কিলার আজাদ আটক",
+    "‘শীতত এই কম্বলটাই হামার সম্বল’",
+    "India’s former PM Dr Manmohan Singh passes away"
+   ],
+   "notes": "Declared sitemaps: connection closed / 403 on topic.xml (stop-origin); body 403; Bing latest ~1.7 years old (4 items).",
+   "alternative_coverage": "Digital-first Bangla coverage via Dhaka Post/Jago News/Bangla Tribune (Bing) + Barta24 direct",
+   "attempts": [
+    {
+     "url": "https://www.banglanews24.com/sitemap.xml",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Jago News 24",
+   "domain": "www.jagonews24.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Ajagonews24.com&format=rss",
+   "robots_status": "200; 11 rules for */Nirjas; disallow=['/21655469720', '/zero', '/cgi-bin/', '/app/', '/api', '/shell.html', '/tmp/', '/junk/']...; crawl-delay=None; sitemaps=['https://www.jagonews24.com/sitemaps.xml', 'https://www.jagonews24.com/en/sitemaps.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 18.7,
+   "articles_per_day_est": 3,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 127,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.jagonews24.com/en/politics/news/99716"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Islami Chhatra Andolan announces new central committee for 2027",
+    "Osman Hadi now a symbol of national unity: Nahid Islam",
+    "5 workers suffer burns in Shyampur steel mill explosion"
+   ],
+   "notes": "Declared sitemaps.xml 403 stop-origin; body 403. Bing fresh-ish (18.7h, 3/24h).",
+   "alternative_coverage": "Bing site:jagonews24.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.jagonews24.com/sitemaps.xml",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Bangla Tribune",
+   "domain": "www.banglatribune.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Abanglatribune.com&format=rss",
+   "robots_status": "robots.txt HTTP None RemoteDisconnected: Remote end closed connection without response",
+   "robots_http": null,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 9.1,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1130,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.banglatribune.com/sport/other-sports/988307/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%9C%E0%A7%81%E0%A6%9F%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A7%87"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "স্বদেশি জুটিকে হারিয়ে কোয়ার্টার ফাইনালে জুমার-ওয়াহিদুল",
+    "কার্যক্রম নিষিদ্ধ যুবলীগের কেন্দ্রীয় প্রেসিডিয়াম সদস্য খালেদ ...",
+    "ভারতের সঙ্গে ইইউর বাণিজ্য চুক্তি: কতটা চাপে পড়বে বাংলাদেশের ..."
+   ],
+   "notes": "robots.txt disconnect; /feed 404, news sitemap disconnect/403; body 403.",
+   "alternative_coverage": "Bing site:banglatribune.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.banglatribune.com/feed",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 1736,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.banglatribune.com/news_sitemap.xml",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 1903,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Dhaka Post",
+   "domain": "www.dhakapost.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Adhakapost.com&format=rss",
+   "robots_status": "robots.txt HTTP 403 HTTP 403",
+   "robots_http": 403,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 8.0,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 805,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.dhakapost.com/country/506306"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "কুষ্টিয়ায় ককটেল বিস্ফোরণ ঘটিয়ে পালানোর সময় পিস্তলসহ যুবক আটক",
+    "বাংলাদেশে মেটার নেটওয়ার্ক সম্প্রসারণে বিটিআরসির সবুজ সংকেত",
+    "‘খুবই বিপজ্জনক’ ম্যানইউকে নিয়ে সতর্ক আর্সেনাল"
+   ],
+   "notes": "robots.txt 403; /feed disconnect, news sitemap 403; body disconnect.",
+   "alternative_coverage": "Bing site:dhakapost.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.dhakapost.com/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Risingbd",
+   "domain": "www.risingbd.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Arisingbd.com&format=rss",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=[]",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 8.6,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1130,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.risingbd.com/international/news/676284"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "যুক্তরাজ্যে সাবেক যাজক ক্রিস ব্রেইনকে ১৬ বছরের কারাদণ্ড",
+    "কক্সবাজারে জেলা প্রশাসক ও নির্বাচন কার্যালয়ের সামনে ককটেল ...",
+    "নওগাঁয় সড়ক দুর্ঘটনায় শিক্ষকের মৃত্যু"
+   ],
+   "notes": "NEW aggregator route: Bing site:risingbd.com now fresh (was 0 items 2026-12-09). Direct /feed 403, body 403 — headline/link/date only.",
+   "alternative_coverage": "—",
+   "attempts": [
+    {
+     "url": "https://www.risingbd.com/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "The Asian Age",
+   "domain": "dailyasianage.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Adailyasianage.com&format=rss",
+   "robots_status": "200; 0 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=[]",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 16.9,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 80,
+    "bn_chars": 0,
+    "url": "https://dailyasianage.com/news/361289/politicians-should-abstain-from-travelling-overseas-for-medical-treatment"
+   },
+   "language": "en",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Politicians Should Abstain from Travelling Overseas for Medical Treatment",
+    "How long can US hold out in Hormuz?",
+    "Canada suspends previously approved visas and residence permits for residents of 3 African countries"
+   ],
+   "notes": "Every direct path returns 'One moment, please...' challenge shell (200 HTML); article body is JS shell (80 chars text). Bing fresh, headline-only.",
+   "alternative_coverage": "Bing site:dailyasianage.com (wired)",
+   "attempts": [
+    {
+     "url": "https://dailyasianage.com/feed",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 12043,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "One moment, please..."
+    },
+    {
+     "url": "https://dailyasianage.com/news_sitemap.xml",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 11990,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "One moment, please..."
+    },
+    {
+     "url": "https://dailyasianage.com/news-sitemap.xml",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 11970,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "One moment, please..."
+    },
+    {
+     "url": "https://dailyasianage.com/sitemap.xml",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 12040,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "One moment, please..."
+    },
+    {
+     "url": "https://dailyasianage.com/rss.xml",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 12072,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "One moment, please..."
+    },
+    {
+     "url": "https://dailyasianage.com/rss",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 12078,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "One moment, please..."
+    },
+    {
+     "url": "https://dailyasianage.com/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 12057,
+     "err": null
+    },
+    {
+     "url": "https://dailyasianage.com/",
+     "http": 200,
+     "ctype": "text/html",
+     "bytes": 11952,
+     "err": null,
+     "via": "homepage discovery",
+     "feed_links": [],
+     "title": "One moment, please..."
+    }
+   ]
+  },
+  {
+   "name": "Barta24",
+   "domain": "barta24.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "sitemap",
+   "type": "sitemap",
+   "route_url": "https://barta24.com/bangla-sitemap/sitemap-daily-{YYYY-MM-DD}.xml",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=['https://barta24.com/sitemap.xml', 'https://barta24.com/bangla-sitemap.xml', 'https://barta24.com/english-sitemap.xml', 'https://barta24.com/bangla-sitemap/sitemap-daily-2026-12-19.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 163,
+   "latest_item_age_h": 1.2,
+   "articles_per_day_est": 163,
+   "body_available": false,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 86,
+    "bn_chars": 74,
+    "url": "https://barta24.com/details/national/353031"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+    "BNP's Victory Day rally at Suhrawardy Udyan on Dec 1",
+    "Cumilla rape video viral: 5 arrested along with main accused"
+   ],
+   "notes": "NEW direct route (robots check pending — now done: robots allows). Daily-child pattern, fetch today+yesterday Dhaka (today's file had 2 items at 00:44, yesterday's 163). No titles (slug/ID only); article body is JS shell (86 chars) — headline-from-slug is weak, body extraction not feasible honestly.",
+   "alternative_coverage": "English daily sitemap also declared",
+   "attempts": [
+    {
+     "url": "https://barta24.com/bangla-sitemap/sitemap-daily-2026-12-19.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 1021,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 2,
+     "latest_age_h": 0.8
+    },
+    {
+     "url": "https://barta24.com/bangla-sitemap/sitemap-daily-2026-12-18.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 67397,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 163,
+     "latest_age_h": 1.2
+    },
+    {
+     "url": "https://barta24.com/sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 11164,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 64
+    },
+    {
+     "url": "https://barta24.com/bangla-sitemap/sitemap-daily-2026-12-19.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 1021,
+     "err": null,
+     "via": "sitemap-index child"
+    },
+    {
+     "url": "https://barta24.com/bangla-sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 15976,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 80,
+     "latest_age_h": 34373.9
+    },
+    {
+     "url": "https://barta24.com/english-sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 2923,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 15,
+     "latest_age_h": 36509.9
+    },
+    {
+     "url": "https://barta24.com/feed",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 8032,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "404 - Nothing Found"
+    },
+    {
+     "url": "https://barta24.com/news_sitemap.xml",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 8056,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "404 - Nothing Found"
+    },
+    {
+     "url": "https://barta24.com/news-sitemap.xml",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 8056,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "404 - Nothing Found"
+    },
+    {
+     "url": "https://barta24.com/rss.xml",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 8037,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "404 - Nothing Found"
+    },
+    {
+     "url": "https://barta24.com/rss",
+     "http": 200,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 8030,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "404 - Nothing Found"
+    }
+   ]
+  },
+  {
+   "name": "Sarabangla",
+   "domain": "sarabangla.net",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "rss",
+   "type": "rss",
+   "route_url": "https://sarabangla.net/sitemap.rss",
+   "robots_status": "200; 2 rules for */Nirjas; disallow=['/wp-admin/']; crawl-delay=None; sitemaps=['https://sarabangla.net/sitemap.xml', 'https://sarabangla.net/sitemap.rss']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 50,
+   "latest_item_age_h": 1.0,
+   "articles_per_day_est": 50,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 4357,
+    "bn_chars": 3127,
+    "url": "https://sarabangla.net/uncategorized/post-1234974/"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "UPGRADE from Bing-only: robots-declared sitemap.rss is a real RSS feed with Bengali titles+dates; bodies fetch.",
+   "alternative_coverage": "post-sitemap.xml via index (1000 items, 62/24h, no titles); Bing wired",
+   "attempts": [
+    {
+     "url": "https://sarabangla.net/sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 16733,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 109
+    },
+    {
+     "url": "https://sarabangla.net/post-sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 394437,
+     "err": null,
+     "via": "sitemap-index child"
+    }
+   ]
+  },
+  {
+   "name": "NewsBangla24",
+   "domain": "www.newsbangla24.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://www.newsbangla24.com/news-sitemap.xml",
+   "robots_status": "200; 18 rules for */Nirjas; disallow=['/home/printnews/', '/home/homeAjax/', '/home/homeAjax2/', '/post/ajaxLoad/', '/home/home_cat_tab/', '/online/type_pageinationAjax/', '/nb/', '/newsbangla/']...; crawl-delay=10.0; sitemaps=['https://www.newsbangla24.com/sitemap.xml', 'https://www.newsbangla24.com/news-sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": 10.0,
+   "http_status": 200,
+   "items_seen": 124,
+   "latest_item_age_h": 1.0,
+   "articles_per_day_est": 8,
+   "body_available": null,
+   "body_evidence": {
+    "text_chars": 0,
+    "bn_chars": 0,
+    "err": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 22-26: ordinal not in range(128)",
+    "url": "https://www.newsbangla24.com/corporate/289958/শীতের-আমেজে-জমজমাট-উইন্টার-ফিয়েস্তা"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "শীতের আমেজে জমজমাট উইন্টার ফিয়েস্তা",
+    "সোনালী ব্যাংকে বিজয় দিবস উদযাপন",
+    "ঢাকা-আশুলিয়া এলিভেটেড এক্সপ্রেসওয়ে প্রকল্পে ক্ষতিগ্রস্ত ৩১ ..."
+   ],
+   "notes": "UPGRADE from Bing-only (Bing now stale): robots-declared news sitemap works but flaky (timeout once, 124 items on retry); robots crawl-delay=10s. Body sample failed on URL-encoding in probe, not publisher — body unverified.",
+   "alternative_coverage": "Bing site:newsbangla24.com stale (58.6h) — direct route replaces it",
+   "attempts": [
+    {
+     "url": "https://www.newsbangla24.com/sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 0,
+     "err": null,
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.newsbangla24.com/news-sitemap.xml",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "TimeoutError: The read operation timed out",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://www.newsbangla24.com/feed",
+     "http": 200,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 94756,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "সারা বাংলাদেশের খবর, ছবি, ভিডিও ও সংবাদ প্রতিবেদন | Bangladesh News"
+    },
+    {
+     "url": "https://www.newsbangla24.com/news_sitemap.xml",
+     "http": 200,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 94756,
+     "err": null,
+     "final": null,
+     "kind": "html",
+     "result": "HTML (not a feed)",
+     "title": "সারা বাংলাদেশের খবর, ছবি, ভিডিও ও সংবাদ প্রতিবেদন | Bangladesh News"
+    },
+    {
+     "url": "https://www.newsbangla24.com/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 1891,
+     "err": "HTTP 404"
+    },
+    {
+     "url": "https://www.newsbangla24.com/",
+     "http": 200,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 226687,
+     "err": null,
+     "via": "homepage discovery",
+     "feed_links": [],
+     "title": "নিউজবাংলা ২৪ । অনলাইন বাংলা নিউজ পেপার"
+    }
+   ]
+  },
+  {
+   "name": "Daily Bangladesh",
+   "domain": "www.daily-bangladesh.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://www.daily-bangladesh.com/news-sitemap.xml",
+   "robots_status": "200; 3 rules for */Nirjas; disallow=['/ajax/', '/xyz/']; crawl-delay=None; sitemaps=['https://www.daily-bangladesh.com/sitemap.xml', 'https://www.daily-bangladesh.com/news-sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 100,
+   "latest_item_age_h": "~0 (dates run ~3.5h into future)",
+   "articles_per_day_est": 87,
+   "body_available": null,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 11576,
+    "bn_chars": 9304,
+    "url": "https://www.daily-bangladesh.com"
+   },
+   "language": "bn",
+   "our_wired_before": "direct",
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "Wired news sitemap re-verified 100 items; publication dates are ~3.5h ahead of wall clock (tz/clock skew) — clamp future dates. Body sample hit homepage loc, article body unverified this pass (was verified 2026-12-09).",
+   "alternative_coverage": "—",
+   "attempts": [
+    {
+     "url": "https://www.daily-bangladesh.com/sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 31362,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 121,
+     "latest_age_h": -5.5
+    }
+   ]
+  },
+  {
+   "name": "Dainik Purbokone",
+   "domain": "dainikpurbokone.net",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "wp-rest-api",
+   "type": "wp-rest-api",
+   "route_url": "https://dainikpurbokone.net/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=['']; crawl-delay=None; sitemaps=['https://dainikpurbokone.net/sitemap_index.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 10,
+   "latest_item_age_h": 1.6,
+   "articles_per_day_est": ">=10 (page cap; use per_page=50)",
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 4553,
+    "bn_chars": 3435,
+    "url": "https://dainikpurbokone.net/chattogram/603343/"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "খুলশীতে ছাত্রলীগ নেতাকে পুলিশে দিল স্থানীয়রা",
+    "৩৫ বছর পূর্তিতে মুক্ত বিহঙ্গের কুইজ: জয়ী ৩৬, ৯ জনকে বৃত্তি",
+    "ফটিকছড়ির দুর্গম পাহাড়ে সেনাবাহিনীর অভিযান, উদ্ধার বিদেশি পিস্তল"
+   ],
+   "notes": "NEW direct route: public WordPress REST API, Bengali titles+dates, bodies fetch. Regional (Chattogram) coverage. Registry KINDS has no api kind yet — integration must add one or map explicitly.",
+   "alternative_coverage": "/feed exists (10 items, Bengali titles) but dates unparseable in probe",
+   "attempts": [
+    {
+     "url": "https://dainikpurbokone.net/sitemap_index.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 7442,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 55
+    },
+    {
+     "url": "https://dainikpurbokone.net/post-sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 253128,
+     "err": null,
+     "via": "sitemap-index child"
+    },
+    {
+     "url": "https://dainikpurbokone.net/feed",
+     "http": 200,
+     "ctype": "application/rss+xml; charset=UTF-8",
+     "bytes": 11060,
+     "err": null,
+     "final": "https://dainikpurbokone.net/feed/",
+     "kind": "rss",
+     "items": 10,
+     "latest_age_h": null
+    },
+    {
+     "url": "https://dainikpurbokone.net/news_sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 1482,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://dainikpurbokone.net/news-sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 1482,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://dainikpurbokone.net/sitemap.xml",
+     "http": null,
+     "ctype": "",
+     "bytes": 0,
+     "err": "TimeoutError: The read operation timed out",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://dainikpurbokone.net/rss.xml",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 1482,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://dainikpurbokone.net/rss",
+     "http": 200,
+     "ctype": "application/rss+xml; charset=UTF-8",
+     "bytes": 11060,
+     "err": null,
+     "final": "https://dainikpurbokone.net/feed/",
+     "kind": "rss",
+     "items": 10,
+     "latest_age_h": null
+    },
+    {
+     "url": "https://dainikpurbokone.net/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+     "http": 200,
+     "ctype": "application/json; charset=UTF-8",
+     "bytes": 4275,
+     "err": null,
+     "items": 10,
+     "latest_age_h": 1.6
+    }
+   ]
+  },
+  {
+   "name": "Karatoa",
+   "domain": "www.karatoa.com.bd",
+   "status": "blocked",
+   "collecting": false,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Akaratoa.com.bd&format=rss",
+   "robots_status": "robots.txt HTTP None RemoteDisconnected: Remote end closed connection without response",
+   "robots_http": null,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 0,
+   "latest_item_age_h": null,
+   "articles_per_day_est": null,
+   "body_available": null,
+   "body_evidence": {},
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "robots.txt disconnect; /feed 403 stop-origin; Bing 0 items. No legitimate route.",
+   "alternative_coverage": "Regional north coverage gap remains; national dailies only",
+   "attempts": [
+    {
+     "url": "https://www.karatoa.com.bd/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 1911,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "United News of Bangladesh (UNB)",
+   "domain": "unb.com.bd",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Aunb.com.bd&format=rss",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=[]",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 8.0,
+   "articles_per_day_est": 12,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 4457,
+    "bn_chars": 22,
+    "url": "https://unb.com.bd/category/Bangladesh/bangladesh-mission-in-mumbai-observes-expatriates-day/203111"
+   },
+   "language": "en/bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Bangladesh mission in Mumbai observes Expatriates' Day",
+    "Youth rescued after losing hands, feet in gruesome attack in Khulna",
+    "Bangladesh Embassy in Nepal celebrates Victory Day 2026"
+   ],
+   "notes": "No feed/sitemap endpoints (all 404); homepage 200; article body 200. Bing fresh.",
+   "alternative_coverage": "Bing site:unb.com.bd (wired); BSS for agency copy",
+   "attempts": [
+    {
+     "url": "https://unb.com.bd/feed",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://unb.com.bd/news_sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://unb.com.bd/news-sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://unb.com.bd/sitemap.xml",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://unb.com.bd/rss.xml",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://unb.com.bd/rss",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://unb.com.bd/wp-json/wp/v2/posts?per_page=10&_fields=link,date,title",
+     "http": 404,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 404"
+    },
+    {
+     "url": "https://unb.com.bd/",
+     "http": 200,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 145012,
+     "err": null,
+     "via": "homepage discovery",
+     "feed_links": [],
+     "title": "United News of Bangladesh | Latest online news Bangladesh"
+    }
+   ]
+  },
+  {
+   "name": "Dainik Bangla",
+   "domain": "www.dainikbangla.com.bd",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://www.dainikbangla.com.bd/news-sitemap.xml",
+   "robots_status": "200; 6 rules for */Nirjas; disallow=['/home/printnews/*', '/cactus/*', '/candy/*', '/home/hitcount/*', '/amp/*']; crawl-delay=None; sitemaps=['https://www.dainikbangla.com.bd/sitemap.xml', 'https://www.dainikbangla.com.bd/news-sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 125,
+   "latest_item_age_h": 0.9,
+   "articles_per_day_est": 8,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 46792,
+    "bn_chars": 36172,
+    "url": "https://www.dainikbangla.com.bd/international/91445/"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "ভারত ও ইউরোপীয় ইউনিয়নের মধ্যে মুক্ত বাণিজ্য চুক্তি সই",
+    "শৈত্যপ্রবাহে চুয়াডাঙ্গায় তাপমাত্রা ৯ ডিগ্রিতে, ভোগান্তিতে শ্রমজীবীরা",
+    "প্যাকেটজাত খাবারের মোড়কের সামনে এফওপিএল চালুর উদ্যোগ সরকারের"
+   ],
+   "notes": "NEW direct route (was dead via Bing in Dec probe). Robots-declared news sitemap, Bengali titles; only 8 items dated in last 24h of 125 — low cadence or date spread; bodies fetch. robots disallows /amp/* — do not use AMP here.",
+   "alternative_coverage": "—",
+   "attempts": [
+    {
+     "url": "https://www.dainikbangla.com.bd/sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 233002,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 1007,
+     "latest_age_h": 36528.9
+    },
+    {
+     "url": "https://www.dainikbangla.com.bd/news-sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml",
+     "bytes": 65073,
+     "err": null,
+     "final": null,
+     "kind": "news-sitemap",
+     "items": 125,
+     "latest_age_h": 0.9
+    }
+   ]
+  },
+  {
+   "name": "The Sangbad",
+   "domain": "sangbad.net",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "news-sitemap",
+   "type": "news-sitemap",
+   "route_url": "https://sangbad.net/sitemaps/post-sitemap.xml",
+   "robots_status": "200; 2 rules for */Nirjas; disallow=['/sangbad-admin/']; crawl-delay=None; sitemaps=['https://sangbad.net/sitemaps/sitemap.xml', 'https://sangbad.net/sitemaps/page-sitemap.xml', 'https://sangbad.net/sitemaps/post-sitemap.xml', 'https://sangbad.net/sitemaps/gallery-sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": "2360 (capped read)",
+   "latest_item_age_h": 25.0,
+   "articles_per_day_est": "daily batch; 0 in last 24h at 01:00 Dhaka",
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 2099,
+    "bn_chars": 1697,
+    "url": "https://sangbad.net/archive/"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "আর্কাইভ",
+    "ফটো গ্যালারি",
+    "ভিডিও"
+   ],
+   "notes": "NEW direct route: robots-declared post-sitemap with Bengali news titles, newest first; latest 25h old at probe time (print cadence, evening batch likely). Article body 200 rich Bengali. Size-capped read is fine (newest first).",
+   "alternative_coverage": "—",
+   "attempts": [
+    {
+     "url": "https://sangbad.net/sitemaps/sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=UTF-8",
+     "bytes": 1605,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 11
+    },
+    {
+     "url": "https://sangbad.net/sitemaps/page-sitemap.xml",
+     "http": 200,
+     "ctype": "application/xml",
+     "bytes": 12174,
+     "err": null,
+     "via": "sitemap-index child"
+    }
+   ]
+  },
+  {
+   "name": "Shomoyer Alo",
+   "domain": "www.shomoyeralo.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Ashomoyeralo.com&format=rss",
+   "robots_status": "robots.txt HTTP 403 HTTP 403",
+   "robots_http": 403,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 16.9,
+   "articles_per_day_est": 12,
+   "body_available": false,
+   "body_evidence": {
+    "text_chars": 0,
+    "bn_chars": 0,
+    "err": "RemoteDisconnected: Remote end closed connection without response",
+    "url": "https://www.shomoyeralo.com/news/402397"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "কৃষি খাতে ব্যক্তি করদাতার আয়কর কমেছে",
+    "৭ পদ শূন্য, কার্যক্রম চলছে শিক্ষকদের দিয়ে",
+    "ব্রিজ আছে কাগজে-কলমে, বাস্তবে ভরসা বাঁশের সাঁকো"
+   ],
+   "notes": "robots.txt 403; /feed 403; body disconnect.",
+   "alternative_coverage": "Bing site:shomoyeralo.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.shomoyeralo.com/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 1911,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Alokito Bangladesh",
+   "domain": "www.alokitobangladesh.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Aalokitobangladesh.com&format=rss",
+   "robots_status": "200; 0 rules for */Nirjas; disallow=[]; crawl-delay=None; sitemaps=['https://www.alokitobangladesh.com/sitemap.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 11.6,
+   "articles_per_day_est": 3,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 14147,
+    "bn_chars": 11472,
+    "url": "https://www.alokitobangladesh.com"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [
+    "চাঁদপুরে রহস্যজনকভাবে নিখোঁজ এক মাসের শিশু",
+    "অবাধ ও নিরপেক্ষ নির্বাচনে ইসিকে পূর্ণ সহায়তা দেবে সরকার: মীর শাহে ...",
+    "হাম উপসর্গে আরও ৫ শিশুর প্রাণহানি"
+   ],
+   "notes": "NEW aggregator route: Bing now fresh (was stale Sep). Direct sitemap has no dates/titles; /feed 403. Article body 200 Bengali.",
+   "alternative_coverage": "Direct sitemap.xml 1066 undated article URLs (newest at tail) as supplement; bodies fetch",
+   "attempts": [
+    {
+     "url": "https://www.alokitobangladesh.com/sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml",
+     "bytes": 239673,
+     "err": null,
+     "final": null,
+     "kind": "sitemap",
+     "items": 1066,
+     "latest_age_h": null
+    },
+    {
+     "url": "https://www.alokitobangladesh.com/feed",
+     "http": 403,
+     "ctype": "text/html",
+     "bytes": 162,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Amader Shomoy",
+   "domain": "www.dainikamadershomoy.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "sitemap",
+   "type": "sitemap",
+   "route_url": "https://dainikamadershomoy.com/sitemaps/{YYYY-MM}.xml",
+   "robots_status": "200; 7 rules for */Nirjas; disallow=['/view.dainikamadershomoy.com/', '/amp.dainikamadershomoy.com/', '/api.dainikamadershomoy.com/', '/admin.dainikamadershomoy.com/', '/404', '/files/', '/archive/']; crawl-delay=None; sitemaps=['https://dainikamadershomoy.com/sitemaps/sitemaps.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 2962,
+   "latest_item_age_h": 0.9,
+   "articles_per_day_est": 69,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 1443034,
+    "bn_chars": 3452,
+    "err": "size-capped read",
+    "url": "https://dainikamadershomoy.com/details/01a22d7c2192"
+   },
+   "language": "bn",
+   "our_wired_before": null,
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "NEW direct route: monthly sitemap child via robots-declared index (www host index, bare host child). No titles (ID URLs — headline must come from body fetch). Body 200 but huge embedded JSON (size cap essential). robots disallows amp/api subdomains — use www/bare only.",
+   "alternative_coverage": "—",
+   "attempts": [
+    {
+     "url": "https://www.dainikamadershomoy.com/sitemaps/sitemaps.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 8270,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 97
+    },
+    {
+     "url": "https://dainikamadershomoy.com/sitemaps/2026-12.xml",
+     "http": 200,
+     "ctype": "application/xml; charset=utf-8",
+     "bytes": 342533,
+     "err": null,
+     "via": "sitemap-index child"
+    }
+   ]
+  },
+  {
+   "name": "New Age",
+   "domain": "www.newagebd.net",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Anewagebd.net&format=rss",
+   "robots_status": "robots.txt HTTP 403 HTTP 403",
+   "robots_http": 403,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 10.5,
+   "articles_per_day_est": 2,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1047,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://www.newagebd.net/post/asia/327400/japan-to-spend-411-bn-on-defence-weighs-nuclear-powered-submarines"
+   },
+   "language": "en",
+   "our_wired_before": "bing",
+   "in_astra_53": true,
+   "sample_titles": [
+    "Japan to spend $411 bn on defence, weighs nuclear-powered submarines",
+    "BB to remove Mercantile Bank MD, punish DMD, company secretary",
+    "SHUJAN warns of violence over party backing in local polls"
+   ],
+   "notes": "robots.txt 403; /feed 403; body 403.",
+   "alternative_coverage": "Bing site:newagebd.net (wired)",
+   "attempts": [
+    {
+     "url": "https://www.newagebd.net/feed",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Dainik Azadi",
+   "domain": "dainikazadi.net",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "rss",
+   "type": "rss",
+   "route_url": "https://dainikazadi.net/feed",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=['']; crawl-delay=None; sitemaps=['https://dainikazadi.net/sitemap_index.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 10,
+   "latest_item_age_h": 0.6,
+   "articles_per_day_est": 10,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 4360,
+    "bn_chars": 3334,
+    "url": "https://dainikazadi.net/sitakunda-pregnant-housewife-mysterious-deat/"
+   },
+   "language": "bn",
+   "our_wired_before": "direct",
+   "in_astra_53": true,
+   "sample_titles": [
+    "সীতাকুণ্ডে চার মাসের অন্তঃসত্ত্বা গৃহবধূর রহস্যজনক মৃত্যু",
+    "বেনাপোলে হেলিকপ্টার নামা ঠেকাতে মাঠে বাঁশ, সীমান্তে বাংকার ও নজরদারি বাড়িয়েছে বিজিবি",
+    "কক্সবাজারে ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ"
+   ],
+   "notes": "Wired /feed re-verified: 10 items, 0.6h, all in 24h. Bodies fetch.",
+   "alternative_coverage": "",
+   "attempts": [
+    {
+     "url": "https://dainikazadi.net/sitemap_index.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 52921,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 408
+    },
+    {
+     "url": "https://dainikazadi.net/post-sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 412276,
+     "err": null,
+     "via": "sitemap-index child"
+    },
+    {
+     "url": "https://dainikazadi.net/feed",
+     "http": 200,
+     "ctype": "application/rss+xml; charset=UTF-8",
+     "bytes": 14836,
+     "err": null,
+     "final": "https://dainikazadi.net/feed/",
+     "kind": "rss",
+     "items": 10,
+     "latest_age_h": 0.6
+    }
+   ]
+  },
+  {
+   "name": "Sonali Sangbad",
+   "domain": "sonalisangbad.com",
+   "status": "collecting-direct",
+   "collecting": true,
+   "route_type": "rss",
+   "type": "rss",
+   "route_url": "https://sonalisangbad.com/feed",
+   "robots_status": "200; 1 rules for */Nirjas; disallow=['']; crawl-delay=None; sitemaps=['https://sonalisangbad.com/sitemap_index.xml']",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 10,
+   "latest_item_age_h": 2.6,
+   "articles_per_day_est": ">=10",
+   "body_available": null,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 7807,
+    "bn_chars": 6367,
+    "url": "https://sonalisangbad.com/"
+   },
+   "language": "bn",
+   "our_wired_before": "direct",
+   "in_astra_53": true,
+   "sample_titles": [],
+   "notes": "Wired /feed re-verified fresh. Article body unverified this pass (sample hit homepage loc).",
+   "alternative_coverage": "post-sitemap.xml (1001 items, lastmod-based)",
+   "attempts": [
+    {
+     "url": "https://sonalisangbad.com/sitemap_index.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 3342,
+     "err": null,
+     "final": null,
+     "kind": "sitemap-index",
+     "children": 24
+    },
+    {
+     "url": "https://sonalisangbad.com/post-sitemap.xml",
+     "http": 200,
+     "ctype": "text/xml; charset=UTF-8",
+     "bytes": 424227,
+     "err": null,
+     "via": "sitemap-index child"
+    }
+   ]
+  },
+  {
+   "name": "RTV Online",
+   "domain": "www.rtvonline.com",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Artvonline.com&format=rss",
+   "robots_status": "200; 7 rules for */Nirjas; disallow=['/admin', '/aws', '/cdn', '/function', '/lib', '/template', '/templates']; crawl-delay=None; sitemaps=[]",
+   "robots_http": 200,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 11.3,
+   "articles_per_day_est": 9,
+   "body_available": true,
+   "body_evidence": {
+    "http": 200,
+    "text_chars": 4833,
+    "bn_chars": 17,
+    "url": "https://rtvonline.com/english/international/277958"
+   },
+   "language": "bn",
+   "our_wired_before": "bing",
+   "in_astra_53": false,
+   "sample_titles": [
+    "India news: West Bengal Coal Mine Blast Toll Rises to 42",
+    "‘Expatriate Card’ to be Introduced for Over 10 Million Expatriates",
+    "Indian Drone Enters Bangladesh Airspace; BGB Opens Fire"
+   ],
+   "notes": "/feed 403 stop-origin; English article body 200. Ours-only publisher (not in Astra 53).",
+   "alternative_coverage": "Bing site:rtvonline.com (wired)",
+   "attempts": [
+    {
+     "url": "https://www.rtvonline.com/feed",
+     "http": 403,
+     "ctype": "text/html",
+     "bytes": 460,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  },
+  {
+   "name": "Ittefaq English",
+   "domain": "en.ittefaq.com.bd",
+   "status": "collecting-bing",
+   "collecting": true,
+   "route_type": "bing-rss",
+   "type": "bing-rss",
+   "route_url": "https://www.bing.com/news/search?q=site%3Aen.ittefaq.com.bd&format=rss",
+   "robots_status": "robots.txt HTTP 403 HTTP 403",
+   "robots_http": 403,
+   "crawl_delay_s": null,
+   "http_status": 200,
+   "items_seen": 12,
+   "latest_item_age_h": 12.8,
+   "articles_per_day_est": 7,
+   "body_available": false,
+   "body_evidence": {
+    "http": 403,
+    "text_chars": 1130,
+    "bn_chars": 0,
+    "err": "HTTP 403",
+    "url": "https://en.ittefaq.com.bd/19269/crypto-thefts-soar-past-9bn-to-new-high"
+   },
+   "language": "en",
+   "our_wired_before": "bing",
+   "in_astra_53": false,
+   "sample_titles": [
+    "Crypto thefts soar past $9bn to new high, researchers say",
+    "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "Bangladesh takes another step to get power from urban waste"
+   ],
+   "notes": "robots.txt 403; /feed 404, news sitemap 403; body 403. Ours-only publisher (not in Astra 53).",
+   "alternative_coverage": "Bing site:en.ittefaq.com.bd (wired)",
+   "attempts": [
+    {
+     "url": "https://en.ittefaq.com.bd/feed",
+     "http": 404,
+     "ctype": "text/html; charset=utf-8",
+     "bytes": 1736,
+     "err": "HTTP 404",
+     "final": null,
+     "result": "no usable body"
+    },
+    {
+     "url": "https://en.ittefaq.com.bd/news_sitemap.xml",
+     "http": 403,
+     "ctype": "text/html; charset=UTF-8",
+     "bytes": 2000,
+     "err": "HTTP 403",
+     "final": null,
+     "result": "403 stop-origin"
+    }
+   ]
+  }
+ ]
+}

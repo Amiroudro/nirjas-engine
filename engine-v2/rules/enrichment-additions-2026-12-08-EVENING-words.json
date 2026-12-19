@@ -1,0 +1,394 @@
+{
+ "phrases": {},
+ "words": {
+  "arrangement": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "অ্যারেঞ্জমেন্ট",
+   "collocations": "these arrangements do not confer the; advance and completed all arrangements, including electricity connections; the arrangement was made at the",
+   "ipa": "/əˈreɪndʒ.mənt/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "plan; agreement; preparation",
+   "word_family": "arrangement; arrangements"
+  },
+  "assembly": {
+   "antonyms": "dismantling; disassembly; dismantlement",
+   "bangla_phonetic": "অ্যাসেম্বলি",
+   "collocations": "in parliament and state assemblies for women; increase in parliamentary and assembly seats and women's reservation; lok sabha and state assemblies, alongside a 50% increase",
+   "ipa": "/əˈsem.bli/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "gathering; legislature",
+   "word_family": "assembly; assemblies"
+  },
+  "assessment": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "অ্যাসেসমেন্ট",
+   "collocations": "said the government's \"current assessment\" was that recent advances; unified digital school-based formative assessment system will help teachers; learning materials and student assessment methods",
+   "ipa": "/əˈses.mənt/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "appraisal; evaluation",
+   "word_family": "assessment; assessments"
+  },
+  "banking": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "ব্যাংকিং",
+   "collocations": "makes 10 years' islamic banking experience mandatory for technical; the islamic banking regulation and policy department; of experience in islamic banking",
+   "enrichment_gap": "no sense-correct synonyms from Free Dictionary API / Datamuse (only 'bankerage')",
+   "ipa": "/ˈbæŋ.kɪŋ/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "",
+   "word_family": "banking"
+  },
+  "budget": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "বাজেট",
+   "collocations": "officials not to downsize budget implementation rate december 05; full implementation of the budget instead of cutting it; revision of the current budget",
+   "ipa": "/ˈbʌdʒ.ɪt/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "spending plan",
+   "word_family": "budget; budgets; budgeted; budgeting"
+  },
+  "candidate": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "ক্যান্ডিডেট",
+   "collocations": "seven candidates were interviewed in total,”; has chosen a new candidate to replace joergen watne; to name a new candidate, sturla staalsett, a priest",
+   "ipa": "/ˈkæn.dɪ.dət/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "nominee; contender",
+   "word_family": "candidate; candidates"
+  },
+  "communication": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "কমিউনিকেশন",
+   "collocations": "the agriculture, environment and communication system in the wetland; social mobilisation, behaviour change communication, hygiene promotion and community-led; cryptography protects online communications, secures financial transactions and",
+   "ipa": "/kəˌmjuː.nɪˈkeɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "correspondence; contact",
+   "word_family": "communication; communications"
+  },
+  "competition": {
+   "antonyms": "cooperation",
+   "bangla_phonetic": "কম্পিটিশন",
+   "collocations": "holding rights linked to competitions including the world cup; several days before the competition began; featuring cosplay and art competitions, gaming, karaoke, band performances",
+   "ipa": "/ˌkɒm.pəˈtɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-06.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "contest; rivalry",
+   "word_family": "competition; competitions"
+  },
+  "completion": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "কমপ্লিশন",
+   "collocations": "the national secondary education completion rate by 10 percentage; project is scheduled for completion by; work is scheduled for completion by 28 february, after",
+   "ipa": "/kəmˈpliː.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "conclusion; fulfilment",
+   "word_family": "completion; completions"
+  },
+  "confidence": {
+   "antonyms": "diffidence; self-doubt; self-distrust",
+   "bangla_phonetic": "কনফিডেন্স",
+   "collocations": "his coalition to a confidence vote in parliament, where; to bring to a confidence vote within days; parties would win a confidence vote 48 to 46",
+   "ipa": "/ˈkɒn.fɪ.dəns/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "assurance; self-assurance; self-confidence; sureness; trust",
+   "word_family": "confidence; confidences"
+  },
+  "consideration": {
+   "antonyms": "thoughtlessness",
+   "bangla_phonetic": "কনসিডারেশন",
+   "collocations": "president donald trump for consideration, says al jazeera; take political parties into consideration while conducting elections, the; 70% is required for consideration",
+   "ipa": "/kənˌsɪ.dəˈreɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "deliberation; thought",
+   "word_family": "consideration; considerations"
+  },
+  "construction": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "কনস্ট্রাকশন",
+   "collocations": "agri-based enterprises and the construction of modern, disaster-resilient cold; cattle markets, contracting and construction; tendering process and supervising construction",
+   "ipa": "/kənˈstrʌk.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "building",
+   "word_family": "construction; constructions"
+  },
+  "corporation": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "কর্পোরেশন",
+   "collocations": "a complex web of corporations and bank accounts that; appointed bangladesh agricultural development corporation (badc) chairman raja muhammad; development, hai said the corporation has played a significant",
+   "ipa": "/ˌkɔː.pəˈreɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "company; firm",
+   "word_family": "corporation; corporations"
+  },
+  "currency": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "কারেন্সি",
+   "collocations": "on fiscal, monetary, and currency exchange expressed the optimism; economy and earning foreign currency by working on deep-sea; al-sayari said the commemorative currency would strengthen national pride",
+   "ipa": "/ˈkʌr.ən.si/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "money; coinage",
+   "word_family": "currency; currencies"
+  },
+  "democracy": {
+   "antonyms": "autarchy; autocracy",
+   "bangla_phonetic": "ডেমোক্রেসি",
+   "collocations": "in the world's largest democracy; our decision-making, deepen our democracy and harness the full; period and restored multi-party democracy",
+   "ipa": "/dɪˈmɒk.rə.si/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "self-government",
+   "word_family": "democracy; democracies"
+  },
+  "destination": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "ডেস্টিনেশন",
+   "collocations": "fall asleep until their destination, the same commitment from; a spacecraft to a destination while avoiding 500 moving",
+   "ipa": "/ˌdes.tɪˈneɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "goal; terminus",
+   "word_family": "destination; destinations"
+  },
+  "dignity": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "ডিগনিটি",
+   "collocations": "ensuring the rights and dignity of persons with disabilities; has access to education, dignity and equal opportunities; disputes while protecting the dignity of both groups",
+   "ipa": "/ˈdɪɡ.nɪ.ti/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "honour; self-respect",
+   "word_family": "dignity; dignities"
+  },
+  "distribution": {
+   "antonyms": "concentration",
+   "bangla_phonetic": "ডিস্ট্রিবিউশন",
+   "collocations": "the distribution programme was inaugurated by; later, he launched the distribution of family cards to; and forest user card distribution programme for people who",
+   "ipa": "/ˌdɪ.strəˈbjuː.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "dispersion",
+   "word_family": "distribution; distributions"
+  },
+  "enforcement": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "এনফোর্সমেন্ট",
+   "collocations": "the reach of law enforcement; intended to make law enforcement \"do their job\" and; a daily street-level law enforcement body but will support",
+   "ipa": "/ɪnˈfɔːs.mənt/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-06.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "implementation",
+   "word_family": "enforcement; enforcements"
+  },
+  "enhancement": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "এনহ্যান্সমেন্ট",
+   "collocations": "outstanding contributions to productivity enhancement and promotion in member; industries minister said productivity enhancement must become a regular; titled \"industry focused employability enhancement and economic engagement of",
+   "ipa": "/ɪnˈhɑːns.mənt/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "improvement",
+   "word_family": "enhancement; enhancements"
+  },
+  "evaluation": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "ইভ্যালুয়েশন",
+   "collocations": "a project evaluation committee meeting is scheduled; the monitoring and evaluation wing of the division; of the monitoring and evaluation wing will supervise the",
+   "ipa": "/ɪˌvæl.juˈeɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "rating; valuation",
+   "word_family": "evaluation; evaluations"
+  },
+  "evidence": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "এভিডেন্স",
+   "collocations": "must be established through evidence: that the accused engaged; must be proved through evidence; no evidence of him purchasing ammunition",
+   "ipa": "/ˈev.ɪ.dəns/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "proof; testimony",
+   "word_family": "evidence; evidences"
+  },
+  "excellence": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "এক্সেলেন্স",
+   "collocations": "of marine fisheries for excellence in professional training in; schools for their excellence, commitment, and outstanding achievements; alongside economic progress, technological excellence, strategic capabilities and the",
+   "ipa": "/ˈek.sə.ləns/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "goodness; greatness; perfection; pre-eminence; superiority",
+   "word_family": "excellence; excellences"
+  },
+  "experience": {
+   "antonyms": "inexperience",
+   "bangla_phonetic": "এক্সপেরিয়েন্স",
+   "collocations": "alkhatib also suggested trump's experience with the us judicial; years' islamic banking experience mandatory for technical members; least 10 years of experience in islamic banking",
+   "ipa": "/ɪkˈspɪə.ri.əns/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "knowledge; familiarity",
+   "word_family": "experience; experiences"
+  },
+  "extension": {
+   "antonyms": "contraction",
+   "bangla_phonetic": "এক্সটেনশন",
+   "collocations": "of munshiganj district agricultural extension department md habibur rahman; agreement allows a 15-day extension if average daily traffic; association has announced an extension of its work abstention",
+   "ipa": "/ɪkˈsten.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "expansion; prolongation",
+   "word_family": "extension; extensions"
+  },
+  "failure": {
+   "antonyms": "success",
+   "bangla_phonetic": "ফেইলিয়র",
+   "collocations": "consensual sex followed by failure to marry is not; the guidelines state that failure to marry or the; the verdict states that failure to fulfil a marriage",
+   "ipa": "/ˈfeɪ.ljə/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "defeat",
+   "word_family": "failure; failures"
+  },
+  "festival": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "ফেস্টিভ্যাল",
+   "collocations": "fest 26 - three-day festival celebrating art, food, music; winter fair – three-day festival featuring dance performances, live; while inaugurating a two-day festival titled 'colours of possibilities",
+   "ipa": "/ˈfes.tɪ.vəl/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "feast; fete; fiesta",
+   "word_family": "festival; festivals"
+  },
+  "foundation": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "ফাউন্ডেশন",
+   "collocations": "he will lay the foundation stone of a bangladesh; organisation aid for men foundation, and supreme court lawyer; and establish a coherent foundation for future reforms",
+   "ipa": "/faʊnˈdeɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "base; basis; groundwork; establishment",
+   "word_family": "foundation; foundations"
+  },
+  "identity": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "আইডেন্টিটি",
+   "collocations": "citing risks to victims' identities epstein issue resurfaces after; orders and expose victims' identities; the protection of survivors' identities",
+   "ipa": "/aɪˈden.tɪ.ti/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "individuality; selfhood; personality",
+   "word_family": "identity; identities"
+  },
+  "implementation": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "ইমপ্লিমেন্টেশন",
+   "collocations": "show the rate of implementation of the annual development; not to downsize budget implementation rate december 05; work hard for full implementation of the budget instead",
+   "ipa": "/ˌɪm.plɪ.menˈteɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "carrying out; effectuation; execution",
+   "word_family": "implementation; implementations"
+  },
+  "incident": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "ইনসিডেন্ট",
+   "collocations": "the time of the incident, that person shall be; effect', referring to an incident in which a reward; a series of ai-related incidents would prompt the united",
+   "ipa": "/ˈɪn.sɪ.dənt/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "event; occurrence",
+   "word_family": "incident; incidents"
+  },
+  "licence": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "লাইসেন্স",
+   "collocations": "ministry suspended all firearm licences issued for personal security; will need a caab licence, with the authority assessing; only a municipal trade licence",
+   "ipa": "/ˈlaɪ.səns/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "permit; authorisation",
+   "word_family": "licence; licences"
+  },
+  "movement": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "মুভমেন্ট",
+   "collocations": "improvements to facilitate smoother movement through congestion-prone areas and; could significantly increase cargo movement along the chattogram-cox's bazar; hands in the 1996 movement against the bnp and",
+   "ipa": "/ˈmuːv.mənt/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-06.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "motion",
+   "word_family": "movement; movements"
+  },
+  "municipality": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "মিউনিসিপ্যালিটি",
+   "collocations": "newly established mokamtala upazila, municipality and police station before; hundreds of japanese municipalities have introduced partnership systems; the initiative covered barura municipality and all 15 unions",
+   "enrichment_gap": "no sense-correct synonyms from Free Dictionary API / Datamuse",
+   "ipa": "/mjuːˌnɪ.sɪˈpæl.ɪ.ti/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "",
+   "word_family": "municipality; municipalities"
+  },
+  "nomination": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "নমিনেশন",
+   "collocations": "the election commission schedule, nomination papers must be filed; kishoreganj-3 by-election the party's nomination board has chosen him; the party's nomination board made the call",
+   "ipa": "/ˌnɒm.ɪˈneɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "designation; selection",
+   "word_family": "nomination; nominations"
+  },
+  "opportunity": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "অপরচুনিটি",
+   "collocations": "1,643 students have the opportunity to enrol in undergraduate; partnerships, students receive internship opportunities and research support; has the skills and opportunities to thrive and contribute",
+   "ipa": "/ˌɒp.əˈtjuː.nɪ.ti/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "chance",
+   "word_family": "opportunity; opportunities"
+  },
+  "organisation": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "অর্গানাইজেশন",
+   "collocations": "mous with private-sector industrial organisations were signed centrally between; agreements with private-sector industrial organisations; on the needs of organisations, producing graduates and establishing",
+   "ipa": "/ˈɔː.ɡən.aɪˌzeɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "administration; establishment; formation",
+   "word_family": "organisation; organisations"
+  },
+  "permanent": {
+   "antonyms": "impermanent; temporary",
+   "bangla_phonetic": "পার্মানেন্ট",
+   "collocations": "fifa to create a permanent, independent players' council with; fifa to establish a permanent, independent players’ council with; single footstep could cause permanent damage",
+   "ipa": "/ˈpɜː.mə.nənt/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "durable; everlasting; unending",
+   "word_family": "permanent; permanently"
+  },
+  "priority": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "প্রায়োরিটি",
+   "collocations": "on their list of priorities; musk has shifted tesla's priority from making electric vehicles; give the rangpur division priority in plans for a",
+   "ipa": "/praɪˈɒr.ɪ.ti/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "precedence; preference",
+   "word_family": "priority; priorities"
+  },
+  "resignation": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "রেজিগনেশন",
+   "collocations": "of calls for infantino's resignation since his attempt in; fell vacant following the resignation of former education minister",
+   "ipa": "/ˌrez.ɪɡˈneɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "retirement",
+   "word_family": "resignation; resignations"
+  },
+  "responsibility": {
+   "antonyms": "irresponsibility",
+   "bangla_phonetic": "রেসপন্সিবিলিটি",
+   "collocations": "bring companies’ corporate social responsibility funds into the university; outlining the award body's responsibilities and defending the independence; structures and incorporate their responsibilities and activities into their",
+   "ipa": "/rɪˌspɒn.səˈbɪl.ɪ.ti/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "duty; accountability",
+   "word_family": "responsibility; responsibilities"
+  },
+  "situation": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "সিচুয়েশন",
+   "collocations": "normal limits, russia's emergency situations ministry said; plan could push the situation back \"into a very; maintain a stable labour situation and ensure production security",
+   "ipa": "/ˌsɪt.juˈeɪ.ʃən/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json; items-2026-12-07.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "condition; circumstances",
+   "word_family": "situation; situations"
+  },
+  "workplace": {
+   "antonyms": "No direct antonym",
+   "bangla_phonetic": "ওয়ার্কপ্লেস",
+   "collocations": "and preparation for the workplace; a healthy and safe workplace requires consistent effort and; health, preventive healthcare and workplace safety",
+   "ipa": "/ˈwɜːk.pleɪs/",
+   "provenance": "Free Dictionary API (IPA) + Datamuse (syn/ant), auto-drafted 2026-12-07 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-05.json; items-2026-12-06.json); hand-checked 2026-12-07 (phonetic, IPA, synonyms, antonyms, word family, collocations corrected)",
+   "synonyms": "office; worksite",
+   "word_family": "workplace; workplaces"
+  }
+ }
+}

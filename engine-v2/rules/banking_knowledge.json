@@ -1,0 +1,357 @@
+{
+ "entries": [
+  {
+   "id": "bk-ad-01",
+   "key": "C",
+   "options": {
+    "A": "USA",
+    "B": "Germany",
+    "C": "Singapore",
+    "D": "China"
+   },
+   "source": {
+    "paper": "bangladesh-bank-ad-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "According to the Index of Economic Freedom-2026, which country tops the list?"
+  },
+  {
+   "id": "bk-ad-02",
+   "key": "C",
+   "options": {
+    "A": "Franc",
+    "B": "Yen",
+    "C": "Renminbi",
+    "D": "Sterling"
+   },
+   "source": {
+    "paper": "bangladesh-bank-ad-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Which currency was the last addition to the IMF’s Special Drawing Rights (SDR) valuation basket?"
+  },
+  {
+   "id": "bk-ad-03",
+   "key": "A",
+   "options": {
+    "A": "Increase the policy (repo) rate",
+    "B": "Lower the Cash Reserve Ratio (CRR)",
+    "C": "Reduce the Statutory Liquidity Ratio (SLR)",
+    "D": "Purchase government securities in the open market"
+   },
+   "source": {
+    "paper": "bangladesh-bank-ad-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "If a central bank wants to curb inflation by tightening monetary policy, which of the following actions would it most likely take?"
+  },
+  {
+   "id": "bk-ad-04",
+   "key": "C",
+   "options": {
+    "A": "CRAR",
+    "B": "BASEL III",
+    "C": "CAMELS",
+    "D": "ECL"
+   },
+   "source": {
+    "paper": "bangladesh-bank-ad-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Bangladesh Bank launched Risk-Based Supervision (RBS) in January 2026, replacing which previous supervisory rating system?"
+  },
+  {
+   "id": "bk-ad-05",
+   "key": "C",
+   "options": {
+    "A": "Asset quality",
+    "B": "Management",
+    "C": "Turnover",
+    "D": "Earnings"
+   },
+   "source": {
+    "paper": "bangladesh-bank-ad-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "The CAMELS rating system used by bank supervisors evaluates all of the following EXCEPT:"
+  },
+  {
+   "id": "bk-ad-06",
+   "key": "D",
+   "options": {
+    "A": "Everyone pays the same fixed tax amount",
+    "B": "The tax rate decreases as income increases",
+    "C": "Tax is levied only on corporate profits",
+    "D": "The tax rate increases as income increases"
+   },
+   "source": {
+    "paper": "bangladesh-bank-ad-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "A progressive tax system is one in which:"
+  },
+  {
+   "id": "bk-so-01",
+   "key": "B",
+   "options": {
+    "A": "30 days",
+    "B": "90 days",
+    "C": "180 days",
+    "D": "270 days"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Under Bangladesh Bank’s revised rule effective from April 2025, a loan becomes classified (non-performing) once it is overdue for:"
+  },
+  {
+   "id": "bk-so-02",
+   "key": "C",
+   "options": {
+    "A": "DS30",
+    "B": "DSEX",
+    "C": "DSES",
+    "D": "CDSET"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Which DSE index tracks Shariah-compliant listed companies?"
+  },
+  {
+   "id": "bk-so-03",
+   "key": "D",
+   "options": {
+    "A": "Repo rate",
+    "B": "Standing Lending Facility",
+    "C": "Bank rate",
+    "D": "Standing Deposit Facility"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "In Bangladesh Bank’s interest rate corridor, the floor is set by the;"
+  },
+  {
+   "id": "bk-so-04",
+   "key": "D",
+   "options": {
+    "A": "8%",
+    "B": "10%",
+    "C": "10.5%",
+    "D": "12.5%"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Under Basel III in Bangladesh, the minimum total capital requirement, including the capital conservation buffer, is:"
+  },
+  {
+   "id": "bk-so-05",
+   "key": "D",
+   "options": {
+    "A": "Business Risk",
+    "B": "Financial Risk",
+    "C": "Unsystematic Risk",
+    "D": "Systematic Risk"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Which risk cannot be eliminated through diversification?"
+  },
+  {
+   "id": "bk-so-06",
+   "key": "C",
+   "options": {
+    "A": "Ordinary Share",
+    "B": "Preference Share",
+    "C": "Treasury Bill",
+    "D": "Long-term Corporate Bond"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Which of the following is a money market instrument?"
+  },
+  {
+   "id": "bk-so-07",
+   "key": "B",
+   "options": {
+    "A": "IFRS",
+    "B": "Basel III",
+    "C": "UCP 600",
+    "D": "ISO 9001"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Which international framework establishes capital adequacy and liquidity standards for banks?"
+  },
+  {
+   "id": "bk-so-08",
+   "key": "C",
+   "options": {
+    "A": "Mudaraba",
+    "B": "Musharaka",
+    "C": "Al-Wadiah",
+    "D": "Bi-Salam"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Which Shariah principle is used for mobilizing current deposits by Islamic banks in Bangladesh?"
+  },
+  {
+   "id": "bk-so-09",
+   "key": "B",
+   "options": {
+    "A": "Batch processing of low-value transactions.",
+    "B": "Real-time settlement of individual transactions on a gross basis.",
+    "C": "Settlement of transactions only at the end of each month.",
+    "D": "Processing of cheque images."
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Which of the following best describes the RTGS system?"
+  },
+  {
+   "id": "bk-som-01",
+   "key": "D",
+   "options": {
+    "A": "sukuk",
+    "B": "debenture",
+    "C": "mutual fund",
+    "D": "commercial paper"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026-may",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Which one is the short-term source of financing?"
+  },
+  {
+   "id": "bk-som-02",
+   "key": "C",
+   "options": {
+    "A": "beneficiary",
+    "B": "nominee",
+    "C": "drawer",
+    "D": "drawee"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026-may",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Payment of a cheque can be stopped by:"
+  },
+  {
+   "id": "bk-som-03",
+   "key": "D",
+   "options": {
+    "A": "bond",
+    "B": "share",
+    "C": "T-bill",
+    "D": "sinking fund"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026-may",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Which one is the internal source of financing for a business?"
+  },
+  {
+   "id": "bk-som-04",
+   "key": "B",
+   "options": {
+    "A": "income tax",
+    "B": "VAT",
+    "C": "duties",
+    "D": "fees"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026-may",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "What is the largest source of tax revenue for the Bangladesh Government?"
+  },
+  {
+   "id": "bk-som-05",
+   "key": "B",
+   "options": {
+    "A": "welfare",
+    "B": "profit",
+    "C": "self-interest",
+    "D": "revenue"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026-may",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Business finance always focuses on the maximization of:"
+  },
+  {
+   "id": "bk-som-06",
+   "key": "A",
+   "options": {
+    "A": "1991",
+    "B": "1993",
+    "C": "1972",
+    "D": "1994"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026-may",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Banking businesses are run according to the Bank Company Act of:"
+  },
+  {
+   "id": "bk-som-07",
+   "key": "A",
+   "options": {
+    "A": "Bangladesh Bank",
+    "B": "Ministry of Finance",
+    "C": "Takshal",
+    "D": "Finance Secretary"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026-may",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "Currency notes in Bangladesh are issued by:"
+  },
+  {
+   "id": "bk-som-08",
+   "key": "A",
+   "options": {
+    "A": "7",
+    "B": "5",
+    "C": "10",
+    "D": "15"
+   },
+   "source": {
+    "paper": "combined-11-bank-senior-officer-2026-may",
+    "subject": "Banking Knowledge"
+   },
+   "stem": "A bank cannot hold any immovable property, not acquired for its own use for a period exceeding _____ years."
+  }
+ ],
+ "note": "Curated Banking Knowledge base for the Bank 2026 exam (10 marks). Every entry is a REAL question from a 2026 bank preliminary paper in the PYQ bank (~/workspace/pyq-bank/bank/), stem and options verbatim, key as published in that paper's questions.json. Nothing is invented, paraphrased into a new fact, or taken from a guidebook. Dated entries keep their date in the stem (e.g. 'Index of Economic Freedom-2026', 'effective from April 2025'), so they are dated facts, not timeless claims. EXCLUDED on purpose (recorded, not silently dropped): the SWIFT full-form question (the paper prints two identical options, A and B — unusable as an MCQ); the collecting-banker question (one option in the source reads 'bearer [word redacted in source fetch]' — a redacted distractor must not be filled in by guess); 'bank draft is not a negotiable instrument' (the paper's key conflicts with the standard treatment — do not ship a doubtful key); the SLF rate, e-loan refinancing rate, stimulus-package amount and the 4% lending-deposit spread (all time-bound policy numbers that change with the next circular — the generator must never present a stale rate as current). Rates and thresholds in this file are either definitional (Basel III 12.5%) or carry their effective date in the stem.",
+ "sources": [
+  "PYQ bank/bangladesh-bank-ad-2026/questions.json (BB AD 2026, 100 MCQs)",
+  "PYQ bank/combined-11-bank-senior-officer-2026/questions.json (11 Bank SO 2026, 100 MCQs)",
+  "PYQ bank/combined-11-bank-senior-officer-2026-may/questions.json (11 Bank SO May 2026, 100 MCQs)",
+  "Pattern/syllabus: ~/workspace/pyq-bank/syllabus/bangladesh-bank-ad.md and combined-bank-senior-officer.md (BSCS notices 159/2026, 348/2026; BB HRD notice 38/2026)"
+ ],
+ "version": 1
+}
