@@ -1432,7 +1432,12 @@ def build_story_fields(item, article, day_iso, items_by_id):
                       "original": f"Published on {pub_en}."}]
         bn_key_facts = [{"label": "এটি কবে প্রকাশিত হয়েছে?",
                          "value": bn_sanitise(event_date),
-                         "original": bn_sanitise(f"প্রকাশিত {event_date}।")}]
+                         # Complete sentence with a finite verb:
+                         # "প্রকাশিত <date>।" alone is an R3 fragment
+                         # to bn_sense and the repair refill then
+                         # substitutes a mismatched key-figure card.
+                         "original": bn_sanitise(
+                             f"এটি {event_date} প্রকাশিত হয়েছে।")}]
         notes.append("key_facts fell back to the publication date: "
                      "no quantity facts")
 
