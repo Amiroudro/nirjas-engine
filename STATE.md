@@ -18,5 +18,7 @@ Yield: Dec 19 = 30 stories (rebuilt), Dec 20 = 25 stories/20 words.
 Open blockers: none for tomorrow's run. Watch: keep-pool crime-story
 mix (Bengali selection widening), first hashed-index app sync,
 archive Bengali phases Nov 1-6 / Nov 14-30 / Dec 1-7.
-Resume point: BACKLOG.md top item. Watch first live P1 edition
+Phase 5-6 shadow done (ADR-0006): vocab/question validators +
+flag-gated fixes default OFF; nothing promoted before Dec21
+rollout verified. Resume point: BACKLOG.md top item. Watch first live P1 edition
 2026-12-21: yield, EN template headlines, cross-day repeats.

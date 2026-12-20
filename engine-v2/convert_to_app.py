@@ -79,6 +79,12 @@ except ImportError:  # imported from another cwd: engine-v2 dir is HERE
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import bn_sense_gate
 
+try:
+    import question_quality
+except ImportError:  # imported from another cwd: engine-v2 dir is HERE
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import question_quality
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 EDITIONS_DIR = ROOT / "editions"
@@ -2195,6 +2201,15 @@ def build_ca_mcq(no, story_id, mcq, letter):
     options[letter] = key_text
     for L, v in zip(letters, vals[1:]):
         options[L] = v
+    # Phase 6 shadow root fix, default OFF: render numeric
+    # distractors in the key's digit script. Dec 19/20 CA MCQs
+    # repeatedly had a Bengali-digit key among Latin-digit
+    # distractors (6 and 10 of 13), cueing the answer by script.
+    if question_quality.flag_enabled("NIRJAS_QQ_DIGIT_SCRIPT"):
+        normalised = question_quality.normalise_digit_script(
+            [options[L] for L in "ABCD"], "ABCD".index(letter),
+            enabled=True)
+        options = dict(zip("ABCD", normalised))
     quote = clean(mcq.get("source_quote", ""))
     if len(quote) > 300:
         quote = quote[:300].rstrip() + "…"
@@ -2274,16 +2289,24 @@ def pick_distractors(correct_text, pool, used=None):
     distractors in every question; then longest first, then A-Z.
     Deterministic."""
     used = used or set()
+    # Phase 6 shadow root fix, default OFF: canonical dedup also
+    # folds digit script / grouping / unit synonyms / spelling
+    # variants ('1,400' vs '1400' vs '১৪০০'), which plain norm()
+    # equality misses. Flag off = previous behaviour exactly.
+    if question_quality.flag_enabled("NIRJAS_QQ_DISTRACTOR_DEDUP"):
+        key = question_quality.canonical_option
+    else:
+        key = norm
     cands = [r for r in pool if clean(r["text"]) and
-             norm(r["text"]) != norm(correct_text)]
+             key(r["text"]) != key(correct_text)]
     cands.sort(key=lambda r: (0 if len(clean(r["text"])) > len(correct_text) else 1,
                               0 if norm(r["text"]) not in used else 1,
                               -len(clean(r["text"])), r["key"]))
     seen, out = set(), []
     for r in cands:
-        if norm(r["text"]) in seen:
+        if key(r["text"]) in seen:
             continue
-        seen.add(norm(r["text"]))
+        seen.add(key(r["text"]))
         out.append(r)
         if len(out) == 3:
             break

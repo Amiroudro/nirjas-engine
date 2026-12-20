@@ -2,7 +2,9 @@
 
 - P2 language LIVE (ADR-0005). Watch Dec21: yield (Dec20 proof
   22), bare-count headline thinness, duplicate bare-count
-  headlines. Next: vocab/question quality (Phase 5-6). Primary
+  headlines. Phase 5-6 shadow done (ADR-0006): promote step A
+  after Dec21 verified; phrase-bank grading needs Rudro value
+  bar; MCQ replacement pool to measure. Primary
   sources: 7 live routes unwired (filter chrome first).
   DB retention decision.
 - Bengali composer convert success ~20%: 30 stories reached via
