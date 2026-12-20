@@ -1,0 +1,5698 @@
+{
+ "metadata": {
+  "version": 1,
+  "created": "2026-12-20",
+  "purpose": "P2 gold EN/BN pairs: hand-repaired, approved edition text used as the regression baseline for bn_sense, numeral preservation, entity recording and composer divergence (tests/test_p2_gold.py).",
+  "never_regenerated_in_place": "Do not edit or regenerate this file. Corrections or new editions go in a new gold_pairs_v<N+1>.json; tests pin the version they assert against.",
+  "source_editions": [
+   "editions/data-2026-12-17.json + editions/bn-2026-12-17.json",
+   "editions/data-2026-12-18.json + editions/bn-2026-12-18.json",
+   "editions/data-2026-12-19.json + editions/bn-2026-12-19.json",
+   "editions/data-2026-12-20.json + editions/bn-2026-12-20.json"
+  ],
+  "source_dates": [
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20"
+  ],
+  "provenance": "Dec 17-20 2026 editions, hand-repaired and eye-read before publish (Dec 17 garble repair, Dec 19 30-story rebuild, Dec 20 25-story edition). EN side is the app-format data file; BN side is the bn overlay keyed by story id.",
+  "headline_note": "EN and BN headlines are the aligned headlines of the same story, NOT literal translations of each other (the BN headline is often the source paper's own framing). Summaries are close translations. Numeral equality is therefore asserted on headline+summary combined, which is the strictest reading.",
+  "filter": [
+   "EN and BN headline+summary all non-empty",
+   "BN story bn_sense 0 severe (bn_sense_gate.check_bn_story)",
+   "digit-normalised numeral multisets of EN headline+summary == BN headline+summary exactly (unit conversions and spelled-out numbers count as mismatches)"
+  ],
+  "cap": 120,
+  "counts": {
+   "stories_seen": 85,
+   "incomplete": 0,
+   "bn_sense_severe": 0,
+   "numeral_mismatch": 17,
+   "included": 68
+  },
+  "counts_by_date": {
+   "2026-12-17": 9,
+   "2026-12-18": 13,
+   "2026-12-19": 25,
+   "2026-12-20": 21
+  }
+ },
+ "excluded": [
+  {
+   "date": "2026-12-17",
+   "story_id": "CA02",
+   "en_headline": "Banks lose Tk10,700cr in H1 as default loans put depositors at risk",
+   "bn_headline": "খেলাপি ঋণের চাপে ছয় মাসে ব্যাংক খাতের লোকসান ১০,৭০০ কোটি টাকার বেশি, ঝুঁকিতে আমানতকারীরা",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [
+    "1"
+   ],
+   "bn_only_numerals": []
+  },
+  {
+   "date": "2026-12-17",
+   "story_id": "CA03",
+   "en_headline": "Metro chamber review: Exports and remittances improving, but investment remains stagnant",
+   "bn_headline": "রপ্তানি ও রেমিট্যান্সে উন্নতি, তবে বিনিয়োগে স্থবিরতা: মেট্রোপলিটন চেম্বারের পর্যালোচনা",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [
+    "418.79"
+   ],
+   "bn_only_numerals": [
+    "41879"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "story_id": "CA07",
+   "en_headline": "City Bank, Prime Bank plan to raise Tk1,500cr by issuing bonds",
+   "bn_headline": "বন্ড ছেড়ে ১,৫০০ কোটি টাকা তোলার পরিকল্পনা করেছে সিটি ব্যাংক ও প্রাইম ব্যাংক",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [],
+   "bn_only_numerals": [
+    "2"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "story_id": "CA12",
+   "en_headline": "Portraying Liberation War as India-Pakistan war is distortion of history: Nahid",
+   "bn_headline": "মুক্তিযুদ্ধকে ভারত-পাকিস্তান যুদ্ধ হিসেবে দেখানো ইতিহাসের বিকৃতি: নাহিদ",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [
+    "16"
+   ],
+   "bn_only_numerals": []
+  },
+  {
+   "date": "2026-12-17",
+   "story_id": "CA14",
+   "en_headline": "Turkey, Uzbekistan, Kazakhstan join Trump-backed Armenia-Azerbaijan peace initiative",
+   "bn_headline": "ট্রাম্প-সমর্থিত আর্মেনিয়া-আজারবাইজান শান্তি উদ্যোগে যোগ দিল তুরস্ক, উজবেকিস্তান ও কাজাখস্তান",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [
+    "20"
+   ],
+   "bn_only_numerals": []
+  },
+  {
+   "date": "2026-12-17",
+   "story_id": "CA15",
+   "en_headline": "Merely tolerance is not harmony",
+   "bn_headline": "শুধু সহনশীলতাই সম্প্রীতি নয়",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [],
+   "bn_only_numerals": [
+    "55"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "story_id": "CA07",
+   "en_headline": "ADB, Bangladesh sign $795m loan deal to improve education, agriculture, water, rail services",
+   "bn_headline": "শিক্ষা, কৃষি, পানি ও রেলের জন্য বাংলাদেশের সঙ্গে এডিবির ৭৯৫.১৯ মিলিয়ন ডলারের ঋণ চুক্তি",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [
+    "795"
+   ],
+   "bn_only_numerals": [
+    "795.19"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "story_id": "CA15",
+   "en_headline": "The water tap and the bucket: How decisions in 3 countries affect Dhaka's stock market",
+   "bn_headline": "পানির কল ও বালতি: তিন দেশের সিদ্ধান্তে ঢাকার শেয়ারবাজার",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [
+    "3"
+   ],
+   "bn_only_numerals": []
+  },
+  {
+   "date": "2026-12-19",
+   "story_id": "CA04",
+   "en_headline": "Congress Overrides Trump’s Veto, Dealing a Major Blow to the US President",
+   "bn_headline": "ট্রাম্পের ভেটো বাতিলে প্রতিনিধি পরিষদে ৪১৫ ভোট",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [],
+   "bn_only_numerals": [
+    "415"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "story_id": "CA14",
+   "en_headline": "33 banned pesticide brands identified in Satkhira",
+   "bn_headline": "সাতক্ষীরায় ৩৩টি নিষিদ্ধ কীটনাশকের ব্র্যান্ড শনাক্ত",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [],
+   "bn_only_numerals": [
+    "2026"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "story_id": "CA16",
+   "en_headline": "BJP loses 4 district councils in Rajasthan",
+   "bn_headline": "রাজস্থানে আবার মুখ পুড়ল বিজেপির, ৪ জেলা পরিষদ হাতছাড়া",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [],
+   "bn_only_numerals": [
+    "3",
+    "10",
+    "619"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "story_id": "CA19",
+   "en_headline": "E-Bail Bond to ensure corruption-free judiciary, restore public trust: Asaduzzaman",
+   "bn_headline": "৩৪ জেলায় চালু ই-বেইল বন্ড ব্যবস্থা",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [],
+   "bn_only_numerals": [
+    "34"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "story_id": "CA24",
+   "en_headline": "Four Nepalese UN peacekeepers killed in Israeli artillery strike in Syria",
+   "bn_headline": "সিরিয়ায় ইসরায়েলি গোলাবর্ষণে নেপালি শান্তিরক্ষীসহ নিহত ১২",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [],
+   "bn_only_numerals": [
+    "12"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "story_id": "CA01",
+   "en_headline": "Students' bank deposits fall about 5% in September quarter amid inflation",
+   "bn_headline": "শিক্ষার্থীদের ব্যাংক হিসাব: মূল্যস্ফীতির প্রভাব খুদে শিক্ষার্থীদের সঞ্চয়ে",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [
+    "5"
+   ],
+   "bn_only_numerals": []
+  },
+  {
+   "date": "2026-12-20",
+   "story_id": "CA15",
+   "en_headline": "Sicily offers young people 500 euros a month to stay on the island",
+   "bn_headline": "নৈসর্গিক দ্বীপটি ছেড়ে না গেলে মাসে অর্ধলাখের বেশি ভাতা পাবেন তরুণেরা",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [
+    "500"
+   ],
+   "bn_only_numerals": []
+  },
+  {
+   "date": "2026-12-20",
+   "story_id": "CA17",
+   "en_headline": "134 BGB platoons deployed in Dhaka, 8 other districts",
+   "bn_headline": "ঢাকাসহ নয় জেলায় বিজিবির ১৩৪ প্লাটুন মোতায়েন",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [
+    "8"
+   ],
+   "bn_only_numerals": []
+  },
+  {
+   "date": "2026-12-20",
+   "story_id": "CA24",
+   "en_headline": "Buet opens 8th International Conference on Chemical Engineering",
+   "bn_headline": "বুয়েটে অষ্টম আন্তর্জাতিক কেমিক্যাল ইঞ্জিনিয়ারিং সম্মেলন শুরু",
+   "reason": "numeral_mismatch",
+   "en_only_numerals": [
+    "8"
+   ],
+   "bn_only_numerals": []
+  }
+ ],
+ "pairs": [
+  {
+   "pair_id": "2026-12-17:CA01",
+   "date": "2026-12-17",
+   "story_id": "CA01",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/economy/rmg/three-basic-categories-drive-66-bangladesh-apparel-exports-high-value-share-slips",
+    "date": "2026-12-16"
+   },
+   "en": {
+    "headline": "Three basic categories drive 66% of Bangladesh apparel exports as high-value share slips",
+    "summary": "Bangladesh's ready-made garment exports grew 4.61% year on year to $16.87 billion in the first five months of fiscal 2026-27, but the growth came mainly from basic items. Basic garments earned $10.15 billion in July-November, up 5.39% from a year earlier, and their share of total apparel exports rose to 60.14%. Three basic categories together accounted for about 66% of apparel exports, while high-value apparel exports grew by only 2.27% and their share slipped."
+   },
+   "bn": {
+    "headline": "উচ্চমূল্যের পোশাকের অংশ কমলেও বাংলাদেশের পোশাক রপ্তানির ৬৬% আসে তিনটি মৌলিক ক্যাটাগরি থেকে",
+    "summary": "২০২৬-২৭ অর্থবছরের প্রথম পাঁচ মাসে বাংলাদেশের তৈরি পোশাক রপ্তানি আগের বছরের একই সময়ের তুলনায় ৪.৬১% বেড়ে ১৬.৮৭ বিলিয়ন ডলারে পৌঁছেছে, তবে এই প্রবৃদ্ধি মূলত মৌলিক পোশাক থেকেই এসেছে। জুলাই-নভেম্বরে মৌলিক পোশাক থেকে রপ্তানি আয় হয়েছে ১০.১৫ বিলিয়ন ডলার, যা আগের বছরের তুলনায় ৫.৩৯% বেশি, আর মোট পোশাক রপ্তানিতে এর অংশ বেড়ে ৬০.১৪% হয়েছে। তিনটি মৌলিক ক্যাটাগরি মিলে পোশাক রপ্তানির প্রায় ৬৬% জোগান দিয়েছে, অন্যদিকে উচ্চমূল্যের পোশাক রপ্তানি বেড়েছে মাত্র ২.২৭% এবং মোট রপ্তানিতে এর অংশ কমেছে।"
+   },
+   "numerals": {
+    "headline_en": [
+     "66"
+    ],
+    "headline_bn": [
+     "66"
+    ],
+    "summary_en": [
+     "4.61",
+     "16.87",
+     "2026",
+     "27",
+     "10.15",
+     "5.39",
+     "60.14",
+     "66",
+     "2.27"
+    ],
+    "summary_bn": [
+     "2026",
+     "27",
+     "4.61",
+     "16.87",
+     "10.15",
+     "5.39",
+     "60.14",
+     "66",
+     "2.27"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh's",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "তিনটি মৌলিক ক্যাটাগরি মিলে জুলাই-নভেম্বরে বাংলাদেশের পোশাক রপ্তানির প্রায় ৬৬% জোগান দিয়েছে।",
+     "value": "66",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "জুলাই-নভেম্বরে মৌলিক পোশাক থেকে রপ্তানি আয় হয়েছে ১০.১৫ বিলিয়ন ডলার, যা আগের বছরের তুলনায় ৫.৩৯% বেশি।",
+     "value": "10.15",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "২০২৬-২৭ অর্থবছরের প্রথম পাঁচ মাসে তৈরি পোশাক রপ্তানি আগের বছরের তুলনায় ৪.৬১% বেড়ে ১৬.৮৭ বিলিয়ন ডলারে পৌঁছেছে।",
+     "value": "4.61",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "মোট পোশাক রপ্তানিতে মৌলিক পোশাকের অংশ বেড়ে ৬০.১৪% হয়েছে; আগের বছর তা ছিল ৫৯.৬৯%।",
+     "value": "60.14",
+     "unit": "%",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-17:CA04",
+   "date": "2026-12-17",
+   "story_id": "CA04",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "Ajker Patrika",
+    "host": "www.ajkerpatrika.com",
+    "url": "https://www.ajkerpatrika.com/bangladesh/jhenaidah/ajpamba7uru25",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "Jhenaidah's Betna river: turned into a pond, recorded in an individual's name",
+    "summary": "About 30 kilometres of the Betna river in Maheshpur upazila of Jhenaidah has been encroached upon and turned into ponds recorded in individuals' names. The encroachment began about 40 years ago, and the upazila land office now has no record of even one shotok of land in the river's name. Yet a 2022 report of the National River Protection Commission still described the Betna as a flowing river."
+   },
+   "bn": {
+    "headline": "ঝিনাইদহের বেতনা নদী: নদীকে পুকুর বানিয়ে ব্যক্তির নামে রেকর্ড",
+    "summary": "ঝিনাইদহের মহেশপুর উপজেলায় বেতনা নদীর প্রায় ৩০ কিলোমিটার অংশ দখল করে পুকুর বানানো হয়েছে, আর সেই জমি এখন ব্যক্তির নামে রেকর্ড করা। এই দখল শুরু হয়েছিল প্রায় ৪০ বছর আগে; এখন উপজেলা ভূমি অফিসে নদীর নামে এক শতক জমিরও রেকর্ড নেই। অথচ ২০২২ সালে জাতীয় নদী রক্ষা কমিশনের প্রতিবেদনে বেতনা নদীকে প্রবহমান নদী হিসেবে উল্লেখ করা হয়েছিল।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "30",
+     "40",
+     "2022"
+    ],
+    "summary_bn": [
+     "30",
+     "40",
+     "2022"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Jhenaidah's Betna",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "About",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Betna",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Maheshpur",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Jhenaidah",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "National River Protection Commission",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "মহেশপুর উপজেলায় বেতনা নদীর প্রায় ৩০ কিলোমিটার অংশ দখল হয়ে গেছে।",
+     "value": "30",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-17:CA05",
+   "date": "2026-12-17",
+   "story_id": "CA05",
+   "category": "World",
+   "source": {
+    "publication": "Ajker Patrika",
+    "host": "www.ajkerpatrika.com",
+    "url": "https://www.ajkerpatrika.com/technology/ajpo331d8p8ao",
+    "date": "2026-12-15"
+   },
+   "en": {
+    "headline": "China breaks Japan's 23-year fusion technology record",
+    "summary": "A Chinese commercial fusion company, Energy Singularity, has announced a world record by keeping plasma stable for 19,835 seconds, about five and a half hours, in its own fusion device. The feat broke Japan's 23-year-old record: in 2003, Japan's superconducting tokamak Triam-1M had kept plasma stable for 18,974 seconds, about 5 hours 16 minutes. The company's chief executive, Yang Chao, said the test opens the way to running the device longer at higher power and building the next-generation Honghuang-170 machine."
+   },
+   "bn": {
+    "headline": "ফিউশন প্রযুক্তিতে জাপানের ২৩ বছরের রেকর্ড ভাঙল চীন",
+    "summary": "চীনের বাণিজ্যিক ফিউশন প্রতিষ্ঠান এনার্জি সিঙ্গুলারিটি নিজেদের তৈরি ফিউশন যন্ত্রে ১৯,৮৩৫ সেকেন্ড, অর্থাৎ প্রায় সাড়ে পাঁচ ঘণ্টা, প্লাজমা স্থিতিশীল রেখে বিশ্ব রেকর্ড গড়ার ঘোষণা দিয়েছে। এর মাধ্যমে জাপানের ২৩ বছরের পুরোনো রেকর্ড ভেঙেছে; ২০০৩ সালে জাপানের সুপারকন্ডাক্টিং টোকামাক ট্রায়াম-১এম ১৮,৯৭৪ সেকেন্ড বা প্রায় ৫ ঘণ্টা ১৬ মিনিট প্লাজমা স্থিতিশীল রেখেছিল। প্রতিষ্ঠানটির প্রধান নির্বাহী ইয়াং চাও বলেছেন, এই পরীক্ষা ভবিষ্যতে আরও বেশি ক্ষমতায় দীর্ঘ সময় যন্ত্র চালানো এবং পরবর্তী প্রজন্মের হোংহুয়াং-১৭০ যন্ত্র তৈরির পথ খুলে দিয়েছে।"
+   },
+   "numerals": {
+    "headline_en": [
+     "23"
+    ],
+    "headline_bn": [
+     "23"
+    ],
+    "summary_en": [
+     "19835",
+     "23",
+     "2003",
+     "1",
+     "18974",
+     "5",
+     "16",
+     "170"
+    ],
+    "summary_bn": [
+     "19835",
+     "23",
+     "2003",
+     "1",
+     "18974",
+     "5",
+     "16",
+     "170"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Japan's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Chinese",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Energy Singularity",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Triam",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Yang Chao",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Honghuang",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "চীনের ফিউশন যন্ত্রটি ১৯,৮৩৫ সেকেন্ড, অর্থাৎ প্রায় সাড়ে পাঁচ ঘণ্টা, প্লাজমা স্থিতিশীল রেখেছে।",
+     "value": "19835",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-17:CA06",
+   "date": "2026-12-17",
+   "story_id": "CA06",
+   "category": "World",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/world/trump-signs-trade-deal-india-tariff-details-pending-1633581",
+    "date": "2026-12-15"
+   },
+   "en": {
+    "headline": "US, India announce trade deal; Delhi to buy $500b worth of US goods, including Boeing aircraft",
+    "summary": "US President Donald Trump signed a trade deal with India on 14 December, which he valued at at least $500 billion, including India's purchase of new Boeing aircraft; the final tariff rate on Indian goods was not announced. India has committed to buy $500 billion worth of US energy products, aircraft, technology products and coal over the next five years. Two-way US-India trade in goods and services totalled $239.8 billion in 2025, with a US goods trade deficit of $58.4 billion and a services deficit of $4.7 billion."
+   },
+   "bn": {
+    "headline": "যুক্তরাষ্ট্র ও ভারতের বাণিজ্য চুক্তি ঘোষণা; বোয়িং বিমানসহ ৫০০ বিলিয়ন ডলারের মার্কিন পণ্য কিনবে দিল্লি",
+    "summary": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ১৪ ডিসেম্বর ভারতের সঙ্গে একটি বাণিজ্য চুক্তি সই করেছেন, যার মূল্য তাঁর ভাষায় কমপক্ষে ৫০০ বিলিয়ন ডলার; এর মধ্যে ভারতের নতুন বোয়িং বিমান কেনাও রয়েছে, যদিও ভারতীয় পণ্যের চূড়ান্ত শুল্কহার ঘোষণা করা হয়নি। আগামী পাঁচ বছরে ভারত যুক্তরাষ্ট্র থেকে ৫০০ বিলিয়ন ডলারের জ্বালানি পণ্য, বিমান, প্রযুক্তিপণ্য ও কয়লা কিনতে প্রতিশ্রুতি দিয়েছে। ২০২৫ সালে পণ্য ও সেবায় যুক্তরাষ্ট্র-ভারত দ্বিপক্ষীয় বাণিজ্য ছিল ২৩৯.৮ বিলিয়ন ডলার, যেখানে পণ্য বাণিজ্যে যুক্তরাষ্ট্রের ঘাটতি ছিল ৫৮.৪ বিলিয়ন ডলার ও সেবা খাতে ঘাটতি ছিল ৪.৭ বিলিয়ন ডলার।"
+   },
+   "numerals": {
+    "headline_en": [
+     "500"
+    ],
+    "headline_bn": [
+     "500"
+    ],
+    "summary_en": [
+     "14",
+     "500",
+     "500",
+     "239.8",
+     "2025",
+     "58.4",
+     "4.7"
+    ],
+    "summary_bn": [
+     "14",
+     "500",
+     "500",
+     "2025",
+     "239.8",
+     "58.4",
+     "4.7"
+    ]
+   },
+   "entities": [
+    {
+     "text": "US",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Delhi",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Boeing",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "US President Donald Trump",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "India's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Indian",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "আগামী পাঁচ বছরে ভারত ৫০০ বিলিয়ন ডলারের মার্কিন পণ্য কিনতে প্রতিশ্রুতি দিয়েছে।",
+     "value": "500",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "২০২৫ সালে পণ্য ও সেবায় যুক্তরাষ্ট্র-ভারত দ্বিপক্ষীয় বাণিজ্য ছিল ২৩৯.৮ বিলিয়ন ডলার।",
+     "value": "239.8",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "২০২৫ সালে ভারতের সঙ্গে পণ্য বাণিজ্যে যুক্তরাষ্ট্রের ঘাটতি ছিল ৫৮.৪ বিলিয়ন ডলার।",
+     "value": "58.4",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-17:CA08",
+   "date": "2026-12-17",
+   "story_id": "CA08",
+   "category": "World",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/features/panorama/what-india-and-vietnam-g20-deals-mean-bangladesh-1634596",
+    "date": "2026-12-16"
+   },
+   "en": {
+    "headline": "What the India and Vietnam G20 deals mean for Bangladesh",
+    "summary": "Washington had said Vietnam's tariff rate would be capped at 20% with a trade deal and would face 35% without one. Under India's interim agreement, eligible Indian goods would face a 17% US tariff, and roughly $16 billion of exports across more than 1,850 product categories would be spared additional duties. Readymade garments make up 86% of Bangladesh's annual exports to the United States, and US apparel imports from Bangladesh came to $6.92 billion in January-October."
+   },
+   "bn": {
+    "headline": "ভারত ও ভিয়েতনামের জি-২০ চুক্তি বাংলাদেশের জন্য কী অর্থ বহন করে",
+    "summary": "ওয়াশিংটন বলেছিল, বাণিজ্য চুক্তি হলে ভিয়েতনামের ওপর মার্কিন শুল্ক সর্বোচ্চ ২০% হবে, আর চুক্তি না হলে তা হবে ৩৫%। ভারতের অন্তর্বর্তী চুক্তির আওতায় যোগ্য ভারতীয় পণ্যের ওপর ১৭% মার্কিন শুল্ক বসবে, আর ১,৮৫০টির বেশি পণ্য ক্যাটাগরিতে প্রায় ১৬ বিলিয়ন ডলারের রপ্তানি অতিরিক্ত শুল্ক থেকে রেহাই পাবে। যুক্তরাষ্ট্রে বাংলাদেশের বার্ষিক রপ্তানির ৮৬%ই তৈরি পোশাক, আর জানুয়ারি-অক্টোবরে বাংলাদেশ থেকে যুক্তরাষ্ট্রের পোশাক আমদানি হয়েছে ৬.৯২ বিলিয়ন ডলার।"
+   },
+   "numerals": {
+    "headline_en": [
+     "20"
+    ],
+    "headline_bn": [
+     "20"
+    ],
+    "summary_en": [
+     "20",
+     "35",
+     "17",
+     "16",
+     "1850",
+     "86",
+     "6.92"
+    ],
+    "summary_bn": [
+     "20",
+     "35",
+     "17",
+     "1850",
+     "16",
+     "86",
+     "6.92"
+    ]
+   },
+   "entities": [
+    {
+     "text": "What the India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Vietnam",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh Washington",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Vietnam's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Under India's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Indian",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "US",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "United States",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "ওয়াশিংটন বলেছিল, চুক্তি হলে ভিয়েতনামের ওপর মার্কিন শুল্ক সর্বোচ্চ ২০% হবে।",
+     "value": "20",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "ভারতের অন্তর্বর্তী চুক্তির আওতায় যোগ্য ভারতীয় পণ্যের ওপর ১৭% মার্কিন শুল্ক বসবে।",
+     "value": "17",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "যুক্তরাষ্ট্রে বাংলাদেশের বার্ষিক রপ্তানির ৮৬% তৈরি পোশাক থেকে আসে।",
+     "value": "86",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "জানুয়ারি-অক্টোবরে বাংলাদেশ থেকে যুক্তরাষ্ট্রের পোশাক আমদানি হয়েছে ৬.৯২ বিলিয়ন ডলার।",
+     "value": "6.92",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-17:CA09",
+   "date": "2026-12-17",
+   "story_id": "CA09",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/hrw-urges-bangladesh-govt-end-inhumane-prison-conditions-reform-system-1634811",
+    "date": "2026-12-16"
+   },
+   "en": {
+    "headline": "HRW urges Bangladesh to end inhumane prison conditions, reform jails",
+    "summary": "Human Rights Watch (HRW) on 16 December urged the Bangladesh government to end inhumane prison conditions, ensure adequate healthcare for inmates and adopt legislation to reform the prison system. Bangladesh's 75 prisons held 119,000 people in December 2026, nearly three times the official capacity of 45,186, and around 85,000 of them were awaiting trial. The authorities confirmed more than 400 deaths in prison in the first 11 months of 2026, over double the number from the previous year."
+   },
+   "bn": {
+    "headline": "অমানবিক কারাগার পরিস্থিতির অবসান ও সংস্কারের আহ্বান জানিয়েছে হিউম্যান রাইটস ওয়াচ",
+    "summary": "কারাগারের অমানবিক পরিস্থিতির অবসান ঘটাতে, বন্দিদের পর্যাপ্ত চিকিৎসা নিশ্চিত করতে এবং কারাগার ব্যবস্থা সংস্কারে আইন প্রণয়ন করতে ১৬ ডিসেম্বর বাংলাদেশ সরকারের প্রতি আহ্বান জানিয়েছে হিউম্যান রাইটস ওয়াচ (HRW)। ২০২৬ সালের ডিসেম্বরে দেশের ৭৫টি কারাগারে ১১৯,০০০ জন বন্দি ছিলেন, যা সরকারি ধারণক্ষমতা ৪৫,১৮৬ জনের প্রায় তিন গুণ, আর তাঁদের মধ্যে প্রায় ৮৫,০০০ জন বিচারের অপেক্ষায় ছিলেন। ২০২৬ সালের প্রথম ১১ মাসে কারাগারে ৪০০-এর বেশি মৃত্যুর কথা কর্তৃপক্ষ নিশ্চিত করেছে, যা আগের বছরের তুলনায় দ্বিগুণের বেশি।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "16",
+     "75",
+     "119000",
+     "2026",
+     "45186",
+     "85000",
+     "400",
+     "11",
+     "2026"
+    ],
+    "summary_bn": [
+     "16",
+     "2026",
+     "75",
+     "119000",
+     "45186",
+     "85000",
+     "2026",
+     "11",
+     "400"
+    ]
+   },
+   "entities": [
+    {
+     "text": "HRW",
+     "kind": "acronym",
+     "in_bn_latin": true
+    },
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Human Rights Watch",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "দেশের ৭৫টি কারাগারে ১১৯,০০০ জন বন্দি ছিলেন, যা সরকারি ধারণক্ষমতা ৪৫,১৮৬ জনের প্রায় তিন গুণ।",
+     "value": "119000",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "বন্দিদের মধ্যে প্রায় ৮৫,০০০ জন বিচারের অপেক্ষায় ছিলেন।",
+     "value": "85000",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "২০২৬ সালের প্রথম ১১ মাসে কারাগারে ৪০০-এর বেশি মৃত্যুর কথা কর্তৃপক্ষ নিশ্চিত করেছে।",
+     "value": "400",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "কারাগারের চিকিৎসকের অনুমোদিত ১৬২টি পদের মধ্যে মাত্র দুটি পদে চিকিৎসক ছিলেন।",
+     "value": "162",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-17:CA10",
+   "date": "2026-12-17",
+   "story_id": "CA10",
+   "category": "World",
+   "source": {
+    "publication": "Outlookindia.Com",
+    "host": "www.outlookindia.com",
+    "url": "https://www.outlookindia.com/international/india-eu-fta-bangladesh-pakistan-textile-export-competition",
+    "date": "2026-12-16"
+   },
+   "en": {
+    "headline": "Mother Of All Trade Deals: Is Europe Becoming The Next Battleground For India, Pakistan And Bangladesh?",
+    "summary": "The European Union's free trade agreement with India, called the mother of all deals, raises the question of whether Europe is becoming the next battleground for India, Pakistan and Bangladesh. EU imports from Bangladesh reached €21.2 billion in 2025, with textiles accounting for almost 94% of the total. In 2024, €19 billion of Bangladeshi exports benefited from Everything But Arms preferences, and on 29 October the UN General Assembly extended Bangladesh's LDC preparatory period by three years, moving graduation to 24 November 2029."
+   },
+   "bn": {
+    "headline": "‘মাদার অব অল ট্রেড ডিলস’: ভারত, পাকিস্তান ও বাংলাদেশের পরবর্তী প্রতিদ্বন্দ্বিতার ক্ষেত্র কি ইউরোপ?",
+    "summary": "ভারতের সঙ্গে ইউরোপীয় ইউনিয়নের মুক্ত বাণিজ্য চুক্তি, যাকে বলা হচ্ছে সব চুক্তির মা, প্রশ্ন তুলেছে—ইউরোপ কি ভারত, পাকিস্তান ও বাংলাদেশের পরবর্তী প্রতিদ্বন্দ্বিতার ক্ষেত্র হয়ে উঠছে? ২০২৫ সালে বাংলাদেশ থেকে ইউরোপীয় ইউনিয়নের আমদানি পৌঁছেছে ২১.২ বিলিয়ন ইউরোতে, যার প্রায় ৯৪%ই বস্ত্র ও পোশাক। ২০২৪ সালে বাংলাদেশের ১৯ বিলিয়ন ইউরোর রপ্তানি এভরিথিং বাট আর্মস সুবিধা পেয়েছে, আর ২৯ অক্টোবর জাতিসংঘের সাধারণ পরিষদ বাংলাদেশের এলডিসি প্রস্তুতিমূলক সময় তিন বছর বাড়িয়ে উত্তরণের তারিখ ২৪ নভেম্বর ২০২৯-এ নিয়েছে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "21.2",
+     "2025",
+     "94",
+     "2024",
+     "19",
+     "29",
+     "24",
+     "2029"
+    ],
+    "summary_bn": [
+     "2025",
+     "21.2",
+     "94",
+     "2024",
+     "19",
+     "29",
+     "24",
+     "2029"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Mother Of All Trade Deals",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Is Europe Becoming The Next Battleground For India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Pakistan And Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "European Union's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Europe",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Pakistan",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "EU",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladeshi",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Everything But Arms",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "October the UN General Assembly",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh's LDC",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "২০২৫ সালে বাংলাদেশ থেকে ইউরোপীয় ইউনিয়নের আমদানি পৌঁছেছে ২১.২ বিলিয়ন ইউরোতে।",
+     "value": "21.2",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "২০২৪ সালে বাংলাদেশের ১৯ বিলিয়ন ইউরোর রপ্তানি এভরিথিং বাট আর্মস সুবিধা পেয়েছে।",
+     "value": "19",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-17:CA11",
+   "date": "2026-12-17",
+   "story_id": "CA11",
+   "category": "World",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/world/eu-and-india-sign-free-trade-agreement-1635456",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "EU and India sign free trade agreement",
+    "summary": "The European Union and India signed a free trade agreement on Wednesday to open a market of nearly 2 billion people and reduce each side's dependence on China and a less reliable United States. The European Commission, which oversees EU trade policy, said it expects EU exports to India to increase by 54% by 2037. The two sides negotiated on and off for almost 20 years, and Indian commerce secretary Rajesh Agrawal expects the agreement to be in place by mid-2027."
+   },
+   "bn": {
+    "headline": "মুক্ত বাণিজ্য চুক্তি সই করেছে ইউরোপীয় ইউনিয়ন ও ভারত",
+    "summary": "প্রায় ২ বিলিয়ন মানুষের বাজার উন্মুক্ত করতে এবং চীন ও কম নির্ভরযোগ্য যুক্তরাষ্ট্রের ওপর পরস্পরের নির্ভরতা কমাতে বুধবার মুক্ত বাণিজ্য চুক্তি সই করেছে ইউরোপীয় ইউনিয়ন ও ভারত। ইইউর বাণিজ্য নীতি দেখভাল করা ইউরোপীয় কমিশন বলেছে, ২০৩৭ সালের মধ্যে ভারতে ইইউর রপ্তানি ৫৪% বাড়বে বলে তারা আশা করছে। দুই পক্ষ প্রায় ২০ বছর ধরে থেমে থেমে আলোচনা চালিয়েছে, আর ভারতের বাণিজ্যসচিব রাজেশ আগরওয়াল আশা করছেন, ২০২৭ সালের মাঝামাঝি চুক্তিটি কার্যকর হবে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "2",
+     "54",
+     "2037",
+     "20",
+     "2027"
+    ],
+    "summary_bn": [
+     "2",
+     "2037",
+     "54",
+     "20",
+     "2027"
+    ]
+   },
+   "entities": [
+    {
+     "text": "EU",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "European Union",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "China",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "United States",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "European Commission",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Indian",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Rajesh Agrawal",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "ইইউ-ভারত মুক্ত বাণিজ্য চুক্তিতে প্রায় ২ বিলিয়ন মানুষের বাজার উন্মুক্ত হবে।",
+     "value": "2",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "ইউরোপীয় কমিশন আশা করছে, ২০৩৭ সালের মধ্যে ভারতে ইইউর রপ্তানি ৫৪% বাড়বে।",
+     "value": "54",
+     "unit": "%",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-17:CA13",
+   "date": "2026-12-17",
+   "story_id": "CA13",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/economy/banking/details-emerge-about-how-gph-ispats-tk10500cr-loans-can-be-turned-bonds-1630456",
+    "date": "2026-12-16"
+   },
+   "en": {
+    "headline": "Details emerge about how GPH Ispat's Tk10,500cr loans can be turned into bonds",
+    "summary": "Details have emerged of a proposal to convert GPH Ispat's Tk10,500 crore in bank loans into bonds. A Bangladesh Bank committee of representatives from banks exposed to GPH presented the proposal to Governor Md Mostaqur Rahman on 24 November. Under the proposal, the listed steelmaker would issue three-year zero-coupon bonds against its existing bank liabilities, which around 36 lending banks would purchase; the proposal still needs formal approval."
+   },
+   "bn": {
+    "headline": "জিপিএইচ ইস্পাতের ১০,৫০০ কোটি টাকার ঋণ কীভাবে বন্ডে রূপান্তর করা যায়, তার বিস্তারিত জানা গেছে",
+    "summary": "জিপিএইচ ইস্পাতের ১০,৫০০ কোটি টাকার ব্যাংকঋণ বন্ডে রূপান্তরের প্রস্তাবের বিস্তারিত জানা গেছে। জিপিএইচের কাছে ঋণ থাকা ব্যাংকগুলোর প্রতিনিধিদের নিয়ে গঠিত বাংলাদেশ ব্যাংকের একটি কমিটি ২৪ নভেম্বর গভর্নর মো. মোস্তাকুর রহমানের কাছে প্রস্তাবটি উপস্থাপন করেছে। প্রস্তাব অনুযায়ী, তালিকাভুক্ত এই ইস্পাত কোম্পানি তার বিদ্যমান ব্যাংকদায়ের বিপরীতে তিন বছর মেয়াদি জিরো-কুপন বন্ড ছাড়বে, যা প্রায় ৩৬টি ঋণদাতা ব্যাংক কিনবে; প্রস্তাবটির এখনো আনুষ্ঠানিক অনুমোদন বাকি।"
+   },
+   "numerals": {
+    "headline_en": [
+     "10500"
+    ],
+    "headline_bn": [
+     "10500"
+    ],
+    "summary_en": [
+     "10500",
+     "24",
+     "36"
+    ],
+    "summary_bn": [
+     "10500",
+     "24",
+     "36"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Details",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "GPH Ispat's Tk",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh Bank",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "GPH",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Governor Md Mostaqur Rahman",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "প্রস্তাবে জিপিএইচ ইস্পাতের ১০,৫০০ কোটি টাকার ব্যাংকঋণের কথা বলা হয়েছে।",
+     "value": "10500",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA01",
+   "date": "2026-12-18",
+   "story_id": "CA01",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "RTV Online",
+    "host": "rtvonline.com",
+    "url": "https://rtvonline.com/english/international/277934",
+    "date": "2026-12-16"
+   },
+   "en": {
+    "headline": "G20 Declaration Praises 'Super Intelligence,' Urges Economic Growth",
+    "summary": "After two days of events in Miami, the G20 praised the tremendous potential of 'super intelligence', Donald Trump's term for artificial intelligence. Leaders also pledged to remove obstacles to economic growth, including burdensome red tape and regulations."
+   },
+   "bn": {
+    "headline": "জি-২০ ঘোষণায় ‘সুপার ইন্টেলিজেন্স’-এর প্রশংসা, অর্থনৈতিক প্রবৃদ্ধির আহ্বান",
+    "summary": "মায়ামিতে দুই দিনের অনুষ্ঠানের পর জি-২০ ‘সুপার ইন্টেলিজেন্স’-এর বিপুল সম্ভাবনার প্রশংসা করেছে; এটি কৃত্রিম বুদ্ধিমত্তা বোঝাতে ডোনাল্ড ট্রাম্পের ব্যবহৃত শব্দ। নেতারা অর্থনৈতিক প্রবৃদ্ধির বাধা দূর করারও অঙ্গীকার করেছেন, যার মধ্যে রয়েছে অতিরিক্ত আমলাতান্ত্রিক জটিলতা ও বিধিনিষেধ কমানো।"
+   },
+   "numerals": {
+    "headline_en": [
+     "20"
+    ],
+    "headline_bn": [
+     "20"
+    ],
+    "summary_en": [
+     "20"
+    ],
+    "summary_bn": [
+     "20"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Declaration Praises",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Super Intelligence",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Urges Economic Growth After",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Miami",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Donald Trump's",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA02",
+   "date": "2026-12-18",
+   "story_id": "CA02",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/world/us-senate-passes-chinese-car-ban-through-least-2042-1635916",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "US Senate passes Chinese car ban through at least 2042",
+    "summary": "The US Senate unanimously passed legislation to ban Chinese cars in the United States until at least 2042 on national security grounds. The revised bill applies until 2029 to automakers with 25% or more Chinese ownership, then drops the threshold to 20%."
+   },
+   "bn": {
+    "headline": "অন্তত ২০৪২ সাল পর্যন্ত চীনা গাড়ি নিষিদ্ধের বিল পাস মার্কিন সিনেটে",
+    "summary": "জাতীয় নিরাপত্তার কারণে অন্তত ২০৪২ সাল পর্যন্ত যুক্তরাষ্ট্রে চীনা গাড়ি নিষিদ্ধের আইন সর্বসম্মতভাবে পাস করেছে মার্কিন সিনেট। সংশোধিত বিলটি ২০২৯ সাল পর্যন্ত ২৫% বা তার বেশি চীনা মালিকানার গাড়ি নির্মাতাদের ক্ষেত্রে প্রযোজ্য হবে, এরপর সেই সীমা নেমে আসবে ২০%-এ।"
+   },
+   "numerals": {
+    "headline_en": [
+     "2042"
+    ],
+    "headline_bn": [
+     "2042"
+    ],
+    "summary_en": [
+     "2042",
+     "2029",
+     "25",
+     "20"
+    ],
+    "summary_bn": [
+     "2042",
+     "2029",
+     "25",
+     "20"
+    ]
+   },
+   "entities": [
+    {
+     "text": "US Senate",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Chinese",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "United States",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "জাতীয় নিরাপত্তার কারণে অন্তত ২০৪২ সাল পর্যন্ত যুক্তরাষ্ট্রে চীনা গাড়ি নিষিদ্ধের আইন সর্বসম্মতভাবে পাস করেছে মার্কিন সিনেট। সংশোধিত বিলটি ২০২৯ সাল পর্যন্ত ২৫% বা তার বেশি চীনা মালিকানার গাড়ি নির্মাতাদের ক্ষেত্রে প্রযোজ্য হবে, এরপর সেই সীমা নেমে আসবে ২০%-এ।",
+     "value": "2042",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "জাতীয় নিরাপত্তার কারণে অন্তত ২০৪২ সাল পর্যন্ত যুক্তরাষ্ট্রে চীনা গাড়ি নিষিদ্ধের আইন সর্বসম্মতভাবে পাস করেছে মার্কিন সিনেট। সংশোধিত বিলটি ২০২৯ সাল পর্যন্ত ২৫% বা তার বেশি চীনা মালিকানার গাড়ি নির্মাতাদের ক্ষেত্রে প্রযোজ্য হবে, এরপর সেই সীমা নেমে আসবে ২০%-এ।",
+     "value": "25",
+     "unit": "%",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA03",
+   "date": "2026-12-18",
+   "story_id": "CA03",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/economy/rmg/three-basic-categories-drive-66-bangladesh-apparel-exports-high-value-share-slips",
+    "date": "2026-12-16"
+   },
+   "en": {
+    "headline": "Three basic categories drive 66% of Bangladesh apparel exports as high-value share slips",
+    "summary": "Three basic categories drive 66% of Bangladesh's apparel exports, with July-November export earnings of $10.15 billion. Ready-made garment exports rose 4.61% in November, their share of total exports rose to 60.14%, and high-value apparel exports rose 2.27%."
+   },
+   "bn": {
+    "headline": "উচ্চমূল্যের পোশাকের অংশ কমলেও বাংলাদেশের পোশাক রপ্তানির ৬৬% আসে তিনটি মৌলিক ক্যাটাগরি থেকে",
+    "summary": "বাংলাদেশের পোশাক রপ্তানির ৬৬% তিনটি মৌলিক ক্যাটাগরি থেকে আসে। জুলাই-নভেম্বরে রপ্তানি আয় দাঁড়িয়েছে ১০.১৫ বিলিয়ন ডলারে। নভেম্বরে তৈরি পোশাক রপ্তানি বেড়েছে ৪.৬১%, মোট রপ্তানিতে এর অংশ বেড়ে হয়েছে ৬০.১৪%, আর উচ্চমূল্যের পোশাক রপ্তানি বেড়েছে ২.২৭%।"
+   },
+   "numerals": {
+    "headline_en": [
+     "66"
+    ],
+    "headline_bn": [
+     "66"
+    ],
+    "summary_en": [
+     "66",
+     "10.15",
+     "4.61",
+     "60.14",
+     "2.27"
+    ],
+    "summary_bn": [
+     "66",
+     "10.15",
+     "4.61",
+     "60.14",
+     "2.27"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh's",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "বাংলাদেশের পোশাক রপ্তানির ৬৬% তিনটি মৌলিক ক্যাটাগরি থেকে আসে। জুলাই-নভেম্বরে রপ্তানি আয় দাঁড়িয়েছে ১০.১৫ বিলিয়ন ডলারে। নভেম্বরে তৈরি পোশাক রপ্তানি বেড়েছে ৪.৬১%, মোট রপ্তানিতে এর অংশ বেড়ে হয়েছে ৬০.১৪%, আর উচ্চমূল্যের পোশাক রপ্তানি বেড়েছে ২.২৭%।",
+     "value": "66",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "বাংলাদেশের পোশাক রপ্তানির ৬৬% তিনটি মৌলিক ক্যাটাগরি থেকে আসে। জুলাই-নভেম্বরে রপ্তানি আয় দাঁড়িয়েছে ১০.১৫ বিলিয়ন ডলারে। নভেম্বরে তৈরি পোশাক রপ্তানি বেড়েছে ৪.৬১%, মোট রপ্তানিতে এর অংশ বেড়ে হয়েছে ৬০.১৪%, আর উচ্চমূল্যের পোশাক রপ্তানি বেড়েছে ২.২৭%।",
+     "value": "10.15",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "বাংলাদেশের পোশাক রপ্তানির ৬৬% তিনটি মৌলিক ক্যাটাগরি থেকে আসে। জুলাই-নভেম্বরে রপ্তানি আয় দাঁড়িয়েছে ১০.১৫ বিলিয়ন ডলারে। নভেম্বরে তৈরি পোশাক রপ্তানি বেড়েছে ৪.৬১%, মোট রপ্তানিতে এর অংশ বেড়ে হয়েছে ৬০.১৪%, আর উচ্চমূল্যের পোশাক রপ্তানি বেড়েছে ২.২৭%।",
+     "value": "4.61",
+     "unit": "%",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA04",
+   "date": "2026-12-18",
+   "story_id": "CA04",
+   "category": "World",
+   "source": {
+    "publication": "Prothom Alo English",
+    "host": "en.prothomalo.com",
+    "url": "https://en.prothomalo.com/international/2xt0uqa1cm",
+    "date": "2026-12-16"
+   },
+   "en": {
+    "headline": "India opens to free trade with developed world in historic policy pivot",
+    "summary": "In a week, Prime Minister Narendra Modi moved India closer to free trade deals with Western economies accounting for 45% of global GDP. The US imports more than $3 trillion of goods a year, of which India supplied around $100 billion last year."
+   },
+   "bn": {
+    "headline": "উন্নত বিশ্বের সঙ্গে মুক্ত বাণিজ্যের পথে ভারত, ঐতিহাসিক নীতিগত মোড়",
+    "summary": "এক সপ্তাহে প্রধানমন্ত্রী নরেন্দ্র মোদি ভারতকে বৈশ্বিক জিডিপির ৪৫% অংশের পশ্চিমা অর্থনীতিগুলোর সঙ্গে মুক্ত বাণিজ্য চুক্তির কাছাকাছি নিয়ে গেছেন। যুক্তরাষ্ট্র বছরে ৩ ট্রিলিয়ন ডলারের বেশি পণ্য আমদানি করে, যার মধ্যে গত বছর ভারত সরবরাহ করেছে প্রায় ১০০ বিলিয়ন ডলারের পণ্য।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "45",
+     "3",
+     "100"
+    ],
+    "summary_bn": [
+     "45",
+     "3",
+     "100"
+    ]
+   },
+   "entities": [
+    {
+     "text": "India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Prime Minister Narendra Modi",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Western",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "GDP",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "US",
+     "kind": "acronym",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "এক সপ্তাহে প্রধানমন্ত্রী নরেন্দ্র মোদি ভারতকে বৈশ্বিক জিডিপির ৪৫% অংশের পশ্চিমা অর্থনীতিগুলোর সঙ্গে মুক্ত বাণিজ্য চুক্তির কাছাকাছি নিয়ে গেছেন। যুক্তরাষ্ট্র বছরে ৩ ট্রিলিয়ন ডলারের বেশি পণ্য আমদানি করে, যার মধ্যে গত বছর ভারত সরবরাহ করেছে প্রায় ১০০ বিলিয়ন ডলারের পণ্য।",
+     "value": "45",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "এক সপ্তাহে প্রধানমন্ত্রী নরেন্দ্র মোদি ভারতকে বৈশ্বিক জিডিপির ৪৫% অংশের পশ্চিমা অর্থনীতিগুলোর সঙ্গে মুক্ত বাণিজ্য চুক্তির কাছাকাছি নিয়ে গেছেন। যুক্তরাষ্ট্র বছরে ৩ ট্রিলিয়ন ডলারের বেশি পণ্য আমদানি করে, যার মধ্যে গত বছর ভারত সরবরাহ করেছে প্রায় ১০০ বিলিয়ন ডলারের পণ্য।",
+     "value": "3",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "এক সপ্তাহে প্রধানমন্ত্রী নরেন্দ্র মোদি ভারতকে বৈশ্বিক জিডিপির ৪৫% অংশের পশ্চিমা অর্থনীতিগুলোর সঙ্গে মুক্ত বাণিজ্য চুক্তির কাছাকাছি নিয়ে গেছেন। যুক্তরাষ্ট্র বছরে ৩ ট্রিলিয়ন ডলারের বেশি পণ্য আমদানি করে, যার মধ্যে গত বছর ভারত সরবরাহ করেছে প্রায় ১০০ বিলিয়ন ডলারের পণ্য।",
+     "value": "100",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA05",
+   "date": "2026-12-18",
+   "story_id": "CA05",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "Ajker Patrika",
+    "host": "www.ajkerpatrika.com",
+    "url": "https://www.ajkerpatrika.com/bangladesh/jhenaidah/ajpamba7uru25",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "Jhenaidah's Betna river: turned into a pond, recorded in an individual's name",
+    "summary": "About 30 kilometres of Jhenaidah's Betna river have been encroached on, with the river turned into a pond and recorded in an individual's name. The encroachment began 40 years ago."
+   },
+   "bn": {
+    "headline": "ঝিনাইদহের বেতনা নদী: নদীকে পুকুর বানিয়ে ব্যক্তির নামে রেকর্ড",
+    "summary": "নদীর প্রায় ৩০ কিলোমিটার অংশ দখল হয়ে গেছে। দখলের শুরু ৪০ বছর আগে, আর নদীকে পুকুর বানিয়ে রেকর্ড হয়েছে ব্যক্তির নামে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "30",
+     "40"
+    ],
+    "summary_bn": [
+     "30",
+     "40"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Jhenaidah's Betna",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "About",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "নদীর প্রায় ৩০ কিলোমিটার অংশ দখল হয়ে গেছে। দখলের শুরু ৪০ বছর আগে, আর নদীকে পুকুর বানিয়ে রেকর্ড হয়েছে ব্যক্তির নামে।",
+     "value": "30",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "নদীর প্রায় ৩০ কিলোমিটার অংশ দখল হয়ে গেছে। দখলের শুরু ৪০ বছর আগে, আর নদীকে পুকুর বানিয়ে রেকর্ড হয়েছে ব্যক্তির নামে।",
+     "value": "40",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA06",
+   "date": "2026-12-18",
+   "story_id": "CA06",
+   "category": "World",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/world/uk-pm-burnham-sets-out-plan-abolish-upper-chamber-parliament-1636101",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "UK PM Burnham sets out plan to abolish upper chamber of parliament",
+    "summary": "Prime Minister Andy Burnham wants to replace Britain's unelected House of Lords with representatives of the UK's countries and regions. The existing House of Lords has about 800 members, the second-largest legislative chamber in the world."
+   },
+   "bn": {
+    "headline": "পার্লামেন্টের উচ্চকক্ষ বিলুপ্তির পরিকল্পনা জানালেন ব্রিটিশ প্রধানমন্ত্রী বার্নহ্যাম",
+    "summary": "ব্রিটেনের অনির্বাচিত হাউস অব লর্ডসের বদলে যুক্তরাজ্যের দেশ ও অঞ্চলগুলোর প্রতিনিধিদের নিয়ে নতুন কক্ষ গড়তে চান প্রধানমন্ত্রী অ্যান্ডি বার্নহ্যাম। বর্তমান হাউস অব লর্ডসে সদস্য রয়েছেন প্রায় ৮০০ জন, যা একে বিশ্বের দ্বিতীয় বৃহত্তম আইনসভা কক্ষ করেছে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "800"
+    ],
+    "summary_bn": [
+     "800"
+    ]
+   },
+   "entities": [
+    {
+     "text": "UK PM Burnham",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Prime Minister Andy Burnham",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Britain's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "House of Lords",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "UK",
+     "kind": "acronym",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "ব্রিটেনের অনির্বাচিত হাউস অব লর্ডসের বদলে যুক্তরাজ্যের দেশ ও অঞ্চলগুলোর প্রতিনিধিদের নিয়ে নতুন কক্ষ গড়তে চান প্রধানমন্ত্রী অ্যান্ডি বার্নহ্যাম। বর্তমান হাউস অব লর্ডসে সদস্য রয়েছেন প্রায় ৮০০ জন, যা একে বিশ্বের দ্বিতীয় বৃহত্তম আইনসভা কক্ষ করেছে।",
+     "value": "800",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA08",
+   "date": "2026-12-18",
+   "story_id": "CA08",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/economy/stocks/city-bank-prime-bank-raise-tk1500cr-issuing-bonds-1635401",
+    "date": "2026-12-16"
+   },
+   "en": {
+    "headline": "City Bank, Prime Bank plan to raise Tk1,500cr by issuing bonds",
+    "summary": "City Bank and Prime Bank plan to raise a combined Tk1,500 crore through separate bond issuances to bolster long-term funding and strengthen their capital bases."
+   },
+   "bn": {
+    "headline": "বন্ড ছেড়ে ১,৫০০ কোটি টাকা তোলার পরিকল্পনা করেছে সিটি ব্যাংক ও প্রাইম ব্যাংক",
+    "summary": "দীর্ঘমেয়াদি তহবিল বাড়াতে ও মূলধন ভিত্তি শক্ত করতে আলাদা বন্ড ছেড়ে মোট ১,৫০০ কোটি টাকা তোলার পরিকল্পনা করেছে সিটি ব্যাংক ও প্রাইম ব্যাংক।"
+   },
+   "numerals": {
+    "headline_en": [
+     "1500"
+    ],
+    "headline_bn": [
+     "1500"
+    ],
+    "summary_en": [
+     "1500"
+    ],
+    "summary_bn": [
+     "1500"
+    ]
+   },
+   "entities": [
+    {
+     "text": "City Bank",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Prime Bank",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Tk",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "দীর্ঘমেয়াদি তহবিল বাড়াতে ও মূলধন ভিত্তি শক্ত করতে আলাদা বন্ড ছেড়ে মোট ১,৫০০ কোটি টাকা তোলার পরিকল্পনা করেছে সিটি ব্যাংক ও প্রাইম ব্যাংক।",
+     "value": "1500",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA09",
+   "date": "2026-12-18",
+   "story_id": "CA09",
+   "category": "World",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/features/panorama/what-india-and-vietnam-g20-deals-mean-bangladesh-1634596",
+    "date": "2026-12-16"
+   },
+   "en": {
+    "headline": "What the India and Vietnam G20 deals mean for Bangladesh",
+    "summary": "Washington had said Hanoi would be capped at 20% with a deal and would face 35% without one. Under India's interim agreement, eligible Indian goods would face a 17% US tariff, and roughly $16 billion of exports across more than 1,850 product categories would be spared the additional duties. Readymade garments make up 86% of Bangladesh's annual exports to the United States."
+   },
+   "bn": {
+    "headline": "ভারত ও ভিয়েতনামের জি-২০ চুক্তি বাংলাদেশের জন্য কী অর্থ বহন করে",
+    "summary": "ওয়াশিংটন বলেছিল, চুক্তি হলে হ্যানয়ের ওপর শুল্ক সর্বোচ্চ ২০% হবে, আর চুক্তি না হলে তা হবে ৩৫%। ভারতের অন্তর্বর্তী চুক্তির আওতায় যোগ্য ভারতীয় পণ্যের ওপর ১৭% মার্কিন শুল্ক বসবে, আর ১,৮৫০টির বেশি পণ্য ক্যাটাগরিতে প্রায় ১৬ বিলিয়ন ডলারের রপ্তানি অতিরিক্ত শুল্ক থেকে রেহাই পাবে। যুক্তরাষ্ট্রে বাংলাদেশের বার্ষিক রপ্তানির ৮৬% হলো তৈরি পোশাক।"
+   },
+   "numerals": {
+    "headline_en": [
+     "20"
+    ],
+    "headline_bn": [
+     "20"
+    ],
+    "summary_en": [
+     "20",
+     "35",
+     "17",
+     "16",
+     "1850",
+     "86"
+    ],
+    "summary_bn": [
+     "20",
+     "35",
+     "17",
+     "1850",
+     "16",
+     "86"
+    ]
+   },
+   "entities": [
+    {
+     "text": "What the India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Vietnam",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh Washington",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Hanoi",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Under India's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Indian",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "US",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "United States",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "ওয়াশিংটন বলেছিল, চুক্তি হলে হ্যানয়ের ওপর শুল্ক সর্বোচ্চ ২০% হবে, আর চুক্তি না হলে তা হবে ৩৫%। ভারতের অন্তর্বর্তী চুক্তির আওতায় যোগ্য ভারতীয় পণ্যের ওপর ১৭% মার্কিন শুল্ক বসবে, আর ১,৮৫০টির বেশি পণ্য ক্যাটাগরিতে প্রায় ১৬ বিলিয়ন ডলারের রপ্তানি অতিরিক্ত শুল্ক থেকে রেহাই পাবে। যুক্তরাষ্ট্রে বাংলাদেশের বার্ষিক রপ্তানির ৮৬% হলো তৈরি পোশাক।",
+     "value": "20",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "ওয়াশিংটন বলেছিল, চুক্তি হলে হ্যানয়ের ওপর শুল্ক সর্বোচ্চ ২০% হবে, আর চুক্তি না হলে তা হবে ৩৫%। ভারতের অন্তর্বর্তী চুক্তির আওতায় যোগ্য ভারতীয় পণ্যের ওপর ১৭% মার্কিন শুল্ক বসবে, আর ১,৮৫০টির বেশি পণ্য ক্যাটাগরিতে প্রায় ১৬ বিলিয়ন ডলারের রপ্তানি অতিরিক্ত শুল্ক থেকে রেহাই পাবে। যুক্তরাষ্ট্রে বাংলাদেশের বার্ষিক রপ্তানির ৮৬% হলো তৈরি পোশাক।",
+     "value": "17",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "ওয়াশিংটন বলেছিল, চুক্তি হলে হ্যানয়ের ওপর শুল্ক সর্বোচ্চ ২০% হবে, আর চুক্তি না হলে তা হবে ৩৫%। ভারতের অন্তর্বর্তী চুক্তির আওতায় যোগ্য ভারতীয় পণ্যের ওপর ১৭% মার্কিন শুল্ক বসবে, আর ১,৮৫০টির বেশি পণ্য ক্যাটাগরিতে প্রায় ১৬ বিলিয়ন ডলারের রপ্তানি অতিরিক্ত শুল্ক থেকে রেহাই পাবে। যুক্তরাষ্ট্রে বাংলাদেশের বার্ষিক রপ্তানির ৮৬% হলো তৈরি পোশাক।",
+     "value": "86",
+     "unit": "%",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA10",
+   "date": "2026-12-18",
+   "story_id": "CA10",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/no-political-appointments-financial-institutions-says-finance-minister-1635851",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "No political appointments in financial institutions, says finance minister",
+    "summary": "Finance Minister Amir Khosru said no political appointments will be made to financial institutions, with professional appointments continuing throughout the government's tenure. Inflation fell from around 9-9.5% to 7.9%, and export growth recovered to around 5.6%."
+   },
+   "bn": {
+    "headline": "আর্থিক প্রতিষ্ঠানে রাজনৈতিক নিয়োগ নয়: অর্থমন্ত্রী",
+    "summary": "অর্থমন্ত্রী আমির খসরু বলেছেন, আর্থিক প্রতিষ্ঠানে কোনো রাজনৈতিক নিয়োগ দেওয়া হবে না; সরকারের পুরো মেয়াদে পেশাদার নিয়োগই চলবে। মূল্যস্ফীতি প্রায় ৯-৯.৫% থেকে কমে ৭.৯%-এ নেমেছে, আর রপ্তানি প্রবৃদ্ধি ফিরেছে প্রায় ৫.৬%-এ।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "9",
+     "9.5",
+     "7.9",
+     "5.6"
+    ],
+    "summary_bn": [
+     "9",
+     "9.5",
+     "7.9",
+     "5.6"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Finance Minister Amir Khosru",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "অর্থমন্ত্রী আমির খসরু বলেছেন, আর্থিক প্রতিষ্ঠানে কোনো রাজনৈতিক নিয়োগ দেওয়া হবে না; সরকারের পুরো মেয়াদে পেশাদার নিয়োগই চলবে। মূল্যস্ফীতি প্রায় ৯-৯.৫% থেকে কমে ৭.৯%-এ নেমেছে, আর রপ্তানি প্রবৃদ্ধি ফিরেছে প্রায় ৫.৬%-এ।",
+     "value": "7.9",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "অর্থমন্ত্রী আমির খসরু বলেছেন, আর্থিক প্রতিষ্ঠানে কোনো রাজনৈতিক নিয়োগ দেওয়া হবে না; সরকারের পুরো মেয়াদে পেশাদার নিয়োগই চলবে। মূল্যস্ফীতি প্রায় ৯-৯.৫% থেকে কমে ৭.৯%-এ নেমেছে, আর রপ্তানি প্রবৃদ্ধি ফিরেছে প্রায় ৫.৬%-এ।",
+     "value": "5.6",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "অর্থমন্ত্রী আমির খসরু বলেছেন, আর্থিক প্রতিষ্ঠানে কোনো রাজনৈতিক নিয়োগ দেওয়া হবে না; সরকারের পুরো মেয়াদে পেশাদার নিয়োগই চলবে। মূল্যস্ফীতি প্রায় ৯-৯.৫% থেকে কমে ৭.৯%-এ নেমেছে, আর রপ্তানি প্রবৃদ্ধি ফিরেছে প্রায় ৫.৬%-এ।",
+     "value": "1.04",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA11",
+   "date": "2026-12-18",
+   "story_id": "CA11",
+   "category": "World",
+   "source": {
+    "publication": "Inqilab",
+    "host": "en.dailyinqilab.com",
+    "url": "https://en.dailyinqilab.com/israel-faces-severe-doctor-shortage-as-physicians-leave-turns-to-india-for-recruitment/",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "Israel Faces Severe Doctor Shortage as Physicians Leave, Turns to India for Recruitment",
+    "summary": "Israel, facing a shortage of about 3,000 doctors, is considering letting Indian doctors work in its hospitals for the first time. About 1,400 doctors have left the country since 2023, Tel Aviv University researchers say."
+   },
+   "bn": {
+    "headline": "চিকিৎসক সংকটে ভারত থেকে নিয়োগের দিকে ঝুঁকছে ইসরায়েল",
+    "summary": "প্রায় ৩,০০০ চিকিৎসকের ঘাটতিতে থাকা ইসরায়েল প্রথমবারের মতো ভারতীয় চিকিৎসকদের হাসপাতালে কাজের অনুমতি দেওয়ার পরিকল্পনা করেছে। তেল আবিব বিশ্ববিদ্যালয়ের গবেষকদের মতে, ২০২৩ সালের পর থেকে প্রায় ১,৪০০ চিকিৎসক দেশ ছেড়েছেন।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "3000",
+     "1400",
+     "2023"
+    ],
+    "summary_bn": [
+     "3000",
+     "2023",
+     "1400"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Israel Faces Severe Doctor Shortage",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Physicians Leave",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Turns",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "India for Recruitment Israel",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Indian",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Tel Aviv University",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "প্রায় ৩,০০০ চিকিৎসকের ঘাটতিতে থাকা ইসরায়েল প্রথমবারের মতো ভারতীয় চিকিৎসকদের হাসপাতালে কাজের অনুমতি দেওয়ার পরিকল্পনা করেছে। তেল আবিব বিশ্ববিদ্যালয়ের গবেষকদের মতে, ২০২৩ সালের পর থেকে প্রায় ১,৪০০ চিকিৎসক দেশ ছেড়েছেন।",
+     "value": "3000",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "প্রায় ৩,০০০ চিকিৎসকের ঘাটতিতে থাকা ইসরায়েল প্রথমবারের মতো ভারতীয় চিকিৎসকদের হাসপাতালে কাজের অনুমতি দেওয়ার পরিকল্পনা করেছে। তেল আবিব বিশ্ববিদ্যালয়ের গবেষকদের মতে, ২০২৩ সালের পর থেকে প্রায় ১,৪০০ চিকিৎসক দেশ ছেড়েছেন।",
+     "value": "1400",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA12",
+   "date": "2026-12-18",
+   "story_id": "CA12",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/e-bail-bond-ensure-corruption-free-judiciary-restore-public-trust-asaduzzaman-1635826",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "E-Bail Bond to ensure corruption-free judiciary, restore public trust: Asaduzzaman",
+    "summary": "The e-Bail Bond System is now operational across 34 districts after six new districts joined in the fifth phase. Over 214,000 bail bonds have been processed online, facilitating the release of nearly 63,000 detained people."
+   },
+   "bn": {
+    "headline": "দুর্নীতিমুক্ত বিচারব্যবস্থায় ই-বেইল বন্ড: আইনমন্ত্রী আসাদুজ্জামান",
+    "summary": "পঞ্চম ধাপে ছয়টি নতুন জেলা যুক্ত হওয়ায় ই-বেইল বন্ড ব্যবস্থা এখন ৩৪টি জেলায় চালু হয়েছে। অনলাইনে ২১৪,০০০-এর বেশি জামিন বন্ড প্রক্রিয়া হয়েছে, যাতে প্রায় ৬৩,০০০ আটক ব্যক্তির মুক্তি সহজ হয়েছে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "34",
+     "214000",
+     "63000"
+    ],
+    "summary_bn": [
+     "34",
+     "214000",
+     "63000"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Bail Bond",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Asaduzzaman The",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bail Bond System",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "পঞ্চম ধাপে ছয়টি নতুন জেলা যুক্ত হওয়ায় ই-বেইল বন্ড ব্যবস্থা এখন ৩৪টি জেলায় চালু হয়েছে। অনলাইনে ২১৪,০০০-এর বেশি জামিন বন্ড প্রক্রিয়া হয়েছে, যাতে প্রায় ৬৩,০০০ আটক ব্যক্তির মুক্তি সহজ হয়েছে।",
+     "value": "34",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "পঞ্চম ধাপে ছয়টি নতুন জেলা যুক্ত হওয়ায় ই-বেইল বন্ড ব্যবস্থা এখন ৩৪টি জেলায় চালু হয়েছে। অনলাইনে ২১৪,০০০-এর বেশি জামিন বন্ড প্রক্রিয়া হয়েছে, যাতে প্রায় ৬৩,০০০ আটক ব্যক্তির মুক্তি সহজ হয়েছে।",
+     "value": "214000",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "পঞ্চম ধাপে ছয়টি নতুন জেলা যুক্ত হওয়ায় ই-বেইল বন্ড ব্যবস্থা এখন ৩৪টি জেলায় চালু হয়েছে। অনলাইনে ২১৪,০০০-এর বেশি জামিন বন্ড প্রক্রিয়া হয়েছে, যাতে প্রায় ৬৩,০০০ আটক ব্যক্তির মুক্তি সহজ হয়েছে।",
+     "value": "63000",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA13",
+   "date": "2026-12-18",
+   "story_id": "CA13",
+   "category": "World",
+   "source": {
+    "publication": "RTV Online",
+    "host": "rtvonline.com",
+    "url": "https://rtvonline.com/english/international/277941",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "European Parliament Urges Tougher Sanctions on Myanmar Following Genocide Ruling",
+    "summary": "The European Parliament adopted a non-binding resolution by 464-42 votes urging tougher sanctions on Myanmar after the ICJ ruled genocide was committed against the Rohingya. More than 700,000 Rohingya fled to Bangladesh from the 2017 military operation in Rakhine State."
+   },
+   "bn": {
+    "headline": "গণহত্যার রায়ের পর মিয়ানমারের ওপর কঠোর নিষেধাজ্ঞার আহ্বান ইউরোপীয় পার্লামেন্টের",
+    "summary": "রোহিঙ্গাদের বিরুদ্ধে গণহত্যা হয়েছে বলে আন্তর্জাতিক বিচার আদালতের (আইসিজে) রায়ের পর মিয়ানমারের ওপর কঠোর নিষেধাজ্ঞার আহ্বান জানিয়ে ৪৬৪-৪২ ভোটে একটি অনাবশ্যিক প্রস্তাব পাস করেছে ইউরোপীয় পার্লামেন্ট। ২০১৭ সালে রাখাইন রাজ্যে সামরিক অভিযান থেকে পালিয়ে ৭০০,০০০-এর বেশি রোহিঙ্গা বাংলাদেশে আশ্রয় নিয়েছেন।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "464",
+     "42",
+     "700000",
+     "2017"
+    ],
+    "summary_bn": [
+     "464",
+     "42",
+     "2017",
+     "700000"
+    ]
+   },
+   "entities": [
+    {
+     "text": "European Parliament Urges Tougher Sanctions",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Myanmar Following Genocide Ruling The European Parliament",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Myanmar",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "ICJ",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Rohingya",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Rakhine State",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "রোহিঙ্গাদের বিরুদ্ধে গণহত্যা হয়েছে বলে আন্তর্জাতিক বিচার আদালতের (আইসিজে) রায়ের পর মিয়ানমারের ওপর কঠোর নিষেধাজ্ঞার আহ্বান জানিয়ে ৪৬৪-৪২ ভোটে একটি অনাবশ্যিক প্রস্তাব পাস করেছে ইউরোপীয় পার্লামেন্ট। ২০১৭ সালে রাখাইন রাজ্যে সামরিক অভিযান থেকে পালিয়ে ৭০০,০০০-এর বেশি রোহিঙ্গা বাংলাদেশে আশ্রয় নিয়েছেন।",
+     "value": "464",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "রোহিঙ্গাদের বিরুদ্ধে গণহত্যা হয়েছে বলে আন্তর্জাতিক বিচার আদালতের (আইসিজে) রায়ের পর মিয়ানমারের ওপর কঠোর নিষেধাজ্ঞার আহ্বান জানিয়ে ৪৬৪-৪২ ভোটে একটি অনাবশ্যিক প্রস্তাব পাস করেছে ইউরোপীয় পার্লামেন্ট। ২০১৭ সালে রাখাইন রাজ্যে সামরিক অভিযান থেকে পালিয়ে ৭০০,০০০-এর বেশি রোহিঙ্গা বাংলাদেশে আশ্রয় নিয়েছেন।",
+     "value": "700000",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-18:CA14",
+   "date": "2026-12-18",
+   "story_id": "CA14",
+   "category": "World",
+   "source": {
+    "publication": "Prothom Alo English",
+    "host": "en.prothomalo.com",
+    "url": "https://en.prothomalo.com/international/a84gyc7w9q",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "EU, India formally sign 'mother of all' trade deals",
+    "summary": "The European Union and India formally signed a trade deal creating a market of two billion people after two decades of negotiations. The pact will cut or eliminate tariffs on almost 97% of European exports, saving up to four billion euros a year in duties."
+   },
+   "bn": {
+    "headline": "‘সব চুক্তির মা’ বাণিজ্য চুক্তিতে আনুষ্ঠানিক স্বাক্ষর ইইউ ও ভারতের",
+    "summary": "দুই দশকের আলোচনার পর দুই বিলিয়ন মানুষের বাজার গড়তে আনুষ্ঠানিকভাবে বাণিজ্য চুক্তি স্বাক্ষর করেছে ইউরোপীয় ইউনিয়ন ও ভারত। চুক্তিতে ইউরোপীয় রপ্তানির প্রায় ৯৭%-এর ওপর শুল্ক কমবে বা উঠে যাবে, বছরে সাশ্রয় হবে সর্বোচ্চ চার বিলিয়ন ইউরো শুল্ক।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "97"
+    ],
+    "summary_bn": [
+     "97"
+    ]
+   },
+   "entities": [
+    {
+     "text": "EU",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "European Union",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "European",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "দুই দশকের আলোচনার পর দুই বিলিয়ন মানুষের বাজার গড়তে আনুষ্ঠানিকভাবে বাণিজ্য চুক্তি স্বাক্ষর করেছে ইউরোপীয় ইউনিয়ন ও ভারত। চুক্তিতে ইউরোপীয় রপ্তানির প্রায় ৯৭%-এর ওপর শুল্ক কমবে বা উঠে যাবে, বছরে সাশ্রয় হবে সর্বোচ্চ চার বিলিয়ন ইউরো শুল্ক।",
+     "value": "97",
+     "unit": "%",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA01",
+   "date": "2026-12-19",
+   "story_id": "CA01",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "Dainikbangla.Com.Bd",
+    "host": "www.dainikbangla.com.bd",
+    "url": "https://www.dainikbangla.com.bd/business/91471/",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "Garment exports to Europe fall 9.25% in 10 months",
+    "summary": "Garment exports to the European market fell 9.25% in 10 months. In October alone, garment imports from Bangladesh rose more than 14% from the same month a year earlier. Eurostat figures show the EU imported 1,513 crore euros of garments from Bangladesh from January to October."
+   },
+   "bn": {
+    "headline": "ইউরোপের বাজারে ১০ মাসে পোশাক রপ্তানি কমেছে ৯.২৫ শতাংশ",
+    "summary": "ইউরোপের বাজারে ১০ মাসে পোশাক রপ্তানি কমেছে ৯.২৫ শতাংশ। বিশেষ করে অক্টোবরে বাংলাদেশ থেকে পোশাক আমদানি আগের বছরের একই মাসের তুলনায় ১৪ শতাংশের বেশি বেড়েছে। ইউরোপীয় পরিসংখ্যান সংস্থা ইউরোস্ট্যাটের পরিসংখ্যান বলছে, চলতি বছরের জানুয়ারি থেকে অক্টোবর পর্যন্ত বাংলাদেশ থেকে ১,৫১৩ কোটি ইউরোর পোশাক আমদানি করেছে ইইউ।"
+   },
+   "numerals": {
+    "headline_en": [
+     "9.25",
+     "10"
+    ],
+    "headline_bn": [
+     "10",
+     "9.25"
+    ],
+    "summary_en": [
+     "9.25",
+     "10",
+     "14",
+     "1513"
+    ],
+    "summary_bn": [
+     "10",
+     "9.25",
+     "14",
+     "1513"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Garment",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Europe",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "European",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "In October",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "EU",
+     "kind": "acronym",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "ইউরোপীয় পরিসংখ্যান সংস্থা ইউরোস্ট্যাটের পরিসংখ্যান বলছে, চলতি বছরের জানুয়ারি থেকে অক্টোবর পর্যন্ত বাংলাদেশ থেকে ১ হাজার ৫১৩ কোটি ইউরোর পোশাক আমদানি করেছে ইইউ।",
+     "value": "1",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA02",
+   "date": "2026-12-19",
+   "story_id": "CA02",
+   "category": "Politics",
+   "source": {
+    "publication": "UNB",
+    "host": "unb.com.bd",
+    "url": "https://unb.com.bd/category/Bangladesh/shafi-uddin-elected-rac-president-mahbub-saikat-general-secretary/203107",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Shafi Uddin elected RAC president, Mahbub Saikat general secretary",
+    "summary": "Shafi Uddin Ahmad of Channel S and Mahbub Saikat of My TV have been elected president and general secretary of Reporters Against Corruption (RAC). Of 89 voters, 78 cast ballots and no vote was declared void."
+   },
+   "bn": {
+    "headline": "আরএসি সভাপতি শফি উদ্দিন, সাধারণ সম্পাদক মাহবুব সৈকত",
+    "summary": "চ্যানেল এসের শফি উদ্দিন আহমদ ও মাই টিভির মাহবুব সৈকত রিপোর্টার্স অ্যাগেইনস্ট করাপশনের (আরএসি) সভাপতি ও সাধারণ সম্পাদক নির্বাচিত হয়েছেন। ৮৯ জন ভোটারের মধ্যে ৭৮ জন ভোট দিয়েছেন এবং কোনো ভোট বাতিল হয়নি।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "89",
+     "78"
+    ],
+    "summary_bn": [
+     "89",
+     "78"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Shafi Uddin",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "RAC",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Mahbub Saikat",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Shafi Uddin Ahmad of Channel",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Mahbub Saikat of My TV",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Reporters Against Corruption",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "চ্যানেল এসের শফি উদ্দিন আহমদ ও মাই টিভির মাহবুব সৈকত রিপোর্টার্স অ্যাগেইনস্ট করাপশনের (আরএসি) সভাপতি ও সাধারণ সম্পাদক নির্বাচিত হয়েছেন।",
+     "value": "89",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA03",
+   "date": "2026-12-19",
+   "story_id": "CA03",
+   "category": "Politics",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/15-injured-including-5-police-al-activists-clash-law-enforcers-shariatpur-1636276",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "15 injured, including 5 police, as AL activists clash with law enforcers in Shariatpur",
+    "summary": "At least 15 people, including 5 police personnel, were injured in clashes between Awami League activists and law enforcers in Shariatpur. The clashes broke out around 7:30pm at the TNT intersection in Zajira Upazila."
+   },
+   "bn": {
+    "headline": "শরীয়তপুরে সংঘর্ষে ৫ পুলিশসহ আহত ১৫",
+    "summary": "শরীয়তপুরে আওয়ামী লীগ কর্মী ও আইনশৃঙ্খলা বাহিনীর সংঘর্ষে ৫ পুলিশসহ অন্তত ১৫ জন আহত হয়েছেন। জাজিরা উপজেলার টিএনটি মোড়ে সন্ধ্যা ৭টা ৩০ মিনিটের দিকে সংঘর্ষ শুরু হয়।"
+   },
+   "numerals": {
+    "headline_en": [
+     "15",
+     "5"
+    ],
+    "headline_bn": [
+     "5",
+     "15"
+    ],
+    "summary_en": [
+     "15",
+     "5",
+     "7",
+     "30"
+    ],
+    "summary_bn": [
+     "5",
+     "15",
+     "7",
+     "30"
+    ]
+   },
+   "entities": [
+    {
+     "text": "AL",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Shariatpur At",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Awami League",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Shariatpur",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "TNT",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Zajira Upazila",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "শরীয়তপুরে আওয়ামী লীগ কর্মী ও আইনশৃঙ্খলা বাহিনীর সংঘর্ষে ৫ পুলিশসহ অন্তত ১৫ জন আহত হয়েছেন।",
+     "value": "15",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "শরীয়তপুরে আওয়ামী লীগ কর্মী ও আইনশৃঙ্খলা বাহিনীর সংঘর্ষে ৫ পুলিশসহ অন্তত ১৫ জন আহত হয়েছেন।",
+     "value": "15",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA05",
+   "date": "2026-12-19",
+   "story_id": "CA05",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "Ajker Patrika",
+    "host": "www.ajkerpatrika.com",
+    "url": "https://www.ajkerpatrika.com/bangladesh/jhenaidah/ajpamba7uru25",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "Jhenaidah's Betna river: turned into a pond, recorded in an individual's name",
+    "summary": "About 30 kilometres of the Betna river in Jhenaidah has been encroached upon and turned into ponds recorded in individuals' names. The encroachment began 40 years ago, and a stakeholders' meeting chaired by the deputy commissioner was held on 20 October 2024."
+   },
+   "bn": {
+    "headline": "ঝিনাইদহের বেতনা নদী: নদীকে পুকুর বানিয়ে ব্যক্তির নামে রেকর্ড",
+    "summary": "• নদীর প্রায় ৩০ কিলোমিটার অংশ দখল হয়ে গেছে। সেই চিঠির আলোকে ২০ অক্টোবর ২০২৪ ঝিনাইদহ জেলা প্রশাসক মোহাম্মদ আব্দুল আউয়ালের সভাপতিত্বে অংশীজনদের নিয়ে সভা অনুষ্ঠিত হয়। • দখলের শুরু ৪০ বছর আগে, রেকর্ড হয়েছে ব্যক্তির নামে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "30",
+     "40",
+     "20",
+     "2024"
+    ],
+    "summary_bn": [
+     "30",
+     "20",
+     "2024",
+     "40"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Jhenaidah's Betna",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "About",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Betna",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Jhenaidah",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "• নদীর প্রায় ৩০ কিলোমিটার অংশ দখল হয়ে গেছে।",
+     "value": "30",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA06",
+   "date": "2026-12-19",
+   "story_id": "CA06",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "NewsBangla24",
+    "host": "www.newsbangla24.com",
+    "url": "https://www.newsbangla24.com/national/290051/",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Rooppur first unit prepares to supply power to national grid",
+    "summary": "After the first phase of technical tests, the Rooppur plant was connected to the grid a second time on 23 November, supplying 300 to 350 megawatts to verify grid stability. The first unit was first connected experimentally on 17 November, and supply of up to 500 megawatts is planned."
+   },
+   "bn": {
+    "headline": "জাতীয় গ্রিডে যুক্ত করার প্রস্তুতি চলছে রূপপুরের প্রথম ইউনিটের বিদ্যুৎ",
+    "summary": "প্রথম ধাপের কারিগরি পরীক্ষা শেষে ২৩ নভেম্বর দ্বিতীয়বারের মতো গ্রিডে সংযোগ দেওয়া হয় এবং ৩০০ থেকে ৩৫০ মেগাওয়াট বিদ্যুৎ সরবরাহ করে গ্রিড স্থিতিশীলতা যাচাই করা হয়। এর আগে, গত ১৭ নভেম্বর সফলভাবে পরীক্ষামূলকভাবে জাতীয় গ্রিডের সঙ্গে যুক্ত করা হয় রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্রের প্রথম ইউনিট। এসময় সর্বোচ্চ ৫০০ মেগাওয়াট পর্যন্ত বিদ্যুৎ জাতীয় গ্রিডে সরবরাহ করার পরিকল্পনা রয়েছে বলেও বিদ্যুৎ কেন্দ্র সংশ্লিষ্ট সূত্রে জানা গেছে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "23",
+     "300",
+     "350",
+     "17",
+     "500"
+    ],
+    "summary_bn": [
+     "23",
+     "300",
+     "350",
+     "17",
+     "500"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Rooppur",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "প্রথম ধাপের কারিগরি পরীক্ষা শেষে ২৩ নভেম্বর দ্বিতীয়বারের মতো গ্রিডে সংযোগ দেওয়া হয় এবং ৩০০ থেকে ৩৫০ মেগাওয়াট বিদ্যুৎ সরবরাহ করে গ্রিড স্থিতিশীলতা যাচাই করা হয়।",
+     "value": "300",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA07",
+   "date": "2026-12-19",
+   "story_id": "CA07",
+   "category": "World",
+   "source": {
+    "publication": "RTV Online",
+    "host": "rtvonline.com",
+    "url": "https://rtvonline.com/english/international/277943",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "Security Council Continues to be in Deadlock Over Next UN Chief",
+    "summary": "The UN Security Council has again failed to agree on a successor to Secretary-General Antonio Guterres, whose 10-year term ends in a fortnight. Grynspan, the current UN trade chief, remained the top candidate with 10 encourage votes."
+   },
+   "bn": {
+    "headline": "পরবর্তী জাতিসংঘ মহাসচিব নিয়ে নিরাপত্তা পরিষদে অচলাবস্থা",
+    "summary": "মহাসচিব আন্তোনিও গুতেরেসের উত্তরসূরি নিয়ে আবারও একমত হতে পারেনি জাতিসংঘ নিরাপত্তা পরিষদ; তাঁর ১০ বছরের মেয়াদ শেষ হচ্ছে দুই সপ্তাহের মধ্যে। জাতিসংঘের বাণিজ্য প্রধান গ্রিনস্প্যান ১০টি উৎসাহ ভোট নিয়ে শীর্ষ প্রার্থী রয়েছেন।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "10",
+     "10"
+    ],
+    "summary_bn": [
+     "10",
+     "10"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Security Council Continues",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Deadlock Over Next UN Chief The UN Security Council",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Secretary",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "General Antonio Guterres",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "UN",
+     "kind": "acronym",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "মহাসচিব আন্তোনিও গুতেরেসের উত্তরসূরি নিয়ে আবারও একমত হতে পারেনি জাতিসংঘ নিরাপত্তা পরিষদ; তাঁর ১০ বছরের মেয়াদ শেষ হচ্ছে দুই সপ্তাহের মধ্যে।",
+     "value": "10",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA08",
+   "date": "2026-12-19",
+   "story_id": "CA08",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/crime/road-blockades-gopalganj-cut-transport-links-11-districts-1636446",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Road blockades in Gopalganj cut off transport links with 11 districts",
+    "summary": "Road blockades in Gopalganj have disrupted road connections with 11 districts, including Dhaka, Khulna, Madaripur, Narail, Pirojpur and Bagerhat. Activists of the banned Awami League blocked roads protesting the death of a man in police firing in Shariatpur's Jajira."
+   },
+   "bn": {
+    "headline": "গোপালগঞ্জে সড়ক অবরোধে ১১ জেলার যোগাযোগ বিচ্ছিন্ন",
+    "summary": "গোপালগঞ্জে সড়ক অবরোধে ঢাকা, খুলনা, মাদারীপুর, নড়াইল, পিরোজপুর ও বাগেরহাটসহ ১১ জেলার সঙ্গে সড়ক যোগাযোগ বিচ্ছিন্ন হয়ে পড়েছে। শরীয়তপুরের জাজিরায় পুলিশের গুলিতে একজনের মৃত্যুর প্রতিবাদে নিষিদ্ধ আওয়ামী লীগের কর্মীরা সড়ক অবরোধ করেছেন।"
+   },
+   "numerals": {
+    "headline_en": [
+     "11"
+    ],
+    "headline_bn": [
+     "11"
+    ],
+    "summary_en": [
+     "11"
+    ],
+    "summary_bn": [
+     "11"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Road",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Gopalganj",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Dhaka",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Khulna",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Madaripur",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Narail",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Pirojpur",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bagerhat",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Awami League",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Shariatpur's Jajira",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "গোপালগঞ্জে সড়ক অবরোধে ঢাকা, খুলনা, মাদারীপুর, নড়াইল, পিরোজপুর ও বাগেরহাটসহ ১১ জেলার সঙ্গে সড়ক যোগাযোগ বিচ্ছিন্ন হয়ে পড়েছে।",
+     "value": "11",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA09",
+   "date": "2026-12-19",
+   "story_id": "CA09",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/law-order/jubo-dals-noyan-detains-ex-mp-tuhin-ex-secy-shahid-hands-them-police-1636466",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Jubo Dal’s Noyan detains ex-MP Tuhin, ex-secy Shahid; hands them to police",
+    "summary": "Police arrested 10 people in Shibganj, Chapainawabganj, over vandalism of four vehicles and attacks that injured six police personnel. Jubo Dal leader Noyan detained former MP Tuhin and former secretary Shahid and handed them to police."
+   },
+   "bn": {
+    "headline": "সাবেক এমপি তুহিন ও সাবেক সচিব শাহিদকে পুলিশে দিলেন যুবদল নেতা নয়ন",
+    "summary": "চাঁপাইনবাবগঞ্জের শিবগঞ্জে চারটি যানবাহন ভাঙচুর ও ছয় পুলিশ আহত হওয়ার ঘটনায় ১০ জনকে গ্রেপ্তার করেছে পুলিশ। যুবদল নেতা নয়ন সাবেক এমপি তুহিন ও সাবেক সচিব শাহিদকে আটক করে পুলিশের হাতে তুলে দিয়েছেন।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "10"
+    ],
+    "summary_bn": [
+     "10"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Jubo Dal’s Noyan",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "MP Tuhin",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Shahid",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Police",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Shibganj",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Chapainawabganj",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Jubo Dal",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Noyan",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "চাঁপাইনবাবগঞ্জের শিবগঞ্জে চারটি যানবাহন ভাঙচুর ও ছয় পুলিশ আহত হওয়ার ঘটনায় ১০ জনকে গ্রেপ্তার করেছে পুলিশ।",
+     "value": "10",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA10",
+   "date": "2026-12-19",
+   "story_id": "CA10",
+   "category": "World",
+   "source": {
+    "publication": "Prothom Alo Bangla",
+    "host": "www.prothomalo.com",
+    "url": "https://www.prothomalo.com/bangladesh/cm1mp59cjz",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "Bangladesh meets 75% malaria reduction target in 10 years: WHO",
+    "summary": "The World Health Organization published the World Malaria Report 2026 on 9 December. Compared with 2015, malaria case and death rates in Bangladesh, India, Bhutan and Nepal fell by at least 75% in 2025, meeting the target set for 2025."
+   },
+   "bn": {
+    "headline": "১০ বছরে ম্যালেরিয়া রোগী ও মৃত্যুর হার ৭৫ শতাংশ কমানোর লক্ষ্য পূরণ করেছে বাংলাদেশ: বিশ্ব স্বাস্থ্য সংস্থা",
+    "summary": "৯ ডিসেম্বর বিশ্ব স্বাস্থ্য সংস্থা ‘বিশ্ব ম্যালেরিয়া প্রতিবেদন ২০২৬’ প্রকাশ করেছে। এতে বলা হয়েছে, ২০১৫ সালের তুলনায় ২০২৫ সালে এই চার দেশে (বাংলাদেশ, ভারত, ভুটান ও নেপাল) ম্যালেরিয়া রোগীর হার ও মৃত্যুর হার দুটোই অন্তত ৭৫ শতাংশ কমেছে। ম্যালেরিয়া নিয়ে বিশ্ব স্বাস্থ্য সংস্থার বৈশ্বিক কৌশলে (জিটিএস) ২০২৫ সালের জন্য এই লক্ষ্য ঠিক করা ছিল।"
+   },
+   "numerals": {
+    "headline_en": [
+     "75",
+     "10"
+    ],
+    "headline_bn": [
+     "10",
+     "75"
+    ],
+    "summary_en": [
+     "2026",
+     "9",
+     "2015",
+     "75",
+     "2025",
+     "2025"
+    ],
+    "summary_bn": [
+     "9",
+     "2026",
+     "2015",
+     "2025",
+     "75",
+     "2025"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "WHO The World Health Organization",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "World Malaria Report",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bhutan",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Nepal",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "৯ ডিসেম্বর বিশ্ব স্বাস্থ্য সংস্থা ‘বিশ্ব ম্যালেরিয়া প্রতিবেদন ২০২৬’ প্রকাশ করেছে।",
+     "value": "9",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA11",
+   "date": "2026-12-19",
+   "story_id": "CA11",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/transport/shipbreaking-workers-threaten-dhaka-ctg-highway-blockade-12-jan-over-delayed",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Shipbreaking workers threaten Dhaka-Ctg highway blockade on 12 Jan over delayed wage gazette",
+    "summary": "Shipbreaking workers in Chattogram have threatened to block the Dhaka-Chattogram highway on 12 January if the delayed wage gazette is not issued. The workers are demanding a minimum wage of Tk 22,000."
+   },
+   "bn": {
+    "headline": "মজুরি গেজেট না হলে ১২ জানুয়ারি মহাসড়ক অবরোধের হুমকি জাহাজ ভাঙা শ্রমিকদের",
+    "summary": "বিলম্বিত মজুরি গেজেট জারি না হলে ১২ জানুয়ারি ঢাকা-চট্টগ্রাম মহাসড়ক অবরোধের হুমকি দিয়েছেন চট্টগ্রামের জাহাজ ভাঙা শ্রমিকরা। শ্রমিকরা সর্বনিম্ন ২২,০০০ টাকা মজুরি দাবি করছেন।"
+   },
+   "numerals": {
+    "headline_en": [
+     "12"
+    ],
+    "headline_bn": [
+     "12"
+    ],
+    "summary_en": [
+     "12",
+     "22000"
+    ],
+    "summary_bn": [
+     "12",
+     "22000"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Shipbreaking",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Dhaka",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Jan",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Chattogram",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Tk",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "বিলম্বিত মজুরি গেজেট জারি না হলে ১২ জানুয়ারি ঢাকা-চট্টগ্রাম মহাসড়ক অবরোধের হুমকি দিয়েছেন চট্টগ্রামের জাহাজ ভাঙা শ্রমিকরা।",
+     "value": "22000",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA12",
+   "date": "2026-12-19",
+   "story_id": "CA12",
+   "category": "World",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/no-political-appointments-financial-institutions-says-finance-minister-1635851",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "No political appointments in financial institutions, says finance minister",
+    "summary": "The finance minister said there will be no political appointments in financial institutions. Bangladesh Bank Governor Mostaqur Rahman said per capita bank borrowing stood at around Tk 1.04 lakh, and export growth had recovered to around 5.6%."
+   },
+   "bn": {
+    "headline": "আর্থিক প্রতিষ্ঠানে রাজনৈতিক নিয়োগ নয়: অর্থমন্ত্রী",
+    "summary": "অর্থমন্ত্রী বলেছেন, আর্থিক প্রতিষ্ঠানে রাজনৈতিক নিয়োগ হবে না। বাংলাদেশ ব্যাংকের গভর্নর মোস্তাকুর রহমান বলেছেন, মাথাপিছু ব্যাংক ঋণ দাঁড়িয়েছে প্রায় ১.০৪ লাখ টাকা এবং রপ্তানি প্রবৃদ্ধি বেড়ে প্রায় ৫.৬ শতাংশে পৌঁছেছে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "1.04",
+     "5.6"
+    ],
+    "summary_bn": [
+     "1.04",
+     "5.6"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Bangladesh Bank Governor Mostaqur Rahman",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Tk",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "অর্থমন্ত্রী বলেছেন, আর্থিক প্রতিষ্ঠানে রাজনৈতিক নিয়োগ হবে না।",
+     "value": "5.6",
+     "unit": "%",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA13",
+   "date": "2026-12-19",
+   "story_id": "CA13",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "Daily Bangladesh",
+    "host": "www.daily-bangladesh.com",
+    "url": "https://www.daily-bangladesh.com/country/545543",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "State minister makes multiple pledges for Goalanda development",
+    "summary": "The state minister made multiple pledges for the development of Goalanda at a discussion meeting on Friday 17 December. The plans include a modern stadium, road development, upgrading Goalanda Upazila Health Complex from 50 to 150 beds, and establishing a Shilpakala Academy."
+   },
+   "bn": {
+    "headline": "গোয়ালন্দের উন্নয়নে একাধিক প্রতিশ্রুতি- প্রতিমন্ত্রীর",
+    "summary": "শুক্রবার (১৭ ডিসেম্বর) সন্ধ্যায় গোয়ালন্দ নাগরিক সমাজের আয়োজনে গোয়ালন্দ সরকারি কামরুল ইসলাম কলেজ মাঠ প্রাঙ্গণে ‘গোয়ালন্দের উন্নয়ন ভাবনা’ শীর্ষক আলোচনা সভা ও সাংস্কৃতিক অনুষ্ঠানে প্রধান অতিথির বক্তব্যে তিনি এসব কথা বলেন। এসব পরিকল্পনার মধ্যে রয়েছে আধুনিক স্টেডিয়াম নির্মাণ, চামেলী পার্কে যাতায়াতের সড়ক উন্নয়ন, পদ্মার মোড় থেকে গোয়ালন্দ বাজার পর্যন্ত সড়ক ডাবল লেনে উন্নীতকরণ, পদ্মা সেতু নির্মাণের উদ্যোগ, শিল্পকলা একাডেমি প্রতিষ্ঠা এবং গোয়ালন্দ উপজেলা স্বাস্থ্য কমপ্লেক্সকে ৫০ শয্যা থেকে ১৫০ শয্যায় উন্নীত করা।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "17",
+     "50",
+     "150"
+    ],
+    "summary_bn": [
+     "17",
+     "50",
+     "150"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Goalanda",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Goalanda Upazila Health Complex",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Shilpakala Academy",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "শুক্রবার (১৭ ডিসেম্বর) সন্ধ্যায় গোয়ালন্দ নাগরিক সমাজের আয়োজনে গোয়ালন্দ সরকারি কামরুল ইসলাম কলেজ মাঠ প্রাঙ্গণে ‘গোয়ালন্দের উন্নয়ন ভাবনা’ শীর্ষক আলোচনা সভা ও সাংস্কৃতিক অনুষ্ঠানে প্রধান অতিথির বক্তব্যে তিনি এসব কথা বলেন।",
+     "value": "17",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA15",
+   "date": "2026-12-19",
+   "story_id": "CA15",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/world/us-senate-passes-chinese-car-ban-through-least-2042-1635916",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "US Senate passes Chinese car ban through at least 2042",
+    "summary": "The US Senate has passed a ban on Chinese cars through at least 2042. The measure was approved by lawmakers earlier this month."
+   },
+   "bn": {
+    "headline": "২০৪২ সাল পর্যন্ত চীনা গাড়ি নিষিদ্ধের আইন পাস মার্কিন সিনেটে",
+    "summary": "অন্তত ২০৪২ সাল পর্যন্ত চীনা গাড়ি নিষিদ্ধের আইন পাস করেছে মার্কিন সিনেট। চলতি মাসের শুরুতে আইনপ্রণেতারা এটি অনুমোদন করেন।"
+   },
+   "numerals": {
+    "headline_en": [
+     "2042"
+    ],
+    "headline_bn": [
+     "2042"
+    ],
+    "summary_en": [
+     "2042"
+    ],
+    "summary_bn": [
+     "2042"
+    ]
+   },
+   "entities": [
+    {
+     "text": "US Senate",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Chinese",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "অন্তত ২০৪২ সাল পর্যন্ত চীনা গাড়ি নিষিদ্ধের আইন পাস করেছে মার্কিন সিনেট।",
+     "value": "1400",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA17",
+   "date": "2026-12-19",
+   "story_id": "CA17",
+   "category": "Politics",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "History's warning: How (not) to save a democracy",
+    "summary": "Argentina's 1853 constitution closely resembled the US Constitution, with two-thirds of its text taken directly from it. On 8 December, the home minister said legal measures and constitutional amendments will be introduced so fascism and one-party rule can never return."
+   },
+   "bn": {
+    "headline": "গণতন্ত্র রক্ষায় ইতিহাসের সতর্কবার্তা",
+    "summary": "আর্জেন্টিনার ১৮৫৩ সালের সংবিধান মার্কিন সংবিধানের সঙ্গে ঘনিষ্ঠভাবে মিলে যায়; এর দুই-তৃতীয়াংশ সরাসরি সেখান থেকে নেওয়া। ৮ ডিসেম্বর স্বরাষ্ট্রমন্ত্রী বলেছেন, ফ্যাসিবাদ ও একদলীয় শাসন যাতে আর ফিরতে না পারে সেজন্য আইনি ব্যবস্থা ও সংবিধান সংশোধন আনা হবে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "1853",
+     "8"
+    ],
+    "summary_bn": [
+     "1853",
+     "8"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Argentina's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "US Constitution",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "আর্জেন্টিনার ১৮৫৩ সালের সংবিধান মার্কিন সংবিধানের সঙ্গে ঘনিষ্ঠভাবে মিলে যায়; এর দুই-তৃতীয়াংশ সরাসরি সেখান থেকে নেওয়া।",
+     "value": "17",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA18",
+   "date": "2026-12-19",
+   "story_id": "CA18",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "Bangladesh Post",
+    "host": "bangladeshpost.net",
+    "url": "https://bangladeshpost.net/posts/bgb-steps-up-security-in-nine-districts-with-134-platoons-176613",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "BGB steps up security in nine districts with 134 platoons",
+    "summary": "The Border Guard Bangladesh has deployed 134 platoons across nine districts to maintain law and order. Of these, 10 platoons are stationed in Savar and Ashulia of Dhaka."
+   },
+   "bn": {
+    "headline": "নয় জেলায় ১৩৪ প্লাটুন বিজিবি মোতায়েন",
+    "summary": "আইনশৃঙ্খলা রক্ষায় নয় জেলায় ১৩৪ প্লাটুন বর্ডার গার্ড বাংলাদেশ মোতায়েন করা হয়েছে। এর মধ্যে ঢাকার সাভার ও আশুলিয়ায় রয়েছে ১০ প্লাটুন।"
+   },
+   "numerals": {
+    "headline_en": [
+     "134"
+    ],
+    "headline_bn": [
+     "134"
+    ],
+    "summary_en": [
+     "134",
+     "10"
+    ],
+    "summary_bn": [
+     "134",
+     "10"
+    ]
+   },
+   "entities": [
+    {
+     "text": "BGB",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Border Guard Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Savar",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Ashulia of Dhaka",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "আইনশৃঙ্খলা রক্ষায় নয় জেলায় ১৩৪ প্লাটুন বর্ডার গার্ড বাংলাদেশ মোতায়েন করা হয়েছে।",
+     "value": "134",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA20",
+   "date": "2026-12-19",
+   "story_id": "CA20",
+   "category": "World",
+   "source": {
+    "publication": "Prothom Alo English",
+    "host": "en.prothomalo.com",
+    "url": "https://en.prothomalo.com/international/a84gyc7w9q",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "EU, India formally sign 'mother of all' trade deals",
+    "summary": "The European Union and India formally signed a huge trade deal to create a market of two billion people after two decades of negotiations. The EU will eliminate or reduce tariffs across 97% of its tariff lines."
+   },
+   "bn": {
+    "headline": "ইইউ-ভারতের ‘সব চুক্তির সেরা’ বাণিজ্য চুক্তি স্বাক্ষর",
+    "summary": "দুই দশকের আলোচনার পর দুই বিলিয়ন মানুষের বাজার তৈরির বিশাল বাণিজ্য চুক্তি আনুষ্ঠানিকভাবে স্বাক্ষর করেছে ইউরোপীয় ইউনিয়ন ও ভারত। ইইউ তার শুল্ক লাইনের ৯৭ শতাংশে শুল্ক বাতিল বা কমাবে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "97"
+    ],
+    "summary_bn": [
+     "97"
+    ]
+   },
+   "entities": [
+    {
+     "text": "EU",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "European Union",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "দুই দশকের আলোচনার পর দুই বিলিয়ন মানুষের বাজার তৈরির বিশাল বাণিজ্য চুক্তি আনুষ্ঠানিকভাবে স্বাক্ষর করেছে ইউরোপীয় ইউনিয়ন ও ভারত।",
+     "value": "97",
+     "unit": "%",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA21",
+   "date": "2026-12-19",
+   "story_id": "CA21",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "bdnews24",
+    "host": "bdnews24.com",
+    "url": "https://bdnews24.com/bangladesh/4nm57f7a7h",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Police arrest 477 in a day",
+    "summary": "Police arrested 477 people in a day. Among those arrested are physician Touhiduzzaman and former secretary Abu Alam Shahid Khan, who were detained by groups of people and handed over to police."
+   },
+   "bn": {
+    "headline": "এক দিনে ৪৭৭ জনকে গ্রেপ্তার করেছে পুলিশ",
+    "summary": "এক দিনে ৪৭৭ জনকে গ্রেপ্তার করেছে পুলিশ। গ্রেপ্তারদের মধ্যে রয়েছেন চিকিৎসক তৌহিদুজ্জামান ও সাবেক সচিব আবু আলম শহিদ খান, যাঁদের জনতা আটক করে পুলিশের হাতে তুলে দিয়েছে।"
+   },
+   "numerals": {
+    "headline_en": [
+     "477"
+    ],
+    "headline_bn": [
+     "477"
+    ],
+    "summary_en": [
+     "477"
+    ],
+    "summary_bn": [
+     "477"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Police",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Touhiduzzaman",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Abu Alam Shahid Khan",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "এক দিনে ৪৭৭ জনকে গ্রেপ্তার করেছে পুলিশ।",
+     "value": "477",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA22",
+   "date": "2026-12-19",
+   "story_id": "CA22",
+   "category": "World",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/world/uk-pm-burnham-sets-out-plan-abolish-upper-chamber-parliament-1636101",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "UK PM Burnham sets out plan to abolish upper chamber of parliament",
+    "summary": "UK Prime Minister Burnham has set out a plan to abolish the House of Lords, the upper chamber of parliament. The House of Lords has about 800 members, making it the second-largest legislative chamber in the world."
+   },
+   "bn": {
+    "headline": "হাউস অব লর্ডস বিলুপ্তির পরিকল্পনা ব্রিটিশ প্রধানমন্ত্রীর",
+    "summary": "সংসদের উচ্চকক্ষ হাউস অব লর্ডস বিলুপ্তির পরিকল্পনা তুলে ধরেছেন ব্রিটিশ প্রধানমন্ত্রী বার্নহাম। হাউস অব লর্ডসের সদস্য প্রায় ৮০০ জন, যা বিশ্বের দ্বিতীয় বৃহত্তম আইনসভা কক্ষ হিসেবে পরিচিত।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "800"
+    ],
+    "summary_bn": [
+     "800"
+    ]
+   },
+   "entities": [
+    {
+     "text": "UK PM Burnham",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "UK Prime Minister Burnham",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "House of Lords",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "সংসদের উচ্চকক্ষ হাউস অব লর্ডস বিলুপ্তির পরিকল্পনা তুলে ধরেছেন ব্রিটিশ প্রধানমন্ত্রী বার্নহাম।",
+     "value": "800",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA23",
+   "date": "2026-12-19",
+   "story_id": "CA23",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/india-too-will-suffer-without-new-ganges-water-sharing-treaty-minister-1636001",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "India too will suffer without new Ganges water-sharing treaty: Minister",
+    "summary": "Water Resources Minister Shahiduddin Chowdhury Anee said both Bangladesh and India will suffer without a new Ganges water-sharing treaty. The 1977 agreement had a guarantee clause assuring Bangladesh 80% of its allocated water, and the government is prioritising such a clause in the proposed treaty."
+   },
+   "bn": {
+    "headline": "নতুন গঙ্গা পানিবণ্টন চুক্তি না হলে ভারতও ক্ষতিগ্রস্ত হবে: মন্ত্রী",
+    "summary": "পানিসম্পদমন্ত্রী শহিদউদ্দিন চৌধুরী এ্যানি বলেছেন, নতুন গঙ্গা পানিবণ্টন চুক্তি না হলে বাংলাদেশ ও ভারত দুই দেশই ক্ষতিগ্রস্ত হবে। ১৯৭৭ সালের চুক্তিতে গ্যারান্টি ধারা ছিল, যাতে বাংলাদেশ তার বরাদ্দ পানির ৮০ শতাংশ নিশ্চিত পেত; প্রস্তাবিত চুক্তিতে এমন ধারাকেই অগ্রাধিকার দিচ্ছে সরকার।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "1977",
+     "80"
+    ],
+    "summary_bn": [
+     "1977",
+     "80"
+    ]
+   },
+   "entities": [
+    {
+     "text": "India",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Ganges",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Minister Water Resources Minister Shahiduddin Chowdhury Anee",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "পানিসম্পদমন্ত্রী শহিদউদ্দিন চৌধুরী এ্যানি বলেছেন, নতুন গঙ্গা পানিবণ্টন চুক্তি না হলে বাংলাদেশ ও ভারত দুই দেশই ক্ষতিগ্রস্ত হবে।",
+     "value": "80",
+     "unit": "%",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA25",
+   "date": "2026-12-19",
+   "story_id": "CA25",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/global-automaker-leapmotor-enters-bangladeshs-ev-market-two-suvs-1635786",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "Global automaker Leapmotor enters Bangladesh's EV market with two SUVs",
+    "summary": "Global automaker Leapmotor has entered Bangladesh's EV market with two SUVs. The initial target is to assemble around 3,000 vehicles annually, and electricity costs would range from Tk 2.12 to Tk 2.40 per kilometre."
+   },
+   "bn": {
+    "headline": "দুটি এসইউভি নিয়ে বাংলাদেশের ইভি বাজারে লিপমোটর",
+    "summary": "দুটি এসইউভি নিয়ে বাংলাদেশের ইভি বাজারে প্রবেশ করেছে বিশ্ব গাড়ি নির্মাতা লিপমোটর। প্রাথমিক লক্ষ্য বছরে প্রায় ৩,০০০ যানবাহন সংযোজন, আর প্রতি কিলোমিটারে বিদ্যুৎ খরচ হবে ২.১২ থেকে ২.৪০ টাকা।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "3000",
+     "2.12",
+     "2.4"
+    ],
+    "summary_bn": [
+     "3000",
+     "2.12",
+     "2.4"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Global",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Leapmotor",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh's EV",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "SUV",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Tk",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "দুটি এসইউভি নিয়ে বাংলাদেশের ইভি বাজারে প্রবেশ করেছে বিশ্ব গাড়ি নির্মাতা লিপমোটর।",
+     "value": "17",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA26",
+   "date": "2026-12-19",
+   "story_id": "CA26",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "Inqilab",
+    "host": "en.dailyinqilab.com",
+    "url": "https://en.dailyinqilab.com/security-tightened-in-gopalganj-with-81-bgb-platoons-3-more-on-standby/",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Security Tightened in Gopalganj With 81 BGB Platoons, 3 More on Standby",
+    "summary": "Security has been tightened in Gopalganj with 81 BGB platoons deployed and 3 more on standby. Additional checkpoints have been placed at 13 points on highways and entry routes."
+   },
+   "bn": {
+    "headline": "গোপালগঞ্জে ৮১ প্লাটুন বিজিবি, প্রস্তুত আরও ৩ প্লাটুন",
+    "summary": "গোপালগঞ্জে নিরাপত্তা জোরদার করা হয়েছে; ৮১ প্লাটুন বিজিবি মোতায়েন রয়েছে এবং আরও ৩ প্লাটুন প্রস্তুত রাখা হয়েছে। মহাসড়ক ও প্রবেশপথে ১৩টি স্থানে অতিরিক্ত চেকপোস্ট বসানো হয়েছে।"
+   },
+   "numerals": {
+    "headline_en": [
+     "81",
+     "3"
+    ],
+    "headline_bn": [
+     "81",
+     "3"
+    ],
+    "summary_en": [
+     "81",
+     "3",
+     "13"
+    ],
+    "summary_bn": [
+     "81",
+     "3",
+     "13"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Security Tightened",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Gopalganj With",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "BGB Platoons",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Standby Security",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Gopalganj",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "BGB",
+     "kind": "acronym",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "গোপালগঞ্জে নিরাপত্তা জোরদার করা হয়েছে; ৮১ প্লাটুন বিজিবি মোতায়েন রয়েছে এবং আরও ৩ প্লাটুন প্রস্তুত রাখা হয়েছে।",
+     "value": "11",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "গোপালগঞ্জে নিরাপত্তা জোরদার করা হয়েছে; ৮১ প্লাটুন বিজিবি মোতায়েন রয়েছে এবং আরও ৩ প্লাটুন প্রস্তুত রাখা হয়েছে।",
+     "value": "21",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA27",
+   "date": "2026-12-19",
+   "story_id": "CA27",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/crime/2-women-killed-attack-home-khulnas-paikgachha-1636401",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "2 women killed in attack at home in Khulna's Paikgachha",
+    "summary": "2 women were killed in an attack at home in Paikgachha, Khulna. Her sister-in-law Anushree was also critically injured, and police rushed to the scene after receiving information."
+   },
+   "bn": {
+    "headline": "খুলনার পাইকগাছায় বাড়িতে হামলায় ২ নারী নিহত",
+    "summary": "খুলনার পাইকগাছায় বাড়িতে হামলায় ২ নারী নিহত হয়েছেন। তাঁর জা অনশ্রীও গুরুতর আহত হয়েছেন এবং খবর পেয়ে পুলিশ ঘটনাস্থলে ছুটে যায়।"
+   },
+   "numerals": {
+    "headline_en": [
+     "2"
+    ],
+    "headline_bn": [
+     "2"
+    ],
+    "summary_en": [
+     "2"
+    ],
+    "summary_bn": [
+     "2"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Khulna's Paikgachha",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Paikgachha",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Khulna",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Anushree",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "খুলনার পাইকগাছায় বাড়িতে হামলায় ২ নারী নিহত হয়েছেন।",
+     "value": "2",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA28",
+   "date": "2026-12-19",
+   "story_id": "CA28",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Bangladesh Today",
+    "host": "thebangladeshtoday.com",
+    "url": "https://thebangladeshtoday.com/international/2026/12/17/40586",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "Loss and Damage climate fund approves first payments to 5 countries for $84 mn",
+    "summary": "The Loss and Damage climate fund has approved its first payments of $84 million to 5 countries. In October the fund set aside money for Nepal, struck on 26 August by a mountain and glacier collapse."
+   },
+   "bn": {
+    "headline": "৫ দেশকে ৮৪ মিলিয়ন ডলার প্রথম অর্থায়ন অনুমোদন জলবায়ু তহবিলের",
+    "summary": "৫ দেশকে প্রথম ৮৪ মিলিয়ন ডলার অর্থায়ন অনুমোদন করেছে লস অ্যান্ড ড্যামেজ জলবায়ু তহবিল। অক্টোবরে তহবিলটি নেপালের জন্য অর্থ বরাদ্দ রেখেছিল; ২৬ আগস্ট পাহাড় ও হিমবাহ ধসে দেশটি ক্ষতিগ্রস্ত হয়।"
+   },
+   "numerals": {
+    "headline_en": [
+     "5",
+     "84"
+    ],
+    "headline_bn": [
+     "5",
+     "84"
+    ],
+    "summary_en": [
+     "84",
+     "5",
+     "26"
+    ],
+    "summary_bn": [
+     "5",
+     "84",
+     "26"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Loss",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Damage",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "In October",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Nepal",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "৫ দেশকে প্রথম ৮৪ মিলিয়ন ডলার অর্থায়ন অনুমোদন করেছে লস অ্যান্ড ড্যামেজ জলবায়ু তহবিল।",
+     "value": "17",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA29",
+   "date": "2026-12-19",
+   "story_id": "CA29",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "Kishoralo.Com",
+    "host": "www.kishoralo.com",
+    "url": "https://www.kishoralo.com/feature/gzejvwa2yi",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Australia central bank sells half its gold reserves",
+    "summary": "The bank said on Tuesday it had sold 36 tonnes of gold, once more than 20% of the country's foreign exchange reserves. Australia's GDP grew 0.3% from June to September."
+   },
+   "bn": {
+    "headline": "অস্ট্রেলিয়ার কেন্দ্রীয় ব্যাংক কেন স্বর্ণের মজুতের অর্ধেক বিক্রি করে দিচ্ছে",
+    "summary": "গত মঙ্গলবার ব্যাংকটি জানায়, তারা ৩৬ টন সোনা বিক্রি করেছে। একসময় দেশটির মোট বৈদেশিক মুদ্রার মজুতের ২০ শতাংশের বেশি ছিল সোনা। চলতি বছরের জুন থেকে সেপ্টেম্বর পর্যন্ত অস্ট্রেলিয়ার মোট দেশজ উৎপাদন (জিডিপি) বেড়েছে ০.৩ শতাংশ।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "36",
+     "20",
+     "0.3"
+    ],
+    "summary_bn": [
+     "36",
+     "20",
+     "0.3"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Australia's GDP",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "গত মঙ্গলবার ব্যাংকটি জানায়, তারা ৩৬ টন সোনা বিক্রি করেছে।",
+     "value": "36",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-19:CA30",
+   "date": "2026-12-19",
+   "story_id": "CA30",
+   "category": "Editorial & Opinion",
+   "source": {
+    "publication": "Dhaka Tribune",
+    "host": "www.dhakatribune.com",
+    "url": "https://www.dhakatribune.com/opinion/op-ed/427884/policies-on-paper-poison-in-the-air-who-are-we",
+    "date": "2026-12-17"
+   },
+   "en": {
+    "headline": "Policies on paper, poison in the air: Who are we deceiving?",
+    "summary": "Opinion: The ministers and advisers who have headed the Ministry of Environment, Forest, and Climate Change in recent years may have served relatively brief tenures, leaving them little time to follow through."
+   },
+   "bn": {
+    "headline": "মতামত",
+    "summary": "এই সম্পাদকীয়টি মতামত নিয়ে লেখা হয়েছে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [],
+    "summary_bn": []
+   },
+   "entities": [
+    {
+     "text": "Ministry of Environment",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Forest",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Climate Change",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 1
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA02",
+   "date": "2026-12-20",
+   "story_id": "CA02",
+   "category": "World",
+   "source": {
+    "publication": "Amar Desh",
+    "host": "www.dailyamardesh.com",
+    "url": "https://www.dailyamardesh.com/world/america/amd3vk6b7m805",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "US immigration rate falls to lowest in 72 years",
+    "summary": "Immigration to the United States has fallen to its lowest level in 72 years, and population growth has dropped to a record low of 0.15 percent, according to the US Census Bureau's 2026 population estimates. Population declined in 17 states and Washington DC over the past year."
+   },
+   "bn": {
+    "headline": "যুক্তরাষ্ট্রে অভিবাসনের হার ৭২ বছরের মধ্যে সর্বনিম্ন পর্যায়ে",
+    "summary": "যুক্তরাষ্ট্রে অভিবাসনের হার ৭২ বছরের মধ্যে সর্বনিম্ন পর্যায়ে নেমেছে, আর দেশটির জনসংখ্যা বৃদ্ধির হার রেকর্ড সর্বনিম্ন ০.১৫ শতাংশে নেমে এসেছে বলে মার্কিন আদমশুমারি ব্যুরোর ২০২৬ সালের জনসংখ্যা প্রাক্কলনে উঠে এসেছে। গত এক বছরে যুক্তরাষ্ট্রের ১৭টি অঙ্গরাজ্য ও ওয়াশিংটন ডিসিতে জনসংখ্যা কমেছে।"
+   },
+   "numerals": {
+    "headline_en": [
+     "72"
+    ],
+    "headline_bn": [
+     "72"
+    ],
+    "summary_en": [
+     "72",
+     "0.15",
+     "2026",
+     "17"
+    ],
+    "summary_bn": [
+     "72",
+     "0.15",
+     "2026",
+     "17"
+    ]
+   },
+   "entities": [
+    {
+     "text": "US",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Immigration",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "United States",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "US Census Bureau's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Washington DC",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "যুক্তরাষ্ট্রে অভিবাসনের হার ৭২ বছরের মধ্যে সর্বনিম্ন পর্যায়ে নেমেছে, আর দেশটির জনসংখ্যা বৃদ্ধির হার রেকর্ড সর্বনিম্ন ০.১৫ শতাংশে নেমে এসেছে বলে মার্কিন আদমশুমারি ব্যুরোর ২০২৬ সালের জনসংখ্যা প্রাক্কলনে উঠে এসেছে। গত এক বছরে যুক্তরাষ্ট্রের ১৭টি অঙ্গরাজ্য ও ওয়াশিংটন ডিসিতে জনসংখ্যা কমেছে।",
+     "value": "0.15",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "যুক্তরাষ্ট্রে অভিবাসনের হার ৭২ বছরের মধ্যে সর্বনিম্ন পর্যায়ে নেমেছে, আর দেশটির জনসংখ্যা বৃদ্ধির হার রেকর্ড সর্বনিম্ন ০.১৫ শতাংশে নেমে এসেছে বলে মার্কিন আদমশুমারি ব্যুরোর ২০২৬ সালের জনসংখ্যা প্রাক্কলনে উঠে এসেছে। গত এক বছরে যুক্তরাষ্ট্রের ১৭টি অঙ্গরাজ্য ও ওয়াশিংটন ডিসিতে জনসংখ্যা কমেছে।",
+     "value": "17",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA03",
+   "date": "2026-12-20",
+   "story_id": "CA03",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "Prothom Alo English",
+    "host": "en.prothomalo.com",
+    "url": "https://en.prothomalo.com/bangladesh/local-news/g8bao32s64",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Remittances rise 67pc in July-November over five years",
+    "summary": "Bangladesh received $14.41 billion in remittances in the first five months (July-November) of the current fiscal year, up nearly 67 percent from $8.61 billion five years ago. The United Nations says there are currently 304 million international migrants worldwide, including 168 million migrant workers."
+   },
+   "bn": {
+    "headline": "পাঁচ বছরে জুলাই-নভেম্বরে রেমিট্যান্স বেড়েছে ৬৭ শতাংশ",
+    "summary": "চলতি অর্থবছরের প্রথম পাঁচ মাসে (জুলাই-নভেম্বর) বাংলাদেশে রেমিট্যান্স এসেছে ১৪.৪১ বিলিয়ন ডলার, যা পাঁচ বছর আগের ৮.৬১ বিলিয়ন ডলারের তুলনায় প্রায় ৬৭ শতাংশ বেশি। জাতিসংঘ বলছে, বর্তমানে বিশ্বে আন্তর্জাতিক অভিবাসী রয়েছেন ৩০৪ মিলিয়ন, যার মধ্যে অভিবাসী শ্রমিক ১৬৮ মিলিয়ন।"
+   },
+   "numerals": {
+    "headline_en": [
+     "67"
+    ],
+    "headline_bn": [
+     "67"
+    ],
+    "summary_en": [
+     "14.41",
+     "67",
+     "8.61",
+     "304",
+     "168"
+    ],
+    "summary_bn": [
+     "14.41",
+     "8.61",
+     "67",
+     "304",
+     "168"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "United Nations",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "চলতি অর্থবছরের প্রথম পাঁচ মাসে (জুলাই-নভেম্বর) বাংলাদেশে রেমিট্যান্স এসেছে ১৪.৪১ বিলিয়ন ডলার, যা পাঁচ বছর আগের ৮.৬১ বিলিয়ন ডলারের তুলনায় প্রায় ৬৭ শতাংশ বেশি। জাতিসংঘ বলছে, বর্তমানে বিশ্বে আন্তর্জাতিক অভিবাসী রয়েছেন ৩০৪ মিলিয়ন, যার মধ্যে অভিবাসী শ্রমিক ১৬৮ মিলিয়ন।",
+     "value": "14.41",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "চলতি অর্থবছরের প্রথম পাঁচ মাসে (জুলাই-নভেম্বর) বাংলাদেশে রেমিট্যান্স এসেছে ১৪.৪১ বিলিয়ন ডলার, যা পাঁচ বছর আগের ৮.৬১ বিলিয়ন ডলারের তুলনায় প্রায় ৬৭ শতাংশ বেশি। জাতিসংঘ বলছে, বর্তমানে বিশ্বে আন্তর্জাতিক অভিবাসী রয়েছেন ৩০৪ মিলিয়ন, যার মধ্যে অভিবাসী শ্রমিক ১৬৮ মিলিয়ন।",
+     "value": "67",
+     "unit": "%",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA04",
+   "date": "2026-12-20",
+   "story_id": "CA04",
+   "category": "Politics",
+   "source": {
+    "publication": "Sangbad.Net",
+    "host": "sangbad.net",
+    "url": "https://sangbad.net/news/25836//",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "'Modi is wagging a dead snake's tail': Hasnat Abdullah",
+    "summary": "Cumilla-4 MP Hasnat Abdullah, referring to banned Awami League president Sheikh Hasina and Indian Prime Minister Narendra Modi, said there is no need to talk about fascists. He spoke on Saturday morning (19 December) at the inauguration of the Harmony Homes old-age home in Anandapur village of Bakshimul union in Burichang upazila of Cumilla, where Cumilla-5 MP Jasim Uddin was also present."
+   },
+   "bn": {
+    "headline": "‘মরা সাপের লেজ নাড়াচ্ছেন মোদি’: হাসনাত",
+    "summary": "নিষিদ্ধ আওয়ামী লীগের সভানেত্রী শেখ হাসিনা ও ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে ইঙ্গিত করে কুমিল্লা-৪ আসনের সংসদ সদস্য হাসনাত আব্দুল্লাহ বলেছেন, ফ্যাসিস্টদের নিয়ে কথা বলার কোনো প্রয়োজন নেই। শনিবার (১৯ ডিসেম্বর) সকালে কুমিল্লার বুড়িচং উপজেলার বাকশিমুল ইউনিয়নের আনন্দপুর গ্রামে হারমনি হোমস বৃদ্ধাশ্রমের উদ্বোধনী অনুষ্ঠানে তিনি এসব কথা বলেন; অনুষ্ঠানে কুমিল্লা-৫ আসনের সংসদ সদস্য জসিম উদ্দিনও উপস্থিত ছিলেন।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "4",
+     "19",
+     "5"
+    ],
+    "summary_bn": [
+     "4",
+     "19",
+     "5"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Hasnat Abdullah Cumilla",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "MP Hasnat Abdullah",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Awami League",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Sheikh Hasina",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Indian Prime Minister Narendra Modi",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Harmony Homes",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Anandapur",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bakshimul",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Burichang",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Cumilla",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "MP Jasim Uddin",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "নিষিদ্ধ আওয়ামী লীগের সভানেত্রী শেখ হাসিনা ও ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে ইঙ্গিত করে কুমিল্লা-৪ আসনের সংসদ সদস্য হাসনাত আব্দুল্লাহ বলেছেন, ফ্যাসিস্টদের নিয়ে কথা বলার কোনো প্রয়োজন নেই। শনিবার (১৯ ডিসেম্বর) সকালে কুমিল্লার বুড়িচং উপজেলার বাকশিমুল ইউনিয়নের আনন্দপুর গ্রামে হারমনি হোমস বৃদ্ধাশ্রমের উদ্বোধনী অনুষ্ঠানে তিনি এসব কথা বলেন; অনুষ্ঠানে কুমিল্লা-৫ আসনের সংসদ সদস্য জসিম উদ্দিনও উপস্থিত ছিলেন।",
+     "value": "4",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "নিষিদ্ধ আওয়ামী লীগের সভানেত্রী শেখ হাসিনা ও ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে ইঙ্গিত করে কুমিল্লা-৪ আসনের সংসদ সদস্য হাসনাত আব্দুল্লাহ বলেছেন, ফ্যাসিস্টদের নিয়ে কথা বলার কোনো প্রয়োজন নেই। শনিবার (১৯ ডিসেম্বর) সকালে কুমিল্লার বুড়িচং উপজেলার বাকশিমুল ইউনিয়নের আনন্দপুর গ্রামে হারমনি হোমস বৃদ্ধাশ্রমের উদ্বোধনী অনুষ্ঠানে তিনি এসব কথা বলেন; অনুষ্ঠানে কুমিল্লা-৫ আসনের সংসদ সদস্য জসিম উদ্দিনও উপস্থিত ছিলেন।",
+     "value": "19",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA05",
+   "date": "2026-12-20",
+   "story_id": "CA05",
+   "category": "World",
+   "source": {
+    "publication": "Amar Desh",
+    "host": "www.dailyamardesh.com",
+    "url": "https://www.dailyamardesh.com/world/amdxh6jyiv434",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "UN adopts resolution supporting Palestinians' right to self-determination",
+    "summary": "The resolution was adopted on Wednesday with 163 votes in favour, 9 against and 9 abstentions. In an advisory opinion given in July 2024, the court said Israel's continued presence in the occupied Palestinian territory is illegal and the occupation must end immediately."
+   },
+   "bn": {
+    "headline": "ফিলিস্তিনিদের আত্মনিয়ন্ত্রণের অধিকারের সমর্থনে জাতিসংঘে প্রস্তাব গৃহীত",
+    "summary": "বুধবার প্রস্তাবটির পক্ষে ১৬৩টি ভোট পড়ে, বিপক্ষে ভোট দিয়েছে ৯টি দেশ এবং ৯টি দেশ ভোটদান থেকে বিরত ছিল। ২০২৪ সালের জুলাই মাসে দেওয়া পরামর্শমূলক মতামতে আদালত জানিয়েছিল, অধিকৃত ফিলিস্তিনি ভূখণ্ডে ইসরায়েলের অব্যাহত উপস্থিতি বেআইনি এবং অবিলম্বে এই দখলদারিত্বের অবসান ঘটানো প্রয়োজন।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "163",
+     "9",
+     "9",
+     "2024"
+    ],
+    "summary_bn": [
+     "163",
+     "9",
+     "9",
+     "2024"
+    ]
+   },
+   "entities": [
+    {
+     "text": "UN",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Palestinians",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Israel's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Palestinian",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "বুধবার প্রস্তাবটির পক্ষে ১৬৩টি ভোট পড়ে, বিপক্ষে ভোট দিয়েছে ৯টি দেশ এবং ৯টি দেশ ভোটদান থেকে বিরত ছিল। ২০২৪ সালের জুলাই মাসে দেওয়া পরামর্শমূলক মতামতে আদালত জানিয়েছিল, অধিকৃত ফিলিস্তিনি ভূখণ্ডে ইসরায়েলের অব্যাহত উপস্থিতি বেআইনি এবং অবিলম্বে এই দখলদারিত্বের অবসান ঘটানো প্রয়োজন।",
+     "value": "163",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "বুধবার প্রস্তাবটির পক্ষে ১৬৩টি ভোট পড়ে, বিপক্ষে ভোট দিয়েছে ৯টি দেশ এবং ৯টি দেশ ভোটদান থেকে বিরত ছিল। ২০২৪ সালের জুলাই মাসে দেওয়া পরামর্শমূলক মতামতে আদালত জানিয়েছিল, অধিকৃত ফিলিস্তিনি ভূখণ্ডে ইসরায়েলের অব্যাহত উপস্থিতি বেআইনি এবং অবিলম্বে এই দখলদারিত্বের অবসান ঘটানো প্রয়োজন।",
+     "value": "9",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA06",
+   "date": "2026-12-20",
+   "story_id": "CA06",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "Amar Desh",
+    "host": "www.dailyamardesh.com",
+    "url": "https://www.dailyamardesh.com/education/amdn197qyny8m",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "Nearly 1 crore students to get stipends, launch on 30 December",
+    "summary": "Education Minister Dr ANM Ehsanul Hoque Milon said all preparations are complete to give stipends to nearly 1 crore students this fiscal year, and Prime Minister Tarique Rahman will formally launch the programme on 30 December. Under the Prime Minister's Education Assistance Trust integrated stipend programme, students from class 6 to class 12 and undergraduate (pass) and equivalent levels will get the stipend, covering 100 percent of female students and 40 percent of male students."
+   },
+   "bn": {
+    "headline": "প্রায় ১ কোটি শিক্ষার্থী পাবে উপবৃত্তি, উদ্বোধন ৩০ ডিসেম্বর",
+    "summary": "শিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন জানিয়েছেন, চলতি অর্থবছরে প্রায় ১ কোটি শিক্ষার্থীকে উপবৃত্তি দেওয়ার সব প্রস্তুতি সম্পন্ন হয়েছে এবং আগামী ৩০ ডিসেম্বর প্রধানমন্ত্রী তারেক রহমান আনুষ্ঠানিকভাবে এ কার্যক্রমের উদ্বোধন করবেন। প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্টের সমন্বিত উপবৃত্তি কর্মসূচির আওতায় ৬ষ্ঠ থেকে ১২শ শ্রেণি এবং স্নাতক (পাস) ও সমমান পর্যায়ের শিক্ষার্থীরা এ উপবৃত্তি পাবেন; নারী শিক্ষার্থীদের ১০০ শতাংশ এবং পুরুষ শিক্ষার্থীদের ৪০ শতাংশ উপবৃত্তির আওতায় আসবেন।"
+   },
+   "numerals": {
+    "headline_en": [
+     "1",
+     "30"
+    ],
+    "headline_bn": [
+     "1",
+     "30"
+    ],
+    "summary_en": [
+     "1",
+     "30",
+     "6",
+     "12",
+     "100",
+     "40"
+    ],
+    "summary_bn": [
+     "1",
+     "30",
+     "6",
+     "12",
+     "100",
+     "40"
+    ]
+   },
+   "entities": [
+    {
+     "text": "December Education Minister Dr ANM Ehsanul Hoque Milon",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Prime Minister Tarique Rahman",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Under the Prime Minister's Education Assistance Trust",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "শিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন জানিয়েছেন, চলতি অর্থবছরে প্রায় ১ কোটি শিক্ষার্থীকে উপবৃত্তি দেওয়ার সব প্রস্তুতি সম্পন্ন হয়েছে এবং আগামী ৩০ ডিসেম্বর প্রধানমন্ত্রী তারেক রহমান আনুষ্ঠানিকভাবে এ কার্যক্রমের উদ্বোধন করবেন। প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্টের সমন্বিত উপবৃত্তি কর্মসূচির আওতায় ৬ষ্ঠ থেকে ১২শ শ্রেণি এবং স্নাতক (পাস) ও সমমান পর্যায়ের শিক্ষার্থীরা এ উপবৃত্তি পাবেন; নারী শিক্ষার্থীদের ১০০ শতাংশ এবং পুরুষ শিক্ষার্থীদের ৪০ শতাংশ উপবৃত্তির আওতায় আসবেন।",
+     "value": "1",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "শিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন জানিয়েছেন, চলতি অর্থবছরে প্রায় ১ কোটি শিক্ষার্থীকে উপবৃত্তি দেওয়ার সব প্রস্তুতি সম্পন্ন হয়েছে এবং আগামী ৩০ ডিসেম্বর প্রধানমন্ত্রী তারেক রহমান আনুষ্ঠানিকভাবে এ কার্যক্রমের উদ্বোধন করবেন। প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্টের সমন্বিত উপবৃত্তি কর্মসূচির আওতায় ৬ষ্ঠ থেকে ১২শ শ্রেণি এবং স্নাতক (পাস) ও সমমান পর্যায়ের শিক্ষার্থীরা এ উপবৃত্তি পাবেন; নারী শিক্ষার্থীদের ১০০ শতাংশ এবং পুরুষ শিক্ষার্থীদের ৪০ শতাংশ উপবৃত্তির আওতায় আসবেন।",
+     "value": "30",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA07",
+   "date": "2026-12-20",
+   "story_id": "CA07",
+   "category": "World",
+   "source": {
+    "publication": "Prothom Alo Bangla",
+    "host": "www.prothomalo.com",
+    "url": "https://www.prothomalo.com/world/india/imlm02d7sc",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Why is the BJP government appointing 5 unelected members to the Kashmir assembly?",
+    "summary": "The Indian government has appointed 5 unelected members to the assembly of Indian-administered Kashmir by an order of Lieutenant Governor Manoj Sinha, including 3 women from the minority Kashmiri Pandit community. The assembly has 119 seats in total: 24 reserved for Pakistan-controlled areas, 90 filled by election and 5 nominated by the Lieutenant Governor, and a party or alliance needs 48 seats to form the government."
+   },
+   "bn": {
+    "headline": "কাশ্মীরের বিধানসভায় কোন উদ্দেশ্যে অনির্বাচিত ৫ সদস্য নিয়োগ দিচ্ছে বিজেপি সরকার",
+    "summary": "লেফটেন্যান্ট গভর্নর মনোজ সিনহার আদেশে ভারতশাসিত কাশ্মীরের বিধানসভায় ৫ জন অনির্বাচিত সদস্যকে নিয়োগ দিয়েছে ভারত সরকার, যাঁদের মধ্যে সংখ্যালঘু কাশ্মীরি পণ্ডিত সম্প্রদায়ের ৩ নারী রয়েছেন। বিধানসভায় মোট আসন ১১৯টি: পাকিস্তানের নিয়ন্ত্রণাধীন এলাকার জন্য সংরক্ষিত ২৪টি, ভোটে নির্বাচিত হন ৯০ জন এবং লেফটেন্যান্ট গভর্নর মনোনয়ন দেন ৫ জনকে; সরকার গঠনে কোনো দল বা জোটের প্রয়োজন ৪৮টি আসন।"
+   },
+   "numerals": {
+    "headline_en": [
+     "5"
+    ],
+    "headline_bn": [
+     "5"
+    ],
+    "summary_en": [
+     "5",
+     "3",
+     "119",
+     "24",
+     "90",
+     "5",
+     "48"
+    ],
+    "summary_bn": [
+     "5",
+     "3",
+     "119",
+     "24",
+     "90",
+     "5",
+     "48"
+    ]
+   },
+   "entities": [
+    {
+     "text": "BJP",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Kashmir",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Indian",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Lieutenant Governor Manoj Sinha",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Kashmiri Pandit",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Pakistan",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Lieutenant Governor",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "লেফটেন্যান্ট গভর্নর মনোজ সিনহার আদেশে ভারতশাসিত কাশ্মীরের বিধানসভায় ৫ জন অনির্বাচিত সদস্যকে নিয়োগ দিয়েছে ভারত সরকার, যাঁদের মধ্যে সংখ্যালঘু কাশ্মীরি পণ্ডিত সম্প্রদায়ের ৩ নারী রয়েছেন। বিধানসভায় মোট আসন ১১৯টি: পাকিস্তানের নিয়ন্ত্রণাধীন এলাকার জন্য সংরক্ষিত ২৪টি, ভোটে নির্বাচিত হন ৯০ জন এবং লেফটেন্যান্ট গভর্নর মনোনয়ন দেন ৫ জনকে; সরকার গঠনে কোনো দল বা জোটের প্রয়োজন ৪৮টি আসন।",
+     "value": "5",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "লেফটেন্যান্ট গভর্নর মনোজ সিনহার আদেশে ভারতশাসিত কাশ্মীরের বিধানসভায় ৫ জন অনির্বাচিত সদস্যকে নিয়োগ দিয়েছে ভারত সরকার, যাঁদের মধ্যে সংখ্যালঘু কাশ্মীরি পণ্ডিত সম্প্রদায়ের ৩ নারী রয়েছেন। বিধানসভায় মোট আসন ১১৯টি: পাকিস্তানের নিয়ন্ত্রণাধীন এলাকার জন্য সংরক্ষিত ২৪টি, ভোটে নির্বাচিত হন ৯০ জন এবং লেফটেন্যান্ট গভর্নর মনোনয়ন দেন ৫ জনকে; সরকার গঠনে কোনো দল বা জোটের প্রয়োজন ৪৮টি আসন।",
+     "value": "119",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA08",
+   "date": "2026-12-20",
+   "story_id": "CA08",
+   "category": "World",
+   "source": {
+    "publication": "Ajker Patrika",
+    "host": "www.ajkerpatrika.com",
+    "url": "https://www.ajkerpatrika.com/international/europe/ajpqpbeu2rxi8",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Romania claims it foiled several Russian 'sabotage' plots",
+    "summary": "Romania says it foiled several Russia-coordinated sabotage attempts planned since late November against key military installations, drone and explosives factories and energy infrastructure, including a key NATO air base. More than 1,000 US troops are deployed in Romania under NATO command, and Romania is investing 270 crore dollars to expand the Mihail Kogalniceanu air base."
+   },
+   "bn": {
+    "headline": "রাশিয়ার একাধিক ‘অন্তর্ঘাতমূলক নাশকতা’ ঠেকানোর দাবি রোমানিয়ার",
+    "summary": "রোমানিয়া দাবি করেছে, গত নভেম্বরের শেষ দিক থেকে গুরুত্বপূর্ণ সামরিক স্থাপনা, ড্রোন ও বিস্ফোরক তৈরির কারখানা এবং জ্বালানি অবকাঠামো, এমনকি ন্যাটোর গুরুত্বপূর্ণ একটি বিমানঘাঁটি লক্ষ্য করে পরিকল্পিত রাশিয়ার সমন্বয়ে পরিচালিত একাধিক নাশকতার চেষ্টা ব্যর্থ করে দেওয়া হয়েছে। রোমানিয়ায় ন্যাটো কমান্ডের অধীনে ১,০০০-এর বেশি মার্কিন সেনা মোতায়েন আছে, আর মিহাইল কোগালনিচেনু বিমানঘাঁটির সম্প্রসারণে ২৭০ কোটি ডলার বিনিয়োগ করছে রোমানিয়া।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "1000",
+     "270"
+    ],
+    "summary_bn": [
+     "1000",
+     "270"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Romania",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Russian",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Russia",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "NATO",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "US",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Mihail Kogalniceanu",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "রোমানিয়া দাবি করেছে, গত নভেম্বরের শেষ দিক থেকে গুরুত্বপূর্ণ সামরিক স্থাপনা, ড্রোন ও বিস্ফোরক তৈরির কারখানা এবং জ্বালানি অবকাঠামো, এমনকি ন্যাটোর গুরুত্বপূর্ণ একটি বিমানঘাঁটি লক্ষ্য করে পরিকল্পিত রাশিয়ার সমন্বয়ে পরিচালিত একাধিক নাশকতার চেষ্টা ব্যর্থ করে দেওয়া হয়েছে। রোমানিয়ায় ন্যাটো কমান্ডের অধীনে ১,০০০-এর বেশি মার্কিন সেনা মোতায়েন আছে, আর মিহাইল কোগালনিচেনু বিমানঘাঁটির সম্প্রসারণে ২৭০ কোটি ডলার বিনিয়োগ করছে রোমানিয়া।",
+     "value": "1000",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "রোমানিয়া দাবি করেছে, গত নভেম্বরের শেষ দিক থেকে গুরুত্বপূর্ণ সামরিক স্থাপনা, ড্রোন ও বিস্ফোরক তৈরির কারখানা এবং জ্বালানি অবকাঠামো, এমনকি ন্যাটোর গুরুত্বপূর্ণ একটি বিমানঘাঁটি লক্ষ্য করে পরিকল্পিত রাশিয়ার সমন্বয়ে পরিচালিত একাধিক নাশকতার চেষ্টা ব্যর্থ করে দেওয়া হয়েছে। রোমানিয়ায় ন্যাটো কমান্ডের অধীনে ১,০০০-এর বেশি মার্কিন সেনা মোতায়েন আছে, আর মিহাইল কোগালনিচেনু বিমানঘাঁটির সম্প্রসারণে ২৭০ কোটি ডলার বিনিয়োগ করছে রোমানিয়া।",
+     "value": "270",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA09",
+   "date": "2026-12-20",
+   "story_id": "CA09",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "RTV Online",
+    "host": "rtvonline.com",
+    "url": "https://rtvonline.com/english/country/277970",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "Clashes in Gopalganj: 5 Killed, Over 50 Injured",
+    "summary": "5 activists of the banned Awami League and its affiliated organisations were reportedly killed in clashes with law enforcement agencies in the Charprosannadi and Boroitola areas of Muksudpur upazila in Gopalganj, and about 50 others were injured. At Muksudpur hospital, 33 injured people received treatment before being referred to other hospitals."
+   },
+   "bn": {
+    "headline": "গোপালগঞ্জে সংঘর্ষে নিহত ৫, আহত প্রায় ৫০",
+    "summary": "গোপালগঞ্জের মুকসুদপুর উপজেলার চরপ্রসন্নদী ও বড়ইতলা এলাকায় আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনের ৫ কর্মী নিহত হয়েছেন বলে জানা গেছে, আহত হয়েছেন প্রায় ৫০ জন। মুকসুদপুর হাসপাতালে ৩৩ জন আহত ব্যক্তি চিকিৎসা নিয়েছেন, পরে তাঁদের অন্য হাসপাতালে পাঠানো হয়েছে।"
+   },
+   "numerals": {
+    "headline_en": [
+     "5",
+     "50"
+    ],
+    "headline_bn": [
+     "5",
+     "50"
+    ],
+    "summary_en": [
+     "5",
+     "50",
+     "33"
+    ],
+    "summary_bn": [
+     "5",
+     "50",
+     "33"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Gopalganj",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Killed",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Over",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Injured",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Awami League",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Charprosannadi",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Boroitola",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Muksudpur",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "At Muksudpur",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "গোপালগঞ্জের মুকসুদপুর উপজেলার চরপ্রসন্নদী ও বড়ইতলা এলাকায় আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনের ৫ কর্মী নিহত হয়েছেন বলে জানা গেছে, আহত হয়েছেন প্রায় ৫০ জন। মুকসুদপুর হাসপাতালে ৩৩ জন আহত ব্যক্তি চিকিৎসা নিয়েছেন, পরে তাঁদের অন্য হাসপাতালে পাঠানো হয়েছে।",
+     "value": "5",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "গোপালগঞ্জের মুকসুদপুর উপজেলার চরপ্রসন্নদী ও বড়ইতলা এলাকায় আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনের ৫ কর্মী নিহত হয়েছেন বলে জানা গেছে, আহত হয়েছেন প্রায় ৫০ জন। মুকসুদপুর হাসপাতালে ৩৩ জন আহত ব্যক্তি চিকিৎসা নিয়েছেন, পরে তাঁদের অন্য হাসপাতালে পাঠানো হয়েছে।",
+     "value": "33",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA10",
+   "date": "2026-12-20",
+   "story_id": "CA10",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "Amar Desh",
+    "host": "www.dailyamardesh.com",
+    "url": "https://www.dailyamardesh.com/education/campus/amdym9hd8kgzo",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "DU Arts, Law and Social Sciences unit admission test held",
+    "summary": "The admission test for the Arts, Law and Social Sciences unit of Dhaka University's undergraduate programme for the 2026-2027 academic year has been held. About 34 students are competing for each seat."
+   },
+   "bn": {
+    "headline": "ঢাবির কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটের ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "summary": "ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) ২০২৬-২০২৭ শিক্ষাবর্ষে প্রথম বর্ষ আন্ডারগ্র্যাজুয়েট প্রোগ্রামের কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটের ভর্তি পরীক্ষা অনুষ্ঠিত হয়েছে। সে হিসাবে প্রতি আসনের বিপরীতে প্রতিদ্বন্দ্বিতা করছেন প্রায় ৩৪ জন শিক্ষার্থী।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "2026",
+     "2027",
+     "34"
+    ],
+    "summary_bn": [
+     "2026",
+     "2027",
+     "34"
+    ]
+   },
+   "entities": [
+    {
+     "text": "DU Arts",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Law",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Social Sciences",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Arts",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Dhaka University's",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) ২০২৬-২০২৭ শিক্ষাবর্ষে প্রথম বর্ষ আন্ডারগ্র্যাজুয়েট প্রোগ্রামের কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটের ভর্তি পরীক্ষা অনুষ্ঠিত হয়েছে। সে হিসাবে প্রতি আসনের বিপরীতে প্রতিদ্বন্দ্বিতা করছেন প্রায় ৩৪ জন শিক্ষার্থী।",
+     "value": "34",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) ২০২৬-২০২৭ শিক্ষাবর্ষে প্রথম বর্ষ আন্ডারগ্র্যাজুয়েট প্রোগ্রামের কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটের ভর্তি পরীক্ষা অনুষ্ঠিত হয়েছে। সে হিসাবে প্রতি আসনের বিপরীতে প্রতিদ্বন্দ্বিতা করছেন প্রায় ৩৪ জন শিক্ষার্থী।",
+     "value": "2026",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA11",
+   "date": "2026-12-20",
+   "story_id": "CA11",
+   "category": "World",
+   "source": {
+    "publication": "Ajker Patrika",
+    "host": "www.ajkerpatrika.com",
+    "url": "https://www.ajkerpatrika.com/international/usa-canada/ajppyv2vmcvky",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "US preparing for military operation in Cuba",
+    "summary": "According to a CNN analysis, traffic of US military cargo aircraft C-130 and C-17 at the Guantanamo Bay military base in Cuba has increased over the past three months. Cuba's National Assembly warned on Thursday (17 December) that any imperialist military operation against the country would be answered with full force."
+   },
+   "bn": {
+    "headline": "কিউবায় সামরিক অভিযানের প্রস্তুতি নিচ্ছে যুক্তরাষ্ট্র",
+    "summary": "সিএনএনের বিশ্লেষণ অনুযায়ী, গত তিন মাসে কিউবার গুয়ানতানামো বে সামরিক ঘাঁটিতে যুক্তরাষ্ট্রের সামরিক কার্গো বিমান সি-১৩০ ও সি-১৭-এর যাতায়াত বেড়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) কিউবার জাতীয় পরিষদ হুঁশিয়ারি দিয়ে বলেছে, দেশটির বিরুদ্ধে সাম্রাজ্যবাদী কোনো সামরিক অভিযান চালানো হলে সর্বশক্তি দিয়ে তার জবাব দেওয়া হবে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "130",
+     "17",
+     "17"
+    ],
+    "summary_bn": [
+     "130",
+     "17",
+     "17"
+    ]
+   },
+   "entities": [
+    {
+     "text": "US",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Cuba According",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "CNN",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Guantanamo Bay",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Cuba",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Cuba's National Assembly",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "সিএনএনের বিশ্লেষণ অনুযায়ী, গত তিন মাসে কিউবার গুয়ানতানামো বে সামরিক ঘাঁটিতে যুক্তরাষ্ট্রের সামরিক কার্গো বিমান সি-১৩০ ও সি-১৭-এর যাতায়াত বেড়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) কিউবার জাতীয় পরিষদ হুঁশিয়ারি দিয়ে বলেছে, দেশটির বিরুদ্ধে সাম্রাজ্যবাদী কোনো সামরিক অভিযান চালানো হলে সর্বশক্তি দিয়ে তার জবাব দেওয়া হবে।",
+     "value": "130",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "সিএনএনের বিশ্লেষণ অনুযায়ী, গত তিন মাসে কিউবার গুয়ানতানামো বে সামরিক ঘাঁটিতে যুক্তরাষ্ট্রের সামরিক কার্গো বিমান সি-১৩০ ও সি-১৭-এর যাতায়াত বেড়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) কিউবার জাতীয় পরিষদ হুঁশিয়ারি দিয়ে বলেছে, দেশটির বিরুদ্ধে সাম্রাজ্যবাদী কোনো সামরিক অভিযান চালানো হলে সর্বশক্তি দিয়ে তার জবাব দেওয়া হবে।",
+     "value": "17",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA12",
+   "date": "2026-12-20",
+   "story_id": "CA12",
+   "category": "Politics",
+   "source": {
+    "publication": "Amar Desh",
+    "host": "www.dailyamardesh.com",
+    "url": "https://www.dailyamardesh.com/bangladesh/sylhet/amdohxf9eltp6",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "Government has moved away from promises made to the people: Rafiqul Islam Khan",
+    "summary": "Jamaat leader Rafiqul Islam Khan MP said the government has broken its promises to the people, cancelling key reforms despite about 70 percent voting 'yes' in the referendum. He said more than 1,500 people gave their lives in the July revolution and 30 to 40 thousand people were injured and maimed."
+   },
+   "bn": {
+    "headline": "সরকার জনগণের কাছে দেওয়া প্রতিশ্রুতি থেকে সরে এসেছে",
+    "summary": "জামায়াতের সহকারী সেক্রেটারি জেনারেল রফিকুল ইসলাম খান এমপি বলেছেন, সরকার জনগণের কাছে দেওয়া প্রতিশ্রুতি থেকে সরে এসেছে; গণভোটে প্রায় ৭০ শতাংশ মানুষ ‘হ্যাঁ’ ভোট দিলেও সরকার গুম-খুনবিষয়ক অধ্যাদেশ, স্বাধীন মানবাধিকার কমিশন ও স্বাধীন পুলিশ কমিশনসহ গুরুত্বপূর্ণ সংস্কার উদ্যোগ বাতিল করেছে। তিনি বলেন, জুলাই বিপ্লবে ১,৫০০-এর বেশি মানুষ জীবন দিয়েছেন এবং ৩০ থেকে ৪০ হাজার মানুষ আহত ও পঙ্গু হয়েছেন।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "70",
+     "1500",
+     "30",
+     "40"
+    ],
+    "summary_bn": [
+     "70",
+     "1500",
+     "30",
+     "40"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Rafiqul Islam Khan Jamaat",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Rafiqul Islam Khan MP",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "জামায়াতের সহকারী সেক্রেটারি জেনারেল রফিকুল ইসলাম খান এমপি বলেছেন, সরকার জনগণের কাছে দেওয়া প্রতিশ্রুতি থেকে সরে এসেছে; গণভোটে প্রায় ৭০ শতাংশ মানুষ ‘হ্যাঁ’ ভোট দিলেও সরকার গুম-খুনবিষয়ক অধ্যাদেশ, স্বাধীন মানবাধিকার কমিশন ও স্বাধীন পুলিশ কমিশনসহ গুরুত্বপূর্ণ সংস্কার উদ্যোগ বাতিল করেছে। তিনি বলেন, জুলাই বিপ্লবে ১,৫০০-এর বেশি মানুষ জীবন দিয়েছেন এবং ৩০ থেকে ৪০ হাজার মানুষ আহত ও পঙ্গু হয়েছেন।",
+     "value": "70",
+     "unit": "%",
+     "status": "happened"
+    },
+    {
+     "quote": "জামায়াতের সহকারী সেক্রেটারি জেনারেল রফিকুল ইসলাম খান এমপি বলেছেন, সরকার জনগণের কাছে দেওয়া প্রতিশ্রুতি থেকে সরে এসেছে; গণভোটে প্রায় ৭০ শতাংশ মানুষ ‘হ্যাঁ’ ভোট দিলেও সরকার গুম-খুনবিষয়ক অধ্যাদেশ, স্বাধীন মানবাধিকার কমিশন ও স্বাধীন পুলিশ কমিশনসহ গুরুত্বপূর্ণ সংস্কার উদ্যোগ বাতিল করেছে। তিনি বলেন, জুলাই বিপ্লবে ১,৫০০-এর বেশি মানুষ জীবন দিয়েছেন এবং ৩০ থেকে ৪০ হাজার মানুষ আহত ও পঙ্গু হয়েছেন।",
+     "value": "30",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA13",
+   "date": "2026-12-20",
+   "story_id": "CA13",
+   "category": "World",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/foreign-policy/bangladesh-haiti-sign-agreement-facilitate-deployment-gang-suppression-force-1636946",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "Bangladesh, Haiti sign agreement to facilitate deployment of Gang Suppression Force",
+    "summary": "Bangladesh and Haiti have signed a Status of Forces Agreement establishing a legal framework for the deployment and operations of the Gang Suppression Force (GSF) in Haiti, facilitating the participation of more than 1,500 personnel from the Bangladesh Armed Forces and Police. In 2025, the UN Security Council, through Resolution 2793, authorised the establishment of the GSF to help address escalating gang violence in Haiti."
+   },
+   "bn": {
+    "headline": "হাইতিতে গ্যাং দমন বাহিনী মোতায়েনে বাংলাদেশ-হাইতি চুক্তি",
+    "summary": "হাইতিতে গ্যাং দমন বাহিনীর (জিএসএফ) মোতায়েন ও কার্যক্রমের আইনি কাঠামো গড়তে স্ট্যাটাস অব ফোর্সেস চুক্তি সই করেছে বাংলাদেশ ও হাইতি, যার ফলে বাংলাদেশ সশস্ত্র বাহিনী ও পুলিশের ১,৫০০-এর বেশি সদস্যের অংশগ্রহণ সহজ হবে। হাইতিতে বাড়তে থাকা গ্যাং সহিংসতা মোকাবিলায় ২০২৫ সালে জাতিসংঘ নিরাপত্তা পরিষদ ২৭৯৩ নম্বর প্রস্তাবের মাধ্যমে জিএসএফ গঠনের অনুমোদন দেয়।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "1500",
+     "2025",
+     "2793"
+    ],
+    "summary_bn": [
+     "1500",
+     "2025",
+     "2793"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Haiti",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Gang Suppression Force Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Status of Forces Agreement",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Gang Suppression Force",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "GSF",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh Armed Forces",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Police",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "UN Security Council",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Resolution",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "হাইতিতে গ্যাং দমন বাহিনীর (জিএসএফ) মোতায়েন ও কার্যক্রমের আইনি কাঠামো গড়তে স্ট্যাটাস অব ফোর্সেস চুক্তি সই করেছে বাংলাদেশ ও হাইতি, যার ফলে বাংলাদেশ সশস্ত্র বাহিনী ও পুলিশের ১,৫০০-এর বেশি সদস্যের অংশগ্রহণ সহজ হবে। হাইতিতে বাড়তে থাকা গ্যাং সহিংসতা মোকাবিলায় ২০২৫ সালে জাতিসংঘ নিরাপত্তা পরিষদ ২৭৯৩ নম্বর প্রস্তাবের মাধ্যমে জিএসএফ গঠনের অনুমোদন দেয়।",
+     "value": "1500",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "হাইতিতে গ্যাং দমন বাহিনীর (জিএসএফ) মোতায়েন ও কার্যক্রমের আইনি কাঠামো গড়তে স্ট্যাটাস অব ফোর্সেস চুক্তি সই করেছে বাংলাদেশ ও হাইতি, যার ফলে বাংলাদেশ সশস্ত্র বাহিনী ও পুলিশের ১,৫০০-এর বেশি সদস্যের অংশগ্রহণ সহজ হবে। হাইতিতে বাড়তে থাকা গ্যাং সহিংসতা মোকাবিলায় ২০২৫ সালে জাতিসংঘ নিরাপত্তা পরিষদ ২৭৯৩ নম্বর প্রস্তাবের মাধ্যমে জিএসএফ গঠনের অনুমোদন দেয়।",
+     "value": "2793",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA14",
+   "date": "2026-12-20",
+   "story_id": "CA14",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "Prothom Alo English",
+    "host": "en.prothomalo.com",
+    "url": "https://en.prothomalo.com/bangladesh/0b6wzentwk",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "Death toll rises to 4 as law enforcement agencies clash with activities-banned Awami League in Gopalganj, Madaripur",
+    "summary": "The death toll rose to 4 in clashes between law enforcement agencies and the activities-banned Awami League in Gopalganj and Madaripur. 21 injured people from two places were admitted to the 250-Bed General Hospital in Gopalganj, while 20 people were admitted to Gopalganj Medical College Hospital, the majority of them shot."
+   },
+   "bn": {
+    "headline": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে মৃত্যু বেড়ে ৪",
+    "summary": "গোপালগঞ্জ ও মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে কার্যক্রম-নিষিদ্ধ আওয়ামী লীগের সংঘর্ষে মৃত্যু বেড়ে ৪ জনে দাঁড়িয়েছে। দুই জায়গা থেকে আহত ২১ জনকে গোপালগঞ্জের ২৫০ শয্যার জেনারেল হাসপাতালে ভর্তি করা হয়েছে, আর গোপালগঞ্জ মেডিকেল কলেজ হাসপাতালে ভর্তি হয়েছেন ২০ জন, যাঁদের বেশিরভাগই গুলিবিদ্ধ।"
+   },
+   "numerals": {
+    "headline_en": [
+     "4"
+    ],
+    "headline_bn": [
+     "4"
+    ],
+    "summary_en": [
+     "4",
+     "21",
+     "250",
+     "20"
+    ],
+    "summary_bn": [
+     "4",
+     "21",
+     "250",
+     "20"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Awami League",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Gopalganj",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Madaripur The",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Madaripur",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bed General Hospital",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Gopalganj Medical College Hospital",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "গোপালগঞ্জ ও মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে কার্যক্রম-নিষিদ্ধ আওয়ামী লীগের সংঘর্ষে মৃত্যু বেড়ে ৪ জনে দাঁড়িয়েছে। দুই জায়গা থেকে আহত ২১ জনকে গোপালগঞ্জের ২৫০ শয্যার জেনারেল হাসপাতালে ভর্তি করা হয়েছে, আর গোপালগঞ্জ মেডিকেল কলেজ হাসপাতালে ভর্তি হয়েছেন ২০ জন, যাঁদের বেশিরভাগই গুলিবিদ্ধ।",
+     "value": "4",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "গোপালগঞ্জ ও মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে কার্যক্রম-নিষিদ্ধ আওয়ামী লীগের সংঘর্ষে মৃত্যু বেড়ে ৪ জনে দাঁড়িয়েছে। দুই জায়গা থেকে আহত ২১ জনকে গোপালগঞ্জের ২৫০ শয্যার জেনারেল হাসপাতালে ভর্তি করা হয়েছে, আর গোপালগঞ্জ মেডিকেল কলেজ হাসপাতালে ভর্তি হয়েছেন ২০ জন, যাঁদের বেশিরভাগই গুলিবিদ্ধ।",
+     "value": "21",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA16",
+   "date": "2026-12-20",
+   "story_id": "CA16",
+   "category": "Politics",
+   "source": {
+    "publication": "UNB",
+    "host": "unb.com.bd",
+    "url": "https://unb.com.bd/category/Bangladesh/new-law-defines-human-trafficking-migrant-smuggling-as-separate-crimes-home-secretary/203165",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "New law defines human trafficking, migrant smuggling as separate crimes: Home Secretary",
+    "summary": "Senior Secretary of the Ministry of Home Affairs Manzur Morshed Chowdhury said the newly enacted law to curb human trafficking and migrant smuggling contains explicit provisions against passport and visa forgery, fraud, organised crime syndicates and facilitation of smuggling. He was speaking at the inauguration of a capacity-building training programme organised for 300 Criminal Investigation Department (CID) officers from across all districts."
+   },
+   "bn": {
+    "headline": "মানবপাচার ও অভিবাসী চোরাচালান আলাদা অপরাধ: স্বরাষ্ট্র সচিব",
+    "summary": "স্বরাষ্ট্র মন্ত্রণালয়ের সিনিয়র সচিব মনজুর মোর্শেদ চৌধুরী বলেছেন, মানবপাচার ও অভিবাসী চোরাচালান রোধে প্রণীত নতুন আইনে পাসপোর্ট ও ভিসা জালিয়াতি, প্রতারণা, সংগঠিত অপরাধী চক্র এবং চোরাচালানে সহায়তার বিরুদ্ধে স্পষ্ট বিধান রয়েছে। সব জেলা থেকে আসা ৩০০ জন অপরাধ তদন্ত বিভাগের (সিআইডি) কর্মকর্তার জন্য আয়োজিত সক্ষমতা বৃদ্ধির প্রশিক্ষণ কর্মসূচির উদ্বোধনে তিনি এসব কথা বলেন।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "300"
+    ],
+    "summary_bn": [
+     "300"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Home Secretary Senior Secretary",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Ministry of Home Affairs Manzur Morshed Chowdhury",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Criminal Investigation Department",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "CID",
+     "kind": "acronym",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "স্বরাষ্ট্র মন্ত্রণালয়ের সিনিয়র সচিব মনজুর মোর্শেদ চৌধুরী বলেছেন, মানবপাচার ও অভিবাসী চোরাচালান রোধে প্রণীত নতুন আইনে পাসপোর্ট ও ভিসা জালিয়াতি, প্রতারণা, সংগঠিত অপরাধী চক্র এবং চোরাচালানে সহায়তার বিরুদ্ধে স্পষ্ট বিধান রয়েছে। সব জেলা থেকে আসা ৩০০ জন অপরাধ তদন্ত বিভাগের (সিআইডি) কর্মকর্তার জন্য আয়োজিত সক্ষমতা বৃদ্ধির প্রশিক্ষণ কর্মসূচির উদ্বোধনে তিনি এসব কথা বলেন।",
+     "value": "300",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA18",
+   "date": "2026-12-20",
+   "story_id": "CA18",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/education/pm-launch-stipends-nearly-1-crore-students-30-dec-1637376",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "PM to launch stipends for nearly 1 crore students on 30 Dec",
+    "summary": "Prime Minister Tarique Rahman will launch stipends for nearly 1 crore students on 30 December, Education Minister ANM Ehsanul Hoque Milon announced at a preparatory meeting on 19 December at the International Mother Language Institute in Dhaka. Mirza Abbas Uddin Ahmed, the prime minister's political adviser and MP for Dhaka-8, said initiatives taken by the Ministry of Education to improve educational standards had started producing results."
+   },
+   "bn": {
+    "headline": "প্রায় ১ কোটি শিক্ষার্থীর উপবৃত্তি উদ্বোধন ৩০ ডিসেম্বর",
+    "summary": "প্রধানমন্ত্রী তারেক রহমান ৩০ ডিসেম্বর প্রায় ১ কোটি শিক্ষার্থীর উপবৃত্তি কার্যক্রমের উদ্বোধন করবেন বলে ঢাকার আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউটে ১৯ ডিসেম্বর প্রস্তুতিমূলক সভায় জানিয়েছেন শিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন। প্রধানমন্ত্রীর রাজনৈতিক উপদেষ্টা ও ঢাকা-৮ আসনের সংসদ সদস্য মির্জা আব্বাস উদ্দিন আহমেদ বলেছেন, শিক্ষার মানোন্নয়নে শিক্ষা মন্ত্রণালয়ের নেওয়া উদ্যোগের ফল আসতে শুরু করেছে।"
+   },
+   "numerals": {
+    "headline_en": [
+     "1",
+     "30"
+    ],
+    "headline_bn": [
+     "1",
+     "30"
+    ],
+    "summary_en": [
+     "1",
+     "30",
+     "19",
+     "8"
+    ],
+    "summary_bn": [
+     "30",
+     "1",
+     "19",
+     "8"
+    ]
+   },
+   "entities": [
+    {
+     "text": "PM",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Dec Prime Minister Tarique Rahman",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Education Minister ANM Ehsanul Hoque Milon",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "International Mother Language Institute",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Dhaka",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Mirza Abbas Uddin Ahmed",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "MP for Dhaka",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Ministry of Education",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "প্রধানমন্ত্রী তারেক রহমান ৩০ ডিসেম্বর প্রায় ১ কোটি শিক্ষার্থীর উপবৃত্তি কার্যক্রমের উদ্বোধন করবেন বলে ঢাকার আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউটে ১৯ ডিসেম্বর প্রস্তুতিমূলক সভায় জানিয়েছেন শিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন। প্রধানমন্ত্রীর রাজনৈতিক উপদেষ্টা ও ঢাকা-৮ আসনের সংসদ সদস্য মির্জা আব্বাস উদ্দিন আহমেদ বলেছেন, শিক্ষার মানোন্নয়নে শিক্ষা মন্ত্রণালয়ের নেওয়া উদ্যোগের ফল আসতে শুরু করেছে।",
+     "value": "1",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "প্রধানমন্ত্রী তারেক রহমান ৩০ ডিসেম্বর প্রায় ১ কোটি শিক্ষার্থীর উপবৃত্তি কার্যক্রমের উদ্বোধন করবেন বলে ঢাকার আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউটে ১৯ ডিসেম্বর প্রস্তুতিমূলক সভায় জানিয়েছেন শিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন। প্রধানমন্ত্রীর রাজনৈতিক উপদেষ্টা ও ঢাকা-৮ আসনের সংসদ সদস্য মির্জা আব্বাস উদ্দিন আহমেদ বলেছেন, শিক্ষার মানোন্নয়নে শিক্ষা মন্ত্রণালয়ের নেওয়া উদ্যোগের ফল আসতে শুরু করেছে।",
+     "value": "30",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA19",
+   "date": "2026-12-20",
+   "story_id": "CA19",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/travel-ban-imposed-ruma-rowangchhari-and-thanchi-bandarban-amid-security-concerns-1637266",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "Travel ban imposed on Ruma, Rowangchhari and Thanchi in Bandarban amid security concerns",
+    "summary": "A travel ban has been imposed on Ruma, Rowangchhari and Thanchi upazilas in Bandarban amid security concerns, announced in a public notice signed by Deputy Commissioner and District Magistrate Nazneen Sultana and circulated on 19 December. The move follows an advisory issued on 10 December discouraging tourists from visiting destinations along the Chimbuk-Thanchi route and tourist spots in the three upazilas until further notice."
+   },
+   "bn": {
+    "headline": "নিরাপত্তা শঙ্কায় বান্দরবানের রুমা, রোয়াংছড়ি ও থানচিতে ভ্রমণ নিষেধাজ্ঞা",
+    "summary": "নিরাপত্তা শঙ্কায় বান্দরবানের রুমা, রোয়াংছড়ি ও থানচি উপজেলায় ভ্রমণ নিষেধাজ্ঞা জারি করা হয়েছে; জেলা প্রশাসক ও জেলা ম্যাজিস্ট্রেট নাজনীন সুলতানার সই করা গণবিজ্ঞপ্তিটি ১৯ ডিসেম্বর বিভিন্ন সরকারি দপ্তরে পাঠানো হয়েছে। এর আগে ১০ ডিসেম্বর জারি করা পরামর্শে পরবর্তী নির্দেশ না দেওয়া পর্যন্ত চিম্বুক-থানচি সড়কের পর্যটনকেন্দ্র ও তিন উপজেলার পর্যটনস্থলে না যেতে পর্যটকদের নিরুৎসাহিত করা হয়েছিল।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "19",
+     "10"
+    ],
+    "summary_bn": [
+     "19",
+     "10"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Ruma",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Rowangchhari",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Thanchi",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bandarban",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Deputy Commissioner",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "District Magistrate Nazneen Sultana",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Chimbuk",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "নিরাপত্তা শঙ্কায় বান্দরবানের রুমা, রোয়াংছড়ি ও থানচি উপজেলায় ভ্রমণ নিষেধাজ্ঞা জারি করা হয়েছে; জেলা প্রশাসক ও জেলা ম্যাজিস্ট্রেট নাজনীন সুলতানার সই করা গণবিজ্ঞপ্তিটি ১৯ ডিসেম্বর বিভিন্ন সরকারি দপ্তরে পাঠানো হয়েছে। এর আগে ১০ ডিসেম্বর জারি করা পরামর্শে পরবর্তী নির্দেশ না দেওয়া পর্যন্ত চিম্বুক-থানচি সড়কের পর্যটনকেন্দ্র ও তিন উপজেলার পর্যটনস্থলে না যেতে পর্যটকদের নিরুৎসাহিত করা হয়েছিল।",
+     "value": "19",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA20",
+   "date": "2026-12-20",
+   "story_id": "CA20",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "UNB",
+    "host": "unb.com.bd",
+    "url": "https://unb.com.bd/category/Bangladesh/misinformation-harmful-to-country-and-nation-information-commissioner/203157",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "Misinformation harmful to country and nation: Information Commissioner",
+    "summary": "Information Commissioner Mahfuzur Rahman warned that misinformation is harmful to both the country and the nation, emphasising that the Right to Information (RTI) Act was enacted to strengthen the democratic system rather than to harass anyone. Around 135 countries globally have legal frameworks guaranteeing access to information."
+   },
+   "bn": {
+    "headline": "ভুল তথ্য দেশ ও জাতির জন্য ক্ষতিকর: তথ্য কমিশনার",
+    "summary": "তথ্য কমিশনার মাহফুজুর রহমান সতর্ক করে বলেছেন, ভুল তথ্য দেশ ও জাতি উভয়ের জন্যই ক্ষতিকর; তথ্য অধিকার আইন কাউকে হয়রানি করতে নয়, গণতান্ত্রিক ব্যবস্থা শক্তিশালী করতেই প্রণীত হয়েছে। বিশ্বে প্রায় ১৩৫টি দেশে তথ্য পাওয়ার অধিকার নিশ্চিত করে আইনি কাঠামো রয়েছে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "135"
+    ],
+    "summary_bn": [
+     "135"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Information Commissioner Information Commissioner Mahfuzur Rahman",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Right",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Information",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "RTI",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Act",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "তথ্য কমিশনার মাহফুজুর রহমান সতর্ক করে বলেছেন, ভুল তথ্য দেশ ও জাতি উভয়ের জন্যই ক্ষতিকর; তথ্য অধিকার আইন কাউকে হয়রানি করতে নয়, গণতান্ত্রিক ব্যবস্থা শক্তিশালী করতেই প্রণীত হয়েছে। বিশ্বে প্রায় ১৩৫টি দেশে তথ্য পাওয়ার অধিকার নিশ্চিত করে আইনি কাঠামো রয়েছে।",
+     "value": "135",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA21",
+   "date": "2026-12-20",
+   "story_id": "CA21",
+   "category": "Economy & Banking",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/economy/corporates/solarics-didar-islam-receives-cip-nrb-award-rooftop-solar-investment-1636686",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "SOLARIC’s Didar Islam receives CIP (NRB) award for rooftop solar investment",
+    "summary": "Didar Islam of SOLARIC received the 2027 Commercially Important Person (Non-Resident Bangladeshi), or CIP (NRB), award for his investment in industrial rooftop solar in Bangladesh. The Ministry of Expatriates' Welfare and Overseas Employment selected 87 non-resident Bangladeshis across three categories, and Islam's name appears first in the direct industrial investment category in the government gazette notification dated 15 December 2026."
+   },
+   "bn": {
+    "headline": "রুফটপ সৌরবিদ্যুতে বিনিয়োগে সিআইপি (এনআরবি) পুরস্কার পেলেন দিদার ইসলাম",
+    "summary": "বাংলাদেশে শিল্পখাতে রুফটপ সৌরবিদ্যুতে বিনিয়োগের জন্য ২০২৭ সালের কমার্শিয়ালি ইম্পর্ট্যান্ট পারসন (প্রবাসী বাংলাদেশি) বা সিআইপি (এনআরবি) পুরস্কার পেয়েছেন সোলারিকের দিদার ইসলাম। প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয় তিনটি শ্রেণিতে ৮৭ জন প্রবাসী বাংলাদেশিকে নির্বাচিত করেছে, আর ১৫ ডিসেম্বর ২০২৬ তারিখের সরকারি গেজেট বিজ্ঞপ্তিতে সরাসরি শিল্প বিনিয়োগ শ্রেণিতে ইসলামের নাম সবার আগে রয়েছে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "2027",
+     "87",
+     "15",
+     "2026"
+    ],
+    "summary_bn": [
+     "2027",
+     "87",
+     "15",
+     "2026"
+    ]
+   },
+   "entities": [
+    {
+     "text": "SOLARI",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Didar Islam",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "CIP",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "NRB",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Didar Islam of SOLARI",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Commercially Important Person",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Resident Bangladeshi",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladesh",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Ministry of Expatriates",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Overseas Employment",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Bangladeshis",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Islam's",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "বাংলাদেশে শিল্পখাতে রুফটপ সৌরবিদ্যুতে বিনিয়োগের জন্য ২০২৭ সালের কমার্শিয়ালি ইম্পর্ট্যান্ট পারসন (প্রবাসী বাংলাদেশি) বা সিআইপি (এনআরবি) পুরস্কার পেয়েছেন সোলারিকের দিদার ইসলাম। প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয় তিনটি শ্রেণিতে ৮৭ জন প্রবাসী বাংলাদেশিকে নির্বাচিত করেছে, আর ১৫ ডিসেম্বর ২০২৬ তারিখের সরকারি গেজেট বিজ্ঞপ্তিতে সরাসরি শিল্প বিনিয়োগ শ্রেণিতে ইসলামের নাম সবার আগে রয়েছে।",
+     "value": "87",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "বাংলাদেশে শিল্পখাতে রুফটপ সৌরবিদ্যুতে বিনিয়োগের জন্য ২০২৭ সালের কমার্শিয়ালি ইম্পর্ট্যান্ট পারসন (প্রবাসী বাংলাদেশি) বা সিআইপি (এনআরবি) পুরস্কার পেয়েছেন সোলারিকের দিদার ইসলাম। প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয় তিনটি শ্রেণিতে ৮৭ জন প্রবাসী বাংলাদেশিকে নির্বাচিত করেছে, আর ১৫ ডিসেম্বর ২০২৬ তারিখের সরকারি গেজেট বিজ্ঞপ্তিতে সরাসরি শিল্প বিনিয়োগ শ্রেণিতে ইসলামের নাম সবার আগে রয়েছে।",
+     "value": "2027",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA22",
+   "date": "2026-12-20",
+   "story_id": "CA22",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "The Business Standard",
+    "host": "www.tbsnews.net",
+    "url": "https://www.tbsnews.net/bangladesh/crime/2-women-killed-attack-home-khulnas-paikgachha-1636401",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "2 women killed in attack at home in Khulna's Paikgachha",
+    "summary": "2 women were killed in an attack at a home in Paikgachha, Khulna, after attackers entered Kamalika's house late at night and struck her with sharp weapons, killing her on the spot. Her sister-in-law Anushree was critically injured and died while undergoing treatment at Khulna Medical College Hospital after being transferred from Paikgachha Upazila Health Complex."
+   },
+   "bn": {
+    "headline": "খুলনার পাইকগাছায় বাড়িতে হামলায় ২ নারী নিহত",
+    "summary": "খুলনার পাইকগাছায় বাড়িতে হামলায় ২ নারী নিহত হয়েছেন; গভীর রাতে হামলাকারীরা কমলিকার বাড়িতে ঢুকে ধারালো অস্ত্র দিয়ে আঘাত করলে ঘটনাস্থলেই তাঁর মৃত্যু হয়। গুরুতর আহত তাঁর জা অনুশ্রীকে পাইকগাছা উপজেলা স্বাস্থ্য কমপ্লেক্স থেকে খুলনা মেডিকেল কলেজ হাসপাতালে নেওয়ার পর চিকিৎসাধীন অবস্থায় তিনি মারা গেছেন।"
+   },
+   "numerals": {
+    "headline_en": [
+     "2"
+    ],
+    "headline_bn": [
+     "2"
+    ],
+    "summary_en": [
+     "2"
+    ],
+    "summary_bn": [
+     "2"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Khulna's Paikgachha",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Paikgachha",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Khulna",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Kamalika's",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Anushree",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Khulna Medical College Hospital",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Paikgachha Upazila Health Complex",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "খুলনার পাইকগাছায় বাড়িতে হামলায় ২ নারী নিহত হয়েছেন; গভীর রাতে হামলাকারীরা কমলিকার বাড়িতে ঢুকে ধারালো অস্ত্র দিয়ে আঘাত করলে ঘটনাস্থলেই তাঁর মৃত্যু হয়। গুরুতর আহত তাঁর জা অনুশ্রীকে পাইকগাছা উপজেলা স্বাস্থ্য কমপ্লেক্স থেকে খুলনা মেডিকেল কলেজ হাসপাতালে নেওয়ার পর চিকিৎসাধীন অবস্থায় তিনি মারা গেছেন।",
+     "value": "2",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA23",
+   "date": "2026-12-20",
+   "story_id": "CA23",
+   "category": "Bangladesh",
+   "source": {
+    "publication": "Sangbad.Net",
+    "host": "sangbad.net",
+    "url": "https://sangbad.net/news/25856//",
+    "date": "2026-12-19"
+   },
+   "en": {
+    "headline": "7 killed in clashes over Awami League lockdown",
+    "summary": "7 people were killed in clashes over the Awami League lockdown: 3 in the Boroitola area of Diganagar union in Muksudpur upazila, 2 at Tekerhat in Rajoir upazila on the Dhaka-Barishal highway, and 2 from Kalkini upazila who died in Dhaka. More than 10 gunshot victims received treatment at Muksudpur Upazila Health Complex."
+   },
+   "bn": {
+    "headline": "আ’লীগের লকডাউন ঘিরে সংঘর্ষ, প্রাণ গেল ৭ জনের",
+    "summary": "আওয়ামী লীগের লকডাউন ঘিরে সংঘর্ষে ৭ জন নিহত হয়েছেন: মুকসুদপুর উপজেলার দিগনগর ইউনিয়নের বড়ইতলা এলাকায় ৩ জন, ঢাকা-বরিশাল মহাসড়কের রাজৈর উপজেলার টেকেরহাটে ২ জন এবং কালকিনি উপজেলার ২ জন ঢাকায় মারা গেছেন। গুলিবিদ্ধ ১০ জনের বেশি ব্যক্তি মুকসুদপুর উপজেলা স্বাস্থ্য কমপ্লেক্সে চিকিৎসা নিয়েছেন।"
+   },
+   "numerals": {
+    "headline_en": [
+     "7"
+    ],
+    "headline_bn": [
+     "7"
+    ],
+    "summary_en": [
+     "7",
+     "3",
+     "2",
+     "2",
+     "10"
+    ],
+    "summary_bn": [
+     "7",
+     "3",
+     "2",
+     "2",
+     "10"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Awami League",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Boroitola",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Diganagar",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Muksudpur",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Tekerhat",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Rajoir",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Dhaka",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Kalkini",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Muksudpur Upazila Health Complex",
+     "kind": "proper",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "আওয়ামী লীগের লকডাউন ঘিরে সংঘর্ষে ৭ জন নিহত হয়েছেন: মুকসুদপুর উপজেলার দিগনগর ইউনিয়নের বড়ইতলা এলাকায় ৩ জন, ঢাকা-বরিশাল মহাসড়কের রাজৈর উপজেলার টেকেরহাটে ২ জন এবং কালকিনি উপজেলার ২ জন ঢাকায় মারা গেছেন। গুলিবিদ্ধ ১০ জনের বেশি ব্যক্তি মুকসুদপুর উপজেলা স্বাস্থ্য কমপ্লেক্সে চিকিৎসা নিয়েছেন।",
+     "value": "7",
+     "unit": "",
+     "status": "happened"
+    },
+    {
+     "quote": "আওয়ামী লীগের লকডাউন ঘিরে সংঘর্ষে ৭ জন নিহত হয়েছেন: মুকসুদপুর উপজেলার দিগনগর ইউনিয়নের বড়ইতলা এলাকায় ৩ জন, ঢাকা-বরিশাল মহাসড়কের রাজৈর উপজেলার টেকেরহাটে ২ জন এবং কালকিনি উপজেলার ২ জন ঢাকায় মারা গেছেন। গুলিবিদ্ধ ১০ জনের বেশি ব্যক্তি মুকসুদপুর উপজেলা স্বাস্থ্য কমপ্লেক্সে চিকিৎসা নিয়েছেন।",
+     "value": "10",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  },
+  {
+   "pair_id": "2026-12-20:CA25",
+   "date": "2026-12-20",
+   "story_id": "CA25",
+   "category": "Editorial & Opinion",
+   "source": {
+    "publication": "The Daily Star",
+    "host": "www.thedailystar.net",
+    "url": "https://www.thedailystar.net/opinion/views/news/restoring-local-elections-must-go-hand-hand-preventing-violence-4363616",
+    "date": "2026-12-18"
+   },
+   "en": {
+    "headline": "Restoring local elections must go hand in hand with preventing violence",
+    "summary": "Opinion: Recently, the Election Commission (EC) unveiled the schedule for the first phase of Union Parishad (UP) elections, with polling set for January 21, 2027."
+   },
+   "bn": {
+    "headline": "স্থানীয় নির্বাচন ফেরানোর সঙ্গে সহিংসতা প্রতিরোধও জরুরি",
+    "summary": "মতামত: নির্বাচন কমিশন সম্প্রতি ইউনিয়ন পরিষদ নির্বাচনের প্রথম ধাপের তফসিল ঘোষণা করেছে, ভোট হবে ২১ জানুয়ারি ২০২৭। স্থানীয় নির্বাচন ফেরানোর পাশাপাশি সহিংসতা প্রতিরোধেও সমান জোর দিতে হবে।"
+   },
+   "numerals": {
+    "headline_en": [],
+    "headline_bn": [],
+    "summary_en": [
+     "21",
+     "2027"
+    ],
+    "summary_bn": [
+     "21",
+     "2027"
+    ]
+   },
+   "entities": [
+    {
+     "text": "Election Commission",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "EC",
+     "kind": "acronym",
+     "in_bn_latin": false
+    },
+    {
+     "text": "Union Parishad",
+     "kind": "proper",
+     "in_bn_latin": false
+    },
+    {
+     "text": "UP",
+     "kind": "acronym",
+     "in_bn_latin": false
+    }
+   ],
+   "bn_facts": [
+    {
+     "quote": "মতামত: নির্বাচন কমিশন সম্প্রতি ইউনিয়ন পরিষদ নির্বাচনের প্রথম ধাপের তফসিল ঘোষণা করেছে, ভোট হবে ২১ জানুয়ারি ২০২৭। স্থানীয় নির্বাচন ফেরানোর পাশাপাশি সহিংসতা প্রতিরোধেও সমান জোর দিতে হবে।",
+     "value": "21",
+     "unit": "",
+     "status": "happened"
+    }
+   ],
+   "bn_sense": {
+    "severe": 0,
+    "advisory": 0
+   }
+  }
+ ]
+}

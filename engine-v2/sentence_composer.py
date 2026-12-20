@@ -1518,10 +1518,18 @@ def _bn_label_after_number(quote, value):
             w = words[1].strip(",;:।")
         else:
             return ""
-    for suf in ("গুলোর", "গুলো", "দের", "ের", "ে", "য়", "টি", "টা"):
-        if w.endswith(suf) and len(w) > len(suf):
-            w = w[:len(w) - len(suf)]
-            break
+    # A known label noun is never suffix-stripped: 'ইটভাটা' (brick
+    # kiln) ends in টা but is not 'ইটভা' + counter, and
+    # 'বিশ্ববিদ্যালয়' ends in য় but is the noun itself. The label
+    # map is defined later in the module; resolved at call time.
+    if _norm_bn_text(w) not in _BN_LABEL_EN_NORM:
+        for suf in ("গুলোর", "গুলো", "দের", "ের", "ে", "য়",
+                    "টি", "টা"):
+            if _norm_bn_text(w).endswith(_norm_bn_text(suf)) \
+                    and len(w) > len(suf):
+                w = _norm_bn_text(w)[:len(_norm_bn_text(w))
+                                      - len(_norm_bn_text(suf))]
+                break
     if not w or not re.search(r"[\u0980-\u09ff]", w):
         return ""
     return w
@@ -4401,7 +4409,11 @@ def _count_frame(fact, headline=""):
         if is_complete_sentence_en(_eq):
             en = _eq
         else:
-            en = f"There are {value} {noun_phrase_en}."
+            # Verb/noun agree with the value ('There is 1 seat.',
+            # 'There are 9 districts.'); an already-plural source
+            # phrase ('35,000 secondary education teachers') is
+            # unchanged. Helper defined with the BN label map.
+            en = _there_count_sentence(value, noun_phrase_en)
     if not bn:
         # A bare count is not a sentence in Bengali either ('১৯৩টি দেশ
         # রয়েছে।' says nothing about the HDI slip). Prefer the
@@ -5258,6 +5270,40 @@ _BN_LABEL_EN = {
     "নেতা": "leader", "দলীয়": "party", "প্রার্থী": "candidate",
     "রূপপুর": "Rooppur", "পারমাণবিক": "nuclear",
     "কেন্দ্র": "plant", "চুল্লি": "reactor",
+    # 2026-12-20 (P2 slice A): unambiguous news nouns from the
+    # dropped-headline logs (pool174u convert.log) and common
+    # governing subjects the direction/range frames need.
+    "ইটভাটা": "brick kilns", "নিয়োগ": "appointment",
+    "অবস্থান": "sit-in", "শৈত্যপ্রবাহ": "cold wave",
+    "তাপমাত্রা": "temperature", "ইউনিয়ন পরিষদ": "union parishad",
+    "ইউনিয়ন": "union", "নির্দেশনা": "directive",
+    "মৃত্যুদণ্ড": "death sentence", "ন্যায়বিচার": "justice",
+    "প্রধান বিচারপতি": "chief justice", "বিচারক": "judge",
+    "প্রবাসী": "expatriates", "সীমান্ত": "border",
+    "ড্রোন": "drone", "পদক": "medal", "চাকরি": "job",
+    "আবেদন": "application", "বেতন": "salary",
+    "গেজেট": "gazette", "সংকট": "crisis", "জ্বালানি": "fuel",
+    "আলোচনা": "discussion", "সাক্ষাৎ": "meeting",
+    "কমিটি": "committee", "পরিষদ": "council",
+    "প্রশাসক": "administrator", "পর্ষদ": "board",
+    "কার্ড": "card", "নিরাপত্তা": "security",
+    "দূতাবাস": "embassy", "মন্ত্রণালয়": "ministry",
+    "রাষ্ট্রদূত": "ambassador", "শিক্ষক": "teacher",
+    "ছাত্র": "student", "প্রতিষ্ঠান": "institution",
+    "জনসংখ্যা": "population", "মাত্রা": "magnitude",
+    "শেয়ারবাজার": "stock market", "সুদের হার": "interest rate",
+    "মুক্তবাণিজ্য": "free trade", "ওষুধ": "medicine",
+    "নোটিশ": "notice", "আইনমন্ত্রী": "law minister",
+    "শিক্ষামন্ত্রী": "education minister",
+    "পররাষ্ট্রমন্ত্রী": "foreign minister",
+    "অর্থমন্ত্রী": "finance minister", "স্পিকার": "speaker",
+    "চেয়ারম্যান": "chairman", "পরিচালক": "director",
+    "প্রকৌশলী": "engineer", "কর্মী": "worker",
+    "ভোটার": "voter", "সদস্য": "member", "নাগরিক": "citizen",
+    "শিক্ষা": "education", "কৃষি": "agriculture",
+    "অভিযান": "operation", "পণ্য": "goods",
+    "কর্মসূচি": "programme", "দাবি": "demand",
+    "প্রশাসন": "administration",
 }
 
 # Bengali actor name -> English (for the 'won' frame).
@@ -5283,9 +5329,237 @@ def _norm_bn_text(text):
     return t
 
 
+# Normalised-key label map: article spelling (য় as one char) and
+# the map's typed spelling (য + nukta) must meet ('বিশ্ববিদ্যালয়'
+# looked up normalised missed the unnormalised key and abstained).
+_BN_LABEL_EN_NORM = {_norm_bn_text(k): v
+                     for k, v in _BN_LABEL_EN.items()}
+
+
 def bn_label_to_en(label_bn):
     """A Bengali fact label in English ('আসন' -> 'seats'), or ''."""
-    return _BN_LABEL_EN.get((label_bn or "").strip(), "")
+    return _BN_LABEL_EN_NORM.get(
+        _norm_bn_text((label_bn or "").strip()), "")
+
+
+# --- P2 slice A (2026-12-20): English-from-Bengali agreement and
+# governing-subject helpers. Reproduced defects: 'There are 9
+# district', 'There are 1 seats', 'The Farmers is currently around
+# 6 to 7', 'Bangladesh falls 75', 'Water rises 54%' (oil rose).
+_EN_UNCOUNTABLE = frozenset((
+    "people", "police", "news", "information", "water", "oil",
+    "gold", "rice", "paddy", "power", "gas", "trade", "production",
+    "construction", "rain", "inflation", "growth", "percent",
+    "custody", "justice", "security", "education", "agriculture",
+    # Participles as count nouns: '9 injured', never 'injureds'.
+    "injured", "killed", "arrested", "dead", "missing",
+    "fuel", "medicine", "goods", "population", "temperature",
+    "magnitude", "administration", "expenditure", "revenue",
+    "interest"))
+_EN_IRREGULAR_SINGULAR = {
+    "people": "person", "women": "woman", "children": "child",
+    "men": "man", "feet": "foot", "teeth": "tooth",
+}
+_EN_ALREADY_PLURAL = frozenset((
+    "people", "women", "children", "men", "police"))
+
+
+def _pluralize_en_label(label):
+    """Plural form of an English label's last word: district ->
+    districts, university -> universities, business -> businesses;
+    already-plural (seats, farmers), irregular (people, women,
+    children, police) and uncountable labels are unchanged."""
+    words = str(label or "").split()
+    if not words:
+        return label
+    last = words[-1]
+    low = last.lower()
+    if low in _EN_ALREADY_PLURAL or low in _EN_UNCOUNTABLE:
+        return label
+    if re.search(r"(ss|x|z|ch|sh)$", low):
+        plural = last + "es"
+    elif re.search(r"[^aeiou]y$", low):
+        plural = last[:-1] + "ies"
+    elif low.endswith("s") and not low.endswith(("us", "is")):
+        return label  # already plural: seats, exports, days
+    else:
+        plural = last + "s"
+    return " ".join(words[:-1] + [plural])
+
+
+def _singularize_en_label(label):
+    """Singular form of an English label's last word: seats ->
+    seat, universities -> university, women -> woman; uncountable
+    and collective labels (police, news) are unchanged."""
+    words = str(label or "").split()
+    if not words:
+        return label
+    last = words[-1]
+    low = last.lower()
+    if low in _EN_IRREGULAR_SINGULAR:
+        sing = _EN_IRREGULAR_SINGULAR[low]
+        if last[:1].isupper():
+            sing = sing[:1].upper() + sing[1:]
+    elif low in _EN_UNCOUNTABLE or low in ("police",):
+        return label
+    elif re.search(r"[^aeiou]ies$", low):
+        sing = last[:-3] + "y"
+    elif re.search(r"(sses|xes|zes|ches|shes)$", low):
+        sing = last[:-2]
+    elif low.endswith("s") and not low.endswith(("ss", "us", "is")):
+        sing = last[:-1]
+    else:
+        return label
+    return " ".join(words[:-1] + [sing])
+
+
+def _is_one_value(val):
+    try:
+        return float(str(val).replace(",", "")) == 1.0
+    except (TypeError, ValueError):
+        return False
+
+
+def _there_count_sentence(val, label_en):
+    """'There is 1 seat.' / 'There are 9 districts.' — verb and
+    noun agree with the value, numerals verbatim."""
+    if _is_one_value(val):
+        return f"There is {val} {_singularize_en_label(label_en)}."
+    return f"There are {val} {_pluralize_en_label(label_en)}."
+
+
+def _en_label_is_plural(label_en):
+    last = str(label_en or "").split()[-1].lower() \
+        if str(label_en or "").split() else ""
+    if last in _EN_ALREADY_PLURAL:
+        return True
+    if last in _EN_UNCOUNTABLE:
+        return False
+    return last.endswith("s") and not last.endswith(("ss", "us", "is"))
+
+
+# Labels that can never be the subject of a direction verb
+# (falls/rises/exceeds): generic counters, units, time, places and
+# proper nouns, adjectives, institutional actors, and nouns whose
+# movement is not what the value measures (earthquake, district).
+_DIRECTION_SKIP_EN = frozenset((
+    "number", "amount", "rate", "percent", "months", "years",
+    "days", "weeks", "hours", "minutes", "tonnes", "crore",
+    "lakh", "thousand", "million", "billion", "taka", "dollars",
+    "people", "acres", "hectares", "kilometres", "metres",
+    "megawatts", "first", "second", "new", "big", "small",
+    "national", "nuclear", "Bangladesh", "India", "China",
+    "Dhaka", "Chattogram", "Iran", "Europe", "Rooppur", "Jamaat",
+    "district", "upazila", "village", "city", "earthquake",
+    "wife", "husband", "police", "custody", "plant", "reactor",
+    "government", "parliament", "court", "bank", "injured",
+    "killed", "arrested", "minister", "prime minister",
+    "president", "leader", "candidate", "law minister",
+    "education minister", "foreign minister", "finance minister",
+    "speaker", "chairman", "administrator", "ambassador",
+    "chief justice", "commerce secretary", "unit", "wafer",
+    "waffle-wafer", "trophy", "victory", "cold wave"))
+# Countable aggregate subjects pluralise under a % change
+# ('মৃত্যু বেড়েছে ২৫ শতাংশ' -> 'Deaths rise 25%', never 'Death
+# rises'); mass/measure subjects keep their label form.
+_DIRECTION_PLURALIZE_EN = frozenset((
+    "death", "accident", "case", "marriage", "flood", "storm",
+    "fire", "teacher", "student", "worker", "member", "voter",
+    "citizen", "judge", "engineer", "director", "appointment",
+    "directive", "medal", "job", "application", "drone", "card",
+    "committee", "council", "board", "embassy", "ministry",
+    "border", "union", "institution", "hospital", "university",
+    "school", "college", "conference", "meeting", "election",
+    "project", "agreement", "announcement", "decision", "plan",
+    "target", "sit-in", "death sentence", "operation",
+    "programme", "demand", "discussion", "notice", "gazette",
+    "crisis", "salary", "budget", "loan", "deficit", "surplus"))
+# A modifier-head noun ('তেলের দাম' oil price, 'রপ্তানি আয়' export
+# earnings, 'মূল্যস্ফীতির হার' inflation rate): the thing that moved
+# is the adjacent modifier, not the bare head.
+_DIRECTION_HEAD_EN = frozenset((
+    "price", "earnings", "cost", "rate", "amount", "number",
+    "share", "magnitude"))
+# Rate/percent-like measurables: the only subjects a range frame
+# ('currently around 7 to 8%') may state.
+_MEASURABLE_EN = frozenset((
+    "growth", "inflation", "tax-GDP ratio", "rate", "share",
+    "interest rate", "price", "cost", "reserves"))
+
+_BN_NOUN_SUFFIXES = tuple(_norm_bn_text(s) for s in (
+    "গুলোর", "গুলো", "দের", "েরা", "ের", "রা", "তে", "কে",
+    "য়", "ে", "টি", "টা", "খানা", "জন", "র", "ও"))
+
+
+def _bn_noun_occurrences(text, lab_map):
+    """Known-noun occurrences in normalised Bengali text with word
+    boundaries: 'হার' inside 'ব্যবহার' and 'তেল' inside 'হোটেল'
+    are not occurrences; inflected forms ('রপ্তানিতে', 'তেলের',
+    'জেলায়', 'কৃষকেরা') are, with the suffix recorded. Returns
+    (start, noun_end, full_end, bn, en, suffix) tuples."""
+    out = []
+    for bn_word, en_word in lab_map.items():
+        if len(bn_word) < 2:
+            continue
+        start = 0
+        while True:
+            i = text.find(bn_word, start)
+            if i < 0:
+                break
+            start = i + 1
+            if i > 0 and re.match(r"[\u0980-\u09ff]", text[i - 1]):
+                continue  # glued to a preceding Bengali letter
+            end = i + len(bn_word)
+            rest, suffix = text[end:], ""
+            for _ in range(3):
+                hit = next((s for s in _BN_NOUN_SUFFIXES
+                            if rest.startswith(s)), "")
+                if not hit:
+                    break
+                suffix += hit
+                rest = rest[len(hit):]
+            if rest and re.match(r"[\u0980-\u09ff]", rest):
+                continue  # a longer different word, not this noun
+            out.append((i, end, len(text) - len(rest),
+                        bn_word, en_word, suffix))
+    return out
+
+
+def _governing_label_en(text, verb_start, lab_map):
+    """The English subject governing a direction verb at
+    verb_start in normalised Bengali text, or ''. The subject is
+    the nearest known noun before the verb in the same clause —
+    never the longest noun anywhere in the quote/headline, which
+    picked 'Bangladesh'/'Number'/'District'/'Water' for values
+    those nouns did not govern. Generic/place/unit labels abstain;
+    a modifier-head ('তেলের দাম') resolves to its modifier."""
+    occ = [o for o in _bn_noun_occurrences(text[:verb_start], lab_map)
+           if o[4] not in _DIRECTION_SKIP_EN
+           and not re.search(r"[।;]", text[o[2]:verb_start])]
+    if not occ:
+        return ""
+    # Nearest to the verb wins; ties go to the longer Bengali noun
+    # ('সুদের হার' interest rate over 'হার' rate at the same end).
+    occ.sort(key=lambda o: (o[1], len(o[3])))
+    nearest = occ[-1]
+    if nearest[4] in _DIRECTION_HEAD_EN:
+        prev = [o for o in occ[:-1]
+                if o[2] <= nearest[0]
+                and not text[o[2]:nearest[0]].strip()
+                and o[5] not in (_norm_bn_text("ে"),
+                                 _norm_bn_text("য়"),
+                                 _norm_bn_text("তে"))]
+        if prev:
+            return prev[-1][4]
+        if nearest[4] in ("rate", "amount", "number"):
+            return ""  # a bare generic head governs nothing
+    return nearest[4]
+
+
+def _direction_subject_en(label_en):
+    if label_en in _DIRECTION_PLURALIZE_EN:
+        return _pluralize_en_label(label_en)
+    return label_en
 
 
 def translate_headline_bn_to_en(headline):
@@ -5337,6 +5611,20 @@ _BN_DIRECTION_EN = [
 ]
 
 
+def _bn_direction_verb(text):
+    """(english verb, start index) of the first direction verb in
+    normalised Bengali text, or ('', -1). First in the text, not
+    first in the stem table: a quote carrying both কমেছে and
+    বেড়েছে is governed by the verb in the value's own clause."""
+    best, best_at = "", -1
+    for stems, en_verb in _BN_DIRECTION_EN:
+        for s in stems:
+            i = text.find(_norm_bn_text(s))
+            if i >= 0 and (best_at < 0 or i < best_at):
+                best, best_at = en_verb, i
+    return best, best_at
+
+
 def compose_headline_en_from_bn(facts, headline_bn=""):
     """An honest English headline for a Bengali-source story whose
     headline the exact-clause lexicon does not cover (2026-12-19
@@ -5346,35 +5634,46 @@ def compose_headline_en_from_bn(facts, headline_bn=""):
     fact's value. Returns '' when no fact yields a label — the
     caller then drops the story loudly, never invents a headline.
     The Bengali side of such a story is unaffected: it already has
-    its real Bengali headline and summary."""
+    its real Bengali headline and summary.
+
+    P2 slice A (2026-12-20): a direction headline now requires
+    (a) a governing subject — the nearest known noun before the
+    direction verb in the same clause, never the longest noun
+    anywhere ('Bangladesh falls 75', 'Number rises 200',
+    'Earthquake rises 8', 'Water rises 54%' for oil), generic
+    number/amount/bare-rate and place nouns abstain — and (b) a %
+    (শতাংশ/% after the value) or an explicit unit after the
+    value; a bare number after a direction verb abstains
+    ('Inflation falls 5', 'Preparations rise 130')."""
     _lab_map = {_norm_bn_text(k): v for k, v in _BN_LABEL_EN.items()}
     _skip_labels = ("months", "years", "days", "weeks", "hours",
                     "minutes", "percent", "tonnes", "crore", "lakh",
                     "thousand", "million", "billion", "taka",
                     "dollars", "people", "first", "second", "new",
-                    "big", "small", "national")
+                    "big", "small", "national", "number", "amount",
+                    "rate")
+    _unit_bn = {"টন": "tonnes", "কোটি": "crore",
+                "লাখ": "lakh", "হাজার": "thousand",
+                "শতাংশ": "%", "মেগাওয়াট": "MW",
+                "কিলোমিটার": "km", "একর": "acres",
+                "বিলিয়ন": "billion", "মিলিয়ন": "million",
+                "ডলার": "dollars", "টাকা": "taka"}
     # Headline parse first: the Bengali headline itself often
     # carries direction verb + number + শতাংশ while fact extraction
     # kept only the time value ('১০ মাসে পোশাক রপ্তানি কমেছে ৯.২৫
     # শতাংশ' — facts held 10, the news is 9.25%).
     _hl = _norm_bn_text(_clean(headline_bn or ""))
     if _hl:
-        _verb = ""
-        for stems, en_verb in _BN_DIRECTION_EN:
-            if any(_norm_bn_text(s) in _hl for s in stems):
-                _verb = en_verb
-                break
+        _verb, _verb_at = _bn_direction_verb(_hl)
         _m = re.search(r"([০-৯]+(?:\.[০-৯]+)?)\s*শতাংশ", _hl)
-        if _verb and _m:
-            _best, _label = "", ""
-            for bn_word, en_word in _lab_map.items():
-                if len(bn_word) >= 3 and bn_word in _hl and \
-                        en_word not in _skip_labels and \
-                        len(bn_word) > len(_best):
-                    _best, _label = bn_word, en_word
+        if _verb and _m and not re.search(
+                r"[।;]", _hl[min(_verb_at, _m.start()):
+                              max(_verb_at, _m.start())]):
+            _label = _governing_label_en(_hl, _verb_at, _lab_map)
             if _label:
+                _label = _direction_subject_en(_label)
                 _val = to_latin_digits(_m.group(1))
-                if _label.endswith("s") and _verb.endswith("s"):
+                if _en_label_is_plural(_label) and _verb.endswith("s"):
                     _verb = _verb[:-1]
                 return (f"{_label[:1].upper() + _label[1:]} "
                         f"{_verb} {_val}%")
@@ -5409,18 +5708,48 @@ def compose_headline_en_from_bn(facts, headline_bn=""):
             continue
         if _is_age_fact(quote, value):
             continue
-        _q = _norm_bn_text(quote + " " + (headline_bn or ""))
-        verb = ""
-        for stems, en_verb in _BN_DIRECTION_EN:
-            if any(_norm_bn_text(s) in _q for s in stems):
-                verb = en_verb
-                break
-        # Label: noun after the number first. A unit word there
-        # ('১৭.৯৫ শতাংশ') is not the subject — fall through to a
-        # known noun search, but only for direction-verb facts;
-        # a level headline needs its label adjacent to the value
+        # The direction verb must be in the fact's own quote: a
+        # verb borrowed from the headline governed a different
+        # value ('Water rises 54%' when the summary said oil).
+        _q = _norm_bn_text(quote)
+        verb, verb_at = _bn_direction_verb(_q)
+        currency = detect_currency(quote, value)
+        val_en = en_value(value, unit, currency)
+        if not val_en:
+            continue
+        if verb:
+            _vidx = _q.find(_vbn)
+            if _vidx < 0 or re.search(
+                    r"[।;]", _q[min(verb_at, _vidx):
+                                max(verb_at, _vidx)]):
+                continue
+            label_en = _governing_label_en(_q, verb_at, _lab_map)
+            if not label_en:
+                continue
+            # % or an explicit unit must follow the value (or be
+            # the fact's unit): a bare number abstains.
+            _after = _q[_vidx + len(_vbn):]
+            _um = re.match(r"\s*(" + "|".join(
+                _norm_bn_text(u) for u in _unit_bn) + r"|%)", _after)
+            if not _um and not unit and not currency:
+                continue
+            if _um and not unit:
+                _u = "%" if _um.group(1) == "%" else _unit_bn[
+                    next(k for k in _unit_bn
+                         if _norm_bn_text(k) == _um.group(1))]
+                if _u == "%":
+                    if "%" not in val_en and "percent" not in val_en:
+                        val_en += "%"
+                elif _u not in val_en:
+                    val_en += " " + _u
+            label_en = _direction_subject_en(label_en)
+            if _en_label_is_plural(label_en) and verb.endswith("s"):
+                verb = verb[:-1]
+            cap = label_en[:1].upper() + label_en[1:]
+            return f"{cap} {verb} {val_en}"
+        # Level headline: label adjacent after the number only
         # ('Sanctions at 200' / 'Preparations at 300' were junk
-        # from searching the whole headline).
+        # from searching the whole headline), with a unit.
         label_en = ""
         bn_lab = _bn_label_after_number(quote, value)
         if bn_lab:
@@ -5432,28 +5761,12 @@ def compose_headline_en_from_bn(facts, headline_bn=""):
                         break
             if _cand and _cand not in _skip_labels:
                 label_en = _cand
-        if not label_en and verb:
-            _best = ""
-            for bn_word, en_word in _lab_map.items():
-                if len(bn_word) >= 3 and bn_word in _q and \
-                        en_word not in _skip_labels and \
-                        len(bn_word) > len(_best):
-                    _best, label_en = bn_word, en_word
         if not label_en:
             continue
-        currency = detect_currency(quote, value)
-        val_en = en_value(value, unit, currency)
-        if not val_en:
-            continue
-        # A bare level with no unit and no verb is not a headline
-        # ('Gold at 65' says nothing; 'Gold imports at 65 tonnes'
-        # needs the unit the fact did not carry). A Bengali unit
-        # word right after the number in the quote counts.
-        if not verb and not unit and not currency:
-            _unit_bn = {"টন": "tonnes", "কোটি": "crore",
-                        "লাখ": "lakh", "হাজার": "thousand",
-                        "শতাংশ": "%", "মেগাওয়াট": "MW",
-                        "কিলোমিটার": "km", "একর": "acres"}
+        # A bare level with no unit is not a headline ('Gold at
+        # 65' says nothing). A Bengali unit word right after the
+        # number in the quote counts.
+        if not unit and not currency:
             _m = re.search(re.escape(_vbn) + r"\s*(" +
                            "|".join(_unit_bn) + r")", quote)
             if not _m:
@@ -5462,10 +5775,6 @@ def compose_headline_en_from_bn(facts, headline_bn=""):
             val_en = val_en + ("" if _u == "%" else " ") + _u \
                 if _u != "%" else val_en + "%"
         cap = label_en[:1].upper() + label_en[1:]
-        if verb:
-            if label_en.endswith("s") and verb.endswith("s"):
-                verb = verb[:-1]
-            return f"{cap} {verb} {val_en}"
         return f"{cap} at {val_en}"
     return ""
 
@@ -5535,18 +5844,42 @@ def compose_sentence_en_from_bn(fact, headline_bn=""):
                 _best, label_bn, label_en = _i, _lb, _le
     val = to_latin_digits(value.replace(",", ""))
     pct = unit.strip() in ("%", "percent") or "শতাংশ" in quote
+    # The % must belong to THIS value (শতাংশ/% right after it, or
+    # the fact's unit) — a শতাংশ elsewhere in the quote does not
+    # make this number a percent.
+    pct_adjacent = unit.strip() in ("%", "percent") or bool(
+        re.match(r"\s*(" + _norm_bn_text("শতাংশ") + r"|%)", after))
+    # A locative label after the number ('৯ জেলায়' = in 9
+    # districts, '৫৩৯ হাসপাতালে' = in 539 hospitals) states where,
+    # not that they exist — bare-count frames must not fire.
+    _lab_norm = _norm_bn_text(label_bn or "")
+    _lab_at = after.find(_lab_norm) if _lab_norm else -1
+    _label_locative = _lab_at >= 0 and bool(re.match(
+        _norm_bn_text(r"(য়|ে|তে)(\s|,|।|;|$)"),
+        after[_lab_at + len(_lab_norm):]))
     # A range ('৭ থেকে ৮ শতাংশ') — the range itself is the fact:
     # 'The tax-GDP ratio is currently around 7 to 8%.' The single
-    # value is one end and must never be composed alone.
+    # value is one end and must never be composed alone. P2 slice
+    # A: only a rate/percent-like measurable with % context may
+    # state a range; any other label ('The District/Farmers/
+    # Death/Days is currently around ...') abstains outright.
     _rm = re.match(r"\s*" + _norm_bn_text("থেকে") +
-                   r"\s*([০-৯,]+)", after)
+                   r"\s*([০-৯]+(?:\.[০-৯]+)?)", after)
     if _rm:
-        if not label_en:
+        _after_hi = after[_rm.end():]
+        _pct_ctx = unit.strip() in ("%", "percent") or bool(
+            re.match(r"\s*(" + _norm_bn_text("শতাংশ") + r"|%)",
+                     _after_hi))
+        _label_governs = bool(label_bn) and (
+            _norm_bn_text(label_bn) in quote[:idx]
+            or _norm_bn_text(label_bn) in _after_hi[:40])
+        if label_en not in _MEASURABLE_EN or not _pct_ctx \
+                or not _label_governs:
             return ""
-        _hi = to_latin_digits(_rm.group(1).replace(",", ""))
+        _hi = to_latin_digits(_rm.group(1))
         _cap = label_en[:1].upper() + label_en[1:]
-        _unit = "%" if pct else ""
-        return f"The {_cap} is currently around {val} to {_hi}{_unit}."
+        _be = "are" if _en_label_is_plural(label_en) else "is"
+        return f"The {_cap} {_be} currently around {val} to {_hi}%."
     if not label_en:
         return ""
     # Forecast % (BIDS: growth / inflation 'may be').
@@ -5569,7 +5902,9 @@ def compose_sentence_en_from_bn(fact, headline_bn=""):
             if 0 <= _i < m.start() and _i > _best:
                 _best, actor = _i, en_a
         if actor and label_en in ("seats", "wards"):
-            return f"{actor} won {val} {label_en}."
+            _lab = _singularize_en_label(label_en) \
+                if _is_one_value(val) else label_en
+            return f"{actor} won {val} {_lab}."
     # Votes cast: '<value> শতাংশের বেশি ভোট পড়েছে'.
     if _norm_bn_text("ভোট পড়েছে") in quote and pct:
         more = "More than " if _norm_bn_text("বেশি") in quote else ""
@@ -5577,7 +5912,9 @@ def compose_sentence_en_from_bn(fact, headline_bn=""):
     # Held: 'ভোট হয়েছিল ... <value> <label>' / 'নির্বাচন অনুষ্ঠিত'.
     if (_norm_bn_text("ভোট হয়েছিল") in quote or _norm_bn_text("নির্বাচন অনুষ্ঠিত") in quote) and \
             label_en in ("seats", "wards", "municipalities", "regions"):
-        return f"Voting was held in {val} {label_en}."
+        _lab = _singularize_en_label(label_en) \
+            if _is_one_value(val) else label_en
+        return f"Voting was held in {val} {_lab}."
     # Level % (happened).
     if status == "happened" and pct and label_bn in ("প্রবৃদ্ধি",
                                                      "মূল্যস্ফীতি"):
@@ -5585,36 +5922,68 @@ def compose_sentence_en_from_bn(fact, headline_bn=""):
                     quote) else "")
         cap = label_en[:1].upper() + label_en[1:]
         return f"{cap} was {around}{val}%."
-    # Bare count of things.
+    # Bare count of things (never a % value: 'আসন কমেছে ৫ শতাংশ'
+    # is a change, not 'There are 5 seats.').
     if label_en in ("seats", "wards", "municipalities", "regions",
-                    "hill councils"):
-        return f"There are {val} {label_en}."
-    # Direction % (2026-12-19 story-count repair): the quote
-    # carries কমেছে/বেড়েছে and a % value — 'Exports fell 9.25%.'
-    # A time/unit label is never the subject ('Months fell 10%').
-    if label_en in ("months", "years", "days", "weeks", "hours",
-                    "minutes", "percent", "tonnes", "crore",
-                    "lakh", "thousand", "million", "billion",
-                    "taka", "dollars", "people", "acres",
-                    "hectares", "kilometres", "metres",
-                    "megawatts"):
+                    "hill councils") and not pct_adjacent \
+            and not _label_locative:
+        return _there_count_sentence(val, label_en)
+    # Direction % (2026-12-19 story-count repair; P2 slice A
+    # governing-subject root-fix): the quote carries কমেছে/বেড়েছে
+    # and this value is its % — 'Exports fell 9.25%.' The subject
+    # is the noun governing the verb (nearest known noun before
+    # it, same clause), never the nearest noun before the value
+    # anywhere in the quote ('Market fell 10%' when exports fell,
+    # 'Water rose 54%' when oil did). A bare number after a
+    # direction verb, a generic number/amount/bare-rate subject,
+    # and a place/unit/time subject all abstain.
+    _verb, _verb_at = _bn_direction_verb(quote)
+    _verb_governs = _verb and not re.search(
+        r"[।;]", quote[min(_verb_at, idx):max(_verb_at, idx)])
+    if _verb_governs and _verb in ("falls", "rises"):
+        if not pct_adjacent:
+            return ""
+        _lab_map = {_norm_bn_text(k): v
+                    for k, v in _BN_LABEL_EN.items()}
+        _subject = _governing_label_en(quote, _verb_at, _lab_map)
+        if not _subject:
+            return ""
+        _subject = _direction_subject_en(_subject)
+        _cap = _subject[:1].upper() + _subject[1:]
+        _past = "fell" if _verb == "falls" else "rose"
+        return f"{_cap} {_past} {val}%."
+    if pct_adjacent:
+        # Level %: only a measurable subject that actually sits
+        # with the value ('The tax-GDP ratio was 7%.'); any other
+        # label was a subject/value mismatch ('Dhaka was 95%').
+        if status == "happened" and label_en in _MEASURABLE_EN \
+                and label_bn and (
+                    _norm_bn_text(label_bn) in quote[:idx]
+                    or _norm_bn_text(label_bn) in after[:40]):
+            _cap = label_en[:1].upper() + label_en[1:]
+            return f"{_cap} was {val}%."
         return ""
-    if pct:
-        cap = label_en[:1].upper() + label_en[1:]
-        if _norm_bn_text("কমেছে") in quote or \
-                _norm_bn_text("কমল") in quote:
-            return f"{cap} fell {val}%."
-        if _norm_bn_text("বেড়েছে") in quote or \
-                _norm_bn_text("বাড়ল") in quote:
-            return f"{cap} rose {val}%."
-        if status == "happened":
-            return f"{cap} was {val}%."
     # Bare count with the noun right after the number
     # ('৬৫ টন সোনা' label সোনা is not adjacent; '২০০টি প্রতিষ্ঠান'
-    # label প্রতিষ্ঠান is) — never an age or a date.
+    # label প্রতিষ্ঠান is) — never an age, a date, a unit/time/
+    # generic/place label, or an uncountable ('There are 5
+    # water'). Verb and noun agree with the value: 'There are 9
+    # districts.', 'There is 1 seat.'
+    _bare_skip = ("months", "years", "days", "weeks", "hours",
+                  "minutes", "percent", "tonnes", "crore", "lakh",
+                  "thousand", "million", "billion", "taka",
+                  "dollars", "acres", "hectares", "kilometres",
+                  "metres", "megawatts", "number", "amount",
+                  "rate", "first", "second", "new", "big",
+                  "small", "national", "nuclear", "Bangladesh",
+                  "India", "China", "Dhaka", "Chattogram", "Iran",
+                  "Europe", "Rooppur", "Jamaat", "unit")
     if val.isdigit() and not _is_age_fact(quote, value) and \
+            not _label_locative and \
+            label_en not in _bare_skip and \
+            label_en not in (_EN_UNCOUNTABLE - {"people"}) and \
             label_bn and _norm_bn_text(label_bn) in after[:24]:
-        return f"There are {val} {label_en}."
+        return _there_count_sentence(val, label_en)
     return ""
 
 

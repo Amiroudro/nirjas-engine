@@ -1,6 +1,9 @@
 # STATE
 
-Phase: P1 selection LIVE from 2026-12-21 (ADR-0004).
+Phase: P1 selection + P2 language LIVE from 2026-12-21 (ADR-0004/0005).
+P2 proof Dec19/20: yield 30/22, gate 18/18, bn_sense 0 severe;
+cross-day stale guard + EN composer fixes; rollback
+NIRJAS_P2_EN_STUB_GUARD=0 / NIRJAS_P2_CROSS_DAY_GUARD=0.
 Shadow-convert proof Dec19/20 pool300: yield 30/27, gate 18/18,
 bn_sense 0 severe, dup 0. Rollback NIRJAS_P1_SELECTION=0;
 standard/fallback tiers force incumbent. No human labeling.

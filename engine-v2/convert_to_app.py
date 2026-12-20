@@ -44,6 +44,7 @@ Usage:
 import argparse
 import copy
 import json
+import os
 import random
 import re
 import sys
@@ -777,6 +778,45 @@ def bn_summary_numbers_ok(en_summary, bn_summary):
     return missing
 
 
+_EN_STUB_PATTERNS = (
+    # NOTE: bare-count headlines ('There are 9 districts') are
+    # weak but grammatical and honest after P2 pluralization;
+    # rejecting them collapsed Dec19/20 proof yield 30/27 ->
+    # 13/11. Only misleading stubs are rejected below.
+    # Range template: 'The Farmers is currently around 6 to 7'.
+    re.compile(r"(?i)^the \w+(?: \w+)? (?:is|are) currently "
+               r"around [\d,.]+ to [\d,.]+%?$"),
+    # Direction with bare number, no %/unit: 'Number rises 200',
+    # 'Bangladesh falls 75', 'District rises 12'.
+    re.compile(r"(?i)^\w+(?: \w+)? (?:falls?|rises?|rose|fell|"
+               r"exceeds?|doubles?) \d[\d,.]*$"),
+    # Level template: 'District at 9', 'Gold at 65'.
+    re.compile(r"(?i)^\w+(?: \w+)? at \d[\d,.]*$"),
+    # Time/percent subject direction stub.
+    re.compile(r"(?i)^(months|years|days|weeks|percent|lakh|"
+               r"crore) (fell|rose|was|falls|rises)\b"),
+)
+
+
+def en_headline_is_stub(text):
+    """True when a composed English sentence is a template stub,
+    not a headline (P2 language, 2026-12-20). Such sentences may
+    still serve as summary facts; as headlines they mislead
+    ('Bangladesh falls 75' when the rate fell 75%). Rejecting the
+    stub drops the story to the replacement pool rather than
+    shipping it. Rollback: NIRJAS_P2_EN_STUB_GUARD=0."""
+    if os.environ.get("NIRJAS_P2_EN_STUB_GUARD", "1") == "0":
+        return False
+    h = (text or "").rstrip(".").strip()
+    if len(h.split()) < 4:
+        # Short direction-% headlines are real ('Exports fall
+        # 9.25%'); other <4-word fragments are not headlines.
+        return not re.match(
+            r"(?i)^\w+(?: \w+)? (?:falls?|rises?|rose|fell) "
+            r"\d[\d,.]*%$", h)
+    return any(p.match(h) for p in _EN_STUB_PATTERNS)
+
+
 def build_story_fields(item, article, day_iso, items_by_id):
     """EN + BN story fields for one v2 page item. Returns
     (en_story, bn_story, notes).
@@ -1122,14 +1162,10 @@ def build_story_fields(item, article, day_iso, items_by_id):
             # not a headline at all.
             for _fi, _s in en_sents:
                 _h = _s.rstrip(".").strip()
-                if len(_h.split()) < 4:
-                    continue
-                if re.match(r"(?i)there are \d[\d,.]* "
-                            r"(months|years|days|weeks|percent|"
-                            r"lakh|crore|acres|people)\b", _h):
-                    continue
-                if re.match(r"(?i)(months|years|days|percent|"
-                            r"lakh|crore) (fell|rose|was)\b", _h):
+                # P2: template stubs are not headlines ('There
+                # are 9 districts', 'Bangladesh falls 75', 'The
+                # Farmers is currently around 6 to 7').
+                if en_headline_is_stub(_h):
                     continue
                 en_headline = _h
                 notes.append("EN headline from lead composed "
@@ -1139,6 +1175,8 @@ def build_story_fields(item, article, day_iso, items_by_id):
         if not en_headline:
             en_headline = sc.compose_headline_en_from_bn(
                 facts, headline)
+            if en_headline and en_headline_is_stub(en_headline):
+                en_headline = ""
             if en_headline:
                 notes.append("EN headline composed from Bengali "
                              "lead fact (label+direction+value)")
@@ -2699,9 +2737,67 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
                     return _kept["id"]
         return None
 
+    # Cross-day repeat guard (P2, 2026-12-20): same event already
+    # published in a prior edition (lookback 3 days) with no new
+    # figures/development is dropped-and-replaced; meaningful
+    # updates pass. Prior stories from editions_dir (live default;
+    # scratch in proof). Fail-open: guard errors never block an
+    # edition. Rollback: NIRJAS_P2_CROSS_DAY_GUARD=0.
+    _prior_stories = []
+    if os.environ.get("NIRJAS_P2_CROSS_DAY_GUARD", "1") != "0":
+        try:
+            from cross_day_guard import load_prior_stories as _lps
+            _prior_stories = _lps(
+                Path(editions_dir) if editions_dir else EDITIONS_DIR,
+                before_date=day_iso, lookback_days=3)
+            log(f"cross-day guard: {len(_prior_stories)} prior "
+                f"stories loaded (lookback 3d)")
+        except Exception as _exc:  # noqa: BLE001
+            log(f"cross-day guard disabled (load error): {_exc}")
+            _prior_stories = []
+
+    def _is_stale_repeat(_cand):
+        if not _prior_stories:
+            return None
+        try:
+            from cross_day_guard import classify as _classify
+            _label, _ev = _classify(
+                _cand, _prior_stories, lookback_days=3,
+                candidate_date=day_iso)
+            if _label == "stale_repeat":
+                return _ev
+        except Exception:  # noqa: BLE001
+            return None
+        return None
+
     for item in news_items:
         ca = f"CA{len(stories_en) + 1:02d}"
         while True:
+            _stale_ev = _is_stale_repeat(item)
+            if _stale_ev:
+                report["notes"].append(
+                    f"{item['id']}: DROPPED at convert — cross-day "
+                    f"stale repeat of {_stale_ev.get('prior_id')} "
+                    f"({_stale_ev.get('prior_edition_date')}): "
+                    f"{_stale_ev.get('reason')}")
+                log(f"{item['id']}: dropped, cross-day stale repeat")
+                item = None
+                while _replacement:
+                    _cand = _replacement.pop(0)
+                    _curls = {s.get("url") for s in
+                              _cand.get("sources", []) or []}
+                    if _curls & _used_urls:
+                        continue
+                    if _is_duplicate(_cand) or \
+                            _is_stale_repeat(_cand):
+                        log(f"{_cand['id']}: replacement skipped "
+                            f"(duplicate/stale repeat)")
+                        continue
+                    item = _cand
+                    break
+                if item is None:
+                    break
+                continue
             _dup_of = _is_duplicate(item)
             if _dup_of:
                 report["notes"].append(
@@ -2778,6 +2874,10 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
                     if _curls & _used_urls:
                         log(f"{_cand['id']}: replacement skipped "
                             f"(source URL already on the page)")
+                        continue
+                    if _is_stale_repeat(_cand):
+                        log(f"{_cand['id']}: replacement skipped "
+                            f"(cross-day stale repeat)")
                         continue
                     item = _cand
                     break

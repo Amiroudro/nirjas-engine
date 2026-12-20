@@ -1,8 +1,8 @@
 # BACKLOG
 
-- P1 LIVE (ADR-0004, pool300). Next root fix: EN-from-BN
-  headline/summary composition coverage (page picks drop;
-  pool tail carries yield). Cross-day repeat guard. Primary
+- P2 language LIVE (ADR-0005). Watch Dec21: yield (Dec20 proof
+  22), bare-count headline thinness, duplicate bare-count
+  headlines. Next: vocab/question quality (Phase 5-6). Primary
   sources: 7 live routes unwired (filter chrome first).
   DB retention decision.
 - Bengali composer convert success ~20%: 30 stories reached via
