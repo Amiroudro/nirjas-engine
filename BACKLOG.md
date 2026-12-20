@@ -1,10 +1,9 @@
 # BACKLOG
 
-- P1 promotion: autonomous benchmark done (ADR-0003), P1 wins
-  independent signals; NEXT shadow-convert P1 top-30 through
-  Step4/5/6+convert+gate >=2 days, promote only if yield>=20,
-  gate 18/18, bn_sense 0 severe. Primary sources: 7 live routes
-  unwired (filter chrome first; primary rate 0 both selectors).
+- P1 LIVE (ADR-0004, pool300). Next root fix: EN-from-BN
+  headline/summary composition coverage (page picks drop;
+  pool tail carries yield). Cross-day repeat guard. Primary
+  sources: 7 live routes unwired (filter chrome first).
   DB retention decision.
 - Bengali composer convert success ~20%: 30 stories reached via
   pool scale + fallbacks; EN-source BN still template-grade,

@@ -323,7 +323,10 @@ def run_from_articles(date, articles, clusters, outdir, stats=None,
         if main_id not in members:
             main_id = pick_main([by_id[m] for m in members])["id"]
         news_clusters.append({"members": members, "main_id": main_id,
-                              "size": len(members)})
+                              "size": len(members),
+                              # P1 corroboration sizes (benchmark parity)
+                              "members_detail":
+                                  c.get("members_detail", [])})
     clusters = news_clusters
     mains = {c["main_id"] for c in clusters}
     stats["clusters"] = len(clusters)
@@ -445,6 +448,22 @@ def run_from_articles(date, articles, clusters, outdir, stats=None,
     maybe = [d for d in decisions if d["decision"] == "maybe"]
     print(f"[run] step3: keep={len(kept)} maybe={len(maybe)} "
           f"reject={dist.get('reject', 0)}")
+
+    # ---- P1 selection (ADR-0004; rollback NIRJAS_P1_SELECTION=0) ----
+    # P1 ranked pool replaces keep+maybe as the convert pool source.
+    # Step 4/5/6, page, questions, vocab, convert and gate below are
+    # unchanged. maybe=[] so incumbent maybe-promotion never mixes
+    # incumbent picks into the P1 replacement pool.
+    from p1_live import p1_enabled, p1_kept_decisions
+    stats["p1_selection"] = {"enabled": p1_enabled()}
+    if p1_enabled():
+        kept, _p1_stats = p1_kept_decisions(
+            articles, clusters, decisions, date)
+        maybe = []
+        stats["p1_selection"].update(_p1_stats)
+        print(f"[run] p1 selection: pool {len(kept)} "
+              f"(eligible {_p1_stats['eligible']}, "
+              f"tiers {_p1_stats['tier_counts']})")
 
     # ---- Step 4 (facts from the already-fetched bodies) ------------
     # Phase 3: kept mains already carry their Step 1b bodies — no

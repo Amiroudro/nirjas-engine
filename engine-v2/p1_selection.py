@@ -66,16 +66,27 @@ def select(articles, profile="bcs", target=DEFAULT_TARGET, nodes=None,
            weights=None, reference_date=None, cluster_map=None,
            cluster_sizes=None, node_cap=DEFAULT_NODE_CAP,
            topic_cap=TOPIC_CAP, mmr_lambda=MMR_LAMBDA,
-           quality_floor=QUALITY_FLOOR):
-    """Run shadow selection. Returns a JSON-serialisable dict.
+           quality_floor=QUALITY_FLOOR, pool_target=None,
+           exclude_ids=None):
+    """Run selection. Returns a JSON-serialisable dict.
 
     cluster_map: article_id -> cluster/event id (from clusters-*.json).
     cluster_sizes: cluster id -> distinct-source count for the
     corroboration feature (falls back to member count).
+    pool_target: ranked convert-pool continuation beyond the story
+    target (ADR-0004). Quota caps bind only the first `target`
+    picks; the tail is the convert replacement pool, exactly like
+    incumbent keep+maybe-promotion. `selected` then holds the whole
+    ranked pool, page picks first.
+    exclude_ids: article ids barred from the pool (convertibility
+    gate in p1_live); counted in excluded_count.
     """
     if not (MIN_TARGET <= target <= MAX_TARGET):
         raise ValueError("target %r outside allowed range %d-%d"
                          % (target, MIN_TARGET, MAX_TARGET))
+    if pool_target is not None and pool_target < target:
+        raise ValueError("pool_target %r below target %r"
+                         % (pool_target, target))
     if not (0.0 <= mmr_lambda <= 1.0):
         raise ValueError("mmr_lambda must be 0-1")
     weights = validate_weights(weights or DEFAULT_POSITIVE_WEIGHTS)
@@ -127,19 +138,28 @@ def select(articles, profile="bcs", target=DEFAULT_TARGET, nodes=None,
             hard_counts[reason] += 1
     tier_counts = Counter(c["tier"] for c in scored)
 
+    exclude = set(exclude_ids or ())
     pool = [c for c in scored
-            if not c["hard_rejects"] and c["score"] >= quality_floor]
+            if not c["hard_rejects"] and c["score"] >= quality_floor
+            and c["article_id"] not in exclude]
+    excluded_count = sum(
+        1 for c in scored
+        if not c["hard_rejects"] and c["score"] >= quality_floor
+        and c["article_id"] in exclude)
     pool.sort(key=lambda c: (-c["score"], c["article_id"]))
 
-    # quota + MMR greedy
+    # quota + MMR greedy (caps bind page picks only; pool tail is
+    # the convert replacement pool, ADR-0004)
+    limit = pool_target or target
     selected, deferred = [], []
     node_counts, topic_counts = Counter(), Counter()
     remaining = list(pool)
-    while remaining and len(selected) < target:
+    while remaining and len(selected) < limit:
         best, best_key = None, None
         for cand in remaining:
-            if node_counts[cand["node_id"]] >= node_cap or \
-                    topic_counts[cand["legacy_topic"]] >= topic_cap:
+            if len(selected) < target and (
+                    node_counts[cand["node_id"]] >= node_cap or
+                    topic_counts[cand["legacy_topic"]] >= topic_cap):
                 continue
             redundancy = max((_similarity(cand, s) for s in selected),
                              default=0.0)
@@ -174,6 +194,8 @@ def select(articles, profile="bcs", target=DEFAULT_TARGET, nodes=None,
         "mmr_lambda": mmr_lambda,
         "node_cap": node_cap,
         "topic_cap": topic_cap,
+        "pool_target": limit,
+        "excluded_count": excluded_count,
         "input_count": len(scored),
         "eligible_count": len(pool),
         "selected_count": len(selected),

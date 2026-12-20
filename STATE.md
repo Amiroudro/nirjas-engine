@@ -1,9 +1,9 @@
 # STATE
 
-Phase: P1 selection SHADOW-only; autonomous benchmark done
-2026-12-20 (ADR-0003): P1 beats incumbent on independent
-signals held-out (composite 0.52/0.53 vs 0.41/0.41), promotion
-gated on shadow-convert proof. No human labeling (principle 12).
+Phase: P1 selection LIVE from 2026-12-21 (ADR-0004).
+Shadow-convert proof Dec19/20 pool300: yield 30/27, gate 18/18,
+bn_sense 0 severe, dup 0. Rollback NIRJAS_P1_SELECTION=0;
+standard/fallback tiers force incumbent. No human labeling.
 P0 stabilise done, gate 18 checks.
 Last green: gate 18/18 on 2026-12-20 run data (25 stories);
 engine suites green except KNOWN_FAILURES.md item 1.
@@ -15,4 +15,5 @@ Yield: Dec 19 = 30 stories (rebuilt), Dec 20 = 25 stories/20 words.
 Open blockers: none for tomorrow's run. Watch: keep-pool crime-story
 mix (Bengali selection widening), first hashed-index app sync,
 archive Bengali phases Nov 1-6 / Nov 14-30 / Dec 1-7.
-Resume point: BACKLOG.md top item (P1 shadow-convert proof).
+Resume point: BACKLOG.md top item. Watch first live P1 edition
+2026-12-21: yield, EN template headlines, cross-day repeats.

@@ -200,6 +200,27 @@ class TestSelection(unittest.TestCase):
         self.assertEqual([c["article_id"] for c in a["selected"]],
                          [c["article_id"] for c in b["selected"]])
 
+    def test_pool_target_and_exclude(self):
+        # ADR-0004: ranked pool continuation beyond story target;
+        # excluded ids never enter, page prefix unchanged by tail.
+        base = select(self.pool(60), target=12,
+                      reference_date="2026-12-19")
+        pooled = select(self.pool(60), target=12, pool_target=30,
+                        reference_date="2026-12-19")
+        self.assertGreater(pooled["selected_count"], 12)
+        self.assertEqual(
+            [c["article_id"] for c in pooled["selected"][:12]],
+            [c["article_id"] for c in base["selected"]])
+        top = base["selected"][0]["article_id"]
+        excl = select(self.pool(60), target=12, pool_target=30,
+                      reference_date="2026-12-19",
+                      exclude_ids={top})
+        self.assertNotIn(top,
+                         [c["article_id"] for c in excl["selected"]])
+        self.assertEqual(excl["excluded_count"], 1)
+        with self.assertRaises(ValueError):
+            select(self.pool(), target=12, pool_target=11)
+
     def test_duplicate_cluster_one_survivor(self):
         arts = [art("d1", "Bangladesh Bank cuts policy rate to 9.5 percent"),
                 art("d2", "Bangladesh Bank cuts policy rate, governor says")]
