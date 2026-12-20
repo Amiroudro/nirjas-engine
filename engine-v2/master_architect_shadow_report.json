@@ -1,0 +1,214 @@
+{
+ "2026-12-17": {
+  "stories": 15,
+  "mean_authority": 0.81,
+  "auth_top15_current": 0.81,
+  "auth_top15_reranked": 0.81,
+  "rerank_overlap15": 15,
+  "dup_pairs_030": [],
+  "power_overlap_current20": 1,
+  "power_top10": [
+   "billion",
+   "exports",
+   "apparel",
+   "encroachment",
+   "constitution",
+   "transportation",
+   "contradiction",
+   "maintenance",
+   "legislation",
+   "remittance"
+  ],
+  "density_min5": [
+   [
+    25.0,
+    "CA04"
+   ],
+   [
+    25.93,
+    "CA13"
+   ],
+   [
+    27.45,
+    "CA15"
+   ],
+   [
+    27.68,
+    "CA11"
+   ],
+   [
+    30.99,
+    "CA07"
+   ]
+  ],
+  "density_median": 36.84
+ },
+ "2026-12-18": {
+  "stories": 15,
+  "mean_authority": 0.807,
+  "auth_top15_current": 0.807,
+  "auth_top15_reranked": 0.807,
+  "rerank_overlap15": 15,
+  "dup_pairs_030": [],
+  "power_overlap_current20": 0,
+  "power_top10": [
+   "exports",
+   "billion",
+   "intelligence",
+   "encroachment",
+   "legislation",
+   "resolution",
+   "ownership",
+   "garment",
+   "doctors",
+   "appointments"
+  ],
+  "density_min5": [
+   [
+    24.07,
+    "CA14"
+   ],
+   [
+    29.27,
+    "CA15"
+   ],
+   [
+    33.33,
+    "CA06"
+   ],
+   [
+    33.33,
+    "CA08"
+   ],
+   [
+    35.56,
+    "CA01"
+   ]
+  ],
+  "density_median": 40.0
+ },
+ "2026-12-19": {
+  "stories": 30,
+  "mean_authority": 0.782,
+  "auth_top15_current": 0.757,
+  "auth_top15_reranked": 0.86,
+  "rerank_overlap15": 8,
+  "dup_pairs_030": [
+   {
+    "a": "CA09",
+    "b": "CA21",
+    "cosine": 0.309,
+    "a_headline": "Jubo Dal\u2019s Noyan detains ex-MP Tuhin, ex-secy Shahid; hands them to police",
+    "b_headline": "Police arrest 477 in a day"
+   }
+  ],
+  "power_overlap_current20": 0,
+  "power_top10": [
+   "constitution",
+   "corruption",
+   "districts",
+   "garment",
+   "intersection",
+   "encroachment",
+   "stability",
+   "arrested",
+   "platoons",
+   "peacekeepers"
+  ],
+  "density_min5": [
+   [
+    21.74,
+    "CA12"
+   ],
+   [
+    21.74,
+    "CA20"
+   ],
+   [
+    24.49,
+    "CA22"
+   ],
+   [
+    25.0,
+    "CA19"
+   ],
+   [
+    27.08,
+    "CA17"
+   ]
+  ],
+  "density_median": 36.84
+ },
+ "2026-12-20": {
+  "stories": 25,
+  "mean_authority": 0.762,
+  "auth_top15_current": 0.717,
+  "auth_top15_reranked": 0.837,
+  "rerank_overlap15": 6,
+  "dup_pairs_030": [
+   {
+    "a": "CA06",
+    "b": "CA18",
+    "cosine": 0.438,
+    "a_headline": "Nearly 1 crore students to get stipends, launch on 30 December",
+    "b_headline": "PM to launch stipends for nearly 1 crore students on 30 Dec"
+   },
+   {
+    "a": "CA09",
+    "b": "CA23",
+    "cosine": 0.346,
+    "a_headline": "Clashes in Gopalganj: 5 Killed, Over 50 Injured",
+    "b_headline": "7 killed in clashes over Awami League lockdown"
+   },
+   {
+    "a": "CA09",
+    "b": "CA14",
+    "cosine": 0.319,
+    "a_headline": "Clashes in Gopalganj: 5 Killed, Over 50 Injured",
+    "b_headline": "Death toll rises to 4 as law enforcement agencies clash with activities-banned A"
+   }
+  ],
+  "power_overlap_current20": 1,
+  "power_top10": [
+   "upazila",
+   "inauguration",
+   "enforcement",
+   "resolution",
+   "injured",
+   "participation",
+   "establishment",
+   "facilitation",
+   "misinformation",
+   "notification"
+  ],
+  "density_min5": [
+   [
+    14.57,
+    "CA16"
+   ],
+   [
+    25.45,
+    "CA20"
+   ],
+   [
+    28.12,
+    "CA12"
+   ],
+   [
+    28.79,
+    "CA22"
+   ],
+   [
+    30.16,
+    "CA08"
+   ]
+  ],
+  "density_median": 37.18
+ },
+ "srs_sim": {
+  "curve_reviews": 564,
+  "fixed_7_30_reviews": 401,
+  "days": 60,
+  "cards": 100
+ }
+}

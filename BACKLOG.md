@@ -23,3 +23,6 @@
 - Exelix 92-day backfill: Rudro decision pending, do not nag.
 - test_publish_v2 fixture index-identical failure: fix seeding.
 - ruff unavailable on build machine: add when free/offline.
+- Master Architect shadow: promote dedupe advisory ->
+  authority P1 feature -> Power Word feeder (PYQ join);
+  density soft-penalty only; SRS curve needs learner data.

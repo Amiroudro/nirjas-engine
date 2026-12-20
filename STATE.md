@@ -26,3 +26,8 @@ Node tagging/knowledge_map shadow done (ADR-0007): flag OFF,
 Dec17-20 BCS tagged 9/15,11/15,17/30,15/25; km 11,11,15,4.
 Root: converter never emits km; chain gate facts>=4 vs GK tables
 since Nov15; GK headline-only match. Promote after Dec21 verified.
+
+Master Architect shadow done 2026-12-20: authority tiers,
+TF-IDF dedupe (catches Dec20 stipend/clash duplicates),
+Power Words, density score, KG/SRS prototype; flag OFF,
+docs/master-architect/. Promote after Dec21 verified.
