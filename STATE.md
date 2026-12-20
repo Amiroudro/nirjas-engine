@@ -22,3 +22,7 @@ Phase 5-6 shadow done (ADR-0006): vocab/question validators +
 flag-gated fixes default OFF; nothing promoted before Dec21
 rollout verified. Resume point: BACKLOG.md top item. Watch first live P1 edition
 2026-12-21: yield, EN template headlines, cross-day repeats.
+Node tagging/knowledge_map shadow done (ADR-0007): flag OFF,
+Dec17-20 BCS tagged 9/15,11/15,17/30,15/25; km 11,11,15,4.
+Root: converter never emits km; chain gate facts>=4 vs GK tables
+since Nov15; GK headline-only match. Promote after Dec21 verified.

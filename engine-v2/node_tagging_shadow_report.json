@@ -1,0 +1,627 @@
+{
+ "schema": "node-tagging-shadow/1",
+ "dates": {
+  "2026-12-17": {
+   "bcs": {
+    "stories_tagged": 9,
+    "stories": 15,
+    "nodes_per_story": {
+     "2": 4,
+     "1": 4,
+     "0": 6,
+     "3": 1
+    },
+    "node_counts": {
+     "BD-TRADE": 6,
+     "INT-ORG": 3,
+     "BD-ECO": 2,
+     "BD-BANK": 2,
+     "INT-FIN": 1,
+     "BD-ETHICS": 1
+    },
+    "node_share_vs_weight": {
+     "BD-TRADE": {
+      "share": 0.4,
+      "weight": 0.0286
+     },
+     "INT-ORG": {
+      "share": 0.2,
+      "weight": 0.049
+     },
+     "BD-ECO": {
+      "share": 0.133,
+      "weight": 0.049
+     },
+     "BD-BANK": {
+      "share": 0.133,
+      "weight": 0.0367
+     },
+     "INT-FIN": {
+      "share": 0.067,
+      "weight": 0.0367
+     },
+     "BD-ETHICS": {
+      "share": 0.067,
+      "weight": 0.0408
+     }
+    },
+    "distinct_nodes": 6,
+    "mcq_tagged": 9,
+    "mcq": 25,
+    "ca_mcq_tagged": 9,
+    "ca_mcq": 13,
+    "knowledge_map": 11,
+    "untagged": [
+     "CA04",
+     "CA05",
+     "CA07",
+     "CA12",
+     "CA14",
+     "CA15"
+    ]
+   },
+   "bank": {
+    "stories_tagged": 10,
+    "stories": 15,
+    "nodes_per_story": {
+     "2": 5,
+     "0": 5,
+     "1": 4,
+     "3": 1
+    },
+    "node_counts": {
+     "BD-TRADE": 6,
+     "INT-ORG": 3,
+     "BD-ECO": 2,
+     "BD-BANK": 2,
+     "BNK-CREDIT": 1,
+     "BNK-MARKET": 1,
+     "INT-FIN": 1,
+     "BD-ETHICS": 1
+    },
+    "node_share_vs_weight": {
+     "BD-TRADE": {
+      "share": 0.353,
+      "weight": 0.0427
+     },
+     "INT-ORG": {
+      "share": 0.176,
+      "weight": 0.0256
+     },
+     "BD-ECO": {
+      "share": 0.118,
+      "weight": 0.0598
+     },
+     "BD-BANK": {
+      "share": 0.118,
+      "weight": 0.1031
+     },
+     "BNK-CREDIT": {
+      "share": 0.059,
+      "weight": 0.0598
+     },
+     "BNK-MARKET": {
+      "share": 0.059,
+      "weight": 0.0427
+     },
+     "INT-FIN": {
+      "share": 0.059,
+      "weight": 0.0427
+     },
+     "BD-ETHICS": {
+      "share": 0.059,
+      "weight": 0.0256
+     }
+    },
+    "distinct_nodes": 8,
+    "mcq_tagged": 10,
+    "mcq": 25,
+    "ca_mcq_tagged": 10,
+    "ca_mcq": 13,
+    "knowledge_map": 11,
+    "untagged": [
+     "CA04",
+     "CA05",
+     "CA12",
+     "CA14",
+     "CA15"
+    ]
+   },
+   "p1_top_agreement": {
+    "agree": 1,
+    "both": 2
+   }
+  },
+  "2026-12-18": {
+   "bcs": {
+    "stories_tagged": 11,
+    "stories": 15,
+    "nodes_per_story": {
+     "3": 1,
+     "0": 4,
+     "2": 4,
+     "1": 6
+    },
+    "node_counts": {
+     "BD-ECO": 4,
+     "INT-ORG": 3,
+     "BD-TRADE": 3,
+     "INT-FIN": 2,
+     "BD-GOV": 1,
+     "BD-HEALTH": 1,
+     "INT-REL": 1,
+     "INT-CONFLICT": 1,
+     "BD-BANK": 1
+    },
+    "node_share_vs_weight": {
+     "BD-ECO": {
+      "share": 0.235,
+      "weight": 0.049
+     },
+     "INT-ORG": {
+      "share": 0.176,
+      "weight": 0.049
+     },
+     "BD-TRADE": {
+      "share": 0.176,
+      "weight": 0.0286
+     },
+     "INT-FIN": {
+      "share": 0.118,
+      "weight": 0.0367
+     },
+     "BD-GOV": {
+      "share": 0.059,
+      "weight": 0.0568
+     },
+     "BD-HEALTH": {
+      "share": 0.059,
+      "weight": 0.0245
+     },
+     "INT-REL": {
+      "share": 0.059,
+      "weight": 0.0571
+     },
+     "INT-CONFLICT": {
+      "share": 0.059,
+      "weight": 0.0327
+     },
+     "BD-BANK": {
+      "share": 0.059,
+      "weight": 0.0367
+     }
+    },
+    "distinct_nodes": 9,
+    "mcq_tagged": 9,
+    "mcq": 25,
+    "ca_mcq_tagged": 9,
+    "ca_mcq": 13,
+    "knowledge_map": 11,
+    "untagged": [
+     "CA02",
+     "CA05",
+     "CA08",
+     "CA12"
+    ]
+   },
+   "bank": {
+    "stories_tagged": 11,
+    "stories": 15,
+    "nodes_per_story": {
+     "3": 1,
+     "0": 4,
+     "2": 4,
+     "1": 6
+    },
+    "node_counts": {
+     "BD-ECO": 4,
+     "INT-ORG": 3,
+     "BD-TRADE": 3,
+     "INT-FIN": 2,
+     "BNK-MARKET": 2,
+     "BD-GOV": 1,
+     "INT-REL": 1,
+     "BD-BANK": 1
+    },
+    "node_share_vs_weight": {
+     "BD-ECO": {
+      "share": 0.235,
+      "weight": 0.0598
+     },
+     "INT-ORG": {
+      "share": 0.176,
+      "weight": 0.0256
+     },
+     "BD-TRADE": {
+      "share": 0.176,
+      "weight": 0.0427
+     },
+     "INT-FIN": {
+      "share": 0.118,
+      "weight": 0.0427
+     },
+     "BNK-MARKET": {
+      "share": 0.118,
+      "weight": 0.0427
+     },
+     "BD-GOV": {
+      "share": 0.059,
+      "weight": 0.0256
+     },
+     "INT-REL": {
+      "share": 0.059,
+      "weight": 0.0256
+     },
+     "BD-BANK": {
+      "share": 0.059,
+      "weight": 0.1031
+     }
+    },
+    "distinct_nodes": 8,
+    "mcq_tagged": 9,
+    "mcq": 25,
+    "ca_mcq_tagged": 9,
+    "ca_mcq": 13,
+    "knowledge_map": 11,
+    "untagged": [
+     "CA02",
+     "CA05",
+     "CA11",
+     "CA12"
+    ]
+   },
+   "p1_top_agreement": {
+    "agree": 5,
+    "both": 5
+   }
+  },
+  "2026-12-19": {
+   "bcs": {
+    "stories_tagged": 17,
+    "stories": 30,
+    "nodes_per_story": {
+     "2": 4,
+     "0": 13,
+     "1": 13
+    },
+    "node_counts": {
+     "INT-ORG": 3,
+     "BD-GOV": 3,
+     "BD-ECO": 2,
+     "BD-TRADE": 2,
+     "BD-BANK": 2,
+     "BD-ENV": 2,
+     "BD-ENERGY": 1,
+     "BD-INFRA": 1,
+     "BD-AGRI": 1,
+     "BD-JUD": 1,
+     "BD-ETHICS": 1,
+     "BD-GEO": 1,
+     "ICT-DIGITAL": 1
+    },
+    "node_share_vs_weight": {
+     "INT-ORG": {
+      "share": 0.143,
+      "weight": 0.049
+     },
+     "BD-GOV": {
+      "share": 0.143,
+      "weight": 0.0568
+     },
+     "BD-ECO": {
+      "share": 0.095,
+      "weight": 0.049
+     },
+     "BD-TRADE": {
+      "share": 0.095,
+      "weight": 0.0286
+     },
+     "BD-BANK": {
+      "share": 0.095,
+      "weight": 0.0367
+     },
+     "BD-ENV": {
+      "share": 0.095,
+      "weight": 0.0286
+     },
+     "BD-ENERGY": {
+      "share": 0.048,
+      "weight": 0.0245
+     },
+     "BD-INFRA": {
+      "share": 0.048,
+      "weight": 0.0245
+     },
+     "BD-AGRI": {
+      "share": 0.048,
+      "weight": 0.0245
+     },
+     "BD-JUD": {
+      "share": 0.048,
+      "weight": 0.0286
+     },
+     "BD-ETHICS": {
+      "share": 0.048,
+      "weight": 0.0408
+     },
+     "BD-GEO": {
+      "share": 0.048,
+      "weight": 0.0327
+     },
+     "ICT-DIGITAL": {
+      "share": 0.048,
+      "weight": 0.0408
+     }
+    },
+    "distinct_nodes": 13,
+    "mcq_tagged": 9,
+    "mcq": 25,
+    "ca_mcq_tagged": 9,
+    "ca_mcq": 13,
+    "knowledge_map": 15,
+    "untagged": [
+     "CA02",
+     "CA03",
+     "CA05",
+     "CA08",
+     "CA09",
+     "CA13",
+     "CA16",
+     "CA17",
+     "CA18",
+     "CA21",
+     "CA24",
+     "CA26",
+     "CA27"
+    ]
+   },
+   "bank": {
+    "stories_tagged": 16,
+    "stories": 30,
+    "nodes_per_story": {
+     "2": 3,
+     "0": 14,
+     "1": 13
+    },
+    "node_counts": {
+     "INT-ORG": 3,
+     "BD-GOV": 3,
+     "BD-ECO": 2,
+     "BD-TRADE": 2,
+     "BD-BANK": 2,
+     "BD-ENV": 2,
+     "BD-ENERGY": 1,
+     "BD-INFRA": 1,
+     "BD-ETHICS": 1,
+     "BD-GEO": 1,
+     "ICT-DIGITAL": 1
+    },
+    "node_share_vs_weight": {
+     "INT-ORG": {
+      "share": 0.158,
+      "weight": 0.0256
+     },
+     "BD-GOV": {
+      "share": 0.158,
+      "weight": 0.0256
+     },
+     "BD-ECO": {
+      "share": 0.105,
+      "weight": 0.0598
+     },
+     "BD-TRADE": {
+      "share": 0.105,
+      "weight": 0.0427
+     },
+     "BD-BANK": {
+      "share": 0.105,
+      "weight": 0.1031
+     },
+     "BD-ENV": {
+      "share": 0.105,
+      "weight": 0.0171
+     },
+     "BD-ENERGY": {
+      "share": 0.053,
+      "weight": 0.0214
+     },
+     "BD-INFRA": {
+      "share": 0.053,
+      "weight": 0.0214
+     },
+     "BD-ETHICS": {
+      "share": 0.053,
+      "weight": 0.0256
+     },
+     "BD-GEO": {
+      "share": 0.053,
+      "weight": 0.0128
+     },
+     "ICT-DIGITAL": {
+      "share": 0.053,
+      "weight": 0.0342
+     }
+    },
+    "distinct_nodes": 11,
+    "mcq_tagged": 8,
+    "mcq": 25,
+    "ca_mcq_tagged": 8,
+    "ca_mcq": 13,
+    "knowledge_map": 15,
+    "untagged": [
+     "CA02",
+     "CA03",
+     "CA05",
+     "CA08",
+     "CA09",
+     "CA13",
+     "CA14",
+     "CA16",
+     "CA17",
+     "CA18",
+     "CA21",
+     "CA24",
+     "CA26",
+     "CA27"
+    ]
+   },
+   "p1_top_agreement": {
+    "agree": 8,
+    "both": 9
+   }
+  },
+  "2026-12-20": {
+   "bcs": {
+    "stories_tagged": 15,
+    "stories": 25,
+    "nodes_per_story": {
+     "3": 1,
+     "1": 11,
+     "2": 3,
+     "0": 10
+    },
+    "node_counts": {
+     "BD-EDU": 4,
+     "INT-REL": 3,
+     "BD-GOV": 3,
+     "BD-ECO": 2,
+     "INT-ORG": 2,
+     "INT-CONFLICT": 2,
+     "BD-BANK": 1,
+     "BD-TRADE": 1,
+     "BD-JUD": 1,
+     "BD-ELECT": 1
+    },
+    "node_share_vs_weight": {
+     "BD-EDU": {
+      "share": 0.2,
+      "weight": 0.0286
+     },
+     "INT-REL": {
+      "share": 0.15,
+      "weight": 0.0571
+     },
+     "BD-GOV": {
+      "share": 0.15,
+      "weight": 0.0568
+     },
+     "BD-ECO": {
+      "share": 0.1,
+      "weight": 0.049
+     },
+     "INT-ORG": {
+      "share": 0.1,
+      "weight": 0.049
+     },
+     "INT-CONFLICT": {
+      "share": 0.1,
+      "weight": 0.0327
+     },
+     "BD-BANK": {
+      "share": 0.05,
+      "weight": 0.0367
+     },
+     "BD-TRADE": {
+      "share": 0.05,
+      "weight": 0.0286
+     },
+     "BD-JUD": {
+      "share": 0.05,
+      "weight": 0.0286
+     },
+     "BD-ELECT": {
+      "share": 0.05,
+      "weight": 0.0408
+     }
+    },
+    "distinct_nodes": 10,
+    "mcq_tagged": 10,
+    "mcq": 25,
+    "ca_mcq_tagged": 10,
+    "ca_mcq": 13,
+    "knowledge_map": 4,
+    "untagged": [
+     "CA07",
+     "CA08",
+     "CA09",
+     "CA14",
+     "CA15",
+     "CA17",
+     "CA20",
+     "CA22",
+     "CA23",
+     "CA24"
+    ]
+   },
+   "bank": {
+    "stories_tagged": 11,
+    "stories": 25,
+    "nodes_per_story": {
+     "2": 2,
+     "1": 9,
+     "0": 14
+    },
+    "node_counts": {
+     "BD-GOV": 4,
+     "INT-REL": 3,
+     "BD-ECO": 2,
+     "INT-ORG": 2,
+     "BD-BANK": 1,
+     "BD-TRADE": 1
+    },
+    "node_share_vs_weight": {
+     "BD-GOV": {
+      "share": 0.308,
+      "weight": 0.0256
+     },
+     "INT-REL": {
+      "share": 0.231,
+      "weight": 0.0256
+     },
+     "BD-ECO": {
+      "share": 0.154,
+      "weight": 0.0598
+     },
+     "INT-ORG": {
+      "share": 0.154,
+      "weight": 0.0256
+     },
+     "BD-BANK": {
+      "share": 0.077,
+      "weight": 0.1031
+     },
+     "BD-TRADE": {
+      "share": 0.077,
+      "weight": 0.0427
+     }
+    },
+    "distinct_nodes": 6,
+    "mcq_tagged": 8,
+    "mcq": 25,
+    "ca_mcq_tagged": 8,
+    "ca_mcq": 13,
+    "knowledge_map": 4,
+    "untagged": [
+     "CA06",
+     "CA07",
+     "CA08",
+     "CA09",
+     "CA10",
+     "CA14",
+     "CA15",
+     "CA16",
+     "CA17",
+     "CA20",
+     "CA22",
+     "CA23",
+     "CA24",
+     "CA25"
+    ]
+   },
+   "p1_top_agreement": {
+    "agree": 1,
+    "both": 3
+   }
+  }
+ }
+}

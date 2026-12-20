@@ -14,8 +14,10 @@
 - Archive Bengali repair phases: Nov 1-6 (232 flags), Nov 14-30
   (247), Dec 1-7 (103), same eye-read zero-flag treatment.
 - 4 headline-only publishers staged disabled; 5 honestly blocked.
-- Knowledge map / concept chains: assigned to GPT Codex by Rudro;
-  audit on push.
+- Knowledge map / node_ids: shadow proof done (ADR-0007);
+  promote after Dec21: taxonomy lexicon merge + P1 re-proof,
+  GK match widening audit, convert emission flag, app consume.
+  Concept chains assigned to GPT Codex; audit on push.
 - App auto-sync: resume check + background daily sync + notify
   (asked 2026-12-20; APK build needs Rudro go-ahead).
 - Exelix 92-day backfill: Rudro decision pending, do not nag.
