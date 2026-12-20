@@ -1,0 +1,437 @@
+{
+  "checked_at": "2026-12-20",
+  "enabled_by_default": false,
+  "stale_days_threshold": 180,
+  "note": "Probed once per route, honest Nirjas Collector UA, robots checked first, crawl-delay honoured, no bypass of any kind. Not wired into live collection.",
+  "sources": [
+    {
+      "id": "pid",
+      "name": "Press Information Department (PID)",
+      "base_url": "https://pid.gov.bd",
+      "route_url": "https://pid.gov.bd/",
+      "notes": "server closed connection (https+http) 2026-12-20; no bypass attempted",
+      "route_kind": "listing",
+      "content_type": "ministry press releases (BN/EN)",
+      "taxonomy": [
+        "bangladesh/government",
+        "bangladesh/policy"
+      ],
+      "status": "dead",
+      "robots_status": "fetch_failed_fail_open",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": null,
+        "robots": "fetch_failed_fail_open",
+        "crawl_delay_s": 0.0,
+        "error": "RemoteDisconnected: Remote end closed connection without response",
+        "item_count": 0,
+        "newest_date": null,
+        "sample_titles": []
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "mof",
+      "name": "Ministry of Finance",
+      "base_url": "https://mof.gov.bd",
+      "route_url": "https://mof.gov.bd/",
+      "notes": "press_release listing path 404 on 2026-12-20; homepage listing used",
+      "route_kind": "listing",
+      "content_type": "finance ministry press releases / notices",
+      "taxonomy": [
+        "bangladesh/economy",
+        "bangladesh/budget"
+      ],
+      "status": "stale",
+      "robots_status": "fetch_failed_fail_open",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": 200,
+        "robots": "fetch_failed_fail_open",
+        "crawl_delay_s": 0.0,
+        "error": "",
+        "bytes": 179339,
+        "item_count": 145,
+        "newest_date": "2024-12-09",
+        "sample_titles": [
+          "জনাব মোঃ আব্দুর রাজ্জাক জাতীয় বেতনস্কেল, ২০২৬ এর ৯ম গ্রেডে (৯ম গ্রেড, ৪৪০০০-১০৫৯০০) উচ্চতর গ্রেড প্রদান সংক্রান্ত প্রজ্ঞ",
+          "হিসাব মহানিয়ন্ত্রক এর কার্যালয়ের রাজস্বখাতভুক্ত ৪ জন কর্মকর্তাকে প্রোগ্রামার (গ্রেড-৬) পদে নিয়োগ প্রদান। ১৪-১২-২০২৬ নত",
+          "বাজেট পরিপত্র-২: ২০২৬-২৭ অর্থবছরের বাজেট প্রাক্কলন এবং ২০২৭-২৮ ও ২০২৮-২৯ অর্থবছরের বাজেট প্রক্ষেপন।"
+        ]
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "mofa",
+      "name": "Ministry of Foreign Affairs",
+      "base_url": "https://mofa.gov.bd",
+      "route_url": "https://mofa.gov.bd/",
+      "notes": "press_release listing path 404 on 2026-12-20; homepage listing used",
+      "route_kind": "listing",
+      "content_type": "foreign ministry press releases",
+      "taxonomy": [
+        "bangladesh/foreign-affairs",
+        "world/diplomacy"
+      ],
+      "status": "live",
+      "robots_status": "fetch_failed_fail_open",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": 200,
+        "robots": "fetch_failed_fail_open",
+        "crawl_delay_s": 0.0,
+        "error": "",
+        "bytes": 119946,
+        "item_count": 57,
+        "newest_date": null,
+        "sample_titles": [
+          "Foreign Minister of the Maldives meets with State Minister for Foreign Affairs Mr. Humaiun Kobir on the sidelines of the",
+          "Federal Minister of Pakistan meets with State Minister for Foreign Affairs Humaiun Kobir (নতুন)",
+          "Bangladesh and Chile explore new avenues of cooperation in trade, energy and technology (নতুন)"
+        ]
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "bangladesh-bank",
+      "name": "Bangladesh Bank (circulars)",
+      "base_url": "https://www.bb.org.bd",
+      "route_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular",
+      "route_kind": "listing",
+      "content_type": "central bank circulars / monetary policy",
+      "taxonomy": [
+        "bangladesh/banking",
+        "bangladesh/economy"
+      ],
+      "status": "live",
+      "robots_status": "allowed",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": 200,
+        "robots": "allowed",
+        "crawl_delay_s": 0.0,
+        "error": "",
+        "bytes": 2669369,
+        "item_count": 200,
+        "newest_date": "2026-12-01",
+        "sample_titles": [
+          "Exchange Rates FX Reference Rate FX Auction Result ACU Payment Export Development Fund (EDF) FC Clearing Foreign Exchang",
+          "Call Money Contact --> G-Sec Investment Process",
+          "Contemporary Financial Stability Issues"
+        ]
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "bgpress",
+      "name": "Bangladesh Gazette (BG Press)",
+      "base_url": "https://bgpress.gov.bd",
+      "route_url": "https://bgpress.gov.bd/",
+      "notes": "server closed connection (https+http) 2026-12-20; no bypass attempted",
+      "route_kind": "listing",
+      "content_type": "gazette notifications (laws, SROs, appointments)",
+      "taxonomy": [
+        "bangladesh/law",
+        "bangladesh/government"
+      ],
+      "status": "dead",
+      "robots_status": "fetch_failed_fail_open",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": null,
+        "robots": "fetch_failed_fail_open",
+        "crawl_delay_s": 0.0,
+        "error": "RemoteDisconnected: Remote end closed connection without response",
+        "item_count": 0,
+        "newest_date": null,
+        "sample_titles": []
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "dpp",
+      "name": "Dept. of Printing & Publications (DPP)",
+      "base_url": "https://dpp.gov.bd",
+      "route_url": "https://dpp.gov.bd/",
+      "route_kind": "listing",
+      "content_type": "gazette / government forms & publications",
+      "taxonomy": [
+        "bangladesh/law",
+        "bangladesh/government"
+      ],
+      "status": "stale",
+      "robots_status": "fetch_failed_fail_open",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": 200,
+        "robots": "fetch_failed_fail_open",
+        "crawl_delay_s": 0.0,
+        "error": "",
+        "bytes": 67367,
+        "item_count": 46,
+        "newest_date": "2023-10-23",
+        "sample_titles": [
+          "\"বর্তমান ওয়েবসাইটে প্রবেশ করতে ক্লিক করুন (Click to enter the current website)\"",
+          "ইতঃপূর্বে বাস্তবায়িত উদ্ভাবনী ধারণা, সহজিকৃত ও ডিজিটাইজকৃত সেবার ডাটাবেজ",
+          "ত্রৈমাসিক/বার্ষিক পরিবীক্ষণ/মূল্যায়ন প্রতিবেদন পরিবীক্ষণ কমিটি"
+        ]
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "un-digital-library",
+      "name": "UN Digital Library",
+      "base_url": "https://digitallibrary.un.org",
+      "route_url": "https://digitallibrary.un.org/search?ln=en&p=Bangladesh&f=&action_search=Search&rm=wrd&sf=year&so=d&rg=10&of=xm",
+      "route_kind": "listing",
+      "content_type": "UN documents/resolutions mentioning Bangladesh",
+      "taxonomy": [
+        "world/un",
+        "bangladesh/foreign-affairs"
+      ],
+      "notes": "robots.txt disallows /search for our UA; route not fetched",
+      "status": "blocked",
+      "robots_status": "disallowed",
+      "crawl_delay_s": 5.0,
+      "evidence": {
+        "http_status": null,
+        "robots": "disallowed",
+        "crawl_delay_s": 5.0,
+        "error": "robots.txt disallows route",
+        "item_count": 0,
+        "newest_date": null,
+        "sample_titles": []
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "imf",
+      "name": "IMF (news RSS)",
+      "base_url": "https://www.imf.org",
+      "route_url": "https://www.imf.org/en/News/RSS",
+      "notes": "403 to honest UA 2026-12-20; blocked honestly, no bypass",
+      "route_kind": "rss",
+      "content_type": "IMF news / country & Article IV releases",
+      "taxonomy": [
+        "world/economy",
+        "bangladesh/economy"
+      ],
+      "status": "blocked",
+      "robots_status": "fetch_failed_fail_open",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": 403,
+        "robots": "fetch_failed_fail_open",
+        "crawl_delay_s": 0.0,
+        "error": "HTTPError: HTTP Error 403: Forbidden",
+        "item_count": 0,
+        "newest_date": null,
+        "sample_titles": []
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "world-bank",
+      "name": "World Bank (documents API)",
+      "base_url": "https://www.worldbank.org",
+      "route_url": "https://search.worldbank.org/api/v3/wds?format=json&qterm=Bangladesh&rows=10&os=0&fl=docdt,display_title,url&srt=docdt&order=desc",
+      "route_kind": "json-api",
+      "content_type": "World Bank documents/reports on Bangladesh",
+      "taxonomy": [
+        "world/economy",
+        "bangladesh/development"
+      ],
+      "status": "live",
+      "robots_status": "fetch_failed_fail_open",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": 200,
+        "robots": "fetch_failed_fail_open",
+        "crawl_delay_s": 0.0,
+        "error": "",
+        "bytes": 5583,
+        "item_count": 10,
+        "newest_date": "2026-12-18",
+        "sample_titles": [
+          "Disclosable Version of the ISR - BD Rural Water Sanitation and Hygiene for Human Capital Development  Project - P169342 ",
+          "Bangladesh - SOUTH ASIA- P508058- Bangladesh Sustainable Recovery, Emergency Preparedness and Response Project - Procure",
+          "Bangladesh - SOUTH ASIA- P506691- Strengthening Institutions for Transparency and Accountability (SITA) - Procurement Pl"
+        ]
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "adb",
+      "name": "Asian Development Bank (Bangladesh news)",
+      "base_url": "https://www.adb.org",
+      "route_url": "https://www.adb.org/countries/bangladesh",
+      "notes": "/countries/bangladesh/news 404 on 2026-12-20; country page used",
+      "route_kind": "listing",
+      "content_type": "ADB Bangladesh project/news releases",
+      "taxonomy": [
+        "world/economy",
+        "bangladesh/development"
+      ],
+      "status": "live",
+      "robots_status": "allowed",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": 200,
+        "robots": "allowed",
+        "crawl_delay_s": 0.0,
+        "error": "",
+        "bytes": 122212,
+        "item_count": 123,
+        "newest_date": null,
+        "sample_titles": [
+          "10 Dec 2026 | Papers and Briefs How Does Gender Matter for Education Technology? Evidence from Randomized Access to Tech",
+          "Land Leasing: A Versatile Instrument to Minimize and Mitigate Involuntary Resettlement Impacts - Experience in India and",
+          "02 Dec 2026 | News from Country Offices ADB Approves $350 Million Financial Package to Advance Modern Education in Bangl"
+        ]
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "who-bangladesh",
+      "name": "WHO Bangladesh",
+      "base_url": "https://www.who.int",
+      "route_url": "https://www.who.int/bangladesh/news",
+      "route_kind": "listing",
+      "content_type": "WHO country news / health releases",
+      "taxonomy": [
+        "bangladesh/health",
+        "world/health"
+      ],
+      "status": "live",
+      "robots_status": "allowed",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": 200,
+        "robots": "allowed",
+        "crawl_delay_s": 0.0,
+        "error": "",
+        "bytes": 100277,
+        "item_count": 33,
+        "newest_date": "2026-12-17",
+        "sample_titles": [
+          "4 November 2026 First on the scene: How community volunteers are helping crash victims on Bangladesh’s highways Khokon i",
+          "24 August 2026 Breaking the silence: Bangladesh schools act on mental health through WHO’s LIVE LIFE initiative In Bangl",
+          "7 July 2026 Connecting care: transforming health for Rohingya refugees in Cox’s Bazar the Government of Bangladesh, with"
+        ]
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "supreme-court",
+      "name": "Supreme Court of Bangladesh",
+      "base_url": "https://supremecourt.gov.bd",
+      "route_url": "https://supremecourt.gov.bd/",
+      "route_kind": "listing",
+      "content_type": "cause lists / judgments / court notices",
+      "taxonomy": [
+        "bangladesh/law",
+        "bangladesh/judiciary"
+      ],
+      "status": "live",
+      "robots_status": "allowed",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": 200,
+        "robots": "allowed",
+        "crawl_delay_s": 0.0,
+        "error": "",
+        "bytes": 62703,
+        "item_count": 40,
+        "newest_date": null,
+        "sample_titles": [
+          "সুপ্রীম কোর্ট কর্মকর্তা-কর্মচারী কল্যাণ ট্রাস্ট",
+          "Computer Requisition from Subordinate Courts",
+          "Death Ref. Cause List (March/2022 Vacation)"
+        ]
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "bbs",
+      "name": "Bangladesh Bureau of Statistics (BBS)",
+      "base_url": "https://bbs.gov.bd",
+      "route_url": "https://bbs.gov.bd/",
+      "notes": "server closed connection (https+http) 2026-12-20; no bypass attempted",
+      "route_kind": "listing",
+      "content_type": "official statistics releases (CPI, GDP, labour)",
+      "taxonomy": [
+        "bangladesh/economy",
+        "bangladesh/statistics"
+      ],
+      "status": "dead",
+      "robots_status": "fetch_failed_fail_open",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": null,
+        "robots": "fetch_failed_fail_open",
+        "crawl_delay_s": 0.0,
+        "error": "RemoteDisconnected: Remote end closed connection without response",
+        "item_count": 0,
+        "newest_date": null,
+        "sample_titles": []
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "dse",
+      "name": "Dhaka Stock Exchange (DSE)",
+      "base_url": "https://www.dsebd.org",
+      "route_url": "https://www.dsebd.org/",
+      "route_kind": "listing",
+      "content_type": "exchange notices / market data",
+      "taxonomy": [
+        "bangladesh/markets",
+        "bangladesh/economy"
+      ],
+      "status": "live",
+      "robots_status": "allowed",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": 200,
+        "robots": "allowed",
+        "crawl_delay_s": 0.0,
+        "error": "",
+        "bytes": 1071190,
+        "item_count": 200,
+        "newest_date": null,
+        "sample_titles": [
+          "BERGERPBL 1,517.60 ▲ + 2.10 + 0.14 % ·",
+          "EASTRNLUB 1,418.70 ▼ − 1.00 − 0.07 % ·",
+          "ACIFORMULA 134.00 ▼ − 1.30 − 0.96 % ·"
+        ]
+      },
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "cse",
+      "name": "Chittagong Stock Exchange (CSE)",
+      "base_url": "https://www.cse.com.bd",
+      "route_url": "https://www.cse.com.bd/",
+      "notes": "server closed connection (https+http) 2026-12-20; no bypass attempted",
+      "route_kind": "listing",
+      "content_type": "exchange notices / market data",
+      "taxonomy": [
+        "bangladesh/markets",
+        "bangladesh/economy"
+      ],
+      "status": "dead",
+      "robots_status": "fetch_failed_fail_open",
+      "crawl_delay_s": 0.0,
+      "evidence": {
+        "http_status": null,
+        "robots": "fetch_failed_fail_open",
+        "crawl_delay_s": 0.0,
+        "error": "RemoteDisconnected: Remote end closed connection without response",
+        "item_count": 0,
+        "newest_date": null,
+        "sample_titles": []
+      },
+      "checked_at": "2026-12-20"
+    }
+  ]
+}

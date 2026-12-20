@@ -1,7 +1,9 @@
 # BACKLOG
 
-- P1 selection (MASTER_PROMPT): taxonomy, feature vector, judged
-  set — needs Rudro go-ahead; large scope.
+- P1 promotion: real judged set (300/3 raters) or 7-day
+  shadow review; P1 precision@15 proxy 0.13/0.00 vs current
+  1.00 circular (ADR-0002). Primary sources: 7 live routes
+  unwired (filter chrome first). DB retention decision.
 - Bengali composer convert success ~20%: 30 stories reached via
   pool scale + fallbacks; EN-source BN still template-grade,
   eye-read pass still required.

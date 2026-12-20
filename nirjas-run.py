@@ -330,7 +330,7 @@ def write_run_report(run_dir, date, report):
     return lines
 
 
-def main(argv=None):
+def _main_impl(argv=None):
     ap = argparse.ArgumentParser(
         description="Nirjas one-command daily run (one engine, one path)")
     ap.add_argument("--date", required=True, help="edition date YYYY-MM-DD")
@@ -709,6 +709,21 @@ def main(argv=None):
         "-> publish.py), or fix the failing stage and re-run nirjas-run.py.")
     write_run_report(run_dir, date, report)
     return report["exit_code"]
+
+
+def main(argv=None):
+    """Daily run + P1 shadow (fail-open, never affects publish)."""
+    rc = _main_impl(argv)
+    try:
+        argv = list(sys.argv[1:] if argv is None else argv)
+        date = argv[argv.index("--date") + 1] if "--date" in argv else ""
+        if DATE_RE.match(date or ""):
+            sys.path.insert(0, str(HERE / "engine-v2"))
+            from p1_shadow import run_shadow
+            run_shadow(date)
+    except Exception as exc:  # shadow must never break the run
+        log(f"p1 shadow skipped: {exc}")
+    return rc
 
 
 if __name__ == "__main__":
