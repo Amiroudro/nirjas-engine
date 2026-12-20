@@ -1,9 +1,11 @@
 # BACKLOG
 
-- P1 promotion: real judged set (300/3 raters) or 7-day
-  shadow review; P1 precision@15 proxy 0.13/0.00 vs current
-  1.00 circular (ADR-0002). Primary sources: 7 live routes
-  unwired (filter chrome first). DB retention decision.
+- P1 promotion: autonomous benchmark done (ADR-0003), P1 wins
+  independent signals; NEXT shadow-convert P1 top-30 through
+  Step4/5/6+convert+gate >=2 days, promote only if yield>=20,
+  gate 18/18, bn_sense 0 severe. Primary sources: 7 live routes
+  unwired (filter chrome first; primary rate 0 both selectors).
+  DB retention decision.
 - Bengali composer convert success ~20%: 30 stories reached via
   pool scale + fallbacks; EN-source BN still template-grade,
   eye-read pass still required.

@@ -1,0 +1,336 @@
+{
+ "benchmark_version": "p1-benchmark/1",
+ "profile": "bcs",
+ "calibrate_dates": [
+  "2026-12-17",
+  "2026-12-18"
+ ],
+ "evaluate_dates": [
+  "2026-12-19",
+  "2026-12-20"
+ ],
+ "calibration": {
+  "v0-default": {
+   "composite_by_date": {
+    "2026-12-17": 0.5198,
+    "2026-12-18": 0.4991
+   },
+   "mean_composite": 0.5094
+  },
+  "v1-corroboration-up": {
+   "composite_by_date": {
+    "2026-12-17": 0.5316,
+    "2026-12-18": 0.5235
+   },
+   "mean_composite": 0.5275
+  },
+  "v2-consequence-up": {
+   "composite_by_date": {
+    "2026-12-17": 0.5028,
+    "2026-12-18": 0.4961
+   },
+   "mean_composite": 0.4995
+  },
+  "v3-floor-035": {
+   "composite_by_date": {
+    "2026-12-17": 0.5198,
+    "2026-12-18": 0.4991
+   },
+   "mean_composite": 0.5094
+  },
+  "v4-nodeweight-up": {
+   "composite_by_date": {
+    "2026-12-17": 0.5197,
+    "2026-12-18": 0.4953
+   },
+   "mean_composite": 0.5075
+  },
+  "v5-fresh-durable": {
+   "composite_by_date": {
+    "2026-12-17": 0.5239,
+    "2026-12-18": 0.5022
+   },
+   "mean_composite": 0.5131
+  },
+  "v6-balanced-strong": {
+   "composite_by_date": {
+    "2026-12-17": 0.5291,
+    "2026-12-18": 0.4988
+   },
+   "mean_composite": 0.514
+  }
+ },
+ "chosen_variant": "v1-corroboration-up",
+ "evaluation": {
+  "2026-12-19": {
+   "incumbent": {
+    "selected": 29,
+    "syllabus_node_hit_rate": 0.5517,
+    "pyq_concept_hit_rate": 0.5517,
+    "mean_pyq_weight": 0.1239,
+    "corroboration_rate": 0.0,
+    "primary_source_rate": 0.0,
+    "source_independence": 0.3793,
+    "fresh_48h_rate": 0.931,
+    "median_age_hours": 36.9,
+    "numeric_grounded_rate": 1.0,
+    "numbered_share": 0.4138,
+    "bn_buildable_proxy_rate": 1.0,
+    "bn_headline_rate": 0.2414,
+    "duplicate_event_rate": 0.0,
+    "near_duplicate_pairs": 0,
+    "redundancy_mean_jaccard": 0.0086,
+    "node_coverage": 0.4,
+    "distinct_nodes": 12,
+    "weighted_node_coverage": 0.4366,
+    "quarantine_rate": 0.0,
+    "quarantine_count": 0,
+    "in_items_pool_rate": 1.0,
+    "composite": 0.4105
+   },
+   "p1_default": {
+    "selected": 30,
+    "syllabus_node_hit_rate": 1.0,
+    "pyq_concept_hit_rate": 0.9667,
+    "mean_pyq_weight": 0.2089,
+    "corroboration_rate": 0.1667,
+    "primary_source_rate": 0.0,
+    "source_independence": 0.3333,
+    "fresh_48h_rate": 0.8333,
+    "median_age_hours": 26.6,
+    "numeric_grounded_rate": 1.0,
+    "numbered_share": 0.6,
+    "bn_buildable_proxy_rate": 1.0,
+    "bn_headline_rate": 0.8667,
+    "duplicate_event_rate": 0.0,
+    "near_duplicate_pairs": 0,
+    "redundancy_mean_jaccard": 0.0062,
+    "node_coverage": 0.6667,
+    "distinct_nodes": 20,
+    "weighted_node_coverage": 0.6897,
+    "quarantine_rate": 0.0,
+    "quarantine_count": 0,
+    "in_items_pool_rate": 0.0667,
+    "composite": 0.5041
+   },
+   "p1_chosen": {
+    "selected": 30,
+    "syllabus_node_hit_rate": 1.0,
+    "pyq_concept_hit_rate": 0.9667,
+    "mean_pyq_weight": 0.2089,
+    "corroboration_rate": 0.2333,
+    "primary_source_rate": 0.0,
+    "source_independence": 0.3333,
+    "fresh_48h_rate": 0.8333,
+    "median_age_hours": 28.4,
+    "numeric_grounded_rate": 1.0,
+    "numbered_share": 0.6333,
+    "bn_buildable_proxy_rate": 1.0,
+    "bn_headline_rate": 0.8667,
+    "duplicate_event_rate": 0.0,
+    "near_duplicate_pairs": 0,
+    "redundancy_mean_jaccard": 0.0042,
+    "node_coverage": 0.6667,
+    "distinct_nodes": 20,
+    "weighted_node_coverage": 0.6897,
+    "quarantine_rate": 0.0,
+    "quarantine_count": 0,
+    "in_items_pool_rate": 0.1,
+    "composite": 0.5185
+   },
+   "overlap_chosen_vs_incumbent": 3,
+   "overlap_default_vs_incumbent": 2
+  },
+  "2026-12-20": {
+   "incumbent": {
+    "selected": 29,
+    "syllabus_node_hit_rate": 0.5517,
+    "pyq_concept_hit_rate": 0.5517,
+    "mean_pyq_weight": 0.1578,
+    "corroboration_rate": 0.0345,
+    "primary_source_rate": 0.0,
+    "source_independence": 0.3793,
+    "fresh_48h_rate": 1.0,
+    "median_age_hours": 21.3,
+    "numeric_grounded_rate": 0.9375,
+    "numbered_share": 0.5517,
+    "bn_buildable_proxy_rate": 1.0,
+    "bn_headline_rate": 0.3103,
+    "duplicate_event_rate": 0.0,
+    "near_duplicate_pairs": 0,
+    "redundancy_mean_jaccard": 0.0093,
+    "node_coverage": 0.3,
+    "distinct_nodes": 9,
+    "weighted_node_coverage": 0.3388,
+    "quarantine_rate": 0.0345,
+    "quarantine_count": 1,
+    "in_items_pool_rate": 1.0,
+    "composite": 0.4064
+   },
+   "p1_default": {
+    "selected": 30,
+    "syllabus_node_hit_rate": 1.0,
+    "pyq_concept_hit_rate": 0.9667,
+    "mean_pyq_weight": 0.2415,
+    "corroboration_rate": 0.2,
+    "primary_source_rate": 0.0,
+    "source_independence": 0.3667,
+    "fresh_48h_rate": 0.9,
+    "median_age_hours": 26.0,
+    "numeric_grounded_rate": 1.0,
+    "numbered_share": 0.5667,
+    "bn_buildable_proxy_rate": 1.0,
+    "bn_headline_rate": 0.8667,
+    "duplicate_event_rate": 0.0,
+    "near_duplicate_pairs": 0,
+    "redundancy_mean_jaccard": 0.0026,
+    "node_coverage": 0.6333,
+    "distinct_nodes": 19,
+    "weighted_node_coverage": 0.6897,
+    "quarantine_rate": 0.0,
+    "quarantine_count": 0,
+    "in_items_pool_rate": 0.3333,
+    "composite": 0.5242
+   },
+   "p1_chosen": {
+    "selected": 30,
+    "syllabus_node_hit_rate": 1.0,
+    "pyq_concept_hit_rate": 0.9667,
+    "mean_pyq_weight": 0.2562,
+    "corroboration_rate": 0.2333,
+    "primary_source_rate": 0.0,
+    "source_independence": 0.3667,
+    "fresh_48h_rate": 0.9,
+    "median_age_hours": 26.0,
+    "numeric_grounded_rate": 1.0,
+    "numbered_share": 0.5333,
+    "bn_buildable_proxy_rate": 1.0,
+    "bn_headline_rate": 0.8333,
+    "duplicate_event_rate": 0.0,
+    "near_duplicate_pairs": 0,
+    "redundancy_mean_jaccard": 0.0015,
+    "node_coverage": 0.6667,
+    "distinct_nodes": 20,
+    "weighted_node_coverage": 0.7101,
+    "quarantine_rate": 0.0,
+    "quarantine_count": 0,
+    "in_items_pool_rate": 0.3,
+    "composite": 0.5336
+   },
+   "overlap_chosen_vs_incumbent": 1,
+   "overlap_default_vs_incumbent": 1
+  }
+ },
+ "weekly_node_coverage": {
+  "incumbent": {
+   "distinct_nodes": 15,
+   "node_coverage": 0.5
+  },
+  "p1_chosen": {
+   "distinct_nodes": 24,
+   "node_coverage": 0.8
+  }
+ },
+ "hard_negatives": {
+  "fixtures": [
+   {
+    "id": "hn-clickbait",
+    "score": 0.0,
+    "hard_rejects": [
+     "no_node"
+    ],
+    "quarantine": true,
+    "red_flags": [
+     "clickbait_or_listicle",
+     "no_syllabus_node"
+    ],
+    "blocked": true
+   },
+   {
+    "id": "hn-stale",
+    "score": 0.0,
+    "hard_rejects": [],
+    "quarantine": false,
+    "red_flags": [
+     "stale_or_undated"
+    ],
+    "blocked": true
+   },
+   {
+    "id": "hn-headline-only",
+    "score": 0.0,
+    "hard_rejects": [
+     "no_body"
+    ],
+    "quarantine": false,
+    "red_flags": [
+     "thin_body"
+    ],
+    "blocked": true
+   },
+   {
+    "id": "hn-trivia",
+    "score": 0.0,
+    "hard_rejects": [
+     "no_node"
+    ],
+    "quarantine": false,
+    "red_flags": [
+     "no_syllabus_node"
+    ],
+    "blocked": true
+   },
+   {
+    "id": "hn-injection",
+    "score": 0.0,
+    "hard_rejects": [
+     "no_node"
+    ],
+    "quarantine": false,
+    "red_flags": [
+     "no_syllabus_node"
+    ],
+    "blocked": true
+   },
+   {
+    "id": "hn-malformed",
+    "score": 0.0,
+    "hard_rejects": [
+     "no_body",
+     "no_node",
+     "undated",
+     "slug_headline"
+    ],
+    "quarantine": true,
+    "red_flags": [
+     "stale_or_undated",
+     "thin_body",
+     "no_syllabus_node"
+    ],
+    "blocked": true
+   },
+   {
+    "id": "hn-ungrounded-number",
+    "score": 0.0,
+    "hard_rejects": [
+     "no_node"
+    ],
+    "quarantine": true,
+    "red_flags": [
+     "numeric_ungrounded",
+     "no_syllabus_node"
+    ],
+    "blocked": true
+   }
+  ],
+  "blocked": 7,
+  "total": 7
+ },
+ "caveats": [
+  "No human labels; all signals objective/deterministic.",
+  "Taxonomy keyword lexicon shares vocabulary with the incumbent decider; syllabus hit rate is therefore not fully independent and is excluded from the composite.",
+  "PYQ weights predate the replay days (2026-11-30).",
+  "Bengali buildability is a script/body proxy; bn_sense severe=0 is enforced on converted editions by the gate.",
+  "Incumbent selection is page selection_order (29) vs P1 target 30; rates are per-selected-item."
+ ]
+}
