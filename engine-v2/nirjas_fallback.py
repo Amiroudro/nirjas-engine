@@ -63,10 +63,21 @@ def _load_json(path):
 
 
 def _save_json(path, data):
+    # Atomic (P0): tmp + os.replace.
+    import os as _os, tempfile as _tf
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False),
-                    encoding="utf-8")
+    fd, tmp = _tf.mkstemp(dir=str(path.parent), prefix=".tmp-",
+                          suffix=".part")
+    try:
+        with _os.fdopen(fd, "w", encoding="utf-8") as fh:
+            fh.write(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+            fh.flush(); _os.fsync(fh.fileno())
+        _os.replace(tmp, path)
+    except BaseException:
+        try: _os.unlink(tmp)
+        except OSError: pass
+        raise
     return path
 
 

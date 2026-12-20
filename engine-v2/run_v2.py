@@ -60,10 +60,21 @@ def _load_json(path):
 
 
 def _save_json(path, data):
+    # Atomic (P0): tmp + os.replace; crash never tears state/index.
+    import os as _os, tempfile as _tf
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False),
-                    encoding="utf-8")
+    fd, tmp = _tf.mkstemp(dir=str(path.parent), prefix=".tmp-",
+                          suffix=".part")
+    try:
+        with _os.fdopen(fd, "w", encoding="utf-8") as fh:
+            fh.write(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+            fh.flush(); _os.fsync(fh.fileno())
+        _os.replace(tmp, path)
+    except BaseException:
+        try: _os.unlink(tmp)
+        except OSError: pass
+        raise
     return path
 
 
@@ -779,6 +790,24 @@ def run_from_articles(date, articles, clusters, outdir, stats=None,
         stats["learning_loop"] = {"checked": 0, "passed": 0,
                                   "failed": [], "error": str(exc)}
         print(f"[run] learning loop: could not run ({exc})")
+
+    # ---- Route-health persistence (P0 check 18) -------------------------
+    # Fresh collect sets stats.route_health from collector meta; cached
+    # and fallback paths never did (report showed None). Derive from
+    # sources-<date>.json when absent and always write the file the
+    # gate checks, so presence is a real signal, not a path accident.
+    try:
+        if not stats.get("route_health"):
+            _src_doc = _load_json(outdir / f"sources-{date}.json")
+            from step1_collect import _route_health_summary as _rhs
+            stats["route_health"] = _rhs(_src_doc.get("sources", {}))
+        _rh = stats.get("route_health") or {}
+        _save_json(outdir / f"route-health-{date}.json",
+                   {"date": date, "summary": _rh,
+                    "records": _rh.get("records", [])
+                    if isinstance(_rh, dict) else []})
+    except Exception as exc:  # recorded, gate check 18 will judge
+        stats.setdefault("route_health", {"error": str(exc)})
 
     # ---- Edition file --------------------------------------------------
     edition = {"date": date, "engine": engine_label,

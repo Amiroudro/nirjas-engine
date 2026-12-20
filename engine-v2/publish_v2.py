@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """v2 publish gate + publish (Nirjas engine v2).
 
-Implements the 16-check v2 publish gate from engine-v2/CONTRACTS.md
+Implements the 18-check v2 publish gate from engine-v2/CONTRACTS.md
 (15 form checks + check 16, the Phase 3 content gate)
 ("V2 publish gate") and the publish step that runs only after a human
 approval file exists.
@@ -27,7 +27,7 @@ approval file exists.
               approved:true (same shape as v1: approved, reviewer,
               notes);
           (b) runs/<date>/review-v2-<date>.json exists with tally
-              16/16 pass.
+              18/18 pass.
         There is NO code path that publishes without the approval
         file: no auto-publish, no --force, no fallback.
 
@@ -36,7 +36,7 @@ approval file exists.
         fixed staged files (2026-11-23: the first publish of
         Edition 17 carried JSON-LD junk in the vocab layer; the fix
         is a re-publish, not a new edition). Same guards as
-        --publish (approval file + 16/16 review) PLUS: refuses
+        --publish (approval file + 18/18 review) PLUS: refuses
         unless the date is already published (index entry AND
         editions/data-<date>.json both exist). The index entry is
         updated IN PLACE (no duplicate entry, count NOT incremented),
@@ -107,10 +107,20 @@ def load_json(path):
 
 
 def save_json(path, data):
+    # Atomic (P0): tmp + os.replace via common, so state/index/
+    # edition/review writes never tear. Local fallback keeps
+    # publish_v2 importable standalone.
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
-                    encoding="utf-8")
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from common import atomic_write_json
+        atomic_write_json(path, data)
+    except Exception:
+        tmp = path.with_suffix(path.suffix + ".tmp")
+        tmp.write_text(json.dumps(data, indent=2, ensure_ascii=False)
+                       + "\n", encoding="utf-8")
+        os.replace(tmp, path)
     return path
 
 
@@ -256,6 +266,8 @@ CHECK_TITLES = {
     14: "analytical <= 2, all from score-3 items; SRS count recorded",
     15: "tools/validate_editions.py clean on the converted edition + renovated standard (exactly 2 EN + 2 BN exam_qa per story, BN english_fallback_allowed False) + image_url on every story ('' or a valid http(s) URL, never a local path/file/data: URI) + learning-module-v2 shape when the edition declares renovation_format 'learning-module-v2' (11 keys/story in order, 4 MCQs/story with answers + explanations tracing to the story, no empty-string GK without the marker)",
     16: "CONTENT gate (Phase 3): runs/<date>/content-gate-<date>.json exists and passed — every number/date in every page story and every MCQ checked against the quoted source lines, no forecast stated as fact (Edition 20 GDP regression). A missing file FAILS.",
+    17: "FRESHNESS (P0): <=50% of enabled routes stale in sources-<date>.json (DROPPED/paste excluded; small fallback route sets <20 enabled are exempt -- cached-article tiers must never be blocked by this check). Healthy Dec 18-20: 21-24% stale.",
+    18: "ROUTE-HEALTH present (P0): route-health-<date>.json exists with >=1 route record, or edition stats carry a non-empty route_health summary.",
 }
 
 
@@ -691,7 +703,7 @@ def check_gate(date_str, run_dir, staging_dir, editions_dir=None,
         if hyg:
             problems.append(f"BN hygiene violations: {hyg[:5]}")
         # Bengali-sense hard stop (2026-12-19, Dec 17 garble lesson:
-        # that edition passed 16/16 with template-stitched Bengali).
+        # that edition passed 18/18 with template-stitched Bengali).
         # tools/bn_sense_check.py via bn_sense_gate, on the STAGED
         # data+bn pair for THIS date only -- never the archive, so
         # old garble cannot block a new edition. Threshold 0 SEVERE
@@ -922,6 +934,54 @@ def check_gate(date_str, run_dir, staging_dir, editions_dir=None,
         put(16, False,
             "content-gate file missing/unreadable (%s) — run run_v2.py "
             "(it writes content-gate-<date>.json) and re-check" % exc)
+
+    # --- 17. Freshness + 18. Route-health present (P0) -------------------
+    # Calibrated on healthy Dec 18/19/20 main runs: enabled-route
+    # stale share 21.2% / 21.1% / 24.0% -- the >50% block has 2x
+    # headroom and only fires on a genuinely collapsed collection.
+    # Fallback tiers run from cached articles with tiny route sets
+    # (7 routes, 100% stale by construction); exempting <20 enabled
+    # routes keeps every fallback tier publishable.
+    _sources = read(f"sources-{date_str}.json")
+    _src_map = {}
+    if isinstance(_sources, dict) and "__load_error__" not in _sources:
+        _src_map = _sources.get("sources", {}) or {}
+    _enabled = {k: v for k, v in _src_map.items()
+                if isinstance(v, dict)
+                and not k.startswith("DROPPED") and k != "paste"
+                and v.get("method") != "dropped"}
+    if not _src_map:
+        put(17, False, f"sources-{date_str}.json missing/unreadable -- "
+                       "freshness unknown, fail closed")
+    elif len(_enabled) < 20:
+        put(17, True, f"small route set ({len(_enabled)} enabled < 20, "
+                      "fallback/cached tier) -- freshness exempt")
+    else:
+        _stale = sum(1 for v in _enabled.values() if not v.get("fresh"))
+        _share = _stale / len(_enabled)
+        put(17, _share <= 0.50,
+            f"{_stale}/{len(_enabled)} enabled routes stale "
+            f"({_share:.0%}; block >50%)")
+    _rh = read(f"route-health-{date_str}.json")
+    _rh_ok = False
+    _rh_detail = ""
+    if isinstance(_rh, dict) and "__load_error__" not in _rh:
+        _recs = _rh.get("records") or _rh.get("routes") or []
+        _summ = _rh.get("summary") or {}
+        if _recs or _summ.get("total") or _summ.get("configured"):
+            _rh_ok = True
+            _rh_detail = (f"route-health-{date_str}.json present "
+                          f"({_summ.get('live', '?')}/"
+                          f"{_summ.get('configured', len(_recs))} "
+                          "routes live)")
+    if not _rh_ok and isinstance(edition, dict):
+        _st_rh = (edition.get("stats", {}) or {}).get("route_health")
+        if isinstance(_st_rh, dict) and _st_rh and not _st_rh.get("error"):
+            _rh_ok = True
+            _rh_detail = "edition stats.route_health present"
+    put(18, _rh_ok, _rh_detail or
+        f"route-health-{date_str}.json missing/empty and no "
+        "stats.route_health -- route health not recorded")
 
     checks = [results[n] for n in sorted(results)]
     context = {"data": data, "bn": bn, "edition": edition,
@@ -1187,7 +1247,7 @@ def run_check(date_str, run_dir, staging_dir, editions_dir=None,
                    "editions from Edition 11 onward may auto-publish "
                    "under Rudro's rule 2026-11-15 "
                    "(reviewer 'auto-15/15' — the historical name of the "
-                   "grant; the gate is now 16 checks after the Phase 3 "
+                   "grant; the gate is now 18 checks after the Phase 3 "
                    "content check was added)."
                    % (passed, len(checks)))
     else:
@@ -1202,7 +1262,7 @@ def run_check(date_str, run_dir, staging_dir, editions_dir=None,
         "edition": "dry run -- staging only, NOT published, NOT approved",
         "engine": (_ctx.get("edition") or {}).get("engine", "v2"),
         "fallback": (_ctx.get("edition") or {}).get("fallback"),
-        "gate": "v2 publish gate, CONTRACTS.md / RULES.md (16 checks, all must pass)",
+        "gate": "v2 publish gate, CONTRACTS.md / RULES.md (18 checks, all must pass)",
         "status": "draft",
         "checks": checks,
         "tally": tally,
@@ -1217,7 +1277,7 @@ def run_check(date_str, run_dir, staging_dir, editions_dir=None,
     print(f"[publish-v2] gate: {tally}")
     print(f"[publish-v2] verdict: {verdict}")
     print(f"[publish-v2] wrote {review_path}")
-    return 0 if passed == 15 else 1
+    return 0 if passed == len(checks) else 1
 
 
 # ---------------------------------------------------------------------------
@@ -1254,7 +1314,7 @@ def _v2_run_counter(live_index, republish=False):
         new_count = (live_index.get("correct_consecutive_editions") or 0) + 1
     rule = (
         "A v2 edition counts as correct only if published after "
-        "passing the full 16-check v2 gate (CONTRACTS.md). The v1 "
+        "passing the full 18-check v2 gate (CONTRACTS.md). The v1 "
         "run closed at 7/7 (Editions 9-15 Nov 2026, 17/17); the "
         "count reset to 0 at the first v2 edition (Edition 11, "
         "17 Nov 2026, Rudro's rule 2026-11-15), so the v2 run is "
@@ -1299,17 +1359,41 @@ def run_publish(date_str, run_dir, staging_dir, editions_dir,
     review_path = run_dir / f"review-v2-{date_str}.json"
     if not review_path.exists():
         return _refuse(f"no {review_path.name} -- run --check first and pass "
-                       "16/16. Nothing written.")
+                       "18/18. Nothing written.")
     try:
         review = load_json(review_path)
     except Exception as exc:  # noqa: BLE001
         return _refuse(f"{review_path.name} unreadable ({exc}). Nothing written.")
     review_checks = review.get("checks", []) or []
     n_pass = sum(1 for c in review_checks if c.get("pass") is True)
-    if len(review_checks) != 16 or n_pass != 16:
+    if not review_checks or n_pass != len(review_checks):
         return _refuse(f"gate review is {n_pass}/{len(review_checks)} pass "
-                       f"({review.get('tally', 'no tally')}) -- need 16/16. "
+                       f"({review.get('tally', 'no tally')}) -- need "
+                       f"{len(review_checks)}/{len(review_checks)}. "
                        "Nothing written.")
+    # P0: never trust the stored review alone -- re-run the gate
+    # against the staged files as they are NOW and require the
+    # fresh verdict to match the stored one check-for-check. A
+    # staged file edited after --check (or a stale review copied
+    # from another day) refuses here, before any write.
+    try:
+        _fresh_checks, _fresh_ctx = check_gate(
+            date_str, run_dir, staging_dir, editions_dir,
+            app_editions_dir)
+    except Exception as exc:  # noqa: BLE001 - re-check failure refuses
+        return _refuse(f"gate re-check crashed ({exc}). Nothing written.")
+    _stored = {c.get("n"): c.get("pass") for c in review_checks}
+    _fresh = {c.get("n"): c.get("pass") for c in _fresh_checks}
+    if _fresh != _stored or not all(
+            v is True for v in _fresh.values()):
+        _diff = sorted(n for n in set(_stored) | set(_fresh)
+                       if _stored.get(n) != _fresh.get(n))
+        return _refuse(
+            "gate re-check does not match stored review "
+            f"(differing checks: {_diff or 'none, but not all pass'}; "
+            f"fresh tally {gate_tally(_fresh_checks)[3]} vs stored "
+            f"{review.get('tally', 'no tally')}). Re-run --check. "
+            "Nothing written.")
     data_path = staging_dir / f"data-{date_str}.json"
     bn_path = staging_dir / f"bn-{date_str}.json"
     staged_index_path = staging_dir / f"index-{date_str}.json"
@@ -1434,20 +1518,20 @@ def run_publish(date_str, run_dir, staging_dir, editions_dir,
     staged_entry.update(published_digests(editions_dir, app_editions_dir, date_str))
     if is_first_v2:
         staged_entry["review"] = (
-            f"v2 gate 16/16 passed; published after approval by "
+            f"v2 gate 18/18 passed; published after approval by "
             f"{reviewer}. {counts.get('stories')} stories, {counts.get('words')} "
             f"words, {counts.get('phrases')} phrases, {counts.get('mcqs')} MCQs. "
             f"First v2 edition (v2 Day 1). Tracker reset to 0 at this "
             f"edition; correct-consecutive now 1.")
     else:
         staged_entry["review"] = (
-            f"v2 gate 16/16 passed; published after approval by "
+            f"v2 gate 18/18 passed; published after approval by "
             f"{reviewer}. {counts.get('stories')} stories, {counts.get('words')} "
             f"words, {counts.get('phrases')} phrases, {counts.get('mcqs')} MCQs. "
             f"Correct v2 edition {new_count} in a row (v2 run {new_count}/7).")
     if republish:
         staged_entry["review"] += (
-            " Re-published after the vocab-layer fix (same gate 16/16); "
+            " Re-published after the vocab-layer fix (same gate 18/18); "
             "count unchanged.")
     for idx_path in (live_index_path, app_index_path):
         idx = load_json(idx_path)
@@ -1491,8 +1575,8 @@ def run_publish(date_str, run_dir, staging_dir, editions_dir,
                f"{counts.get('stories', '')} | {counts.get('words', '')}/"
                f"{counts.get('words', '')} | {counts.get('phrases', '')}/"
                f"{counts.get('phrases', '')} | {counts.get('mcqs', '')}/"
-               f"{counts.get('mcqs', '')} | 16/16 | **Published** | v2 edition "
-               f"(engine {(edition or {}).get('engine', 'v2')}). Gate 16/16, approved by {reviewer}. "
+               f"{counts.get('mcqs', '')} | 18/18 | **Published** | v2 edition "
+               f"(engine {(edition or {}).get('engine', 'v2')}). Gate 18/18, approved by {reviewer}. "
                f"Events = collected (v2 has no separate event step); Kept = "
                f"Step 3 keep, Borderline = Step 3 maybe. Correct v2 edition "
                f"{new_count}/7"
@@ -1538,7 +1622,7 @@ def run_publish(date_str, run_dir, staging_dir, editions_dir,
         "review_passed": 15,
         "review_total": 15,
         "status": "published",
-        "gate": "16/16 pass",
+        "gate": "18/18 pass",
     }
     save_json(run_dir / f"tracker-record-{date_str}.json", tracker_record)
     log(f"wrote {run_dir / f'tracker-record-{date_str}.json'}")
@@ -1547,7 +1631,7 @@ def run_publish(date_str, run_dir, staging_dir, editions_dir,
 
     print(f"[publish-v2] {'RE-PUBLISHED' if republish else 'PUBLISHED'} "
           f"{date_str} ({(edition or {}).get('engine', 'v2')}) -> editions/data-{date_str}.json")
-    print(f"[publish-v2] gate 16/16, approved by {reviewer}; "
+    print(f"[publish-v2] gate 18/18, approved by {reviewer}; "
           f"v2 correct-consecutive count set to {new_count} / 7 "
           f"({'re-publish, count unchanged' if republish else 'first v2 edition' if is_first_v2 else 'v2 run +1'})")
     if not exports:
@@ -1560,8 +1644,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser(
         description="v2 publish gate + publish (Nirjas engine v2).")
     ap.add_argument("--date", required=True, help="edition date YYYY-MM-DD")
-    ap.add_argument("--check", action="store_true", help="run the 16-check gate")
-    ap.add_argument("--publish", action="store_true", help="publish after approval + 16/16 gate")
+    ap.add_argument("--check", action="store_true", help="run the 18-check gate")
+    ap.add_argument("--publish", action="store_true", help="publish after approval + 18/18 gate")
     ap.add_argument("--republish", action="store_true",
                     help="with --publish: replace an already-published "
                          "edition for this date (index entry updated in "

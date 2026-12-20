@@ -1112,7 +1112,9 @@ def _decide_main(article, allow_opinion=False, word_cap=200):
     s3 = _score3(head_norm, text_norm, matches)
     if s3:
         topic3, why = s3
-        quote = _pick_quote(text, text_norm, matches[topic3]["terms"], title=title)
+        quote = _pick_quote(text, text_norm,
+                            (matches.get(topic3) or {}).get("terms", []),
+                            title=title)
         if not quote:
             return reject("no evidence quote")
         reason = why
@@ -1512,7 +1514,7 @@ def decide(article, allow_opinion=False):
         pass
     try:
         d = _decide_simple(article)
-        d.setdefault("scoring", "headline-only (fallback)")
+        d["scoring"] = "degraded"
         d.setdefault("dimensions", None)
         d.setdefault("dimension_quotes", None)
         d.setdefault("total_score", None)

@@ -9,16 +9,16 @@ to run it:
 Pipeline (main path, engine "v2"):
   paste check -> run_v2 (Steps 1-10, collection retried with
   backoff) -> convert (bn_sense severe stories dropped-and-
-  replaced from the keep pool) -> export -> 16-check gate (15 form
+  replaced from the keep pool) -> export -> 18-check gate (15 form
   incl. check 12 bn_sense hard stop, 0 severe, staged edition
   only + check 16 content gate) -> publish-or-stop. Expanded
   failure retries the standard 15-story shape, then the tiers
   below -- never publish garbled, never miss the edition.
 
 Exit codes:
-  0  published (gate 16/16 + approval, publish step succeeded)
+  0  published (gate 18/18 + approval, publish step succeeded)
   1  stopped at the human gate -- an edition was built but NOT
-     published: either the gate is below 16/16, or it is 16/16 and
+     published: either the gate is below 18/18, or it is 18/18 and
      no approval exists (re-run with --auto-publish, or write an
      approval file and re-run with --publish). The run report says
      which. This is a stop, not a silent gap: nothing is published.
@@ -30,12 +30,12 @@ Exit codes:
 
 Explicit fallback (never silent, never the frozen v1 engine):
 when the main path fails -- collection exhausted after retries,
-a step crash, convert/export failure, or a gate below 16/16 --
+a step crash, convert/export failure, or a gate below 18/18 --
 the run records the stage + reason in the run report, then runs
 nirjas_fallback.py (v1 collector + the SAME Steps 2-10, engine
 "nirjas-fallback", reason on the edition file, in the review
 notes and in the tracker row) and gates that edition the same way.
-If the fallback gates 16/16 it publishes under the same approval
+If the fallback gates 18/18 it publishes under the same approval
 rule; if it does not, the run stops at the human gate (exit 1)
 with both attempts on record.
 
@@ -93,7 +93,7 @@ RUNS_DIR = ENGINE_V2 / "runs"
 PY = sys.executable
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-GATE_TOTAL = 16  # Phase 3: 15 form checks + check 16 content gate
+GATE_TOTAL = 18  # 15 form + 16 content + 17 freshness + 18 route-health (P0)
 AUTO_REVIEWER = "auto-15/15 (Rudro's rule 2026-11-15)"
 
 
@@ -133,10 +133,21 @@ def _load_json(path):
 
 
 def _save_json(path, data):
+    # Atomic (P0): tmp + os.replace; crash never tears state/index.
+    import os as _os, tempfile as _tf
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
-                    encoding="utf-8")
+    fd, tmp = _tf.mkstemp(dir=str(path.parent), prefix=".tmp-",
+                          suffix=".part")
+    try:
+        with _os.fdopen(fd, "w", encoding="utf-8") as fh:
+            fh.write(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+            fh.flush(); _os.fsync(fh.fileno())
+        _os.replace(tmp, path)
+    except BaseException:
+        try: _os.unlink(tmp)
+        except OSError: pass
+        raise
     return path
 
 
@@ -168,7 +179,7 @@ def read_gate_review(run_dir, date):
     failed = [c.get("n") for c in checks if c.get("pass") is False]
     longest = next((c.get("detail", "") for c in checks
                     if c.get("n") == 8), "")
-    return {"passed": passed, "failed": failed, "total": len(checks) or 15,
+    return {"passed": passed, "failed": failed, "total": len(checks),
             "tally": data.get("tally", ""), "verdict": data.get("verdict", ""),
             "engine": data.get("engine", ""), "fallback": data.get("fallback"),
             "longest_detail": longest}
@@ -230,10 +241,10 @@ def try_publish(date, run_dir, staging, editions_dir, app_editions_dir,
     """Publish only with approval. Returns (published, reason)."""
     appr_path = Path(run_dir) / f"approval-{date}.json"
     if auto_publish:
-        notes = ("Auto-publish on 16/16 under Rudro's rule 2026-11-15 "
+        notes = ("Auto-publish on 18/18 under Rudro's rule 2026-11-15 "
                  "(reviewer 'auto-15/15' is the historical name of the "
-                 "grant; the gate is now 16 checks after the Phase 3 "
-                 "content check). "
+                 "grant; the gate is now 18 checks (Phase 3 content + P0 "
+                 "freshness/route-health). "
                  "Checks 1-15 verify form, check 16 verifies content "
                  "against quoted sources (Edition 7 / Edition 20 "
                  "lessons) -- spot-check before relying on it.")
@@ -249,7 +260,7 @@ def try_publish(date, run_dir, staging, editions_dir, app_editions_dir,
             return False, (f"refusing to publish: no approval file "
                            f"({appr_path.name} missing or not approved)")
     else:
-        return False, "gate passed 16/16 -- awaiting approval " \
+        return False, "gate passed 18/18 -- awaiting approval " \
                       "(re-run with --auto-publish, or write an " \
                       "approval file and re-run with --publish)"
     rc, _ = run_cmd([PY, str(ENGINE_V2 / "publish_v2.py"), "--publish",
@@ -272,7 +283,9 @@ def write_run_report(run_dir, date, report):
              f"- Collected: {report['counts'].get('collected', '?')} articles; "
              f"keep {report['counts'].get('keep', '?')} / maybe "
              f"{report['counts'].get('maybe', '?')} / reject "
-             f"{report['counts'].get('reject', '?')}",
+             f"{report['counts'].get('reject', '?')} / clustered "
+             f"duplicates {report['counts'].get('clustered_duplicates', '?')} "
+             f"(funnel sums to collected)",
              f"- Page items: {report['counts'].get('page_items', '?')} "
              f"(floor 12, target 30 total, ceiling 50); Q&A {report['counts'].get('qa', '?')}, "
              f"MCQ {report['counts'].get('mcq', '?')} raw, analytical "
@@ -302,7 +315,7 @@ def write_run_report(run_dir, date, report):
              "Checks 1-15 verify form; check 16 (Phase 3) verifies "
              "content against quoted sources (Edition 7 lesson: a wrong "
              "MCQ once auto-published; Edition 20 lesson: an IMF "
-             "forecast stated as fact). A 16/16 auto-publish still "
+             "forecast stated as fact). A 18/18 auto-publish still "
              "needs a human spot-check of figures and MCQ answers "
              "against their sources.",
              ""]
@@ -322,10 +335,10 @@ def main(argv=None):
         description="Nirjas one-command daily run (one engine, one path)")
     ap.add_argument("--date", required=True, help="edition date YYYY-MM-DD")
     ap.add_argument("--auto-publish", action="store_true",
-                    help="on gate 16/16, write the auto-15/15 approval "
+                    help="on gate 18/18, write the auto-15/15 approval "
                          "(Rudro's rule 2026-11-15) and publish")
     ap.add_argument("--publish", action="store_true",
-                    help="publish on gate 16/16 only with an existing "
+                    help="publish on gate 18/18 only with an existing "
                          "approval file (approved: true)")
     ap.add_argument("--reuse-articles", action="store_true",
                     help="reuse runs/<date>/articles-<date>.json instead "
@@ -419,9 +432,16 @@ def main(argv=None):
         dec = stats.get("decisions", {}) or {}
         vocab = stats.get("vocab", {}) or {}
         ed = stats.get("editorial", {}) or {}
+        _coll = stats.get("collected") or 0
+        _decided = sum(dec.get(k) or 0
+                       for k in ("keep", "maybe", "reject"))
         counts = {"collected": stats.get("collected"),
                   "keep": dec.get("keep"), "maybe": dec.get("maybe"),
                   "reject": dec.get("reject"),
+                  # Funnel reconciliation (P0): only cluster mains are
+                  # decided; the remainder is clustered duplicates.
+                  # keep+maybe+reject+clustered_duplicates == collected.
+                  "clustered_duplicates": max(_coll - _decided, 0),
                   "page_items": stats.get("page_items"),
                   "qa": stats.get("qa"), "mcq": stats.get("mcq"),
                   "analytical": stats.get("analytical"),
@@ -459,7 +479,7 @@ def main(argv=None):
             report["published"] = published_reason
             report["exit_code"] = 1
             report["exit_meaning"] = ("stopped at the human gate "
-                                      "(16/16, awaiting approval)")
+                                      "(18/18, awaiting approval)")
             report["next_steps"].append(published_reason)
         report["gate"] += "; published" if published else "; not published"
         write_run_report(run_dir, date, report)
@@ -467,7 +487,7 @@ def main(argv=None):
         return report["exit_code"]
 
     # ---- Fallback -----------------------------------------------------
-    # Main path failed (crash / convert / export / gate < 16/16).
+    # Main path failed (crash / convert / export / gate < 18/18).
     if main_exc is None and gate_review is not None and not gate_ok:
         failures.append(
             f"MAIN PATH GATE {gate_review['tally']} "
@@ -544,7 +564,7 @@ def main(argv=None):
                     "published (standard retry)"
                     if published else
                     "stopped at the human gate (standard retry "
-                    "16/16, awaiting approval)")
+                    "18/18, awaiting approval)")
                 write_run_report(run_dir, date, report)
                 return report["exit_code"]
             failures.append(
@@ -593,7 +613,7 @@ def main(argv=None):
         report["exit_meaning"] = ("published (tier-1 recovery)"
                                   if published else
                                   "stopped at the human gate "
-                                  "(16/16 after recovery, awaiting approval)")
+                                  "(18/18 after recovery, awaiting approval)")
         if published:
             report["gate"] = (f"{gate_review['tally']} (after tier-1 "
                               f"recovery); published")
@@ -660,7 +680,7 @@ def main(argv=None):
             report["exit_meaning"] = ("published via explicit fallback"
                                       if published else
                                       "stopped at the human gate (fallback "
-                                      "16/16, awaiting approval)")
+                                      "18/18, awaiting approval)")
             write_run_report(fb_dir, date, report)
             write_run_report(run_dir, date, report)
             return report["exit_code"]
@@ -679,7 +699,7 @@ def main(argv=None):
                            "gate-passing edition")
     report["exit_code"] = 1 if (stats or (fb_dir / f"edition-{date}.json").exists()) else 2
     report["exit_meaning"] = ("stopped at the human gate (edition exists "
-                              "but below 16/16)"
+                              "but below 18/18)"
                               if report["exit_code"] == 1
                               else "failed with no edition")
     report["next_steps"].append(

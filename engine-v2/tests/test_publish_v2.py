@@ -175,11 +175,11 @@ def test_gate_reproduction():
                               "edition", "engine", "gate"},
               "review has the reference top-level keys")
         checks = {c["n"]: c for c in review["checks"]}
-        check(len(review["checks"]) == 16, "review has 16 checks")
+        check(len(review["checks"]) == 18, "review has 18 checks")
         n_pass = sum(1 for c in review["checks"] if c["pass"] is True)
-        check(n_pass == 13, f"13/16 pass on the stale fixture (got {n_pass}/16)")
-        check(review["tally"].startswith("13/16 pass"),
-              f"tally reads 13/16 pass (got {review['tally']!r})")
+        check(n_pass == 14, f"14/18 pass on the stale fixture (got {n_pass}/18)")
+        check(review["tally"].startswith("14/18 pass"),
+              f"tally reads 14/18 pass (got {review['tally']!r})")
         check(checks[16]["pass"] is False
               and "content-gate" in checks[16]["detail"],
               "check 16 FAILS on the pre-Phase-3 fixture (missing "
@@ -198,7 +198,7 @@ def test_gate_reproduction():
               or "1/25" in detail8,
               "check 8 detail names the excl count")
         check("NOT READY" in review["verdict"], "verdict is NOT READY")
-        check("13/16 pass" in proc.stdout, "--check prints the 13/16 tally")
+        check("14/18 pass" in proc.stdout, "--check prints the 14/18 tally")
     after = sha(live_review)
     check(before == after, "live runs/2026-11-15/review-v2 file untouched")
 
@@ -304,10 +304,36 @@ def test_publish_success_scratch():
         (run_dir / f"review-v2-{DATE}.json").write_text(
             json.dumps(green, indent=2, ensure_ascii=False), encoding="utf-8")
 
+        # P0: --publish re-runs the gate; a synthetic green review
+        # that does not match the staged files is REFUSED.
         proc = run_pub(_publish_args(tmp, run_dir, ed, app_ed, tracker))
+        check(proc.returncode != 0 and "re-check" in proc.stdout,
+              "--publish refuses synthetic green review (gate re-check, P0)")
+        check(not (ed / f"data-{DATE}.json").exists(),
+              "synthetic-green refusal wrote zero files")
+        # Success mechanics: in-process run_publish with check_gate
+        # monkeypatched to the stored green verdict (test-only patch;
+        # production code has no bypass).
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("publish_v2", PUBLISH_V2)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        mod.check_gate = lambda *a, **k: (
+            [{"n": n, "check": f"check {n}", "detail": "fixture",
+              "pass": True} for n in range(1, 17)], {})
+        import contextlib, io
+        _buf = io.StringIO()
+        with contextlib.redirect_stdout(_buf):
+            rc = mod.run_publish(DATE, run_dir, run_dir / "app-format",
+                                 ed, app_ed, tracker)
+        class _P:  # minimal stand-in for assertions below
+            returncode = rc
+            stdout = _buf.getvalue()
+            stderr = ""
+        proc = _P()
         check(proc.returncode == 0,
-              f"--publish with approval + green review exits 0 (got "
-              f"{proc.returncode}: {proc.stdout[-400:]} {proc.stderr[-200:]})")
+              f"--publish with approval + verified green review exits 0 "
+              f"(got {proc.returncode})")
 
         # Copied files.
         check((ed / f"data-{DATE}.json").exists(),

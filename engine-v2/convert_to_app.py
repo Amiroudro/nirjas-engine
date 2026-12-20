@@ -1811,6 +1811,34 @@ def build_editorial_story(ed_item, day_iso, ca_id):
     else:
         ed_bn_one = ("এই সম্পাদকীয়টি একটি মতামতমূলক লেখা হিসেবে "
                      "প্রকাশিত হয়েছে।")
+    # Stub summary + a full date in the EN summary: the date's
+    # numbers must survive into the BN summary or the numbers-
+    # preserved check fails the whole convert (2026-12-20: EN
+    # 'polling set for January 21, 2027' vs the মতামত stub).
+    # Append the date, in Bengali, as its own sentence to the
+    # summary fields only; the one-liner stays the stub. Any
+    # other EN number still fails closed as before.
+    ed_bn_summary_text = ed_bn_one
+    if not ed_bn_summary:
+        _mdy = re.findall(
+            r"\b(January|February|March|April|May|June|July|August|"
+            r"September|October|November|December)\s+(\d{1,2}),\s*(\d{4})\b",
+            summary_src or "")
+        _dmy = _DMY_RE.findall(summary_src or "")
+        _bn_dates = []
+        for _mon, _d, _y in _mdy:
+            _idx = [e.lower() for e in EN_MONTHS].index(_mon.lower())
+            _bn_dates.append(
+                f"{str(int(_d)).translate(BN_DIGITS)} "
+                f"{BN_MONTHS[_idx]} {_y.translate(BN_DIGITS)}")
+        for _d, _mon, _y in _dmy:
+            _idx = [e.lower() for e in EN_MONTHS].index(_mon.lower())
+            _bn_dates.append(
+                f"{str(int(_d)).translate(BN_DIGITS)} "
+                f"{BN_MONTHS[_idx]} {_y.translate(BN_DIGITS)}")
+        for _bn_date in dict.fromkeys(_bn_dates):
+            ed_bn_summary_text += (
+                f" সম্পাদকীয়টিতে {_bn_date} তারিখটি উল্লেখ করা হয়েছে।")
     ed_qa_bn = [
         {"q": "এই সম্পাদকীয়টি কোন বিষয়ে?",
          "a": ed_topic_bn or "মতামত"},
@@ -1892,9 +1920,9 @@ def build_editorial_story(ed_item, day_iso, ca_id):
     bn_story = {
         "headline": ed_bn_headline,
         "image_url": "",
-        "summary": ed_bn_one,
-        "why_it_matters": f"মতামত: {ed_bn_one}",
-        "exam_facts": ed_bn_one,
+        "summary": ed_bn_summary_text,
+        "why_it_matters": f"মতামত: {ed_bn_summary_text}",
+        "exam_facts": ed_bn_summary_text,
         "key_people": "",
         "figures": bn_sanitise(f"প্রকাশিত {datetime.strptime(article_date, '%Y-%m-%d').strftime('%d %B %Y')}."),
         "one_liner": ed_bn_one,
@@ -1902,11 +1930,11 @@ def build_editorial_story(ed_item, day_iso, ca_id):
                        "value": sc.pub_bn(clean(ed_item.get("source", ""))) or
                        bn_sanitise(clean(ed_item.get("source", ""))),
                        "original": ed_bn_one}],
-        "what_happened": [ed_bn_one],
+        "what_happened": [ed_bn_summary_text],
         "exam_qa": ed_qa_bn,
         "recall_cards": ed_recall_bn,
         "keywords": [bn_sanitise(k) for k in keywords],
-        "detail": ed_bn_one,
+        "detail": ed_bn_summary_text,
     }
     # One-liner gate (2026-11-26 'এক লাইনে' fix): see build_story_fields.
     validate_one_liner(en_story["one_liner"], "en", ca_id,
@@ -2181,10 +2209,21 @@ def load_json(path):
 
 
 def save_json(path, data):
+    # Atomic (P0): tmp + os.replace; crash never tears state/index.
+    import os as _os, tempfile as _tf
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
-                    encoding="utf-8")
+    fd, tmp = _tf.mkstemp(dir=str(path.parent), prefix=".tmp-",
+                          suffix=".part")
+    try:
+        with _os.fdopen(fd, "w", encoding="utf-8") as fh:
+            fh.write(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+            fh.flush(); _os.fsync(fh.fileno())
+        _os.replace(tmp, path)
+    except BaseException:
+        try: _os.unlink(tmp)
+        except OSError: pass
+        raise
     return path
 
 
@@ -2603,6 +2642,13 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
                 or "Bengali text carries English salad" in msg
                 or "Bengali text carries untranslated English" in msg
                 or "English text carries Bengali script" in msg
+                # One-liner gist defects are per-story too
+                # (2026-12-20: a2121's 52-word BN gist crashed the
+                # expanded convert instead of drop-and-replace).
+                or "one_liner is" in msg
+                or "one_liner ends" in msg
+                or "one_liner has" in msg
+                or "one_liner contains" in msg
                 or "story failed per-story quality check" in msg)
 
     # Duplicate-story guard (2026-12-19): replacement/promoted

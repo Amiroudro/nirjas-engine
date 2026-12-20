@@ -1,0 +1,37 @@
+{
+  "editions": [
+    {
+      "edition_date": "2026-11-01",
+      "file": "data-2026-11-01.json",
+      "status": "published",
+      "review": "12/12 checks passed; backfilled edition Words rebuilt 2026-12-15: 20 hard words (mined/reused, gate-checked).",
+      "stories": 15,
+      "words": 20,
+      "phrases": 10,
+      "mcqs": 25,
+      "revision_words": 5,
+      "sources": 21,
+      "coverage": "1 November 2026 (Asia/Dhaka) — backfilled edition",
+      "renovation_format": "learning-module-v2",
+      "renovation_date": "2026-11-18"
+    },
+    {
+      "edition_date": "2026-11-02",
+      "file": "data-2026-11-02.json",
+      "status": "published",
+      "review": "12/12 checks passed; backfilled edition; HSC supplementary date corrected to 1 December on 2026-11-12 (20 replacements incl. word example; MCQ 16 correct stays B) Words rebuilt 2026-12-15: 20 hard words (mined/reused, gate-checked).",
+      "stories": 15,
+      "words": 20,
+      "phrases": 10,
+      "mcqs": 25,
+      "revision_words": 5,
+      "sources": 24,
+      "coverage": "2 November 2026 (Asia/Dhaka) — backfilled edition",
+      "renovation_format": "learning-module-v2",
+      "renovation_date": "2026-11-18"
+    }
+  ],
+  "correct_consecutive_editions": 0,
+  "correct_rule": "fixture",
+  "_fixture": "P0 fresh-clone fixture: first 2 live index entries, shape only"
+}

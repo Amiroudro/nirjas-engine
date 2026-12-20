@@ -544,8 +544,7 @@ def load_state():
 
 def save_state(state):
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    STATE_PATH.write_text(json.dumps(state, indent=2, ensure_ascii=False),
-                          encoding="utf-8")
+    common.atomic_write_json(STATE_PATH, state)  # P0 atomic
 
 
 def _now_iso():

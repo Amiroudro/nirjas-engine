@@ -32,6 +32,47 @@ UA_STRING = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
              "Nirjas-Collector/2.0 (free daily news collector)")
 UA = {"User-Agent": UA_STRING}
 
+# --- Atomic writes (P0 2026-12-20) -------------------------------------
+# State/index/edition/review/manifest writes go tmp+os.replace so a
+# crash mid-write never leaves a torn JSON file as the live truth.
+def atomic_write_text(path, text, encoding="utf-8"):
+    import tempfile as _tf
+    path = os.fspath(path)
+    parent = os.path.dirname(os.path.abspath(path))
+    os.makedirs(parent, exist_ok=True)
+    fd, tmp = _tf.mkstemp(dir=parent, prefix=".tmp-", suffix=".part")
+    try:
+        with os.fdopen(fd, "w", encoding=encoding) as fh:
+            fh.write(text)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(tmp, path)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
+    return path
+
+
+def atomic_write_json(path, data, indent=2):
+    import json as _json
+    return atomic_write_text(
+        path, _json.dumps(data, indent=indent, ensure_ascii=False) + "\n")
+
+
+# Fetch truncation record (P0): oversized responses are truncated at
+# the cap and recorded here instead of raising, so one fat page
+# cannot kill a route. Callers may inspect response_truncated().
+FETCH_TRUNCATIONS = []
+
+
+def response_truncated(url=None):
+    if url is None:
+        return bool(FETCH_TRUNCATIONS)
+    return any(t.get("url") == url for t in FETCH_TRUNCATIONS)
+
 _BANGLA_DIGITS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
 _ZERO_WIDTH = ("​", "‌", "‍", "﻿")  # U+200B, U+200C, U+200D, U+FEFF
 
@@ -129,15 +170,22 @@ def fetch(url, timeout=25, max_bytes=None):
     """
     import http.client
     if not _guard_on():
+        cap0 = max_bytes if max_bytes is not None else 16 * 1024 * 1024
         req = urllib.request.Request(url, headers=UA)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read()
+                data = r.read(cap0 + 1)
         except http.client.IncompleteRead as e:
             partial = _incomplete_partial(e)
             if partial:
-                return partial
-            raise
+                data = partial
+            else:
+                raise
+        if len(data) > cap0:
+            FETCH_TRUNCATIONS.append(
+                {"url": url, "cap": cap0, "response_truncated": True})
+            return data[:cap0]
+        return data
     guard = _fetch_guard
     host = guard.validate_destination(url)
     cap = max_bytes if max_bytes is not None else guard.max_bytes()
@@ -165,7 +213,12 @@ def fetch(url, timeout=25, max_bytes=None):
                 if not data:
                     raise
             if len(data) > cap:
-                raise guard.FetchGuardError("response_too_large")
+                # Truncate, don't raise (P0): record and return the
+                # capped body; downstream parsers handle partials.
+                FETCH_TRUNCATIONS.append(
+                    {"url": url, "cap": cap,
+                     "response_truncated": True})
+                data = data[:cap]
             if not is_robots:
                 guard.HOST_HEALTH.note_result(host, status)
             return data
@@ -560,9 +613,10 @@ def robots_wait(url):
     Returns False when the host asks for a crawl-delay over 60s
     (fetching at our pace would violate it; the route is recorded
     blocked, never fetched anyway). Otherwise sleeps just enough
-    to space this host's fetches by the requested delay (capped
-    enforcement at 10s spacing) and returns True. No delay asked
-    = no sleep, the common case.
+    to space this host's fetches by the declared delay, honoured
+    in full up to 60s (P0; the old 10s enforcement cap under-honoured
+    declared delays). Per-host locks mean a slow host never
+    serialises unrelated hosts. No delay asked = no sleep.
     """
     delay = robots_crawl_delay(url)
     if delay > 60:
@@ -570,7 +624,7 @@ def robots_wait(url):
     if delay <= 0:
         return True
     host = urllib.parse.urlparse(url).netloc.lower()
-    spacing = min(delay, 10.0)
+    spacing = min(delay, 60.0)
     with _robots_wait_lock(host):
         now = time.monotonic()
         last = _ROBOTS_LAST_FETCH.get(host, 0.0)
