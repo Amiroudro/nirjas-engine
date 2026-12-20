@@ -27,7 +27,18 @@ Dec17-20 BCS tagged 9/15,11/15,17/30,15/25; km 11,11,15,4.
 Root: converter never emits km; chain gate facts>=4 vs GK tables
 since Nov15; GK headline-only match. Promote after Dec21 verified.
 
-Master Architect shadow done 2026-12-20: authority tiers,
-TF-IDF dedupe (catches Dec20 stipend/clash duplicates),
-Power Words, density score, KG/SRS prototype; flag OFF,
-docs/master-architect/. Promote after Dec21 verified.
+Master Architect PROMOTED live 2026-12-21 (ADR-0008,
+engine-v2/MASTER_ARCHITECT_PROOF.md): authority blend 0.15
+(dominant 0.50 benchmarked: held composite -0.032,
+corroboration halved — not shipped), dedupe+conflicting-figure
+QUARANTINE (Dec20 tolls 7/4/7 quarantined in replay, FP 0),
+Power Word feeder (gate unchanged, <=4 syllabus slots),
+density soft penalty 0.02 node-relative law/policy protected,
+SRS 7/30 maintained (curve discarded +41% load). Replay
+Dec17-20: 28/28/28/20 stories, gate 18/18, bn_sense 0 severe,
+20/10/5. Rollback NIRJAS_AUTHORITY_WEIGHT=0 /
+NIRJAS_DENSITY_PENALTY=0 / NIRJAS_DEDUPE_QUARANTINE=0 /
+NIRJAS_POWER_WORDS=0; fallback forces incumbent+feeder off,
+quarantine stays on. Learning-module outline/duplicate-option
+root fixes included (replay found convert self-check failing
+on baseline too). Watch Dec21: yield, quarantine log.

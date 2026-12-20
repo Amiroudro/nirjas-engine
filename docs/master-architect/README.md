@@ -1,7 +1,9 @@
 # Master Architect shadow slice — 2026-12-20
 
-Shadow only. Flag `NIRJAS_MASTER_ARCHITECT` default OFF; live path imports
-nothing. Free/local stack: Python stdlib (no Pinecone/FastAPI/server),
+PROMOTED to production 2026-12-20 (ADR-0008): live code is
+`engine-v2/master_architect.py` (authority 0.15, dedupe quarantine,
+Power Word feeder, density penalty; SRS curve discarded).
+This file + master_architect_shadow.py remain the shadow record. Free/local stack: Python stdlib (no Pinecone/FastAPI/server),
 TF-IDF cosine instead of hosted vectors, SQLite/JSON on device later.
 Audience adaptation: BCS/Bank aspirants in Bangladesh, not generic
 executives; "professional vocabulary" = exam + workplace/viva English.

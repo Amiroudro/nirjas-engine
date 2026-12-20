@@ -446,6 +446,30 @@ def build_page(date, items, maybe_items=None, gk_fact=None,
         ranked = [(i, n) for i, n in enumerate(_kept_norms)]
     except Exception:
         cross_deduped = []
+    # Master Architect dedupe + conflicting-figure quarantine
+    # (ADR-0008): fingerprint-first TF-IDF neighbours over the ranked
+    # pool. Same-event conflicting figures are ALL quarantined
+    # (excluded, logged with figures/sources, never deferred to the
+    # maybe/replacement pool); plain duplicates drop the lower-ranked
+    # copy. Freed slots fill from the ranked pool below. Rollback:
+    # NIRJAS_DEDUPE_QUARANTINE=0. Analysis failure is recorded and
+    # the page builds as before (fallback tiers still guard yield).
+    dedupe_quarantine, dedupe_duplicates = [], []
+    try:
+        from master_architect import (analyse_duplicates,
+                                      dedupe_enabled, quarantined_ids)
+        if dedupe_enabled():
+            _ranked_norms = [n for _, n in ranked]
+            _analysis = analyse_duplicates(_ranked_norms)
+            dedupe_quarantine = _analysis["quarantine"]
+            dedupe_duplicates = _analysis["duplicates"]
+            _excluded = quarantined_ids(_analysis) | {
+                d["id"] for d in dedupe_duplicates}
+            if _excluded:
+                ranked = [(i, n) for i, n in enumerate(_ranked_norms)
+                          if n["id"] not in _excluded]
+    except Exception as exc:  # recorded, never fatal to the edition
+        dedupe_quarantine = [{"state": "ERROR", "error": str(exc)}]
     # Balance cap: at most `cap` full items per topic_primary, taken
     # in score order; the rest are deferred to the maybe list.
     kept, deferred = [], []
@@ -550,6 +574,12 @@ def build_page(date, items, maybe_items=None, gk_fact=None,
         # items share a fingerprint (verified in the proof by
         # recomputing fingerprints from the items file).
         "cross_language_deduped": cross_deduped,
+        # ADR-0008: quarantined conflicting-figure groups and dropped
+        # duplicates, with figures/sources for the run report. These
+        # ids are excluded from deferred_ids, so convert replacement
+        # can never pull them back into the edition.
+        "dedupe_quarantine": dedupe_quarantine,
+        "dedupe_duplicates": dedupe_duplicates,
         "distinct_events": len(kept),
     }
 

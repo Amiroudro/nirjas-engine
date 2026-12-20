@@ -529,8 +529,14 @@ def _main_impl(argv=None):
             "attempted from cached articles")
         # Standard retry also reverts P1 selection to incumbent
         # (ADR-0004): a P1-path failure must never miss an edition.
+        # ADR-0008: fallback also disables authority/density/power
+        # feeder (exact incumbent); dedupe quarantine stays ON in
+        # every tier — conflicting tolls must never publish.
         _std_env = {"NIRJAS_STORY_TARGET": "15",
-                    "NIRJAS_P1_SELECTION": "0"}
+                    "NIRJAS_P1_SELECTION": "0",
+                    "NIRJAS_AUTHORITY_WEIGHT": "0",
+                    "NIRJAS_DENSITY_PENALTY": "0",
+                    "NIRJAS_POWER_WORDS": "0"}
         try:
             rc, _ = run_cmd(
                 [PY, str(ENGINE_V2 / "run_v2.py"), "--date", date],
@@ -632,7 +638,10 @@ def _main_impl(argv=None):
             [PY, str(ENGINE_V2 / "nirjas_fallback.py"), "--date", date,
              "--reason", fb_reason, "--out", str(fb_dir)],
             "fallback (v1 collector + v2 Steps 2-10)",
-            env_extra={"NIRJAS_P1_SELECTION": "0"})
+            env_extra={"NIRJAS_P1_SELECTION": "0",
+                       "NIRJAS_AUTHORITY_WEIGHT": "0",
+                       "NIRJAS_DENSITY_PENALTY": "0",
+                       "NIRJAS_POWER_WORDS": "0"})
         if rc != 0:
             raise RuntimeError(f"nirjas_fallback.py exited {rc}")
         fb_stats = edition_stats(fb_dir, date)

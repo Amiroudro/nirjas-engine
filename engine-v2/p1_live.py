@@ -15,7 +15,12 @@ Step-3 keep/maybe split as the source of the convert pool:
   (Step 7 ranks by total_score); p1_rank/p1_score/node_id carry
   the real P1 values on the decision record. The legacy Step-3
   score is preserved untouched (analytical gate honesty).
-- Rollback: NIRJAS_P1_SELECTION=0 restores incumbent selection.
+- Master Architect (ADR-0008): authority blend (default weight
+  0.15, NIRJAS_AUTHORITY_WEIGHT) + node-relative density soft
+  penalty (default 0.02, NIRJAS_DENSITY_PENALTY) inside P1 sorting.
+- Rollback: NIRJAS_P1_SELECTION=0 restores incumbent selection;
+  NIRJAS_AUTHORITY_WEIGHT=0 + NIRJAS_DENSITY_PENALTY=0 restore
+  incumbent P1 sorting exactly.
   The standard-15 fallback retry in nirjas-run.py also forces
   incumbent selection, so a P1 failure can never miss an edition.
 """
@@ -105,6 +110,9 @@ def p1_kept_decisions(articles, clusters, decisions, date,
         dec["p1_score"] = cand["score"]
         dec["p1_node_id"] = cand.get("node_id")
         dec["p1_tier"] = cand.get("tier")
+        dec["p1_authority"] = cand.get("authority")
+        dec["p1_authority_tier"] = cand.get("authority_tier")
+        dec["p1_density"] = cand.get("density")
         if not dec.get("topic_primary"):
             dec["topic_primary"] = cand.get("legacy_topic") or ""
         # Page-rank encoding only (see module docstring).
@@ -120,5 +128,11 @@ def p1_kept_decisions(articles, clusters, decisions, date,
         "hard_reject_counts": result["hard_reject_counts"],
         "node_counts": result["node_counts"],
         "selected_ids": [d["id"] for d in kept],
+        "authority_weight": result.get("authority_weight"),
+        "density_penalty": result.get("density_penalty"),
+        "density_penalised": result.get("density_penalised"),
+        "mean_authority_page": (
+            round(sum(d.get("p1_authority") or 0 for d in kept[:30])
+                  / max(1, min(30, len(kept))), 3) if kept else None),
     }
     return kept, stats

@@ -549,7 +549,17 @@ def extract_features(article, context=None):
     features = {name: round(_clamp(values[name]), 6)
                 for name in FEATURE_ORDER}
     score = 0.0 if hard else round(score_features(features, weights), 6)
+    # Master Architect (ADR-0008): authority tier + information
+    # density ride alongside the canonical vector (schema unchanged);
+    # p1_selection blends/penalises at sort time, so weight 0 /
+    # penalty 0 reproduce incumbent sorting exactly.
+    from master_architect import article_authority, density_score
+    _auth_tier, _auth_value = article_authority(article)
     return {
+        "authority": _auth_value,
+        "authority_tier": _auth_tier,
+        "density": density_score(
+            {"headline": title, "summary": summary}),
         "schema_version": SCHEMA_VERSION,
         "article_id": article.get("id", ""),
         "node_id": node["id"] if node else None,

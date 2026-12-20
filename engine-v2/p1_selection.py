@@ -22,6 +22,7 @@ import re
 from collections import Counter
 
 from p1_features import (NodeMatcher, extract_features, load_taxonomy,
+                         tier_for_score,
                          validate_weights, DEFAULT_POSITIVE_WEIGHTS)
 
 MMR_LAMBDA = 0.75
@@ -67,7 +68,8 @@ def select(articles, profile="bcs", target=DEFAULT_TARGET, nodes=None,
            cluster_sizes=None, node_cap=DEFAULT_NODE_CAP,
            topic_cap=TOPIC_CAP, mmr_lambda=MMR_LAMBDA,
            quality_floor=QUALITY_FLOOR, pool_target=None,
-           exclude_ids=None):
+           exclude_ids=None, authority_weight=None,
+           density_penalty=None):
     """Run selection. Returns a JSON-serialisable dict.
 
     cluster_map: article_id -> cluster/event id (from clusters-*.json).
@@ -80,6 +82,9 @@ def select(articles, profile="bcs", target=DEFAULT_TARGET, nodes=None,
     ranked pool, page picks first.
     exclude_ids: article ids barred from the pool (convertibility
     gate in p1_live); counted in excluded_count.
+    authority_weight / density_penalty (ADR-0008): Master Architect
+    sort terms; None reads the env flags (defaults 0.15 / 0.02).
+    Both 0 reproduce incumbent P1 sorting exactly (rollback).
     """
     if not (MIN_TARGET <= target <= MAX_TARGET):
         raise ValueError("target %r outside allowed range %d-%d"
@@ -111,6 +116,28 @@ def select(articles, profile="bcs", target=DEFAULT_TARGET, nodes=None,
         result["title"] = article.get("title") or article.get("headline") or ""
         result["_tokens"] = _title_tokens(result["title"])
         scored.append(result)
+
+    # Master Architect sort terms (ADR-0008): authority blend, then
+    # node-relative density soft penalty (law/policy protected).
+    # Applied before duplicate_event so a cluster's winner is the
+    # best authority-weighted article, not merely the best base score.
+    from master_architect import (apply_density_penalty,
+                                  authority_weight as _auth_w,
+                                  blend_authority,
+                                  density_penalty as _dens_p)
+    _aw = _auth_w() if authority_weight is None else authority_weight
+    _dp = _dens_p() if density_penalty is None else density_penalty
+    for cand in scored:
+        cand["base_score"] = cand["score"]
+        if not cand["hard_rejects"]:
+            cand["score"] = round(
+                blend_authority(cand["score"],
+                                cand.get("authority", 0.65), _aw), 6)
+            cand["tier"] = tier_for_score(cand["score"])
+    _density_applied = apply_density_penalty(scored, _dp)
+    for cand in scored:
+        if not cand["hard_rejects"]:
+            cand["score"] = round(cand["score"], 6)
 
     # duplicate_event: best-scored article per cluster stays eligible.
     # Score before the duplicate flag is applied, so compare raw tier
@@ -195,6 +222,9 @@ def select(articles, profile="bcs", target=DEFAULT_TARGET, nodes=None,
         "node_cap": node_cap,
         "topic_cap": topic_cap,
         "pool_target": limit,
+        "authority_weight": _aw,
+        "density_penalty": _dp,
+        "density_penalised": len(_density_applied),
         "excluded_count": excluded_count,
         "input_count": len(scored),
         "eligible_count": len(pool),

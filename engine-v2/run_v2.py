@@ -652,6 +652,10 @@ def run_from_articles(date, articles, clusters, outdir, stats=None,
                                                [])
     stats["distinct_events"] = page.get("distinct_events",
                                         stats["page_items"])
+    # ADR-0008 run-report record: quarantined conflicting-figure
+    # groups (figures + sources) and dropped duplicates.
+    stats["dedupe_quarantine"] = page.get("dedupe_quarantine", [])
+    stats["dedupe_duplicates"] = page.get("dedupe_duplicates", [])
     stats["story_shortfall"] = max(
         0, _news_target - stats["page_items"])
     print(f"[run] step7: page has {stats['page_items']} full items "

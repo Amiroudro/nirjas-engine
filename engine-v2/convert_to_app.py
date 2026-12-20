@@ -2639,6 +2639,12 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
     _page_ids = {it["id"] for it in ordered}
     _deduped_ids = {d.get("id") for d in
                     page.get("cross_language_deduped", []) or []}
+    # ADR-0008: page-level quarantine/duplicate ids must never re-enter
+    # through the replacement pool.
+    for _group in page.get("dedupe_quarantine", []) or []:
+        _deduped_ids.update(_group.get("ids", []) or [])
+    _deduped_ids.update(d.get("id") for d in
+                        page.get("dedupe_duplicates", []) or [])
     _deferred_ids = (page.get("balance", {}) or {}).get(
         "deferred_ids", []) or []
     # Content-gate results per keep item (2026-12-19): a deferred
@@ -2682,6 +2688,59 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
     # Buildable-first replacement order (stable within each class,
     # so rank order still decides among buildable candidates).
     _replacement.sort(key=lambda it: 0 if bn_headline_buildable(it) else 1)
+    # Master Architect dedupe + conflicting-figure quarantine
+    # (ADR-0008), enforcement point: page items and the replacement
+    # pool are analysed together, so a quarantined story can never
+    # publish alone and a duplicate replacement can never re-enter.
+    # Quarantined groups are logged with both figures and sources;
+    # the next replacement story fills the slot. Rollback:
+    # NIRJAS_DEDUPE_QUARANTINE=0.
+    try:
+        from master_architect import (analyse_duplicates,
+                                      dedupe_enabled, quarantined_ids)
+        if dedupe_enabled():
+            _analysis = analyse_duplicates(
+                list(news_items) + list(_replacement))
+            _q_ids = quarantined_ids(_analysis)
+            _dup_ids = {d["id"] for d in _analysis["duplicates"]}
+            for _group in _analysis["quarantine"]:
+                report["notes"].append(
+                    "QUARANTINE (conflicting figures, excluded from "
+                    f"edition): {_group['ids']} figures="
+                    f"{_group['figures']} sources={_group['sources']}")
+                log(f"quarantine: {_group['ids']} "
+                    f"figures={_group['figures']}")
+            for _dup in _analysis["duplicates"]:
+                report["notes"].append(
+                    f"{_dup['id']}: DROPPED at convert — TF-IDF "
+                    f"duplicate of {_dup['duplicate_of']} "
+                    f"(cosine {_dup['cosine']}, "
+                    f"headline {_dup['headline']!r})")
+                log(f"{_dup['id']}: duplicate of "
+                    f"{_dup['duplicate_of']} (cosine {_dup['cosine']})")
+            if _q_ids or _dup_ids:
+                _news_target_n = len(news_items)
+                news_items = [it for it in news_items
+                              if it["id"] not in _q_ids
+                              and it["id"] not in _dup_ids]
+                _replacement = [it for it in _replacement
+                                if it["id"] not in _q_ids
+                                and it["id"] not in _dup_ids]
+                # Replacement from pool: freed slots refill in rank
+                # order (honest shortfall if the pool runs dry).
+                while len(news_items) < _news_target_n and _replacement:
+                    _fill = _replacement.pop(0)
+                    news_items.append(_fill)
+                    report["notes"].append(
+                        f"{_fill['id']}: pulled in as replacement "
+                        f"story (quarantine/duplicate slot refill)")
+                    log(f"{_fill['id']}: quarantine slot refill")
+            report["dedupe_quarantine"] = _analysis["quarantine"]
+            report["dedupe_duplicates"] = _analysis["duplicates"]
+    except Exception as _exc:  # recorded; gate/fallback still guard
+        report["notes"].append(
+            f"dedupe quarantine analysis failed (non-fatal): {_exc}")
+        log(f"dedupe quarantine failed (non-fatal): {_exc}")
     # URLs a replacement must not duplicate: the editorial and the
     # page news items still to build (the ceiling-dropped item is
     # itself the first replacement candidate, so its own URL must

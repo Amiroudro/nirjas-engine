@@ -845,6 +845,39 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
     _top1500 = load_top1500()
     _top3000 = load_top3000()
     _gate_outcomes, _gate_blocked = load_gate()
+    # Power Word feeder (ADR-0008): syllabus-noun candidates from
+    # story text re-rank gate-passing bank words. The gate above and
+    # below is UNCHANGED (exam_hits>0 keep / TOP_1500 kill / TOP_3000
+    # demote rules / family rule / reuse >=14d); the feeder invents
+    # no meanings, so non-bank candidates can never be selected.
+    # Rollback: NIRJAS_POWER_WORDS=0 (boost 0 = incumbent ranking).
+    _power = {}
+    _power_stats = {"candidates": 0, "gate_pass": 0, "picked": []}
+    try:
+        from master_architect import (power_word_candidates,
+                                      power_words_enabled)
+        if power_words_enabled():
+            _exam_hits = {}
+            try:
+                _gate_doc = json.loads(
+                    GATE_PATH.read_text(encoding="utf-8"))
+                _exam_hits = {
+                    str(r.get("word", "")).lower():
+                    int(r.get("exam_hits") or 0)
+                    for r in _gate_doc.get("words", []) or []}
+            except (OSError, ValueError):
+                _exam_hits = {}
+            _cands = power_word_candidates(
+                ordered_items,
+                bank_words=[e["w"] for e in bank.get("words", [])],
+                gate_outcomes=_gate_outcomes, exam_hits=_exam_hits,
+                limit=200)
+            _power_stats["candidates"] = len(_cands)
+            _power_stats["gate_pass"] = sum(
+                1 for c in _cands if c["gate_pass"])
+            _power = {c["word"]: c for c in _cands if c["gate_pass"]}
+    except Exception:
+        _power = {}
     _easy_roots = _top1500 | _top3000
     excluded = {str(w).strip().lower()
                 for w in (exclude_words or [])}
@@ -894,18 +927,44 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
         # 12 Advanced; and a Basic word is never picked while an
         # unused Intermediate/Advanced word matched, because Basics
         # sort last.
+        # Power boost only with a usable example (>=8 real words,
+        # exact headword already required above): a syllabus noun
+        # whose only sentence is a stub never jumps the queue.
+        _boost = 0.0
+        _cand = _power.get(wl)
+        if _cand and len((hits[0][1] or "").split()) >= 8:
+            _boost = _cand["score"]
         matched.append((_DIFF_RANK.get(entry.get("diff", ""), 2),
-                        -len(hits), -len(w), w, entry, hits))
-    matched.sort(key=lambda t: (t[0], t[1], t[2], t[3]))
+                        -_boost, -len(hits), -len(w), w, entry, hits))
+    matched.sort(key=lambda t: (t[0], t[1], t[2], t[3], t[4]))
 
     # Dedupe: a headword used within WORD_REUSE_DAYS never repeats
     # (prev_words is windowed in load_previous_headwords). Filter
     # BEFORE taking the top 20 so the next-ranked words fill the
     # slots (2026-11-18: 17 Nov repeated "postpone" from 13 Nov).
-    deduped_words = [t for t in matched if t[3].lower() not in prev_words]
+    deduped_words = [t for t in matched if t[4].lower() not in prev_words]
 
+    # Power Word reserved slots (ADR-0008): up to 4 gate-passing
+    # syllabus nouns (or exam_hits>0) with a usable >=8-word example
+    # are prioritised ahead of the difficulty ranking — difficulty
+    # labels alone buried constitution/legislation-class nouns under
+    # 20 Advanced picks (Dec 17 replay: power_picked 0). The gate,
+    # reuse window and example floor above are unchanged; remaining
+    # slots fill in incumbent rank order. Flag off: _power is empty
+    # and this is exactly the incumbent top-20.
+    _power_slots = [t for t in deduped_words
+                    if t[1] < 0 and _power.get(t[4].lower(), {}).get(
+                        "syllabus_noun")
+                    or (t[1] < 0 and _power.get(
+                        t[4].lower(), {}).get("exam_hits", 0) > 0)]
+    _power_slots.sort(key=lambda t: t[1])
+    _power_slots = _power_slots[:4]
+    _slot_words = {t[4].lower() for t in _power_slots}
+    _picked = _power_slots + [t for t in deduped_words
+                              if t[4].lower() not in _slot_words]
     words = []
-    for _diff_rank, _neg_n, _neg_l, w, entry, hits in deduped_words[:N_WORDS]:
+    for (_diff_rank, _neg_boost, _neg_n, _neg_l, w, entry,
+         hits) in _picked[:N_WORDS]:
         it, example = hits[0]
         enr = _word_enrichment(w, curated_words, enr_words)
         words.append({
@@ -1010,6 +1069,11 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
              "gate_top1500": gate_stats["gate_top1500"],
              "gate_family": gate_stats["gate_family"],
              "matched_words": len(matched),
+            "power_candidates": _power_stats["candidates"],
+            "power_gate_pass": _power_stats["gate_pass"],
+            "power_picked": [w["Headword / phrase"] for w in words
+                             if w["Headword / phrase"].lower()
+                             in _power],
              "matched_advanced": sum(
                  1 for t in matched if t[0] == 0),
              "matched_intermediate": sum(

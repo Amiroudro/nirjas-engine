@@ -235,20 +235,32 @@ def prepare_day(date, profile="bcs", runs_dir=None):
 
 
 def select_p1(day, weights=None, quality_floor=0.25, target=30,
-              node_cap=4, topic_cap=6, mmr_lambda=0.75):
+              node_cap=4, topic_cap=6, mmr_lambda=0.75,
+              authority_weight=None, density_penalty=None):
     """P1 selection over cached features (mirrors p1_selection.select).
 
     Equivalence with p1_selection.select under default config is
     regression-tested; caching makes calibration variants cheap.
     """
     weights = validate_weights(weights or DEFAULT_POSITIVE_WEIGHTS)
+    from master_architect import (apply_density_penalty,
+                                  authority_weight as _auth_w,
+                                  blend_authority,
+                                  density_penalty as _dens_p)
+    _aw = _auth_w() if authority_weight is None else authority_weight
+    _dp = _dens_p() if density_penalty is None else density_penalty
     scored = []
     for row in day["rows"].values():
         cand = dict(row["features"])
         cand["hard_rejects"] = list(cand["hard_rejects"])
         cand["score"] = score_features(cand["features"], weights) \
             if not cand["hard_rejects"] else 0.0
+        cand["base_score"] = cand["score"]
+        if not cand["hard_rejects"]:
+            cand["score"] = blend_authority(
+                cand["score"], cand.get("authority", 0.65), _aw)
         scored.append(cand)
+    apply_density_penalty(scored, _dp)
     by_cluster = defaultdict(list)
     for cand in scored:
         by_cluster[cand["cluster_id"]].append(cand)
@@ -346,6 +358,8 @@ def selection_metrics(day, selected_ids):
             node_weights.get(node, 0.0) for node in distinct_nodes), 4),
         "quarantine_rate": rate("quarantine"),
         "quarantine_count": sum(1 for s in sig if s["quarantine"]),
+        "mean_authority": round(statistics.mean(
+            r["features"].get("authority", 0.65) for r in rows), 4),
         "in_items_pool_rate": round(sum(
             1 for r in rows
             if r["article"]["id"] in day["run"]["item_ids"]) / n, 4),
@@ -459,8 +473,11 @@ def hard_negative_report(profile="bcs", reference_date="2026-12-20"):
 def _variant(**overrides):
     weights = dict(DEFAULT_POSITIVE_WEIGHTS)
     floor = overrides.pop("quality_floor", 0.25)
+    auth = overrides.pop("authority_weight", 0.0)
+    dens = overrides.pop("density_penalty", 0.0)
     weights.update(overrides)
-    return {"weights": weights, "quality_floor": floor}
+    return {"weights": weights, "quality_floor": floor,
+            "authority_weight": auth, "density_penalty": dens}
 
 
 VARIANTS = {
@@ -475,6 +492,16 @@ VARIANTS = {
     "v6-balanced-strong": _variant(corroboration=1.4, consequence=1.5,
                                    verifiability=1.3, novelty=0.4,
                                    quality_floor=0.30),
+    # ADR-0008 Master Architect hypotheses on the live v1 weights:
+    # dominant authority (Rudro's primary-factor order) vs calibrated.
+    "v7-auth-dominant": _variant(corroboration=1.6, verifiability=1.4,
+                                 authority_weight=0.50),
+    "v8-auth-015": _variant(corroboration=1.6, verifiability=1.4,
+                            authority_weight=0.15),
+    "v9-auth-015-density": _variant(corroboration=1.6,
+                                    verifiability=1.4,
+                                    authority_weight=0.15,
+                                    density_penalty=0.02),
 }
 
 

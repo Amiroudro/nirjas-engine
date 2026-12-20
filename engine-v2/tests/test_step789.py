@@ -760,6 +760,24 @@ def test_syllabus_step7_8():
     print("\n=== SYLLABUS PROPOSALS 7, 8, 9 (fixed fixtures) ===")
     item3 = _s3_item(score=3)
     item2 = _s3_item(score=2, iid="t2")
+    # ADR-0008 dedupe correctly drops an identical-headline copy;
+    # the score-2 fixture is a distinct story.
+    item2["headline"] = "World Bank approves road project loan"
+    item2["sources"] = [{"name": "Test",
+                         "url": "https://example.test/wb"}]
+    item2["facts_en"] = [{"what": "road project loan", "value": "300",
+                          "unit": "million", "date": "2026-11-14",
+                          "status": "happened",
+                          "quote": "The World Bank approved a 300 million road "
+                                   "project loan for rural districts.",
+                          "fact_id": "t2-f1"},
+                         {"what": "rural districts covered",
+                          "value": "12", "unit": "districts",
+                          "date": "2026-11-14", "status": "happened",
+                          "quote": "The project covers 12 rural "
+                                   "districts in the north.",
+                          "fact_id": "t2-f2"}]
+    item2["fact_lines"] = ["বিশ্বব্যাংক সড়ক প্রকল্পে ঋণ অনুমোদন করেছে।"]
 
     # --- P7: focus_paragraph (score-3 only) ---
     page = build_page("2026-11-14", [item3, item2], [])

@@ -860,7 +860,8 @@ def _metadata_mcqs(en_story, edition_stories):
         if c and c != category and c not in other_cats:
             other_cats.append(c)
     other_headlines = [clean(s.get("headline", "")) for s in others]
-    other_headlines = [t for t in other_headlines if t and t != headline]
+    other_headlines = list(dict.fromkeys(
+        t for t in other_headlines if t and t != headline))
     mcqs = []
     if pub and len(other_pubs) >= 3:
         mcqs.append(_to_v2_mcq(
@@ -921,7 +922,11 @@ def _editorial_mcqs(en_story, edition_stories):
               if s.get("id") != en_story.get("id")]
     other_summaries = [clean(s.get("one_liner", "") or s.get("summary", ""))
                        for s in others]
-    other_summaries = [t for t in other_summaries if t and t != summary]
+    # Template one-liners repeat across stories ("There are 17
+    # unions.") — dedupe or the MCQ ships duplicate options and
+    # fails the gate shape check (2026-12-20 replay CA30).
+    other_summaries = list(dict.fromkeys(
+        t for t in other_summaries if t and t != summary))
     mcqs = []
     if summary and len(other_summaries) >= 3:
         mcqs.append(_to_v2_mcq(
@@ -1016,6 +1021,12 @@ def _build_mcq_practice(en_story, item, ctx, bn_story=None):
         # every synthesis tier passes through.
         _q = clean(cand.get("question", ""))
         if _NEG_STEM_RE.search(_q) or _NEG_STEM_BN_RE.search(_q):
+            return False
+        # Duplicate/empty options fail the gate shape check
+        # (2026-12-20 replay CA30): reject at the funnel so the
+        # next tier fills the slot instead.
+        _opts = [norm(o) for o in cand.get("options", [])]
+        if len(_opts) != 4 or len(set(_opts)) != 4 or not all(_opts):
             return False
         if norm(cand["options"][cand["correct"]]) in used_values:
             return False
@@ -1367,6 +1378,36 @@ def _build_gk_sections(en_story, ctx):
             entry)
 
 
+def _ensure_outline(outline, en_story, bn_story, item):
+    """2-4 outline bullets from the story's own text only.
+
+    Fallback branches could still yield 1 bullet when why/fact
+    lines were thin (2026-12-20 replay: convert self-check FAIL,
+    expanded edition would fall back). Top up from summary
+    sentences, what_happened, key_facts, then the headline —
+    all verbatim story text, never invented."""
+    out = []
+    for line in outline or []:
+        line = clean(line)
+        if line and line not in out:
+            out.append(line)
+    if len(out) >= 2:
+        return out[:4]
+    pool = []
+    pool += _split_sentences(clean(en_story.get("summary", "")))
+    pool += [clean(x) for x in en_story.get("what_happened", []) or []]
+    pool += [clean(x) for x in bn_story.get("what_happened", []) or []]
+    pool += [clean(x) for x in en_story.get("key_facts", []) or []]
+    pool.append(clean(en_story.get("headline", "")))
+    pool.append(clean(item.get("why_important", "")))
+    for line in pool:
+        if line and line not in out:
+            out.append(line)
+        if len(out) >= 2:
+            break
+    return out[:4]
+
+
 def _build_written_prep(en_story, bn_story, item, ctx):
     notes = []
     if ctx.get("is_editorial"):
@@ -1379,6 +1420,10 @@ def _build_written_prep(en_story, bn_story, item, ctx):
                       "এই মতামতের সঙ্গে আপনি কতটা একমত? যুক্তিসহ লেখো।",
                       "outline": ([summary] if summary else []) +
                       ([f"লেখাটি প্রকাশ করেছে: {pub}"] if pub else [])}
+        short["outline"] = _ensure_outline(
+            short["outline"], en_story, bn_story, item)
+        analytical["outline"] = _ensure_outline(
+            analytical["outline"], en_story, bn_story, item)
         return {"short": short, "analytical": analytical}, notes
     # Sections fix (2026-12-09): outlines are the composed
     # Bengali sentences (bn_story what_happened), not the Step 6
@@ -1447,6 +1492,10 @@ def _build_written_prep(en_story, bn_story, item, ctx):
                      "outline is the story's own facts")
     else:
         notes.append("written_prep analytical: Step 8 analytical question")
+    short["outline"] = _ensure_outline(
+        short["outline"], en_story, bn_story, item)
+    analytical["outline"] = _ensure_outline(
+        analytical["outline"], en_story, bn_story, item)
     return {"short": short, "analytical": analytical}, notes
 
 
