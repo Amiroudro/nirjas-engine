@@ -3438,6 +3438,16 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
             row.pop("study_brief", None)
         report["notes"].append(f"Study brief unavailable: {type(exc).__name__}")
 
+    # Reading context only. Do not count reference links as evidence.
+    try:
+        from knowledge_links import attach as attach_knowledge
+        report["knowledge_matches"] = attach_knowledge(stories_en, stories_bn)
+        log(f"knowledge matches: {report['knowledge_matches']}")
+    except Exception as exc:
+        for row in stories_en:
+            row.pop("knowledge_refs", None)
+        report["notes"].append(f"Knowledge links unavailable: {type(exc).__name__}")
+
     # --- staging index: copy the live index, append the new entry ------
     live_index = load_json(Path(editions_dir) / "index.json"
                            if editions_dir else EDITIONS_DIR / "index.json")

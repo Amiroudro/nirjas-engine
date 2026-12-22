@@ -86,3 +86,7 @@ Current edition shape: **30 stories / 20 words / 10 phrases / 25 MCQs / 5 revisi
 Run artifacts (`engine-v2/runs/` raw articles/clusters, except the Dec 19 run
 report), proof/backfill scratch, edition JSON (live in `nirjas-editions`),
 `.bak-*` files, caches, binaries. Sync metadata excluded.
+
+## Article knowledge links
+
+See [the 22 December 2026 upgrade notes](KNOWLEDGE_2026-12-22.md) for sources, feature changes, matching rules and replay results.

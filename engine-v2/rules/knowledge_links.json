@@ -1,0 +1,3077 @@
+{
+  "version": 1,
+  "checked": "2026-12-22",
+  "sources": {
+    "amend": [
+      "Laws of Bangladesh",
+      "https://bdlaws.minlaw.gov.bd/act-367/section-24706.html?lang=en"
+    ],
+    "vote": [
+      "Laws of Bangladesh",
+      "https://bdlaws.minlaw.gov.bd/act-367/section-24678.html?lang=en"
+    ],
+    "eci": [
+      "Laws of Bangladesh",
+      "https://bdlaws.minlaw.gov.bd/act-367/section-24677.html?hl=1"
+    ],
+    "local": [
+      "Laws of Bangladesh",
+      "https://bdlaws.minlaw.gov.bd/act-367/act-chapter-print-682.html"
+    ],
+    "bank": [
+      "Bangladesh Bank",
+      "https://www.bb.org.bd/mediaroom/circulars/aml/jan082020bfiu25.pdf#page=8"
+    ],
+    "bank2": [
+      "Bangladesh Bank",
+      "https://www.bb.org.bd/pub/annual/auditfirpt/auditfinreport2026.pdf#page=16"
+    ],
+    "msme": [
+      "World Bank",
+      "https://www.worldbank.org/en/topic/financialsector/publication/principles-for-public-credit-guarantee-schemes-cgss-for-smes"
+    ],
+    "chain": [
+      "World Bank",
+      "https://thedocs.worldbank.org/en/doc/c7c553b3d3d103a596b9d6efd9ce3176-0350072018/original/Value-Chain-Guideance-Note.pdf#page=12"
+    ],
+    "global": [
+      "World Bank",
+      "https://documents1.worldbank.org/curated/en/541931579622262085/pdf/Conceptual-Aspects-of-Global-Value-Chains.pdf#page=7"
+    ],
+    "adp": [
+      "World Bank",
+      "https://documents1.worldbank.org/curated/en/548751582775237521/pdf/Public-Investment-Management-Reference-Guide.pdf#page=220"
+    ],
+    "vit": [
+      "WHO",
+      "https://www.who.int/tools/elena/interventions/vitamina-children"
+    ],
+    "nipah": [
+      "WHO",
+      "https://www.who.int/news-room/fact-sheets/detail/Nipah-virus"
+    ],
+    "m1": [
+      "WHO",
+      "https://www.who.int/emergencies/outbreak-toolkit/disease-outbreak-toolboxes/measles-outbreak-toolbox"
+    ],
+    "cyber": [
+      "CISA",
+      "https://www.cisa.gov/sites/default/files/2025-03/Phishing%20Guidance%20-%20Stopping%20the%20Attack%20Cycle%20at%20Phase%20One%20508.pdf#page=4"
+    ],
+    "mfa": [
+      "CISA",
+      "https://www.cisa.gov/sites/default/files/publications/cisa-multi-factor-authentication.pdf#page=1"
+    ],
+    "nd": [
+      "UNESCO",
+      "https://www.unesco.org/en/legal-affairs/global-convention-recognition-qualifications-concerning-higher-education"
+    ],
+    "info": [
+      "UNESCO",
+      "https://www.unesco.org/en/query-list/m/misinformation"
+    ],
+    "tax": [
+      "IMF",
+      "https://www.imf.org/-/media/files/publications/reo/mcd-cca/2018/november/en/menap/key-characteristics-of-different-taxes.pdf#page=2"
+    ],
+    "unhcr": [
+      "UNHCR",
+      "https://www.unhcr.org/pages/49c3646c146.html"
+    ],
+    "wto2": [
+      "WTO",
+      "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm"
+    ],
+    "inflation": [
+      "Bank of England",
+      "https://www.bankofengland.co.uk/explainers/how-have-prices-changed-over-time"
+    ],
+    "trafficking": [
+      "UNODC",
+      "https://www.unodc.org/e4j/en/secondary/human-trafficking-and-migrant-smuggling.html"
+    ],
+    "acc": [
+      "Anti-Corruption Commission",
+      "https://acc.org.bd/sites/default/files/files/acc.portal.gov.bd/annual_reports/63032280_85cc_448a_bda0_a3f22d4b4f9b/2022-07-07-09-50-024425c9a4601cda66c61430e2c5b0a8.pdf#page=14"
+    ],
+    "food": [
+      "WHO",
+      "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+    ],
+    "ai": [
+      "UNESCO",
+      "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+    ],
+    "bill": [
+      "US Senate",
+      "https://www.senate.gov/pagelayout/legislative/one_item_and_teasers/Laws_and_Acts_page.htm"
+    ],
+    "ga": [
+      "UN General Assembly",
+      "https://www.un.org/en/ga/about/background.shtml"
+    ],
+    "gross": [
+      "UNESCO Institute for Statistics",
+      "https://www.uis.unesco.org/sites/default/files/medias/fichiers/2025/07/Gross_enrolment_ratios_final.pdf#page=1"
+    ],
+    "net": [
+      "World Bank · UNESCO UIS",
+      "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SE.PRM.NENR"
+    ],
+    "ipc": [
+      "IPC",
+      "https://www.ipcinfo.org/ipcinfo-website/faqs/en/"
+    ],
+    "charter": [
+      "United Nations",
+      "https://www.un.org/en/about-us/un-charter"
+    ],
+    "chief": [
+      "United Nations",
+      "https://www.un.org/en/about-us/un-charter/chapter-15"
+    ],
+    "peace": [
+      "UN Peacekeeping",
+      "https://peacekeeping.un.org/en/principles-of-peacekeeping"
+    ],
+    "mission": [
+      "United Nations",
+      "https://www.un.org/en/observances/peacekeepers-day/background"
+    ],
+    "ph": [
+      "UN Security Council",
+      "https://main.un.org/securitycouncil/en/content/voting-system"
+    ],
+    "veto": [
+      "US Senate",
+      "https://www.senate.gov/about/research-tools/glossary.htm"
+    ],
+    "usa": [
+      "US National Archives",
+      "https://www.archives.gov/milestone-documents/constitution"
+    ],
+    "uk": [
+      "UK Parliament",
+      "https://www.parliament.uk/about/how/role/system/"
+    ],
+    "lords": [
+      "UK Parliament",
+      "https://www.parliament.uk/about/faqs/house-of-lords-faqs/lords-legislation/"
+    ],
+    "ukdate": [
+      "UK Parliament",
+      "https://www.parliament.uk/about/living-heritage/evolutionofparliament/houseoflords/parliamentacts/from-the-parliamentary-collections-the-parliament-act/parliament-act-1911/page-2/"
+    ],
+    "eu": [
+      "European Union",
+      "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/types-institutions-and-bodies_en"
+    ],
+    "eum": [
+      "European Union",
+      "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en"
+    ],
+    "wto": [
+      "WTO",
+      "https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact1_e.htm"
+    ],
+    "tariff": [
+      "WTO",
+      "https://www.wto.org/english/tratop_e/tariffs_e/tariffs_e.htm"
+    ],
+    "trade": [
+      "IMF",
+      "https://www.imf.org/external/pubs/ft/fandd/basics/pdf/ghosh_current-account-deficits.pdf#page=1"
+    ],
+    "imf": [
+      "IMF",
+      "https://www.imf.org/en/about/factsheets/sheets/2022/imf-world-bank-new"
+    ],
+    "adb": [
+      "Asian Development Bank",
+      "https://www.adb.org/who-we-are/about"
+    ],
+    "adbb": [
+      "Asian Development Bank",
+      "https://www.adb.org/where-we-work/bangladesh"
+    ],
+    "remit": [
+      "World Bank",
+      "https://databank.worldbank.org/metadataglossary/jobs/series/BM.TRF.PWKR.CD.DT"
+    ],
+    "rate": [
+      "Bank of England",
+      "https://www.bankofengland.co.uk/faq/inflation-and-interest-rates"
+    ],
+    "bond": [
+      "Investor.gov",
+      "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds"
+    ],
+    "stock": [
+      "Investor.gov",
+      "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks"
+    ],
+    "fair": [
+      "FAOLEX",
+      "https://www.fao.org/faolex/en/documents/LEX-FAOC017351/treaty-on-sharing-of-the-ganges-waters-at-farakka-bgd-1996"
+    ],
+    "energy": [
+      "IAEA",
+      "https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power"
+    ],
+    "fusion": [
+      "IAEA",
+      "https://www.iaea.org/newscenter/news/what-is-nuclear-fusion"
+    ],
+    "iaea": [
+      "IAEA",
+      "https://www.iaea.org/about/overview/history"
+    ],
+    "rooppur": [
+      "Bangladesh national report · IAEA",
+      "https://www.iaea.org/sites/default/files/24/02/cns_bangladesh_national_report_2022.pdf#page=13"
+    ],
+    "imo": [
+      "IMO",
+      "https://www.imo.org/en/ourwork/environment/pages/ship-recycling.aspx"
+    ],
+    "hk": [
+      "IMO",
+      "https://www.imo.org/en/about/conventions/pages/the-hong-kong-international-convention-for-the-safe-and-environmentally-sound-recycling-of-ships.aspx"
+    ],
+    "who": [
+      "WHO",
+      "https://www.who.int/about/history"
+    ],
+    "mal": [
+      "WHO",
+      "https://www.who.int/news-room/fact-sheets/detail/malaria"
+    ],
+    "diagnosis": [
+      "WHO",
+      "https://www.who.int/teams/global-malaria-programme/case-management/diagnosis"
+    ],
+    "air": [
+      "WHO",
+      "https://www.who.int/publications/i/item/9789240034228/"
+    ],
+    "pm": [
+      "WHO",
+      "https://cdn.who.int/media/docs/default-source/air-pollution-documents/air-quality-and-health/m1_intro-ambient-ap.pdf#page=25"
+    ],
+    "mit": [
+      "UNFCCC",
+      "https://unfccc.int/sites/default/files/resource/EbA_NAP.pdf#page=125"
+    ],
+    "adapt": [
+      "UNFCCC",
+      "https://unfccc.int/topics/adaptation-and-resilience/the-big-picture/introduction"
+    ],
+    "paris": [
+      "UNFCCC",
+      "https://unfccc.int/process-and-meetings/the-paris-agreement"
+    ],
+    "loss": [
+      "UNFCCC",
+      "https://unfccc.int/news/cop27-reaches-breakthrough-agreement-on-new-loss-and-damage-fund-for-vulnerable-countries"
+    ],
+    "icj": [
+      "ICJ",
+      "https://api.icj-cij.org/sites/default/files/case-related/168/168-20170616-PRE-01-00-EN.pdf#page=2"
+    ],
+    "ldc": [
+      "UN LDC Portal",
+      "https://www.un.org/ldcportal/en/content/frequently-asked-questions-graduation"
+    ],
+    "inc": [
+      "World Bank",
+      "https://datahelpdesk.worldbank.org/knowledgebase/articles/378834-how-does-the-world-bank-classify-countries"
+    ],
+    "gdp": [
+      "World Bank",
+      "https://datahelpdesk.worldbank.org/knowledgebase/articles/114942-what-is-the-difference-between-current-and-constan"
+    ],
+    "g20": [
+      "G20 Brazil",
+      "https://www.gov.br/g20/pt-br/imprensa/ebook-brasil-g20.pdf/%40%40download/file#page=10"
+    ],
+    "rights": [
+      "United Nations",
+      "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    ],
+    "bgb": [
+      "Supreme Court of Bangladesh",
+      "https://www.supremecourt.gov.bd/resources/documents/769454_DeathRef58of2013_3.pdf#page=8"
+    ],
+    "arrest": [
+      "Laws of Bangladesh",
+      "https://bdlaws.minlaw.gov.bd/act-print-367/section-print-24581.html"
+    ],
+    "uno": [
+      "United Nations",
+      "https://www.un.org/en/global-issues/refugees"
+    ],
+    "ev": [
+      "US Department of Energy",
+      "https://afdc.energy.gov/vehicles/electric?fuel=electric"
+    ],
+    "sun": [
+      "US Department of Energy",
+      "https://www.energy.gov/cmei/systems/solar-integration-inverters-and-grid-services-basics"
+    ],
+    "storm": [
+      "NOAA",
+      "https://oceanservice.noaa.gov/facts/stormsurge-stormtide.html"
+    ],
+    "mis": [
+      "UNESCO",
+      "https://www.unesco.org/en/query-list/d/disinformation"
+    ],
+    "m49": [
+      "UN SD · M49",
+      "https://unstats.un.org/unsd/methodology/m49/overview/"
+    ]
+  },
+  "topics": [
+    {
+      "id": "chief",
+      "triggers": [
+        "UN chief",
+        "UN secretary general",
+        "United Nations secretary general",
+        "জাতিসংঘ মহাসচিব",
+        "জাতিসংঘের মহাসচিব"
+      ],
+      "entity": "un",
+      "pair": [
+        {
+          "en": "Security Council",
+          "bn": "নিরাপত্তা পরিষদ",
+          "src": "chief",
+          "facts": [
+            "মহাসচিব পদে প্রার্থীর সুপারিশ করে।",
+            "সনদের ৯৭ অনুচ্ছেদে এই ভূমিকা নির্ধারিত।"
+          ]
+        },
+        {
+          "en": "General Assembly",
+          "bn": "সাধারণ পরিষদ",
+          "src": "chief",
+          "facts": [
+            "সুপারিশের ভিত্তিতে মহাসচিব নিয়োগ করে।",
+            "নিযুক্ত মহাসচিব জাতিসংঘের প্রধান প্রশাসনিক কর্মকর্তা।"
+          ]
+        }
+      ],
+      "contrast": "The Council recommends and the Assembly appoints.",
+      "events": [
+        {
+          "date": "1945-06-26",
+          "src": "charter",
+          "bn": "জাতিসংঘ সনদ স্বাক্ষর",
+          "en": "UN Charter signed"
+        },
+        {
+          "date": "1945-10-24",
+          "src": "charter",
+          "bn": "জাতিসংঘ সনদ কার্যকর",
+          "en": "UN Charter enters into force"
+        }
+      ]
+    },
+    {
+      "id": "peace",
+      "triggers": [
+        "UN peacekeepers",
+        "UN peacekeeping",
+        "UN peacekeeper",
+        "জাতিসংঘ শান্তিরক্ষা",
+        "জাতিসংঘের শান্তিরক্ষী",
+        "জাতিসংঘ শান্তিরক্ষী"
+      ],
+      "entity": "un",
+      "pair": [
+        {
+          "en": "Consent of the parties",
+          "bn": "পক্ষগুলোর সম্মতি",
+          "src": "peace",
+          "facts": [
+            "প্রধান পক্ষগুলোর সম্মতিতে মিশন মোতায়েন হয়।",
+            "সম্মতি ছাড়া মিশন সংঘাতে জড়িয়ে পড়তে পারে।"
+          ]
+        },
+        {
+          "en": "Impartiality",
+          "bn": "নিরপেক্ষতা",
+          "src": "peace",
+          "facts": [
+            "সব পক্ষের সঙ্গে একই মানদণ্ডে আচরণ করতে হয়।",
+            "ম্যান্ডেট লঙ্ঘন হলে নিরপেক্ষ থেকেও পদক্ষেপ নেওয়া যায়।"
+          ]
+        }
+      ],
+      "contrast": "Consent concerns deployment. Impartiality guides conduct.",
+      "events": [
+        {
+          "date": "1948-05-29",
+          "src": "mission",
+          "bn": "জাতিসংঘের প্রথম শান্তিরক্ষা মিশন প্রতিষ্ঠা",
+          "en": "First UN peacekeeping mission established"
+        }
+      ]
+    },
+    {
+      "id": "unvote",
+      "triggers": [
+        "UN Security Council",
+        "জাতিসংঘের নিরাপত্তা পরিষদ",
+        "UNSC"
+      ],
+      "entity": "un",
+      "pair": [
+        {
+          "en": "Security Council veto",
+          "bn": "নিরাপত্তা পরিষদে ভেটো",
+          "src": "ph",
+          "facts": [
+            "স্থায়ী সদস্য বিপক্ষে ভোট দেন।",
+            "প্রক্রিয়াগত বিষয় ছাড়া অন্য সিদ্ধান্তে এই ভোট প্রস্তাব আটকে দেয়।"
+          ]
+        },
+        {
+          "en": "Abstention",
+          "bn": "ভোটদানে বিরত থাকা",
+          "src": "ph",
+          "facts": [
+            "স্থায়ী সদস্য ভোটদানে বিরত থাকতে পারেন।",
+            "নয়টি সমর্থন ও অন্য শর্ত পূরণ হলে প্রস্তাব পাস হতে পারে।"
+          ]
+        }
+      ],
+      "contrast": "A veto blocks a substantive decision. Abstention alone does not.",
+      "events": [
+        {
+          "date": "1945-06-26",
+          "src": "charter",
+          "bn": "জাতিসংঘ সনদ স্বাক্ষর",
+          "en": "UN Charter signed"
+        },
+        {
+          "date": "1945-10-24",
+          "src": "charter",
+          "bn": "জাতিসংঘ সনদ কার্যকর",
+          "en": "UN Charter enters into force"
+        }
+      ]
+    },
+    {
+      "id": "veto",
+      "triggers": [
+        "Congress+veto+US",
+        "Congress+veto+Trump",
+        "US president+veto",
+        "US Senate+veto",
+        "মার্কিন+ভেটো+কংগ্রেস",
+        "মার্কিন+ভেটো+প্রেসিডেন্ট"
+      ],
+      "entity": "congress",
+      "pair": [
+        {
+          "en": "Presidential veto",
+          "bn": "প্রেসিডেন্টের সাধারণ ভেটো",
+          "src": "veto",
+          "facts": [
+            "প্রেসিডেন্ট বিল আইনে পরিণত হওয়া ঠেকান।",
+            "যে কক্ষে বিল উত্থাপিত হয়েছিল সেখানেই ফেরত পাঠান।"
+          ]
+        },
+        {
+          "en": "Congressional override",
+          "bn": "কংগ্রেসে ভেটো অতিক্রম",
+          "src": "veto",
+          "facts": [
+            "দুই কক্ষে আলাদাভাবে ভোট লাগে।",
+            "প্রতিটি কক্ষে দুই-তৃতীয়াংশ ভোট দরকার।"
+          ]
+        }
+      ],
+      "contrast": "The president returns a bill. Each chamber votes separately to override.",
+      "events": [
+        {
+          "date": "1787-09-17",
+          "src": "usa",
+          "bn": "মার্কিন সংবিধান স্বাক্ষর",
+          "en": "US Constitution signed"
+        }
+      ]
+    },
+    {
+      "id": "uk",
+      "triggers": [
+        "House of Lords",
+        "House of Commons+UK",
+        "UK+upper chamber",
+        "British parliament",
+        "ব্রিটিশ পার্লামেন্ট",
+        "হাউস অব লর্ডস",
+        "যুক্তরাজ্য+উচ্চকক্ষ"
+      ],
+      "entity": "ukparl",
+      "pair": [
+        {
+          "en": "House of Commons",
+          "bn": "হাউস অব কমন্স",
+          "src": "uk",
+          "facts": [
+            "ভোটাররা সদস্যদের নির্বাচিত করেন।",
+            "সরকারের জন্য অর্থ মঞ্জুর করার বিশেষ দায়িত্ব রয়েছে।"
+          ]
+        },
+        {
+          "en": "House of Lords",
+          "bn": "হাউস অব লর্ডস",
+          "src": "lords",
+          "facts": [
+            "১৯১১ ও ১৯৪৯ সালের আইন এই কক্ষের ক্ষমতা সীমিত করেছে।",
+            "অর্থবিল আটকে রাখার সময়সীমা এক মাস।"
+          ]
+        }
+      ],
+      "contrast": "Money bills begin in the Commons. The Lords can delay them for one month.",
+      "events": [
+        {
+          "date": "1911-08-18",
+          "src": "ukdate",
+          "bn": "পার্লামেন্ট আইন রাজসম্মতি পায়",
+          "en": "Parliament Act receives Royal Assent"
+        }
+      ]
+    },
+    {
+      "id": "eu",
+      "triggers": [
+        "European Parliament",
+        "European Commission",
+        "European Union",
+        "EU+India",
+        "EU+trade",
+        "EU+agreement",
+        "ইউরোপীয় ইউনিয়ন",
+        "ইউরোপীয় পার্লামেন্ট",
+        "ইইউ"
+      ],
+      "entity": "eu",
+      "pair": [
+        {
+          "en": "European Commission",
+          "bn": "ইউরোপীয় কমিশন",
+          "src": "eu",
+          "facts": [
+            "সাধারণত নতুন আইনের প্রস্তাব দেয়।",
+            "আইন সঠিকভাবে প্রয়োগ হচ্ছে কি না দেখে।"
+          ]
+        },
+        {
+          "en": "European Parliament",
+          "bn": "ইউরোপীয় পার্লামেন্ট",
+          "src": "eu",
+          "facts": [
+            "নাগরিকদের প্রতিনিধিত্ব করে।",
+            "ইইউ পরিষদের সঙ্গে আইন গ্রহণ করে।"
+          ]
+        }
+      ],
+      "contrast": "The Commission generally proposes laws. Parliament and the Council adopt them.",
+      "events": [
+        {
+          "date": "1992-02-07",
+          "src": "eum",
+          "bn": "মাসট্রিখট চুক্তি স্বাক্ষর",
+          "en": "Maastricht Treaty signed"
+        },
+        {
+          "date": "1993-11-01",
+          "src": "eum",
+          "bn": "মাসট্রিখট চুক্তি কার্যকর",
+          "en": "Maastricht Treaty enters into force"
+        }
+      ]
+    },
+    {
+      "id": "trade",
+      "triggers": [
+        "free trade",
+        "trade deal",
+        "trade deals",
+        "trade pact",
+        "import duty",
+        "import tariffs",
+        "WTO",
+        "বাণিজ্য চুক্তি",
+        "মুক্ত বাণিজ্য",
+        "আমদানি শুল্ক",
+        "ডব্লিউটিও"
+      ],
+      "entity": "wto",
+      "pair": [
+        {
+          "en": "Import tariff",
+          "bn": "আমদানি শুল্ক",
+          "src": "tariff",
+          "facts": [
+            "আমদানি করা পণ্যে শুল্ক বসে।",
+            "এ থেকে সরকারের রাজস্ব আসতে পারে।"
+          ]
+        },
+        {
+          "en": "Trade agreement",
+          "bn": "বাণিজ্য চুক্তি",
+          "src": "wto",
+          "facts": [
+            "সরকারগুলো আলোচনার মাধ্যমে বাণিজ্যের নিয়ম স্থির করে।",
+            "চুক্তিতে বাণিজ্য বাধা কমানোর অঙ্গীকার থাকতে পারে।"
+          ]
+        }
+      ],
+      "contrast": "A tariff is a charge. An agreement sets trade terms.",
+      "events": [
+        {
+          "date": "1995-01-01",
+          "src": "wto",
+          "bn": "বিশ্ব বাণিজ্য সংস্থার যাত্রা শুরু",
+          "en": "WTO begins operations"
+        }
+      ]
+    },
+    {
+      "id": "balance",
+      "triggers": [
+        "exports",
+        "imports",
+        "trade balance",
+        "trade deficit",
+        "trade surplus",
+        "রপ্তানি",
+        "রফতানি",
+        "আমদানি",
+        "বাণিজ্য ঘাটতি"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Trade surplus",
+          "bn": "বাণিজ্য উদ্বৃত্ত",
+          "src": "trade",
+          "facts": [
+            "রপ্তানির মূল্য আমদানির চেয়ে বেশি।",
+            "বাণিজ্য ভারসাম্য ধনাত্মক।"
+          ]
+        },
+        {
+          "en": "Trade deficit",
+          "bn": "বাণিজ্য ঘাটতি",
+          "src": "trade",
+          "facts": [
+            "আমদানির মূল্য রপ্তানির চেয়ে বেশি।",
+            "বাণিজ্য ভারসাম্য ঋণাত্মক।"
+          ]
+        }
+      ],
+      "contrast": "Subtract imports from exports for the same period.",
+      "events": []
+    },
+    {
+      "id": "finance",
+      "triggers": [
+        "IMF",
+        "World Bank",
+        "Bretton Woods",
+        "আইএমএফ",
+        "বিশ্বব্যাংক",
+        "বিশ্ব ব্যাংক"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "IMF",
+          "bn": "আইএমএফ",
+          "src": "imf",
+          "facts": [
+            "সামষ্টিক অর্থনীতি ও আর্থিক স্থিতিশীলতা নিয়ে কাজ করে।",
+            "বৈদেশিক লেনদেনের ভারসাম্য সমস্যায় ঋণ দেয়।"
+          ]
+        },
+        {
+          "en": "World Bank",
+          "bn": "বিশ্বব্যাংক",
+          "src": "imf",
+          "facts": [
+            "দীর্ঘমেয়াদি উন্নয়নে সহায়তা করে।",
+            "দারিদ্র্য কমানো অন্যতম লক্ষ্য।"
+          ]
+        }
+      ],
+      "contrast": "The IMF focuses on stability and the World Bank on long-term development.",
+      "events": []
+    },
+    {
+      "id": "adb",
+      "triggers": [
+        "ADB",
+        "Asian Development Bank",
+        "এডিবি",
+        "এশীয় উন্নয়ন ব্যাংক"
+      ],
+      "entity": "adb",
+      "pair": [
+        {
+          "en": "Regional mandate",
+          "bn": "আঞ্চলিক দায়িত্ব",
+          "src": "adb",
+          "facts": [
+            "এডিবি ১৯৬৬ সালে প্রতিষ্ঠিত হয়।",
+            "এশিয়া ও প্রশান্ত মহাসাগরীয় অঞ্চলের উন্নয়নে কাজ করে।"
+          ]
+        },
+        {
+          "en": "Bangladesh and ADB",
+          "bn": "বাংলাদেশ ও এডিবি",
+          "src": "adbb",
+          "facts": [
+            "বাংলাদেশ ১৯৭৩ সালে সদস্য হয়।",
+            "এডিবি বাংলাদেশে কাঠামোগত পরিবর্তন ও দারিদ্র্য হ্রাসে সহায়তা করে।"
+          ]
+        }
+      ],
+      "contrast": "ADB was founded in 1966. Bangladesh joined in 1973.",
+      "events": []
+    },
+    {
+      "id": "remit",
+      "triggers": [
+        "remittances",
+        "remittance",
+        "প্রবাসী আয়",
+        "রেমিট্যান্স"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Personal transfers",
+          "bn": "ব্যক্তিগত হস্তান্তর",
+          "src": "remit",
+          "facts": [
+            "ভিন্ন দেশে নিবাসী পরিবারের মধ্যে চলতি হস্তান্তর।",
+            "নগদ অর্থ বা পণ্য দুই রূপেই হতে পারে।"
+          ]
+        },
+        {
+          "en": "Employee compensation",
+          "bn": "কর্মীর পারিশ্রমিক",
+          "src": "remit",
+          "facts": [
+            "সীমান্ত পেরিয়ে কাজ করা কর্মীর আয় এতে পড়তে পারে।",
+            "অন্য অর্থনীতিতে স্বল্পমেয়াদি কাজের আয়ও অন্তর্ভুক্ত হতে পারে।"
+          ]
+        }
+      ],
+      "contrast": "Personal remittances combine transfers and employee compensation.",
+      "events": []
+    },
+    {
+      "id": "rate",
+      "triggers": [
+        "policy rate",
+        "interest rate",
+        "interest rates",
+        "সুদের হার",
+        "নীতিসুদ",
+        "bank deposits"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Policy rate",
+          "bn": "নীতিসুদ",
+          "src": "rate",
+          "facts": [
+            "কেন্দ্রীয় ব্যাংক এই হার নির্ধারণ করে।",
+            "হার বাড়লে সঞ্চয়ের প্রণোদনা বাড়তে পারে।"
+          ]
+        },
+        {
+          "en": "Lending rate",
+          "bn": "ঋণের সুদহার",
+          "src": "rate",
+          "facts": [
+            "ঋণগ্রহীতা অর্থ ব্যবহারের জন্য সুদ দেন।",
+            "নীতিসুদের পরিবর্তনে ঋণের খরচ বদলাতে পারে।"
+          ]
+        }
+      ],
+      "contrast": "A policy rate influences borrowing costs. Banks set customer rates separately.",
+      "events": []
+    },
+    {
+      "id": "bonds",
+      "triggers": [
+        "issuing bonds",
+        "into bonds",
+        "treasury bonds",
+        "bond issue",
+        "stock market",
+        "corporate bonds",
+        "বন্ড ইস্যু",
+        "শেয়ারবাজার",
+        "পুঁজিবাজার"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Bond",
+          "bn": "বন্ড",
+          "src": "bond",
+          "facts": [
+            "ক্রেতা ইস্যুকারীকে ঋণ দেন।",
+            "মেয়াদ শেষে মূলধন ফেরতের শর্ত থাকে।"
+          ]
+        },
+        {
+          "en": "Stock",
+          "bn": "শেয়ার",
+          "src": "stock",
+          "facts": [
+            "ক্রেতা কোম্পানির মালিকানার অংশ পান।",
+            "কিছু শেয়ারে ভোটের অধিকার থাকে।"
+          ]
+        }
+      ],
+      "contrast": "A bondholder lends. A shareholder owns an equity interest.",
+      "events": []
+    },
+    {
+      "id": "ganges",
+      "triggers": [
+        "Ganges+treaty",
+        "Ganges+sharing",
+        "Farakka",
+        "গঙ্গা+চুক্তি",
+        "গঙ্গার+পানি",
+        "ফারাক্কা"
+      ],
+      "entity": "ganges",
+      "pair": [
+        {
+          "en": "Farakka allocation",
+          "bn": "ফারাক্কায় বণ্টন",
+          "src": "fair",
+          "facts": [
+            "১৯৯৬ সালের চুক্তিতে জানুয়ারি থেকে মে পর্যন্ত বণ্টনের সূত্র ছিল।",
+            "হিসাব হতো দশ দিন করে।"
+          ]
+        },
+        {
+          "en": "Treaty duration",
+          "bn": "চুক্তির মেয়াদ",
+          "src": "fair",
+          "facts": [
+            "স্বাক্ষরের দিন মূল চুক্তি কার্যকর হয়।",
+            "ত্রিশ বছরের মেয়াদ শেষে নবায়নে উভয় পক্ষের সম্মতির বিধান ছিল।"
+          ]
+        }
+      ],
+      "contrast": "The annual sharing window differs from the original treaty term.",
+      "events": [
+        {
+          "date": "1996-12-12",
+          "src": "fair",
+          "bn": "ফারাক্কায় গঙ্গার পানি বণ্টন চুক্তি স্বাক্ষর",
+          "en": "Ganges water sharing treaty signed"
+        }
+      ]
+    },
+    {
+      "id": "nuclear",
+      "triggers": [
+        "Rooppur",
+        "nuclear power",
+        "nuclear energy",
+        "nuclear fusion",
+        "fusion technology",
+        "IAEA",
+        "রূপপুর",
+        "পারমাণবিক বিদ্যুৎ",
+        "নিউক্লিয়ার ফিউশন"
+      ],
+      "entity": "iaea",
+      "pair": [
+        {
+          "en": "Nuclear fission",
+          "bn": "নিউক্লীয় বিভাজন",
+          "src": "energy",
+          "facts": [
+            "ভারী নিউক্লিয়াস ভেঙে ছোট নিউক্লিয়াস তৈরি হয়।",
+            "প্রচলিত পারমাণবিক বিদ্যুৎকেন্দ্রে এই শক্তি কাজে লাগে।"
+          ]
+        },
+        {
+          "en": "Nuclear fusion",
+          "bn": "নিউক্লীয় সংযোজন",
+          "src": "fusion",
+          "facts": [
+            "হালকা নিউক্লিয়াস মিলিত হয়ে ভারী নিউক্লিয়াস গঠন করে।",
+            "সূর্যের শক্তির উৎস এই প্রক্রিয়া।"
+          ]
+        }
+      ],
+      "contrast": "Fission splits nuclei. Fusion combines light nuclei.",
+      "events": [
+        {
+          "date": "1957-07-29",
+          "src": "iaea",
+          "bn": "আইএইএর সংবিধি কার্যকর",
+          "en": "IAEA Statute enters into force"
+        },
+        {
+          "date": "2017-11-30",
+          "src": "rooppur",
+          "bn": "রূপপুরের প্রথম ইউনিটের নির্মাণ শুরু",
+          "en": "Construction starts on Rooppur Unit 1"
+        }
+      ]
+    },
+    {
+      "id": "ship",
+      "triggers": [
+        "shipbreaking",
+        "ship recycling",
+        "ship breaking",
+        "জাহাজভাঙা",
+        "জাহাজ ভাঙা",
+        "জাহাজ পুনঃপ্রক্রিয়াকরণ"
+      ],
+      "entity": "imo",
+      "pair": [
+        {
+          "en": "Hazardous materials inventory",
+          "bn": "বিপজ্জনক উপাদানের তালিকা",
+          "src": "imo",
+          "facts": [
+            "তালিকাটি নির্দিষ্ট জাহাজের জন্য তৈরি হয়।",
+            "যাচাই করে হালনাগাদ রাখতে হয়।"
+          ]
+        },
+        {
+          "en": "Ship recycling plan",
+          "bn": "জাহাজ পুনঃপ্রক্রিয়াকরণ পরিকল্পনা",
+          "src": "imo",
+          "facts": [
+            "পুনঃপ্রক্রিয়াকরণ প্রতিষ্ঠানকে আগে পরিকল্পনা দিতে হয়।",
+            "এতে নির্দিষ্ট জাহাজের কাজের পদ্ধতি থাকে।"
+          ]
+        }
+      ],
+      "contrast": "The inventory identifies hazards. The plan describes how to recycle the vessel.",
+      "events": [
+        {
+          "date": "2009-05-15",
+          "src": "hk",
+          "bn": "জাহাজ পুনঃপ্রক্রিয়াকরণ নিয়ে হংকং কনভেনশন গৃহীত",
+          "en": "Hong Kong ship recycling convention adopted"
+        },
+        {
+          "date": "2025-06-26",
+          "src": "hk",
+          "bn": "হংকং কনভেনশন কার্যকর",
+          "en": "Hong Kong Convention enters into force"
+        }
+      ]
+    },
+    {
+      "id": "malaria",
+      "triggers": [
+        "malaria",
+        "ম্যালেরিয়া"
+      ],
+      "entity": "who",
+      "pair": [
+        {
+          "en": "Vector control",
+          "bn": "বাহক নিয়ন্ত্রণ",
+          "src": "mal",
+          "facts": [
+            "কীটনাশকযুক্ত মশারি একটি প্রধান উপায়।",
+            "ঘরের ভেতরের পৃষ্ঠে দীর্ঘস্থায়ী কীটনাশক প্রয়োগ আরেকটি পদ্ধতি।"
+          ]
+        },
+        {
+          "en": "Malaria diagnosis",
+          "bn": "ম্যালেরিয়া শনাক্তকরণ",
+          "src": "diagnosis",
+          "facts": [
+            "অণুবীক্ষণ যন্ত্রে পরজীবী খোঁজা যায়।",
+            "দ্রুত রোগনির্ণয় পরীক্ষাও ব্যবহার করা হয়।"
+          ]
+        }
+      ],
+      "contrast": "Vector control reduces exposure. Diagnosis identifies infection.",
+      "events": [
+        {
+          "date": "1948-04-07",
+          "src": "who",
+          "bn": "বিশ্ব স্বাস্থ্য সংস্থার সংবিধান কার্যকর",
+          "en": "WHO Constitution enters into force"
+        }
+      ]
+    },
+    {
+      "id": "air",
+      "triggers": [
+        "air pollution",
+        "air quality",
+        "poison in the air",
+        "PM2.5",
+        "বায়ুদূষণ",
+        "বাতাসের মান"
+      ],
+      "entity": "who",
+      "pair": [
+        {
+          "en": "PM10",
+          "bn": "পিএম১০",
+          "src": "pm",
+          "facts": [
+            "কণার আকারের সীমা ১০ মাইক্রোমিটার।",
+            "ধুলো ও পরাগরেণু এই শ্রেণিতে পড়তে পারে।"
+          ]
+        },
+        {
+          "en": "PM2.5",
+          "bn": "পিএম২.৫",
+          "src": "pm",
+          "facts": [
+            "সূক্ষ্ম কণার আকারের সীমা ২.৫ মাইক্রোমিটার।",
+            "দহন থেকে এমন কণা তৈরি হতে পারে।"
+          ]
+        }
+      ],
+      "contrast": "The numbers describe particle size. Concentration is a different measurement.",
+      "events": [
+        {
+          "date": "2021-09-22",
+          "src": "air",
+          "bn": "ডব্লিউএইচওর বৈশ্বিক বায়ুমান নির্দেশিকা প্রকাশ",
+          "en": "WHO publishes global air quality guidelines"
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "triggers": [
+        "loss and damage+fund",
+        "climate change",
+        "climate fund",
+        "climate crisis",
+        "climate finance",
+        "Paris Agreement",
+        "COP27",
+        "COP30",
+        "COP31",
+        "জলবায়ু পরিবর্তন",
+        "জলবায়ু তহবিল",
+        "জলবায়ু+ক্ষয়ক্ষতি",
+        "প্যারিস চুক্তি"
+      ],
+      "entity": "unfccc",
+      "pair": [
+        {
+          "en": "Climate mitigation",
+          "bn": "জলবায়ু প্রশমন",
+          "src": "mit",
+          "facts": [
+            "গ্রিনহাউস গ্যাসের নিঃসরণ কমানো একটি উপায়।",
+            "কার্বন শোষণের সক্ষমতা বাড়ানোও এর অংশ।"
+          ]
+        },
+        {
+          "en": "Climate adaptation",
+          "bn": "জলবায়ু অভিযোজন",
+          "src": "adapt",
+          "facts": [
+            "বর্তমান বা প্রত্যাশিত প্রভাবের সঙ্গে মানিয়ে নেওয়া হয়।",
+            "ক্ষতি কমাতে কাজের পদ্ধতি বদলানো যায়।"
+          ]
+        }
+      ],
+      "contrast": "Mitigation addresses causes of warming. Adaptation reduces harm.",
+      "events": [
+        {
+          "date": "2015-12-12",
+          "src": "paris",
+          "bn": "প্যারিস চুক্তি গৃহীত",
+          "en": "Paris Agreement adopted"
+        },
+        {
+          "date": "2016-11-04",
+          "src": "paris",
+          "bn": "প্যারিস চুক্তি কার্যকর",
+          "en": "Paris Agreement enters into force"
+        },
+        {
+          "date": "2022-11-20",
+          "src": "loss",
+          "bn": "কপ২৭-এ ক্ষয়ক্ষতি তহবিল গঠনে ঐকমত্য",
+          "en": "COP27 agrees to establish a loss and damage fund"
+        }
+      ]
+    },
+    {
+      "id": "justice",
+      "triggers": [
+        "International Court of Justice",
+        "ICJ",
+        "আন্তর্জাতিক বিচার আদালত",
+        "আইসিজে"
+      ],
+      "entity": "icj",
+      "pair": [
+        {
+          "en": "Contentious case",
+          "bn": "বিরোধমূলক মামলা",
+          "src": "icj",
+          "facts": [
+            "রাষ্ট্রগুলোর মধ্যে আইনি বিরোধ নিয়ে হয়।",
+            "আদালত আন্তর্জাতিক আইন প্রয়োগ করে।"
+          ]
+        },
+        {
+          "en": "Advisory opinion",
+          "bn": "পরামর্শমূলক মতামত",
+          "src": "icj",
+          "facts": [
+            "ক্ষমতাপ্রাপ্ত সংস্থা আইনি প্রশ্ন পাঠায়।",
+            "আদালত সেই প্রশ্নে মতামত দেয়।"
+          ]
+        }
+      ],
+      "contrast": "Disputes between states and requests for legal advice follow different procedures.",
+      "events": []
+    },
+    {
+      "id": "ldc",
+      "triggers": [
+        "LDC",
+        "LDCs",
+        "least developed countries",
+        "least developed country",
+        "lower middle income",
+        "স্বল্পোন্নত",
+        "এলডিসি"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Least developed country",
+          "bn": "স্বল্পোন্নত দেশ",
+          "src": "ldc",
+          "facts": [
+            "মাথাপিছু আয়ের পাশাপাশি মানবসম্পদ সূচক দেখা হয়।",
+            "অর্থনৈতিক ও পরিবেশগত ভঙ্গুরতাও বিবেচ্য।"
+          ]
+        },
+        {
+          "en": "Income group",
+          "bn": "আয়ভিত্তিক শ্রেণি",
+          "src": "inc",
+          "facts": [
+            "বিশ্বব্যাংক মাথাপিছু জাতীয় আয় ব্যবহার করে।",
+            "ডলারে রূপান্তরে অ্যাটলাস পদ্ধতি ব্যবহৃত হয়।"
+          ]
+        }
+      ],
+      "contrast": "UN development status and World Bank income groups use different tests.",
+      "events": []
+    },
+    {
+      "id": "gdp",
+      "triggers": [
+        "GDP",
+        "gross domestic product",
+        "জিডিপি",
+        "মোট দেশজ উৎপাদন"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Current prices",
+          "bn": "চলতি মূল্য",
+          "src": "gdp",
+          "facts": [
+            "সংশ্লিষ্ট বছরের দামে হিসাব হয়।",
+            "দাম বাড়লেও টাকার অঙ্ক বাড়তে পারে।"
+          ]
+        },
+        {
+          "en": "Constant prices",
+          "bn": "স্থির মূল্য",
+          "src": "gdp",
+          "facts": [
+            "মূল্য পরিবর্তনের প্রভাব সরানো হয়।",
+            "বিভিন্ন বছরের প্রকৃত উৎপাদন তুলনায় ব্যবহার হয়।"
+          ]
+        }
+      ],
+      "contrast": "Current prices include price changes. Constant prices isolate volume changes.",
+      "events": []
+    },
+    {
+      "id": "g20",
+      "triggers": [
+        "G20",
+        "G 20",
+        "জি২০",
+        "জি ২০"
+      ],
+      "entity": "g20",
+      "pair": [
+        {
+          "en": "Sherpa Track",
+          "bn": "শেরপা ধারা",
+          "src": "g20",
+          "facts": [
+            "নেতাদের ব্যক্তিগত প্রতিনিধিরা সমন্বয় করেন।",
+            "সম্মেলনের রাজনৈতিক ও কূটনৈতিক বিষয় নিয়ে আলোচনা করেন।"
+          ]
+        },
+        {
+          "en": "Finance Track",
+          "bn": "অর্থ ধারা",
+          "src": "g20",
+          "facts": [
+            "অর্থমন্ত্রী ও কেন্দ্রীয় ব্যাংকের প্রধানেরা নেতৃত্ব দেন।",
+            "কৌশলগত সামষ্টিক অর্থনীতি নিয়ে আলোচনা হয়।"
+          ]
+        }
+      ],
+      "contrast": "Sherpas prepare the leaders’ agenda. Finance ministers and central bank governors lead financial discussions.",
+      "events": []
+    },
+    {
+      "id": "rights",
+      "triggers": [
+        "human rights",
+        "freedom of expression",
+        "arbitrary detention",
+        "press freedom",
+        "RTI Act",
+        "মানবাধিকার",
+        "মতপ্রকাশের স্বাধীনতা",
+        "তথ্য অধিকার আইন"
+      ],
+      "entity": "un",
+      "pair": [
+        {
+          "en": "UDHR Article 9",
+          "bn": "ঘোষণার অনুচ্ছেদ ৯",
+          "src": "rights",
+          "facts": [
+            "নির্বিচার গ্রেপ্তার বা আটক থেকে সুরক্ষা দেয়।",
+            "নির্বিচার নির্বাসনের বিরুদ্ধেও সুরক্ষা দেয়।"
+          ]
+        },
+        {
+          "en": "UDHR Article 19",
+          "bn": "ঘোষণার অনুচ্ছেদ ১৯",
+          "src": "rights",
+          "facts": [
+            "মতামত পোষণ ও প্রকাশের স্বাধীনতা স্বীকার করে।",
+            "তথ্য খোঁজা, গ্রহণ ও প্রচার এর অন্তর্ভুক্ত।"
+          ]
+        }
+      ],
+      "contrast": "Article 9 addresses arbitrary detention. Article 19 covers expression and information.",
+      "events": [
+        {
+          "date": "1948-12-10",
+          "src": "rights",
+          "bn": "মানবাধিকারের সর্বজনীন ঘোষণাপত্র গৃহীত",
+          "en": "Universal Declaration of Human Rights adopted"
+        }
+      ]
+    },
+    {
+      "id": "border",
+      "triggers": [
+        "BGB",
+        "Bangladesh Rifles",
+        "Border Guard Bangladesh",
+        "বিজিবি",
+        "বর্ডার গার্ড বাংলাদেশ"
+      ],
+      "entity": "bgb",
+      "pair": [
+        {
+          "en": "Bangladesh Rifles",
+          "bn": "বাংলাদেশ রাইফেলস",
+          "src": "bgb",
+          "facts": [
+            "আগের বাহিনীটি বিডিআর নামে পরিচিত ছিল।",
+            "পরিবর্তনের বিল ২০১০ সালের ৮ ডিসেম্বর সংসদে পাস হয়।"
+          ]
+        },
+        {
+          "en": "Border Guard Bangladesh",
+          "bn": "বর্ডার গার্ড বাংলাদেশ",
+          "src": "bgb",
+          "facts": [
+            "নতুন নাম কার্যকর হয় ২০১০ সালের ২০ ডিসেম্বর।",
+            "বর্তমান সংক্ষিপ্ত রূপ বিজিবি।"
+          ]
+        }
+      ],
+      "contrast": "The bill passed before the new name took effect.",
+      "events": [
+        {
+          "date": "2010-12-08",
+          "src": "bgb",
+          "bn": "বর্ডার গার্ড বাংলাদেশ বিল পাস",
+          "en": "Border Guard Bangladesh bill passed"
+        },
+        {
+          "date": "2010-12-20",
+          "src": "bgb",
+          "bn": "বিজিবি নাম কার্যকর",
+          "en": "Border Guard Bangladesh name takes effect"
+        }
+      ]
+    },
+    {
+      "id": "arrest",
+      "triggers": [
+        "police arrest+Bangladesh",
+        "Dhaka+arrested",
+        "গ্রেপ্তার+ঢাকা",
+        "গ্রেফতার+ঢাকা",
+        "সংবিধান+গ্রেপ্তার"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Article 33(1)",
+          "bn": "অনুচ্ছেদ ৩৩(১)",
+          "src": "arrest",
+          "facts": [
+            "সাধারণ নিয়মে দ্রুত গ্রেপ্তারের কারণ জানাতে হয়।",
+            "পছন্দের আইনজীবীর পরামর্শ ও আত্মপক্ষ সমর্থনের অধিকার থাকে।"
+          ]
+        },
+        {
+          "en": "Article 33(2)",
+          "bn": "অনুচ্ছেদ ৩৩(২)",
+          "src": "arrest",
+          "facts": [
+            "সাধারণ নিয়মে ২৪ ঘণ্টায় নিকটতম ম্যাজিস্ট্রেটের সামনে হাজির করতে হয়, যাত্রার সময় বাদ দিয়ে।",
+            "৩৩(৩) অনুযায়ী শত্রু বিদেশি ও নিবর্তনমূলক আটকে এই দুই দফার ব্যতিক্রম আছে।"
+          ]
+        }
+      ],
+      "contrast": "Article 33(3) excludes enemy aliens and preventive detention from these two safeguards.",
+      "events": []
+    },
+    {
+      "id": "refugee",
+      "triggers": [
+        "UNHCR",
+        "refugees",
+        "asylum seeker",
+        "Rohingya",
+        "রোহিঙ্গা",
+        "শরণার্থী",
+        "ইউএনএইচসিআর"
+      ],
+      "entity": "unhcr",
+      "pair": [
+        {
+          "en": "UN refugee agency",
+          "bn": "জাতিসংঘের শরণার্থী সংস্থা",
+          "src": "uno",
+          "facts": [
+            "১৯৫০ সালে সাধারণ পরিষদ সংস্থাটি গঠন করে।",
+            "সদর দপ্তর জেনেভায়।"
+          ]
+        },
+        {
+          "en": "Refugee Convention",
+          "bn": "শরণার্থী কনভেনশন",
+          "src": "uno",
+          "facts": [
+            "১৯৫১ সালে কনভেনশনটি গৃহীত হয়।",
+            "এটি শরণার্থী সুরক্ষার আইনি ভিত্তি গঠনে ভূমিকা রাখে।"
+          ]
+        }
+      ],
+      "contrast": "UNHCR is an agency. The 1951 Convention is a treaty.",
+      "events": [
+        {
+          "date": "1950-12-14",
+          "src": "uno",
+          "bn": "ইউএনএইচসিআর প্রতিষ্ঠা",
+          "en": "UNHCR established"
+        },
+        {
+          "date": "1951-07-28",
+          "src": "uno",
+          "bn": "শরণার্থী কনভেনশন গৃহীত",
+          "en": "Refugee Convention adopted"
+        }
+      ]
+    },
+    {
+      "id": "electric",
+      "triggers": [
+        "electric vehicle",
+        "electric vehicles",
+        "EV market",
+        "EVs",
+        "plug in hybrid",
+        "বৈদ্যুতিক গাড়ি"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Battery electric vehicle",
+          "bn": "ব্যাটারিচালিত গাড়ি",
+          "src": "ev",
+          "facts": [
+            "চালনার শক্তি ব্যাটারি থেকে আসে।",
+            "বাহ্যিক চার্জারে ব্যাটারি চার্জ করা যায়।"
+          ]
+        },
+        {
+          "en": "Plug-in hybrid",
+          "bn": "প্লাগ-ইন হাইব্রিড",
+          "src": "ev",
+          "facts": [
+            "বৈদ্যুতিক মোটরের পাশাপাশি দহন ইঞ্জিন থাকে।",
+            "বাইরের বিদ্যুৎ উৎসেও ব্যাটারি চার্জ করা যায়।"
+          ]
+        }
+      ],
+      "contrast": "Both can plug in. A plug-in hybrid also has a combustion engine.",
+      "events": []
+    },
+    {
+      "id": "solar",
+      "triggers": [
+        "solar power",
+        "rooftop solar",
+        "solar panels",
+        "solar energy",
+        "solar revolution",
+        "photovoltaic",
+        "সৌরবিদ্যুৎ",
+        "সৌরশক্তি"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Direct current",
+          "bn": "একমুখী প্রবাহ",
+          "src": "sun",
+          "facts": [
+            "সৌর প্যানেল থেকে ডিসি পাওয়া যায়।",
+            "এই প্রবাহ ইনভার্টারে যায়।"
+          ]
+        },
+        {
+          "en": "Alternating current",
+          "bn": "পরিবর্তী প্রবাহ",
+          "src": "sun",
+          "facts": [
+            "ইনভার্টারের আউটপুট এসি হতে পারে।",
+            "বিদ্যুৎ গ্রিডে এই প্রবাহ ব্যবহৃত হয়।"
+          ]
+        }
+      ],
+      "contrast": "A panel produces DC. An inverter converts it to AC.",
+      "events": []
+    },
+    {
+      "id": "surge",
+      "triggers": [
+        "cyclone",
+        "storm surge",
+        "storm tide",
+        "hurricane",
+        "ঘূর্ণিঝড়",
+        "জলোচ্ছ্বাস"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Storm surge",
+          "bn": "ঝড়জনিত জলস্ফীতি",
+          "src": "storm",
+          "facts": [
+            "ঝড়ের কারণে পানির স্তর অস্বাভাবিকভাবে বাড়ে।",
+            "স্বাভাবিক জোয়ারের অবদান এতে ধরা হয় না।"
+          ]
+        },
+        {
+          "en": "Storm tide",
+          "bn": "ঝড় ও জোয়ারের সম্মিলিত উচ্চতা",
+          "src": "storm",
+          "facts": [
+            "এতে জ্যোতির্বৈজ্ঞানিক জোয়ার অন্তর্ভুক্ত।",
+            "ঝড়জনিত অতিরিক্ত উচ্চতাও যোগ হয়।"
+          ]
+        }
+      ],
+      "contrast": "Add storm surge to the astronomical tide to get the storm tide.",
+      "events": []
+    },
+    {
+      "id": "amend",
+      "triggers": [
+        "constitution amendment+caretaker",
+        "constitutional amendment+Bangladesh",
+        "amendment+constitution+Bangladesh",
+        "সংবিধান সংশোধন+তত্ত্বাবধায়ক",
+        "সংবিধান সংশোধন+বাংলাদেশ",
+        "সংবিধানের সংশোধন+বাংলাদেশ"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Parliamentary threshold",
+          "bn": "সংশোধনীর ভোট",
+          "src": "amend",
+          "facts": [
+            "বাংলাদেশের সংবিধানের ১৪২ অনুচ্ছেদে সংশোধনের পদ্ধতি আছে।",
+            "বিল পাসে সংসদের মোট সদস্যের অন্তত দুই-তৃতীয়াংশের সমর্থন লাগে।"
+          ]
+        },
+        {
+          "en": "Presidential assent",
+          "bn": "রাষ্ট্রপতির সম্মতি",
+          "src": "amend",
+          "facts": [
+            "বিল উপস্থাপনের সাত দিনের মধ্যে রাষ্ট্রপতি সম্মতি দেবেন।",
+            "তা না দিলেও সাত দিন শেষে সম্মতি দেওয়া হয়েছে বলে গণ্য হয়।"
+          ]
+        }
+      ],
+      "contrast": "Count all MPs for the vote and count seven days from presentation for assent.",
+      "events": []
+    },
+    {
+      "id": "vote",
+      "triggers": [
+        "Bangladesh Election Commission",
+        "election commission+Dhaka",
+        "UP election",
+        "ইউপি নির্বাচন",
+        "নির্বাচন কমিশন+বাংলাদেশ",
+        "ইউনিয়ন পরিষদ নির্বাচন"
+      ],
+      "entity": "ec",
+      "pair": [
+        {
+          "en": "Composition",
+          "bn": "নির্বাচন কমিশনের গঠন",
+          "src": "eci",
+          "facts": [
+            "১১৮ অনুচ্ছেদে প্রধান নির্বাচন কমিশনারের পদ রয়েছে।",
+            "অন্য নির্বাচন কমিশনারের সংখ্যা সর্বাধিক চার।"
+          ]
+        },
+        {
+          "en": "Functions",
+          "bn": "কমিশনের কাজ",
+          "src": "vote",
+          "facts": [
+            "১১৯ অনুচ্ছেদে ভোটার তালিকা তৈরির তত্ত্বাবধানের কথা আছে।",
+            "রাষ্ট্রপতি ও সংসদ নির্বাচন পরিচালনাও কমিশনের কাজ।"
+          ]
+        }
+      ],
+      "contrast": "Article 118 describes the commission. Article 119 assigns election duties.",
+      "events": []
+    },
+    {
+      "id": "local",
+      "triggers": [
+        "UP election",
+        "union parishad",
+        "ইউপি নির্বাচন",
+        "ইউনিয়ন পরিষদ",
+        "স্থানীয় সরকার"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Representation",
+          "bn": "স্থানীয় প্রতিনিধিত্ব",
+          "src": "local",
+          "facts": [
+            "৫৯ অনুচ্ছেদে স্থানীয় শাসনের কথা আছে।",
+            "আইন অনুযায়ী নির্বাচিত ব্যক্তিদের নিয়ে সংশ্লিষ্ট প্রতিষ্ঠান গঠিত হয়।"
+          ]
+        },
+        {
+          "en": "Financial powers",
+          "bn": "আর্থিক ক্ষমতা",
+          "src": "local",
+          "facts": [
+            "৬০ অনুচ্ছেদ অনুযায়ী সংসদ আইন করে স্থানীয় প্রতিষ্ঠানকে ক্ষমতা দেয়।",
+            "এর মধ্যে স্থানীয় কর আরোপ ও বাজেট প্রণয়নের ক্ষমতা রয়েছে।"
+          ]
+        }
+      ],
+      "contrast": "Article 59 concerns representation. Article 60 covers powers including local budgets.",
+      "events": []
+    },
+    {
+      "id": "kyc",
+      "triggers": [
+        "KYC",
+        "customer due diligence",
+        "কেওয়াইসি",
+        "গ্রাহক পরিচিতি"
+      ],
+      "entity": "bfiu",
+      "pair": [
+        {
+          "en": "Identification",
+          "bn": "গ্রাহকের পরিচয়",
+          "src": "bank",
+          "facts": [
+            "গ্রাহকের পরিচয় সংগ্রহ ও যাচাই করা হয়।",
+            "প্রকৃত সুবিধাভোগী কে তাও শনাক্ত করতে হয়।"
+          ]
+        },
+        {
+          "en": "Ongoing monitoring",
+          "bn": "চলমান পর্যবেক্ষণ",
+          "src": "bank",
+          "facts": [
+            "বিদ্যমান সম্পর্কের লেনদেনও পর্যবেক্ষণ করা হয়।",
+            "ঝুঁকি অনুযায়ী যাচাইয়ের মাত্রা বদলায়।"
+          ]
+        }
+      ],
+      "contrast": "Identity checks establish who is involved. Monitoring examines activity over time.",
+      "events": []
+    },
+    {
+      "id": "central",
+      "triggers": [
+        "Bangladesh Bank",
+        "বাংলাদেশ ব্যাংক",
+        "monetary policy+Bangladesh",
+        "মুদ্রানীতি+বাংলাদেশ"
+      ],
+      "entity": "bangladesh-bank",
+      "pair": [
+        {
+          "en": "Monetary policy",
+          "bn": "মুদ্রানীতি",
+          "src": "bank2",
+          "facts": [
+            "বাংলাদেশ ব্যাংক মুদ্রানীতি প্রণয়ন করে।",
+            "এই নীতি বাস্তবায়নের দায়িত্বও কেন্দ্রীয় ব্যাংকের।"
+          ]
+        },
+        {
+          "en": "Payment systems",
+          "bn": "পরিশোধ ব্যবস্থা",
+          "src": "bank2",
+          "facts": [
+            "পরিশোধ ব্যবস্থাও বাংলাদেশ ব্যাংকের কাজের অংশ।",
+            "এখানে লক্ষ্য নিরাপদ ও কার্যকর লেনদেন।"
+          ]
+        }
+      ],
+      "contrast": "Policy concerns monetary conditions. Payment systems move funds.",
+      "events": []
+    },
+    {
+      "id": "sme",
+      "triggers": [
+        "CMSME",
+        "SME loans",
+        "MSME",
+        "সিএমএসএমই",
+        "এসএমই ঋণ"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Business loan",
+          "bn": "ব্যবসায়িক ঋণ",
+          "src": "msme",
+          "facts": [
+            "ঋণদাতা ব্যবসায় অর্থায়ন করে।",
+            "জামানতের ঘাটতি ছোট প্রতিষ্ঠানের ঋণ পাওয়ার বাধা হতে পারে।"
+          ]
+        },
+        {
+          "en": "Credit guarantee",
+          "bn": "ঋণ গ্যারান্টি",
+          "src": "msme",
+          "facts": [
+            "তৃতীয় পক্ষ ঋণদাতার ঝুঁকির অংশ নেয়।",
+            "ঋণ খেলাপি হলে চুক্তি অনুযায়ী ক্ষতির অংশ পূরণ করে।"
+          ]
+        }
+      ],
+      "contrast": "The loan supplies funds. A guarantee shares default risk.",
+      "events": []
+    },
+    {
+      "id": "supply",
+      "triggers": [
+        "supply chain",
+        "supply chains",
+        "value chains",
+        "সরবরাহ শৃঙ্খল",
+        "সরবরাহ ব্যবস্থা"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Value chain",
+          "bn": "মূল্য শৃঙ্খল",
+          "src": "chain",
+          "facts": [
+            "পণ্য তৈরির বিভিন্ন ধাপ এতে যুক্ত।",
+            "শেষ ভোক্তার কাছে পৌঁছানোও এর অংশ।"
+          ]
+        },
+        {
+          "en": "Global value chain",
+          "bn": "বৈশ্বিক মূল্য শৃঙ্খল",
+          "src": "global",
+          "facts": [
+            "উৎপাদনের অন্তত দুটি ধাপ ভিন্ন দেশে ঘটে।",
+            "এক দেশের তৈরি উপাদান অন্য দেশে সংযোজন এর উদাহরণ।"
+          ]
+        }
+      ],
+      "contrast": "Look for stages of production located in different countries.",
+      "events": []
+    },
+    {
+      "id": "cyber",
+      "triggers": [
+        "cybersecurity",
+        "cyber security",
+        "cyberattack",
+        "cyber attack",
+        "phishing",
+        "সাইবার হামলা",
+        "সাইবার নিরাপত্তা",
+        "ফিশিং"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Phishing",
+          "bn": "ফিশিং",
+          "src": "cyber",
+          "facts": [
+            "বিশ্বস্ত পরিচয় নকল করে প্রতারণা করা হয়।",
+            "ভুয়া বার্তায় পাসওয়ার্ড চাওয়া একটি উদাহরণ।"
+          ]
+        },
+        {
+          "en": "Multi-factor authentication",
+          "bn": "বহুস্তর পরিচয় যাচাই",
+          "src": "mfa",
+          "facts": [
+            "প্রবেশের জন্য একাধিক ধরনের প্রমাণ লাগে।",
+            "পাসওয়ার্ডের সঙ্গে নিরাপত্তা চাবি ব্যবহার একটি উদাহরণ।"
+          ]
+        }
+      ],
+      "contrast": "Phishing is a deception tactic. MFA adds another identity check.",
+      "events": []
+    },
+    {
+      "id": "nipah",
+      "triggers": [
+        "Nipah",
+        "নিপাহ"
+      ],
+      "entity": "who",
+      "pair": [
+        {
+          "en": "Natural host",
+          "bn": "প্রাকৃতিক পোষক",
+          "src": "nipah",
+          "facts": [
+            "ফলখেকো বাদুড় নিপাহ ভাইরাসের প্রাকৃতিক পোষক।",
+            "পোষক প্রাণী আর সংক্রমণের মাধ্যম আলাদা ধারণা।"
+          ]
+        },
+        {
+          "en": "Transmission",
+          "bn": "সংক্রমণের পথ",
+          "src": "nipah",
+          "facts": [
+            "দূষিত কাঁচা খেজুরের রস সংক্রমণের একটি পথ।",
+            "মানুষ থেকে মানুষেও সংক্রমণ ঘটতে পারে।"
+          ]
+        }
+      ],
+      "contrast": "A host carries the virus. A transmission route explains exposure.",
+      "events": [
+        {
+          "date": "1948-04-07",
+          "src": "who",
+          "bn": "বিশ্ব স্বাস্থ্য সংস্থার সংবিধান কার্যকর",
+          "en": "WHO Constitution enters into force"
+        }
+      ]
+    },
+    {
+      "id": "vitamin",
+      "triggers": [
+        "vitamin A+children",
+        "vitamin A+campaign",
+        "ভিটামিন এ+শিশু",
+        "ভিটামিন এ+ক্যাম্পেইন"
+      ],
+      "entity": "who",
+      "pair": [
+        {
+          "en": "Deficiency",
+          "bn": "ভিটামিন এ ঘাটতি",
+          "src": "vit",
+          "facts": [
+            "ঘাটতিতে রাতকানা হতে পারে।",
+            "কম আলোয় দেখতে সমস্যা হয়।"
+          ]
+        },
+        {
+          "en": "Supplementation programme",
+          "bn": "জনস্বাস্থ্য কর্মসূচি",
+          "src": "vit",
+          "facts": [
+            "ঘাটতি জনস্বাস্থ্য সমস্যা এমন এলাকায় কর্মসূচি প্রাসঙ্গিক।",
+            "ডব্লিউএইচওর নির্দেশিকায় ৬ থেকে ৫৯ মাস বয়সী শিশুদের কথা আছে।"
+          ]
+        }
+      ],
+      "contrast": "A deficiency sign differs from the age criteria for a population programme.",
+      "events": [
+        {
+          "date": "1948-04-07",
+          "src": "who",
+          "bn": "বিশ্ব স্বাস্থ্য সংস্থার সংবিধান কার্যকর",
+          "en": "WHO Constitution enters into force"
+        }
+      ]
+    },
+    {
+      "id": "measles",
+      "triggers": [
+        "measles",
+        "হাম সন্দেহ",
+        "হামের উপসর্গ",
+        "হাম রোগ"
+      ],
+      "entity": "who",
+      "pair": [
+        {
+          "en": "Suspected case",
+          "bn": "সন্দেহভাজন হাম",
+          "src": "m1",
+          "facts": [
+            "জ্বর ও শরীরে নির্দিষ্ট ধরনের ফুসকুড়ি থাকলে সন্দেহ করা হয়।",
+            "চিকিৎসকের সন্দেহও নজরদারির সংজ্ঞায় পড়ে।"
+          ]
+        },
+        {
+          "en": "Laboratory confirmation",
+          "bn": "পরীক্ষায় নিশ্চিত হাম",
+          "src": "m1",
+          "facts": [
+            "উপযুক্ত পরীক্ষাগারে ফল পজিটিভ হতে হয়।",
+            "টিকাসংশ্লিষ্ট অসুস্থতার সম্ভাবনাও বাদ দিতে হয়।"
+          ]
+        }
+      ],
+      "contrast": "Surveillance distinguishes suspicion from laboratory confirmation.",
+      "events": [
+        {
+          "date": "1948-04-07",
+          "src": "who",
+          "bn": "বিশ্ব স্বাস্থ্য সংস্থার সংবিধান কার্যকর",
+          "en": "WHO Constitution enters into force"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "triggers": [
+        "recognition of qualifications",
+        "foreign qualifications",
+        "exchange programmes+students",
+        "exchange programs+students",
+        "international students",
+        "foreign students",
+        "বিদেশি শিক্ষার্থী",
+        "বিদেশি শিক্ষার্থীর"
+      ],
+      "entity": "unesco",
+      "pair": [
+        {
+          "en": "Adoption",
+          "bn": "স্বীকৃতি সনদ গ্রহণ",
+          "src": "nd",
+          "facts": [
+            "উচ্চশিক্ষার যোগ্যতার স্বীকৃতি নিয়ে বৈশ্বিক সনদটি ইউনেসকোতে গৃহীত হয়।",
+            "গ্রহণের বছর ২০১৯।"
+          ]
+        },
+        {
+          "en": "Entry into force",
+          "bn": "সনদ কার্যকর",
+          "src": "nd",
+          "facts": [
+            "সনদটি কার্যকর হয় ২০২৩ সালে।",
+            "গ্রহণ ও কার্যকর হওয়ার তারিখ আলাদা।"
+          ]
+        }
+      ],
+      "contrast": "The recognition convention entered into force after adoption.",
+      "events": [
+        {
+          "date": "2019-11-25",
+          "src": "nd",
+          "bn": "উচ্চশিক্ষার যোগ্যতার স্বীকৃতি নিয়ে বৈশ্বিক সনদ গৃহীত",
+          "en": "Global recognition convention adopted"
+        },
+        {
+          "date": "2023-03-05",
+          "src": "nd",
+          "bn": "স্বীকৃতি সনদ কার্যকর",
+          "en": "Global recognition convention enters into force"
+        }
+      ]
+    },
+    {
+      "id": "info",
+      "triggers": [
+        "misinformation",
+        "disinformation",
+        "fake news",
+        "ভুয়া খবর",
+        "অপতথ্য",
+        "গুজব"
+      ],
+      "entity": "unesco",
+      "pair": [
+        {
+          "en": "Misinformation",
+          "bn": "অনিচ্ছাকৃত ভুল তথ্য",
+          "src": "info",
+          "facts": [
+            "তথ্যটি ভুল।",
+            "প্রচারকারী ভুলটিকে সত্য বলে বিশ্বাস করতে পারেন।"
+          ]
+        },
+        {
+          "en": "Disinformation",
+          "bn": "ইচ্ছাকৃত অপতথ্য",
+          "src": "mis",
+          "facts": [
+            "বিভ্রান্তির উদ্দেশ্যে তথ্য ছড়ানো হয়।",
+            "উদ্দেশ্য বোঝার জন্য আলাদা প্রমাণ লাগে।"
+          ]
+        }
+      ],
+      "contrast": "A false statement alone does not establish intent.",
+      "events": []
+    },
+    {
+      "id": "trafficking",
+      "triggers": [
+        "human trafficking",
+        "migrant smuggling",
+        "মানব পাচার",
+        "মানবপাচার"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Trafficking in persons",
+          "bn": "মানব পাচার",
+          "src": "trafficking",
+          "facts": [
+            "শোষণ উদ্দেশ্যের কেন্দ্রে থাকে।",
+            "এক দেশের ভেতরেও ঘটতে পারে।"
+          ]
+        },
+        {
+          "en": "Migrant smuggling",
+          "bn": "অভিবাসী চোরাচালান",
+          "src": "trafficking",
+          "facts": [
+            "অবৈধভাবে অন্য দেশে প্রবেশে সহায়তা করা হয়।",
+            "আর্থিক বা অন্য বস্তুগত লাভ উদ্দেশ্যের অংশ।"
+          ]
+        }
+      ],
+      "contrast": "Look for exploitation versus facilitation of illegal entry for material gain.",
+      "events": []
+    },
+    {
+      "id": "prices",
+      "triggers": [
+        "inflation",
+        "CPI inflation",
+        "মূল্যস্ফীতি",
+        "মুদ্রাস্ফীতি"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Price level",
+          "bn": "দামস্তর",
+          "src": "inflation",
+          "facts": [
+            "পণ্য ও সেবার ঝুড়ির দাম নিয়ে সূচক তৈরি হয়।",
+            "সূচকের মান একটি সময়ের দামস্তর বোঝায়।"
+          ]
+        },
+        {
+          "en": "Inflation rate",
+          "bn": "মূল্যস্ফীতির হার",
+          "src": "inflation",
+          "facts": [
+            "সময়ের ব্যবধানে দামস্তরের শতকরা পরিবর্তন মাপা হয়।",
+            "হার কমেও ধনাত্মক থাকলে দাম তখনও বাড়ছে।"
+          ]
+        }
+      ],
+      "contrast": "Lower positive inflation means prices are rising more slowly.",
+      "events": []
+    },
+    {
+      "id": "tax",
+      "triggers": [
+        "income tax",
+        "value added tax",
+        "VAT",
+        "আয়কর",
+        "ভ্যাট",
+        "মূসক"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Direct tax",
+          "bn": "প্রত্যক্ষ কর",
+          "src": "tax",
+          "facts": [
+            "আয়ের ওপর কর এর উদাহরণ।",
+            "ব্যক্তির আয় করের ভিত্তি হতে পারে।"
+          ]
+        },
+        {
+          "en": "Indirect tax",
+          "bn": "পরোক্ষ কর",
+          "src": "tax",
+          "facts": [
+            "ভোগের ওপর কর এর উদাহরণ।",
+            "মূল্য সংযোজন কর এই শ্রেণির অন্তর্ভুক্ত।"
+          ]
+        }
+      ],
+      "contrast": "Compare the tax base for income tax and VAT.",
+      "events": []
+    },
+    {
+      "id": "customs",
+      "triggers": [
+        "customs valuation",
+        "customs collection",
+        "customs duty",
+        "শুল্কায়ন",
+        "আমদানি শুল্ক"
+      ],
+      "entity": "wto",
+      "pair": [
+        {
+          "en": "Customs value",
+          "bn": "শুল্কযোগ্য মূল্য",
+          "src": "wto2",
+          "facts": [
+            "আমদানি পণ্যের মূল্য নির্ধারণ করা হয়।",
+            "শতকরা শুল্ক হিসাবের ভিত্তি এই মূল্য।"
+          ]
+        },
+        {
+          "en": "Tariff rate",
+          "bn": "শুল্কহার",
+          "src": "tariff",
+          "facts": [
+            "শতকরা শুল্কে মূল্যের ওপর হার প্রয়োগ করা হয়।",
+            "এককপ্রতি নির্দিষ্ট শুল্কও হতে পারে।"
+          ]
+        }
+      ],
+      "contrast": "An ad valorem duty uses both the assessed value and the rate.",
+      "events": [
+        {
+          "date": "1995-01-01",
+          "src": "wto",
+          "bn": "বিশ্ব বাণিজ্য সংস্থার যাত্রা শুরু",
+          "en": "WTO begins operations"
+        }
+      ]
+    },
+    {
+      "id": "acc",
+      "triggers": [
+        "Anti Corruption Commission",
+        "ACC+cases",
+        "ACC+corruption",
+        "দুদক",
+        "দুর্নীতি দমন কমিশন"
+      ],
+      "entity": "acc",
+      "pair": [
+        {
+          "en": "Prevention",
+          "bn": "দুর্নীতি প্রতিরোধ",
+          "src": "acc",
+          "facts": [
+            "দুদক ২০০৪ সালে গঠিত হয়।",
+            "দুর্নীতি প্রতিরোধ এর একটি কাজ।"
+          ]
+        },
+        {
+          "en": "Enforcement",
+          "bn": "দুর্নীতি দমন",
+          "src": "acc",
+          "facts": [
+            "অভিযোগের অনুসন্ধান কমিশনের কাজের অংশ।",
+            "তদন্ত ও প্রতিরোধের উদ্দেশ্য আলাদা।"
+          ]
+        }
+      ],
+      "contrast": "Prevention addresses risks. Investigation examines allegations.",
+      "events": []
+    },
+    {
+      "id": "displaced",
+      "triggers": [
+        "internally displaced",
+        "forced displacement",
+        "displaced people",
+        "বাস্তুচ্যুত",
+        "অভ্যন্তরীণ উদ্বাস্তু"
+      ],
+      "entity": "unhcr",
+      "pair": [
+        {
+          "en": "Internal displacement",
+          "bn": "অভ্যন্তরীণ বাস্তুচ্যুতি",
+          "src": "unhcr",
+          "facts": [
+            "বাধ্য হয়ে ঘর ছাড়তে হয়।",
+            "নিজ দেশের সীমানার ভেতরে থাকেন।"
+          ]
+        },
+        {
+          "en": "Refugee",
+          "bn": "শরণার্থী",
+          "src": "uno",
+          "facts": [
+            "নিজ দেশের বাইরে আশ্রয় নিতে হয়।",
+            "নিপীড়নের সুপ্রতিষ্ঠিত আশঙ্কা সনদের সংজ্ঞায় গুরুত্বপূর্ণ।"
+          ]
+        }
+      ],
+      "contrast": "Crossing a border matters but alone does not establish refugee status.",
+      "events": [
+        {
+          "date": "1950-12-14",
+          "src": "uno",
+          "bn": "ইউএনএইচসিআর প্রতিষ্ঠা",
+          "en": "UNHCR established"
+        },
+        {
+          "date": "1951-07-28",
+          "src": "uno",
+          "bn": "শরণার্থী কনভেনশন গৃহীত",
+          "en": "Refugee Convention adopted"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "triggers": [
+        "artificial intelligence",
+        "AI+ethics",
+        "AI+philosophy",
+        "AI+cyberattack",
+        "কৃত্রিম বুদ্ধিমত্তা"
+      ],
+      "entity": "unesco",
+      "pair": [
+        {
+          "en": "Explainability",
+          "bn": "ব্যাখ্যাযোগ্যতা",
+          "src": "ai",
+          "facts": [
+            "এআই কীভাবে ফলাফলে পৌঁছেছে তা বোঝা গুরুত্বপূর্ণ।",
+            "সিদ্ধান্তের ব্যাখ্যা জবাবদিহিতে সাহায্য করে।"
+          ]
+        },
+        {
+          "en": "Human oversight",
+          "bn": "মানব তদারকি",
+          "src": "ai",
+          "facts": [
+            "ব্যক্তি ও বৃহত্তর জনপরিসরে তদারকি হতে পারে।",
+            "সিদ্ধান্তের দায় কার তা নির্ধারণ করা জরুরি।"
+          ]
+        }
+      ],
+      "contrast": "Ask how a decision was made and who can review it.",
+      "events": []
+    },
+    {
+      "id": "food",
+      "triggers": [
+        "food safety",
+        "safe food",
+        "pesticide brands",
+        "নিরাপদ খাদ্য",
+        "খাদ্য নিরাপত্তা+ভেজাল",
+        "কীটনাশক"
+      ],
+      "entity": "who",
+      "pair": [
+        {
+          "en": "Biological hazards",
+          "bn": "জৈবিক ঝুঁকি",
+          "src": "food",
+          "facts": [
+            "খাবার ব্যাকটেরিয়া বা ভাইরাস দিয়ে দূষিত হতে পারে।",
+            "পরজীবীও খাদ্যবাহিত রোগ ঘটাতে পারে।"
+          ]
+        },
+        {
+          "en": "Chemical hazards",
+          "bn": "রাসায়নিক ঝুঁকি",
+          "src": "food",
+          "facts": [
+            "দূষণ থেকে তাৎক্ষণিক বিষক্রিয়া ঘটতে পারে।",
+            "কিছু রাসায়নিকের প্রভাব দীর্ঘমেয়াদি হতে পারে।"
+          ]
+        }
+      ],
+      "contrast": "Distinguish infectious agents from chemical contaminants.",
+      "events": []
+    },
+    {
+      "id": "adp",
+      "triggers": [
+        "ADP+allocation",
+        "Annual Development Programme",
+        "এডিপি",
+        "বার্ষিক উন্নয়ন কর্মসূচি"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Funded project",
+          "bn": "অর্থায়নপ্রাপ্ত প্রকল্প",
+          "src": "adp",
+          "facts": [
+            "এডিপি বাংলাদেশের সরকারি বিনিয়োগের গুরুত্বপূর্ণ মাধ্যম।",
+            "এর একটি অংশে অনুমোদিত প্রকল্পে অর্থ বরাদ্দ থাকে।"
+          ]
+        },
+        {
+          "en": "Project pipeline",
+          "bn": "অপেক্ষমাণ প্রকল্প",
+          "src": "adp",
+          "facts": [
+            "এডিপিতে অনুমোদনের বিভিন্ন পর্যায়ের প্রকল্পও দেখা যায়।",
+            "তালিকাভুক্তি থেকেই অর্থায়ন নিশ্চিত বলা যায় না।"
+          ]
+        }
+      ],
+      "contrast": "Check the approval and funding stage before counting a listed project as financed.",
+      "events": []
+    },
+    {
+      "id": "assembly",
+      "triggers": [
+        "UN adopts resolution",
+        "UN General Assembly",
+        "UNGA",
+        "জাতিসংঘের সাধারণ পরিষদ",
+        "জাতিসংঘের সাধারণ সভা"
+      ],
+      "entity": "un",
+      "pair": [
+        {
+          "en": "General Assembly",
+          "bn": "জাতিসংঘ সাধারণ পরিষদ",
+          "src": "ga",
+          "facts": [
+            "প্রত্যেক সদস্যরাষ্ট্রের একটি ভোট।",
+            "গুরুত্বপূর্ণ প্রশ্নে উপস্থিত ও ভোটদানকারী সদস্যদের দুই-তৃতীয়াংশ ভোট লাগে।"
+          ]
+        },
+        {
+          "en": "Security Council",
+          "bn": "নিরাপত্তা পরিষদ",
+          "src": "ph",
+          "facts": [
+            "সিদ্ধান্ত নিতে অন্তত নয়টি সমর্থন দরকার।",
+            "অপ্রক্রিয়াগত বিষয়ে স্থায়ী সদস্যের ভেটোর বিধান আছে।"
+          ]
+        }
+      ],
+      "contrast": "Always identify which UN body held the vote before applying a voting rule.",
+      "events": [
+        {
+          "date": "1945-06-26",
+          "src": "charter",
+          "bn": "জাতিসংঘ সনদ স্বাক্ষর",
+          "en": "UN Charter signed"
+        },
+        {
+          "date": "1945-10-24",
+          "src": "charter",
+          "bn": "জাতিসংঘ সনদ কার্যকর",
+          "en": "UN Charter enters into force"
+        }
+      ]
+    },
+    {
+      "id": "bill",
+      "triggers": [
+        "US Senate",
+        "US Congress",
+        "মার্কিন সিনেট",
+        "মার্কিন কংগ্রেস"
+      ],
+      "entity": "congress",
+      "pair": [
+        {
+          "en": "Chamber passage",
+          "bn": "এক কক্ষে পাস",
+          "src": "bill",
+          "facts": [
+            "মার্কিন সিনেট কংগ্রেসের একটি কক্ষ।",
+            "অন্য কক্ষ প্রতিনিধি পরিষদেও বিলটি পাস হওয়া দরকার।"
+          ]
+        },
+        {
+          "en": "Presentment",
+          "bn": "প্রেসিডেন্টের কাছে প্রেরণ",
+          "src": "bill",
+          "facts": [
+            "উভয় কক্ষে একই পাঠ পাস হতে হয়।",
+            "এরপর স্বাক্ষরের জন্য বিল প্রেসিডেন্টের কাছে যায়।"
+          ]
+        }
+      ],
+      "contrast": "Passing the Senate alone does not send a bill to the president.",
+      "events": [
+        {
+          "date": "1787-09-17",
+          "src": "usa",
+          "bn": "মার্কিন সংবিধান স্বাক্ষর",
+          "en": "US Constitution signed"
+        }
+      ]
+    },
+    {
+      "id": "schools",
+      "triggers": [
+        "school enrolment",
+        "school enrollment",
+        "student stipends",
+        "students+stipends",
+        "school attendance",
+        "শিক্ষার্থী+উপবৃত্তি",
+        "ভর্তির হার"
+      ],
+      "entity": "unesco",
+      "pair": [
+        {
+          "en": "Gross enrolment ratio",
+          "bn": "মোট ভর্তির অনুপাত",
+          "src": "gross",
+          "facts": [
+            "নির্দিষ্ট স্তরের সব বয়সী ভর্তি শিক্ষার্থী গণনা করা হয়।",
+            "হর হলো ওই স্তরের নির্ধারিত বয়সী মোট জনসংখ্যা।"
+          ]
+        },
+        {
+          "en": "Net enrolment rate",
+          "bn": "নিট ভর্তির হার",
+          "src": "net",
+          "facts": [
+            "নির্ধারিত বয়সের শিক্ষার্থীদের মধ্যে ওই স্তরে ভর্তি কতজন তা দেখা হয়।",
+            "হর হলো সেই বয়সের মোট জনসংখ্যা।"
+          ]
+        }
+      ],
+      "contrast": "The numerator changes when enrolment is restricted to the official age group.",
+      "events": []
+    },
+    {
+      "id": "famine",
+      "triggers": [
+        "famine",
+        "IPC+Sudan",
+        "IPC+food",
+        "দুর্ভিক্ষ",
+        "তীব্র খাদ্যসংকট"
+      ],
+      "entity": "",
+      "pair": [
+        {
+          "en": "Catastrophe",
+          "bn": "পরিবার পর্যায়ে বিপর্যয়",
+          "src": "ipc",
+          "facts": [
+            "আইপিসির পঞ্চম ধাপে একটি পরিবারের অবস্থা বোঝাতে এই শব্দ ব্যবহৃত হয়।",
+            "এমন পরিবার থাকলেও পুরো এলাকা দুর্ভিক্ষে নাও পড়তে পারে।"
+          ]
+        },
+        {
+          "en": "Famine",
+          "bn": "এলাকাভিত্তিক দুর্ভিক্ষ",
+          "src": "ipc",
+          "facts": [
+            "দুর্ভিক্ষ নির্ধারণ করা হয় এলাকার জন্য।",
+            "খাদ্যঘাটতি, অপুষ্টি ও মৃত্যুহার একসঙ্গে বিবেচিত হয়।"
+          ]
+        }
+      ],
+      "contrast": "IPC Phase 5 uses different terms for households and areas.",
+      "events": []
+    }
+  ],
+  "entities": {
+    "congress": {
+      "en": "US Congress",
+      "bn": "মার্কিন কংগ্রেস",
+      "aliases": [
+        "United States Congress"
+      ],
+      "topic": "veto",
+      "role": "Federal legislature with the House and Senate",
+      "roleBn": "প্রতিনিধি পরিষদ ও সিনেট নিয়ে গঠিত আইনসভা",
+      "src": "usa"
+    },
+    "ukparl": {
+      "en": "UK Parliament",
+      "bn": "ব্রিটিশ পার্লামেন্ট",
+      "aliases": [
+        "British Parliament"
+      ],
+      "topic": "uk",
+      "role": "Includes the Commons and Lords",
+      "roleBn": "কমন্স ও লর্ডস দুই কক্ষ রয়েছে",
+      "src": "uk"
+    },
+    "eu": {
+      "en": "European Union",
+      "bn": "ইউরোপীয় ইউনিয়ন",
+      "aliases": [
+        "EU",
+        "ইইউ"
+      ],
+      "topic": "eu",
+      "role": "The Commission generally proposes EU laws",
+      "roleBn": "কমিশন সাধারণত আইনের প্রস্তাব দেয়",
+      "src": "eu"
+    },
+    "ganges": {
+      "en": "Ganges water sharing treaty",
+      "bn": "গঙ্গার পানি বণ্টন চুক্তি",
+      "aliases": [
+        "Ganges Treaty",
+        "গঙ্গা চুক্তি"
+      ],
+      "topic": "ganges",
+      "role": "Sharing Ganges waters at Farakka between Bangladesh and India",
+      "roleBn": "ফারাক্কায় বাংলাদেশ ও ভারতের মধ্যে গঙ্গার পানি বণ্টন",
+      "src": "fair"
+    },
+    "iaea": {
+      "en": "International Atomic Energy Agency",
+      "bn": "আন্তর্জাতিক পরমাণু শক্তি সংস্থা",
+      "aliases": [
+        "IAEA",
+        "আইএইএ"
+      ],
+      "topic": "nuclear",
+      "role": "Promotes peaceful uses of atomic energy",
+      "roleBn": "পারমাণবিক শক্তির শান্তিপূর্ণ ব্যবহার প্রসারে কাজ করে",
+      "src": "iaea"
+    },
+    "imo": {
+      "en": "International Maritime Organization",
+      "bn": "আন্তর্জাতিক সামুদ্রিক সংস্থা",
+      "aliases": [
+        "IMO",
+        "আইএমও"
+      ],
+      "topic": "ship",
+      "role": "Develops global standards for ship recycling",
+      "roleBn": "জাহাজ পুনঃপ্রক্রিয়াকরণের আন্তর্জাতিক মান প্রণয়নে কাজ করে",
+      "src": "imo"
+    },
+    "g20": {
+      "en": "Group of Twenty",
+      "bn": "জি২০",
+      "aliases": [
+        "G20",
+        "G 20",
+        "জি ২০"
+      ],
+      "topic": "g20",
+      "role": "Forum for international economic cooperation",
+      "roleBn": "আন্তর্জাতিক অর্থনৈতিক সহযোগিতার ফোরাম",
+      "src": "g20"
+    },
+    "bgb": {
+      "en": "Border Guard Bangladesh",
+      "bn": "বর্ডার গার্ড বাংলাদেশ",
+      "aliases": [
+        "BGB",
+        "বিজিবি"
+      ],
+      "topic": "border",
+      "role": "Formerly Bangladesh Rifles",
+      "roleBn": "পূর্বনাম বাংলাদেশ রাইফেলস",
+      "src": "bgb"
+    },
+    "unhcr": {
+      "en": "UN Refugee Agency",
+      "bn": "জাতিসংঘের শরণার্থী সংস্থা",
+      "aliases": [
+        "UNHCR",
+        "ইউএনএইচসিআর"
+      ],
+      "topic": "refugee",
+      "role": "Protects refugees and seeks durable solutions",
+      "roleBn": "শরণার্থীদের সুরক্ষা ও দীর্ঘমেয়াদি সমাধানে কাজ করে",
+      "src": "uno"
+    },
+    "ec": {
+      "en": "Bangladesh Election Commission",
+      "bn": "বাংলাদেশ নির্বাচন কমিশন",
+      "aliases": [
+        "নির্বাচন কমিশন বাংলাদেশ"
+      ],
+      "topic": "vote",
+      "role": "Supervises electoral rolls and parliamentary elections",
+      "roleBn": "ভোটার তালিকা ও সংসদ নির্বাচন তত্ত্বাবধান করে",
+      "src": "vote"
+    },
+    "bfiu": {
+      "en": "Bangladesh Financial Intelligence Unit",
+      "bn": "বাংলাদেশ ফিন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট",
+      "aliases": [
+        "BFIU",
+        "বিএফআইইউ"
+      ],
+      "topic": "kyc",
+      "role": "Issues customer verification guidance",
+      "roleBn": "গ্রাহক যাচাইয়ের নির্দেশনা দেয়",
+      "src": "bank"
+    },
+    "unesco": {
+      "en": "UNESCO",
+      "bn": "ইউনেসকো",
+      "aliases": [],
+      "topic": "education",
+      "role": "Hosts the global convention on recognition of higher education qualifications",
+      "roleBn": "উচ্চশিক্ষার যোগ্যতার বৈশ্বিক স্বীকৃতি সনদের সঙ্গে যুক্ত",
+      "src": "nd"
+    },
+    "acc": {
+      "en": "Anti Corruption Commission",
+      "bn": "দুর্নীতি দমন কমিশন",
+      "aliases": [
+        "দুদক"
+      ],
+      "topic": "acc",
+      "role": "Bangladesh's anti-corruption body created in 2004",
+      "roleBn": "২০০৪ সালে গঠিত বাংলাদেশের দুর্নীতি দমন সংস্থা",
+      "src": "acc"
+    }
+  },
+  "regions": {
+    "Algeria": "Africa",
+    "Egypt": "Africa",
+    "Libya": "Africa",
+    "Morocco": "Africa",
+    "Tunisia": "Africa",
+    "Western Sahara": "Africa",
+    "British Indian Ocean Territory": "Africa",
+    "Burundi": "Africa",
+    "Comoros": "Africa",
+    "Djibouti": "Africa",
+    "Eritrea": "Africa",
+    "Ethiopia": "Africa",
+    "French Southern Territories": "Africa",
+    "Kenya": "Africa",
+    "Madagascar": "Africa",
+    "Malawi": "Africa",
+    "Mauritius": "Africa",
+    "Mayotte": "Africa",
+    "Mozambique": "Africa",
+    "Réunion": "Africa",
+    "Rwanda": "Africa",
+    "Seychelles": "Africa",
+    "Somalia": "Africa",
+    "South Sudan": "Africa",
+    "Uganda": "Africa",
+    "United Republic of Tanzania": "Africa",
+    "Zambia": "Africa",
+    "Zimbabwe": "Africa",
+    "Angola": "Africa",
+    "Cameroon": "Africa",
+    "Central African Republic": "Africa",
+    "Congo": "Africa",
+    "Democratic Republic of the Congo": "Africa",
+    "Equatorial Guinea": "Africa",
+    "Gabon": "Africa",
+    "Sao Tome and Principe": "Africa",
+    "Botswana": "Africa",
+    "Eswatini": "Africa",
+    "Lesotho": "Africa",
+    "Namibia": "Africa",
+    "South Africa": "Africa",
+    "Benin": "Africa",
+    "Burkina Faso": "Africa",
+    "Cabo Verde": "Africa",
+    "Côte d’Ivoire": "Africa",
+    "Gambia": "Africa",
+    "Ghana": "Africa",
+    "Guinea-Bissau": "Africa",
+    "Liberia": "Africa",
+    "Mauritania": "Africa",
+    "Nigeria": "Africa",
+    "Saint Helena": "Africa",
+    "Senegal": "Africa",
+    "Sierra Leone": "Africa",
+    "Togo": "Africa",
+    "Anguilla": "Americas",
+    "Antigua and Barbuda": "Americas",
+    "Aruba": "Americas",
+    "Bahamas": "Americas",
+    "Barbados": "Americas",
+    "Bonaire, Sint Eustatius and Saba": "Americas",
+    "British Virgin Islands": "Americas",
+    "Cayman Islands": "Americas",
+    "Cuba": "Americas",
+    "Curaçao": "Americas",
+    "Dominican Republic": "Americas",
+    "Grenada": "Americas",
+    "Guadeloupe": "Americas",
+    "Haiti": "Americas",
+    "Jamaica": "Americas",
+    "Martinique": "Americas",
+    "Montserrat": "Americas",
+    "Puerto Rico": "Americas",
+    "Saint Barthélemy": "Americas",
+    "Saint Kitts and Nevis": "Americas",
+    "Saint Lucia": "Americas",
+    "Saint Martin (French Part)": "Americas",
+    "Saint Vincent and the Grenadines": "Americas",
+    "Sint Maarten (Dutch part)": "Americas",
+    "Trinidad and Tobago": "Americas",
+    "Turks and Caicos Islands": "Americas",
+    "United States Virgin Islands": "Americas",
+    "Belize": "Americas",
+    "Costa Rica": "Americas",
+    "El Salvador": "Americas",
+    "Guatemala": "Americas",
+    "Honduras": "Americas",
+    "Mexico": "Americas",
+    "Nicaragua": "Americas",
+    "Panama": "Americas",
+    "Argentina": "Americas",
+    "Bolivia (Plurinational State of)": "Americas",
+    "Bouvet Island": "Americas",
+    "Brazil": "Americas",
+    "Chile": "Americas",
+    "Colombia": "Americas",
+    "Ecuador": "Americas",
+    "Falkland Islands (Malvinas)": "Americas",
+    "French Guiana": "Americas",
+    "Guyana": "Americas",
+    "Paraguay": "Americas",
+    "Peru": "Americas",
+    "South Georgia and the South Sandwich Islands": "Americas",
+    "Suriname": "Americas",
+    "Uruguay": "Americas",
+    "Venezuela (Bolivarian Republic of)": "Americas",
+    "Bermuda": "Americas",
+    "Canada": "Americas",
+    "Greenland": "Americas",
+    "Saint Pierre and Miquelon": "Americas",
+    "United States of America": "Americas",
+    "Kazakhstan": "Asia",
+    "Kyrgyzstan": "Asia",
+    "Tajikistan": "Asia",
+    "Turkmenistan": "Asia",
+    "Uzbekistan": "Asia",
+    "China": "Asia",
+    "China, Hong Kong Special Administrative Region": "Asia",
+    "China, Macao Special Administrative Region": "Asia",
+    "Democratic People's Republic of Korea": "Asia",
+    "Japan": "Asia",
+    "Mongolia": "Asia",
+    "Republic of Korea": "Asia",
+    "Brunei Darussalam": "Asia",
+    "Cambodia": "Asia",
+    "Indonesia": "Asia",
+    "Lao People's Democratic Republic": "Asia",
+    "Malaysia": "Asia",
+    "Myanmar": "Asia",
+    "Philippines": "Asia",
+    "Singapore": "Asia",
+    "Thailand": "Asia",
+    "Timor-Leste": "Asia",
+    "Viet Nam": "Asia",
+    "Afghanistan": "Asia",
+    "Bangladesh": "Asia",
+    "Bhutan": "Asia",
+    "India": "Asia",
+    "Iran (Islamic Republic of)": "Asia",
+    "Maldives": "Asia",
+    "Nepal": "Asia",
+    "Pakistan": "Asia",
+    "Sri Lanka": "Asia",
+    "Armenia": "Asia",
+    "Azerbaijan": "Asia",
+    "Bahrain": "Asia",
+    "Cyprus": "Asia",
+    "Iraq": "Asia",
+    "Israel": "Asia",
+    "Kuwait": "Asia",
+    "Lebanon": "Asia",
+    "Qatar": "Asia",
+    "Saudi Arabia": "Asia",
+    "State of Palestine": "Asia",
+    "Syrian Arab Republic": "Asia",
+    "Türkiye": "Asia",
+    "United Arab Emirates": "Asia",
+    "Yemen": "Asia",
+    "Belarus": "Europe",
+    "Bulgaria": "Europe",
+    "Czechia": "Europe",
+    "Hungary": "Europe",
+    "Poland": "Europe",
+    "Republic of Moldova": "Europe",
+    "Romania": "Europe",
+    "Russian Federation": "Europe",
+    "Slovakia": "Europe",
+    "Ukraine": "Europe",
+    "Åland Islands": "Europe",
+    "Denmark": "Europe",
+    "Estonia": "Europe",
+    "Faroe Islands": "Europe",
+    "Finland": "Europe",
+    "Guernsey": "Europe",
+    "Iceland": "Europe",
+    "Ireland": "Europe",
+    "Isle of Man": "Europe",
+    "Latvia": "Europe",
+    "Lithuania": "Europe",
+    "Norway": "Europe",
+    "Svalbard and Jan Mayen Islands": "Europe",
+    "Sweden": "Europe",
+    "United Kingdom of Great Britain and Northern Ireland": "Europe",
+    "Albania": "Europe",
+    "Andorra": "Europe",
+    "Bosnia and Herzegovina": "Europe",
+    "Croatia": "Europe",
+    "Gibraltar": "Europe",
+    "Greece": "Europe",
+    "Holy See": "Europe",
+    "Italy": "Europe",
+    "Malta": "Europe",
+    "Montenegro": "Europe",
+    "North Macedonia": "Europe",
+    "Portugal": "Europe",
+    "San Marino": "Europe",
+    "Serbia": "Europe",
+    "Slovenia": "Europe",
+    "Spain": "Europe",
+    "Austria": "Europe",
+    "Belgium": "Europe",
+    "France": "Europe",
+    "Germany": "Europe",
+    "Liechtenstein": "Europe",
+    "Luxembourg": "Europe",
+    "Monaco": "Europe",
+    "Netherlands (Kingdom of the)": "Europe",
+    "Switzerland": "Europe",
+    "Australia": "Oceania",
+    "Christmas Island": "Oceania",
+    "Cocos (Keeling) Islands": "Oceania",
+    "Heard Island and McDonald Islands": "Oceania",
+    "New Zealand": "Oceania",
+    "Norfolk Island": "Oceania",
+    "Fiji": "Oceania",
+    "New Caledonia": "Oceania",
+    "Papua New Guinea": "Oceania",
+    "Solomon Islands": "Oceania",
+    "Vanuatu": "Oceania",
+    "Guam": "Oceania",
+    "Kiribati": "Oceania",
+    "Marshall Islands": "Oceania",
+    "Micronesia (Federated States of)": "Oceania",
+    "Naoero": "Oceania",
+    "Northern Mariana Islands": "Oceania",
+    "Palau": "Oceania",
+    "United States Minor Outlying Islands": "Oceania",
+    "American Samoa": "Oceania",
+    "Cook Islands": "Oceania",
+    "French Polynesia": "Oceania",
+    "Niue": "Oceania",
+    "Pitcairn": "Oceania",
+    "Samoa": "Oceania",
+    "Tokelau": "Oceania",
+    "Tonga": "Oceania",
+    "Tuvalu": "Oceania",
+    "Wallis and Futuna Islands": "Oceania",
+    "Asia": "Asia",
+    "Asian": "Asia",
+    "Dhaka": "Asia",
+    "Bangladeshi": "Asia",
+    "বাংলাদেশ": "Asia",
+    "ঢাকা": "Asia",
+    "এশিয়া": "Asia",
+    "ভারত": "Asia",
+    "ভারতীয়": "Asia",
+    "পাকিস্তান": "Asia",
+    "নেপাল": "Asia",
+    "ভুটান": "Asia",
+    "শ্রীলঙ্কা": "Asia",
+    "মালদ্বীপ": "Asia",
+    "চীন": "Asia",
+    "চীনা": "Asia",
+    "জাপান": "Asia",
+    "মিয়ানমার": "Asia",
+    "বার্মা": "Asia",
+    "আফগানিস্তান": "Asia",
+    "থাইল্যান্ড": "Asia",
+    "মালয়েশিয়া": "Asia",
+    "ইন্দোনেশিয়া": "Asia",
+    "ভিয়েতনাম": "Asia",
+    "ফিলিপাইন": "Asia",
+    "সিঙ্গাপুর": "Asia",
+    "দক্ষিণ কোরিয়া": "Asia",
+    "উত্তর কোরিয়া": "Asia",
+    "ইরাক": "Asia",
+    "সিরিয়া": "Asia",
+    "ইরান": "Asia",
+    "ইসরায়েল": "Asia",
+    "ফিলিস্তিন": "Asia",
+    "গাজা": "Asia",
+    "সৌদি আরব": "Asia",
+    "কাতার": "Asia",
+    "তুরস্ক": "Asia",
+    "ইয়েমেন": "Asia",
+    "আমিরাত": "Asia",
+    "Iran": "Asia",
+    "Gaza": "Asia",
+    "Palestine": "Asia",
+    "Turkey": "Asia",
+    "Vietnam": "Asia",
+    "South Korea": "Asia",
+    "North Korea": "Asia",
+    "UAE": "Asia",
+    "Laos": "Asia",
+    "Oman": "Asia",
+    "Jordanian": "Asia",
+    "Europe": "Europe",
+    "European": "Europe",
+    "EU": "Europe",
+    "UK": "Europe",
+    "Britain": "Europe",
+    "British": "Europe",
+    "London": "Europe",
+    "Russia": "Europe",
+    "ইউরোপ": "Europe",
+    "ইইউ": "Europe",
+    "লন্ডন": "Europe",
+    "যুক্তরাজ্য": "Europe",
+    "ব্রিটেন": "Europe",
+    "রাশিয়া": "Europe",
+    "ইউক্রেন": "Europe",
+    "ফ্রান্স": "Europe",
+    "জার্মানি": "Europe",
+    "ইতালি": "Europe",
+    "স্পেন": "Europe",
+    "পর্তুগাল": "Europe",
+    "পোল্যান্ড": "Europe",
+    "সুইডেন": "Europe",
+    "নরওয়ে": "Europe",
+    "সুইজারল্যান্ড": "Europe",
+    "Americas": "Americas",
+    "America": "Americas",
+    "American": "Americas",
+    "United States": "Americas",
+    "US": "Americas",
+    "USA": "Americas",
+    "U S": "Americas",
+    "মার্কিন": "Americas",
+    "যুক্তরাষ্ট্র": "Americas",
+    "আমেরিকা": "Americas",
+    "কানাডা": "Americas",
+    "মেক্সিকো": "Americas",
+    "ব্রাজিল": "Americas",
+    "আর্জেন্টিনা": "Americas",
+    "ভেনেজুয়েলা": "Americas",
+    "কিউবা": "Americas",
+    "কলম্বিয়া": "Americas",
+    "Oceania": "Oceania",
+    "অস্ট্রেলিয়া": "Oceania",
+    "নিউজিল্যান্ড": "Oceania",
+    "ওশেনিয়া": "Oceania",
+    "ফিজি": "Oceania",
+    "Africa": "Africa",
+    "African": "Africa",
+    "Sudan": "Africa",
+    "আফ্রিকা": "Africa",
+    "সুদান": "Africa",
+    "দক্ষিণ আফ্রিকা": "Africa",
+    "কেনিয়া": "Africa",
+    "নাইজেরিয়া": "Africa",
+    "সোমালিয়া": "Africa",
+    "ইথিওপিয়া": "Africa",
+    "মিশর": "Africa",
+    "মরক্কো": "Africa",
+    "লিবিয়া": "Africa",
+    "কঙ্গো": "Africa",
+    "United Kingdom": "Europe",
+    "Indian": "Asia",
+    "Chinese": "Asia",
+    "Japanese": "Asia",
+    "German": "Europe",
+    "French": "Europe",
+    "Pakistani": "Asia",
+    "Nepalese": "Asia",
+    "Russian": "Europe",
+    "Ukrainian": "Europe",
+    "European Union": "Europe",
+    "ইউরোপীয় ইউনিয়ন": "Europe"
+  },
+  "placeGroups": {
+    "USA": "USA",
+    "US": "USA",
+    "U S": "USA",
+    "United States": "USA",
+    "United States of America": "USA",
+    "American": "USA",
+    "মার্কিন": "USA",
+    "যুক্তরাষ্ট্র": "USA",
+    "UK": "UK",
+    "United Kingdom": "UK",
+    "United Kingdom of Great Britain and Northern Ireland": "UK",
+    "Britain": "UK",
+    "British": "UK",
+    "যুক্তরাজ্য": "UK",
+    "ব্রিটেন": "UK",
+    "India": "India",
+    "ভারত": "India",
+    "ভারতীয়": "India",
+    "Indian": "India",
+    "China": "China",
+    "চীন": "China",
+    "চীনা": "China",
+    "Chinese": "China",
+    "Japan": "Japan",
+    "জাপান": "Japan",
+    "Japanese": "Japan",
+    "Germany": "Germany",
+    "জার্মানি": "Germany",
+    "German": "Germany",
+    "France": "France",
+    "ফ্রান্স": "France",
+    "French": "France",
+    "Canada": "Canada",
+    "কানাডা": "Canada",
+    "Australia": "Australia",
+    "অস্ট্রেলিয়া": "Australia",
+    "Pakistan": "Pakistan",
+    "পাকিস্তান": "Pakistan",
+    "Pakistani": "Pakistan",
+    "Nepal": "Nepal",
+    "নেপাল": "Nepal",
+    "Nepalese": "Nepal",
+    "Sri Lanka": "Sri Lanka",
+    "শ্রীলঙ্কা": "Sri Lanka",
+    "Sudan": "Sudan",
+    "সুদান": "Sudan",
+    "Myanmar": "Myanmar",
+    "মিয়ানমার": "Myanmar",
+    "Russia": "Russia",
+    "Russian Federation": "Russia",
+    "রাশিয়া": "Russia",
+    "Russian": "Russia",
+    "Ukraine": "Ukraine",
+    "ইউক্রেন": "Ukraine",
+    "Ukrainian": "Ukraine",
+    "Iran": "Iran",
+    "Iran (Islamic Republic of)": "Iran",
+    "ইরান": "Iran",
+    "Israel": "Israel",
+    "ইসরায়েল": "Israel",
+    "Palestine": "Palestine",
+    "State of Palestine": "Palestine",
+    "ফিলিস্তিন": "Palestine",
+    "Türkiye": "Türkiye",
+    "Turkey": "Türkiye",
+    "তুরস্ক": "Türkiye",
+    "Viet Nam": "Viet Nam",
+    "Vietnam": "Viet Nam",
+    "ভিয়েতনাম": "Viet Nam",
+    "South Korea": "South Korea",
+    "Republic of Korea": "South Korea",
+    "দক্ষিণ কোরিয়া": "South Korea",
+    "North Korea": "North Korea",
+    "Democratic People's Republic of Korea": "North Korea",
+    "উত্তর কোরিয়া": "North Korea",
+    "EU": "EU",
+    "European Union": "EU",
+    "ইইউ": "EU",
+    "ইউরোপীয় ইউনিয়ন": "EU",
+    "Saudi Arabia": "Saudi Arabia",
+    "সৌদি আরব": "Saudi Arabia",
+    "Thailand": "Thailand",
+    "থাইল্যান্ড": "Thailand",
+    "Malaysia": "Malaysia",
+    "মালয়েশিয়া": "Malaysia",
+    "Brazil": "Brazil",
+    "ব্রাজিল": "Brazil",
+    "Argentina": "Argentina",
+    "আর্জেন্টিনা": "Argentina",
+    "Egypt": "Egypt",
+    "মিশর": "Egypt",
+    "South Africa": "South Africa",
+    "দক্ষিণ আফ্রিকা": "South Africa",
+    "New Zealand": "New Zealand",
+    "নিউজিল্যান্ড": "New Zealand"
+  }
+}
