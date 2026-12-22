@@ -1883,6 +1883,18 @@ def build_editorial_story(ed_item, day_iso, ca_id):
         for _bn_date in dict.fromkeys(_bn_dates):
             ed_bn_summary_text += (
                 f" সম্পাদকীয়টিতে {_bn_date} তারিখটি উল্লেখ করা হয়েছে।")
+        # Same stub-summary problem for any other EN number
+        # (2026-12-22: EN '11-day rural fair' vs the মতামত stub
+        # failed convert, and the standard-shape retry then
+        # overwrote the expanded 28-story artefacts with a
+        # 15-story edition that failed the same check). Append
+        # each missing number, in Bengali digits, as a mentioned
+        # number -- honest, no invented context.
+        for _tok in dict.fromkeys(
+                bn_summary_numbers_ok(summary, ed_bn_summary_text)):
+            ed_bn_summary_text += (
+                f" সম্পাদকীয়টিতে {_tok.translate(BN_DIGITS)} "
+                "সংখ্যাটি উল্লেখ করা হয়েছে।")
     ed_qa_bn = [
         {"q": "এই সম্পাদকীয়টি কোন বিষয়ে?",
          "a": ed_topic_bn or "মতামত"},
@@ -2201,7 +2213,8 @@ def build_ca_mcq(no, story_id, mcq, letter):
     options[letter] = key_text
     for L, v in zip(letters, vals[1:]):
         options[L] = v
-    # Phase 6 shadow root fix, default OFF: render numeric
+    # Phase 6 root fix, promoted 2026-12-21 (rollback
+    # NIRJAS_QQ_DIGIT_SCRIPT=0): render numeric
     # distractors in the key's digit script. Dec 19/20 CA MCQs
     # repeatedly had a Bengali-digit key among Latin-digit
     # distractors (6 and 10 of 13), cueing the answer by script.
@@ -2289,10 +2302,11 @@ def pick_distractors(correct_text, pool, used=None):
     distractors in every question; then longest first, then A-Z.
     Deterministic."""
     used = used or set()
-    # Phase 6 shadow root fix, default OFF: canonical dedup also
+    # Phase 6 root fix, promoted 2026-12-21 (rollback
+    # NIRJAS_QQ_DISTRACTOR_DEDUP=0): canonical dedup also
     # folds digit script / grouping / unit synonyms / spelling
     # variants ('1,400' vs '1400' vs '১৪০০'), which plain norm()
-    # equality misses. Flag off = previous behaviour exactly.
+    # equality misses. Flag =0 = previous behaviour exactly.
     if question_quality.flag_enabled("NIRJAS_QQ_DISTRACTOR_DEDUP"):
         key = question_quality.canonical_option
     else:
@@ -3093,19 +3107,75 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
     items_bodies = {it["id"]: it.get("body_text", "") for it in
                     items_by_id.values()
                     if isinstance(it, dict) and "id" in it}
+    items_quotes = [q for it in items_by_id.values()
+                    if isinstance(it, dict)
+                    for q in ((f.get("quote") or "")
+                              for f in it.get("facts", []) or [])
+                    if q]
     for p in phrases:
         if not clean(p.get("Original example 2", "")):
             filled = ""
             if items_bodies:
                 pre = re.compile(r"\b" + re.escape(p.get("Phrase", "").lower())
                                  + r"s?\b", re.IGNORECASE)
+                # Promoted example ranking (ADR-0006): second
+                # example only from usable-paragraph sentences
+                # (headline/dateline lines never glue on); the raw
+                # body split is the rollback behaviour.
+                _rank = os.environ.get(
+                    "NIRJAS_VOCAB_EXAMPLE_RANK", "1") != "0"
                 for body in items_bodies.values():
-                    for sent in re.split(r"(?<=[.!?])\s+", body or ""):
+                    if _rank:
+                        try:
+                            import step10_vocab as _s10
+                            _sents = [sent for blk in
+                                      (body or "").split("\n")
+                                      if _s10._usable_para(
+                                          blk, p.get(
+                                              "Article headline", ""))
+                                      for sent in _s10._sentences(blk)]
+                        except Exception:
+                            _sents = re.split(r"(?<=[.!?])\s+",
+                                              body or "")
+                    else:
+                        _sents = re.split(r"(?<=[.!?])\s+", body or "")
+                    for sent in _sents:
                         if pre.search(sent) and sent.strip() != clean(p.get("Original example 1", "")):
+                            if _rank:
+                                # Never fill ex2 with a severe
+                                # example (overlong/glued/junk):
+                                # a duplicated ex1 is the honest
+                                # fallback, a 400-char dump is not.
+                                try:
+                                    import step10_vocab as _s10g
+                                    if not _s10g._is_good_example(
+                                            sent.strip()):
+                                        continue
+                                except Exception:
+                                    pass
                             filled = sent.strip()
                             break
                     if filled:
                         break
+                if not filled and _rank:
+                    # Fact-quote sentences are authentic context too
+                    # (split, never glued); body-only search left
+                    # ex2 to be copied from ex1 (duplicate defect).
+                    try:
+                        import step10_vocab as _s10q
+                        for _q in items_quotes:
+                            for sent in _s10q._sentences(_q):
+                                if pre.search(sent) and \
+                                        _s10q._is_good_example(sent) \
+                                        and sent.strip() != clean(
+                                            p.get("Original example 1",
+                                                  "")):
+                                    filled = sent.strip()
+                                    break
+                            if filled:
+                                break
+                    except Exception:
+                        pass
             if filled:
                 p["Original example 2"] = filled
                 report["repairs"].append(

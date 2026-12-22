@@ -663,12 +663,17 @@ def _find_example(word, word_re, quotes, body):
     return ""
 
 
-def _find_examples(phrase_re, quotes, body, n=2):
+def _find_examples(phrase_re, quotes, body, n=2, split_quotes=False):
     """Up to n distinct GOOD sentences containing the phrase.
 
     Quotes first. Junk sentences (footer/headline lists) are skipped
     by the same _is_good_example check as _find_example.
+    split_quotes (promoted 2026-12-21, ADR-0006): fact quotes are
+    split into sentences like word examples already are, so a glued
+    headline/dateline quote never becomes a phrase example.
     """
+    if split_quotes:
+        quotes = [sent for q in quotes for sent in _sentences(q)]
     found = []
     for q in quotes + body:
         if phrase_re.search(q) and _is_good_example(q) and q not in found:
@@ -823,6 +828,28 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
       the gate.
     """
     bank = bank or load_bank()
+    # Phase 5 quality promotions (ADR-0006, 2026-12-21): each fix
+    # behind its own flag, default ON, "=0" rolls that fix back to
+    # incumbent behaviour.  Import is lazy (vocab_quality imports
+    # this module) and failure-isolated: if it cannot load, the
+    # incumbent build runs unchanged rather than missing an edition.
+    _vq = None
+    _qflags = {}
+    try:
+        import vocab_quality as _vq
+        _qflags = {name: _vq.flag_enabled(name) for name in (
+            "NIRJAS_VOCAB_EXAMPLE_RANK", "NIRJAS_VOCAB_PREREQ_ORDER",
+            "NIRJAS_VOCAB_PHRASE_GUARD",
+            "NIRJAS_VOCAB_REVISION_SPACED")}
+    except Exception:
+        _vq = None
+        _qflags = {}
+    _quality = {"flags": _qflags, "word_swaps": [],
+                "word_dropped_severe": [], "phrase_quarantine": [],
+                "phrase_below_bar_fills": [],
+                "phrase_quarantine_relaxed": [],
+                "phrase_selected": [], "revision_source": "incumbent",
+                "prereq_unmet": {}}
     curated_words, curated_phrases = load_enrichment()
     enr_words, enr_phrases = load_v1_enrichment(editions_dir)
     prev_words, prev_phrases = load_previous_headwords(
@@ -962,12 +989,11 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
     _slot_words = {t[4].lower() for t in _power_slots}
     _picked = _power_slots + [t for t in deduped_words
                               if t[4].lower() not in _slot_words]
-    words = []
-    for (_diff_rank, _neg_boost, _neg_n, _neg_l, w, entry,
-         hits) in _picked[:N_WORDS]:
+    def _word_record(t):
+        (_diff_rank, _neg_boost, _neg_n, _neg_l, w, entry, hits) = t
         it, example = hits[0]
         enr = _word_enrichment(w, curated_words, enr_words)
-        words.append({
+        return {
             "Headword / phrase": w,
             "IPA": enr["IPA"],
             "Bangla phonetic": enr["Bangla phonetic"],
@@ -987,7 +1013,66 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
             "Direct source URL": it.get("url", ""),
             "BCS / Bank relevance": enr["BCS / Bank relevance"],
             "Priority": "High" if len(hits) >= 2 else "Medium",
-        })
+        }
+
+    words = [_word_record(t) for t in _picked[:N_WORDS]]
+    if _vq is not None and _qflags.get("NIRJAS_VOCAB_EXAMPLE_RANK"):
+        # Example ranking (promoted): repair severe examples from
+        # the day's article sentences; a word whose example stays
+        # severe is swapped for the next-ranked candidate (count
+        # preserved, no padding).  If the pool runs dry, a severe
+        # word is dropped only while the list stays >= MIN_WORDS
+        # (Rudro: fewer than 20 is fine, never pad).
+        _spare = [t for t in _picked[N_WORDS:]
+                  if t[4].lower() not in
+                  {w["Headword / phrase"].lower() for w in words}]
+        for _round in range(len(_spare) + N_WORDS + 1):
+            _repaired = _vq.shadow_repair_vocab(
+                {"words": words, "phrases": [], "revision_words": []},
+                ordered_items)
+            words = _repaired["words"]
+            _severe = [w for w in words
+                       if _vq.SEVERE_EXAMPLE & set(
+                           _vq.example_defects(
+                               w["Headword / phrase"],
+                               w.get("Original example", ""),
+                               w.get("Article headline", "")))]
+            if not _severe:
+                break
+            _bad = _severe[0]
+            _repl = None
+            while _spare:
+                # Swap-in must itself be clean after repair; taking
+                # the next-ranked spare blindly cascades (each
+                # severe spare swaps in the next, burning the pool
+                # and dropping good words -- test_step10 fixture,
+                # 2026-12-22). Severe spares are skipped, logged.
+                _cand = _vq.shadow_repair_vocab(
+                    {"words": [_word_record(_spare.pop(0))],
+                     "phrases": [], "revision_words": []},
+                    ordered_items)["words"][0]
+                if _vq.SEVERE_EXAMPLE & set(_vq.example_defects(
+                        _cand["Headword / phrase"],
+                        _cand.get("Original example", ""),
+                        _cand.get("Article headline", ""))):
+                    _quality.setdefault(
+                        "word_spare_severe_skipped", []).append(
+                        _cand["Headword / phrase"])
+                    continue
+                _repl = _cand
+                break
+            if _repl is not None:
+                _quality["word_swaps"].append({
+                    "out": _bad["Headword / phrase"],
+                    "in": _repl["Headword / phrase"],
+                    "reason": "severe example irreparable"})
+                words = [_repl if w is _bad else w for w in words]
+            elif len(words) > MIN_WORDS:
+                _quality["word_dropped_severe"].append(
+                    _bad["Headword / phrase"])
+                words = [w for w in words if w is not _bad]
+            else:
+                break
 
     # ---- phrases -----------------------------------------------------
     matched_ph = []
@@ -997,7 +1082,12 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
         hits = []  # (item, [example sentences])
         for it, search, quotes, body in per_item:
             if p_re.search(search):
-                exs = _find_examples(p_re, quotes, body, n=2)
+                exs = _find_examples(
+                    p_re, quotes, body, n=2,
+                    split_quotes=bool(_vq is not None and (
+                        _qflags.get("NIRJAS_VOCAB_PHRASE_GUARD")
+                        or _qflags.get(
+                            "NIRJAS_VOCAB_EXAMPLE_RANK"))))
                 hits.append((it, exs))
         # A phrase with no usable example sentence is not
         # shippable (2026-12-17: 'import bill', 'civil service'
@@ -1019,11 +1109,11 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
     deduped_phrases = [t for t in matched_ph
                        if t[2].lower() not in prev_phrases]
 
-    phrases = []
-    for _neg_n, _neg_l, p, entry, hits in deduped_phrases[:N_PHRASES]:
+    def _phrase_record(t):
+        _neg_n, _neg_l, p, entry, hits = t
         it, exs = hits[0]
         enr = _phrase_enrichment(p, curated_phrases, enr_phrases)
-        phrases.append({
+        return {
             "Phrase": p,
             "Type": entry.get("type", ""),
             "Bangla meaning": entry.get("bn", ""),
@@ -1038,7 +1128,123 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
             "Publication date": it.get("date", ""),
             "Direct source URL": it.get("url", ""),
             "Exam value": enr["Exam value"],
-        })
+        }
+
+    if _vq is not None and _qflags.get("NIRJAS_VOCAB_PHRASE_GUARD"):
+        # Phrase rubric guard (Rudro-approved 2026-12-21): grade
+        # every candidate on syllabus/exam relevance + authentic
+        # context + collocation; proper-noun/event labels and the
+        # curated low-value list are quarantined (logged, never
+        # selected while any honest refill exists).  Below-bar
+        # phrases fill only when the keep pool cannot reach 10, and
+        # are logged as fills -- counts preserved, never padded
+        # with a quarantined label unless the whole pool is < 10.
+        _graded = []
+        for _rank, t in enumerate(deduped_phrases):
+            _neg_n, _neg_l, p, entry, hits = t
+            enr = _phrase_enrichment(p, curated_phrases, enr_phrases)
+            _examples = [ex for _it, exs in hits[:2] for ex in exs]
+            _rubric = _vq.phrase_rubric(
+                p, entry,
+                {"collocations": enr[
+                    "Common collocations / grammar pattern"],
+                 "usage": enr["Usage / register"],
+                 "exam_value": enr["Exam value"]},
+                _examples,
+                enr["Common collocations / grammar pattern"],
+                hits=len(hits), headline=hits[0][0].get(
+                    "headline", ""))
+            _usable_ex = len({
+                e.strip().lower() for e in _examples
+                if e.strip() and not (
+                    _vq.SEVERE_EXAMPLE & set(_vq.example_defects(
+                        p, e, hits[0][0].get("headline", ""))))})
+            _graded.append((_rubric, _rank, t, _usable_ex))
+            if _rubric["tier"] == "quarantine":
+                _quality["phrase_quarantine"].append({
+                    "phrase": p, "score": _rubric["score"],
+                    "reasons": _rubric["reasons"]})
+        _tier_rank = {"keep": 0, "below_bar": 1, "quarantine": 2}
+        # Authentic context preference: within a tier, a phrase
+        # with two usable examples outranks a one-example phrase
+        # (one-example phrases ship a duplicated ex2 at convert --
+        # the validator requires the complement in both examples).
+        _graded.sort(key=lambda g: (_tier_rank[g[0]["tier"]],
+                                    -min(g[3], 2),
+                                    -g[0]["score"], g[1]))
+        _selected, _selected_names = [], []
+        for _rubric, _rank, t, _usable_ex in _graded:
+            if len(_selected) >= N_PHRASES:
+                break
+            if _rubric["tier"] == "quarantine" and \
+                    len(_selected) + sum(
+                        1 for g in _graded
+                        if g[0]["tier"] != "quarantine"
+                        and g[2][2].lower() not in _selected_names) \
+                    >= N_PHRASES:
+                continue
+            _name = t[2].lower()
+            if "PHRASE_OVERLAP" in _vq.phrase_defects(
+                    t[2], [], other_phrases=_selected_names):
+                continue
+            _selected.append((_rubric, t))
+            _selected_names.append(_name)
+            if _rubric["tier"] == "below_bar":
+                _quality["phrase_below_bar_fills"].append({
+                    "phrase": t[2], "score": _rubric["score"],
+                    "reasons": _rubric["reasons"]})
+            elif _rubric["tier"] == "quarantine":
+                _quality["phrase_quarantine_relaxed"].append(t[2])
+        phrases = [_phrase_record(t) for _rubric, t in _selected]
+        _quality["phrase_selected"] = [
+            {"phrase": t[2], "score": _rubric["score"],
+             "tier": _rubric["tier"],
+             "components": _rubric["components"]}
+            for _rubric, t in _selected]
+        if _quality["phrase_quarantine"]:
+            print("[step10] phrase quarantine: " + ", ".join(
+                q["phrase"] for q in _quality["phrase_quarantine"]))
+        # Severe-example refill: after example repair, a phrase
+        # whose shipped example is still severe is swapped for the
+        # next graded candidate (overlap re-checked).
+        if _qflags.get("NIRJAS_VOCAB_EXAMPLE_RANK"):
+            _spare_ph = [(r, t) for r, _rank, t, _u in _graded
+                         if t[2].lower() not in _selected_names
+                         and r["tier"] != "quarantine"]
+            for _round in range(len(_spare_ph) + N_PHRASES + 1):
+                phrases = _vq.shadow_repair_vocab(
+                    {"words": [], "phrases": phrases,
+                     "revision_words": []}, ordered_items)["phrases"]
+                _bad_ph = [ph for ph in phrases
+                           if any(
+                               _vq.SEVERE_EXAMPLE & set(
+                                   _vq.example_defects(
+                                       ph["Phrase"],
+                                       ph.get(key, ""),
+                                       ph.get("Article headline",
+                                              "")))
+                               for key in ("Original example 1",
+                                           "Original example 2")
+                               if (ph.get(key, "") or "").strip())]
+                if not _bad_ph or not _spare_ph:
+                    break
+                _bad = _bad_ph[0]
+                _repl_rubric, _repl_t = _spare_ph.pop(0)
+                _quality.setdefault("phrase_swaps", []).append({
+                    "out": _bad["Phrase"], "in": _repl_t[2],
+                    "reason": "severe example irreparable"})
+                phrases = [_phrase_record(_repl_t) if ph is _bad
+                           else ph for ph in phrases]
+                _selected_names = [ph["Phrase"].lower()
+                                   for ph in phrases]
+    else:
+        phrases = [_phrase_record(t)
+                   for t in deduped_phrases[:N_PHRASES]]
+        if _vq is not None and _qflags.get(
+                "NIRJAS_VOCAB_EXAMPLE_RANK"):
+            phrases = _vq.shadow_repair_vocab(
+                {"words": [], "phrases": phrases,
+                 "revision_words": []}, ordered_items)["phrases"]
 
     # ---- revision ----------------------------------------------------
     if previous_words is None:
@@ -1046,15 +1252,78 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
                                             editions_dir=editions_dir)
     today = {w["Headword / phrase"].lower() for w in words}
     revision = []
+    if _vq is not None and _qflags.get(
+            "NIRJAS_VOCAB_REVISION_SPACED"):
+        # Spaced revision (promoted): stratified ages 2/4/7/10/14
+        # from PUBLISHED editions only (editions_dir data-*.json),
+        # so an orphan word -- taught in a run file but replaced
+        # before publication (Dec 18 'violation') -- is impossible
+        # by construction.  Incumbent previous_words only tops up
+        # when the published pool cannot field 5.
+        _prev_editions = []
+        _ed_dir = Path(editions_dir)
+        if _ed_dir.is_dir():
+            for _f in sorted(_ed_dir.glob("data-*.json")):
+                _m = re.search(r"data-(\d{4}-\d{2}-\d{2})\.json$",
+                               _f.name)
+                if not _m or _m.group(1) >= date:
+                    continue
+                try:
+                    _data = json.loads(
+                        _f.read_text(encoding="utf-8"))
+                except Exception:
+                    continue
+                _prev_editions.append({
+                    "edition_date": _m.group(1),
+                    "words": _data.get("words", []) or []})
+        if _prev_editions:
+            revision = _vq.shadow_revision(
+                _prev_editions, date,
+                [w["Headword / phrase"] for w in words],
+                n=N_REVISION)
+            if revision:
+                _quality["revision_source"] = (
+                    "spaced-published" if len(revision) >= N_REVISION
+                    else "spaced-published+incumbent-topup")
     for rec in previous_words:
+        if len(revision) >= N_REVISION:
+            break
         k = str(rec.get("Headword / phrase", "")).strip().lower()
         if not k or k in today:
             continue
         if k in {r["Headword / phrase"].lower() for r in revision}:
             continue
         revision.append({k2: rec.get(k2, "") for k2 in WORD_KEYS})
-        if len(revision) == N_REVISION:
-            break
+
+    if _vq is not None and _qflags.get("NIRJAS_VOCAB_EXAMPLE_RANK") \
+            and revision:
+        revision = _vq.shadow_repair_vocab(
+            {"words": [], "phrases": [], "revision_words": revision},
+            ordered_items)["revision_words"]
+    if _vq is not None and _qflags.get("NIRJAS_VOCAB_PREREQ_ORDER"):
+        # Prerequisite ordering (promoted): easier family member
+        # before its harder derivative within the day; never drops
+        # a word, unmet prerequisites logged.
+        _bank_words = [e["w"] for e in bank.get("words", [])]
+        _taught = []
+        _ed_dir = Path(editions_dir)
+        if _ed_dir.is_dir():
+            for _f in sorted(_ed_dir.glob("data-*.json")):
+                _m = re.search(r"data-(\d{4}-\d{2}-\d{2})\.json$",
+                               _f.name)
+                if not _m or _m.group(1) >= date:
+                    continue
+                try:
+                    _data = json.loads(
+                        _f.read_text(encoding="utf-8"))
+                except Exception:
+                    continue
+                _taught.extend(
+                    w.get("Headword / phrase", "")
+                    for w in _data.get("words", []) or [])
+        words, _unmet = _vq.order_by_prerequisites(
+            words, _bank_words, _taught)
+        _quality["prereq_unmet"] = _unmet
 
     # How many words/phrases were cited from a page story (the
     # learning module can only attach those to a story).
@@ -1101,7 +1370,8 @@ def build_vocab(items, date, runs_dir=None, editions_dir=EDITIONS_DIR,
              "revision_words": len(revision),
              "short_words": len(words) < MIN_WORDS,
              "short_phrases": len(phrases) < N_PHRASES,
-             "short_revision": len(revision) < N_REVISION}
+             "short_revision": len(revision) < N_REVISION,
+             "quality": _quality}
     return {"date": date, "words": words, "phrases": phrases,
             "revision_words": revision, "stats": stats}
 

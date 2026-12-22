@@ -331,15 +331,29 @@ class TestStemsAndDuplicates(unittest.TestCase):
 
 
 class TestFlags(unittest.TestCase):
-    def test_flags_default_off_identity(self):
+    def test_promoted_flags_default_on_rollback_identity(self):
+        # Promoted 2026-12-21 (ADR-0006): dedup + digit-script
+        # default ON, "=0" rollback is identity; explanation/shadow
+        # stay default OFF.
+        self.assertTrue(qq.flag_enabled(
+            "NIRJAS_QQ_DISTRACTOR_DEDUP", environ={}))
+        self.assertTrue(qq.flag_enabled(
+            "NIRJAS_QQ_DIGIT_SCRIPT", environ={}))
+        self.assertFalse(qq.flag_enabled(
+            "NIRJAS_QQ_DISTRACTOR_DEDUP",
+            environ={"NIRJAS_QQ_DISTRACTOR_DEDUP": "0"}))
+        self.assertFalse(qq.flag_enabled(
+            "NIRJAS_QQ_EXPLANATION_CHECK", environ={}))
+        self.assertFalse(qq.flag_enabled(
+            "NIRJAS_QQ_SHADOW", environ={}))
         cands = ["1400", "1,400", "1500"]
-        self.assertEqual(qq.dedupe_distractors("66 %", cands), cands)
+        self.assertEqual(
+            qq.dedupe_distractors("66 %", cands, enabled=False), cands)
         opts = ["6", "7", "৫", "4"]
-        self.assertEqual(qq.normalise_digit_script(opts, 2), opts)
+        self.assertEqual(
+            qq.normalise_digit_script(opts, 2, enabled=False), opts)
         self.assertEqual(qq.explanation_gate(item(
             explanation="Correct answer: 9.99 %.")), [])
-        for name in qq.FLAGS:
-            self.assertFalse(qq.flag_enabled(name, environ={}))
 
     def test_dedupe_when_enabled(self):
         out = qq.dedupe_distractors(

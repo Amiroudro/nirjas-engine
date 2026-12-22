@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
-"""Phase 5 vocabulary quality — SHADOW ONLY (2026-12-20).
+"""Phase 5 vocabulary quality (shadow 2026-12-20, promoted 2026-12-21).
 
-Deterministic validators + shadow improvements for Step 10 vocab.
-Nothing in the live pipeline imports this module: selection, composer
-and gate behaviour for the 2026-12-21 run are unchanged.  Every
-behaviour-changing improvement here sits behind a default-off flag
-and is only exercised by shadow_build()/shadow_repair_vocab(), which
-no live code path calls.
+Deterministic validators + Step 10 vocab improvements.  Promoted
+individually per ADR-0006 after the Dec 21 live day verified and
+Rudro approved the phrase rubric (syllabus/exam relevance +
+authentic context + collocation; proper-noun/event labels
+quarantined): example ranking, prerequisite ordering, phrase guard
+and spaced revision are wired into step10_vocab.build_vocab behind
+flags that now default ON; "=0" is the per-fix rollback restoring
+incumbent behaviour for that fix only.  Audit logging stays shadow.
 
-Flags (all default OFF; "1" enables, anything else is off):
-  NIRJAS_VOCAB_QUALITY_SHADOW  audit logging only (pure, no output change)
-  NIRJAS_VOCAB_EXAMPLE_RANK    rank/repair examples by quality score
-  NIRJAS_VOCAB_PREREQ_ORDER    prerequisite (requires:[word]) ordering
-  NIRJAS_VOCAB_PHRASE_GUARD    drop trivial/proper/overlap phrases in shadow
-  NIRJAS_VOCAB_REVISION_SPACED spaced revision selection in shadow
+Flags:
+  NIRJAS_VOCAB_QUALITY_SHADOW  audit logging only (default OFF)
+  NIRJAS_VOCAB_EXAMPLE_RANK    rank/repair examples (default ON, 0=off)
+  NIRJAS_VOCAB_PREREQ_ORDER    prerequisite ordering (default ON, 0=off)
+  NIRJAS_VOCAB_PHRASE_GUARD    phrase rubric guard (default ON, 0=off)
+  NIRJAS_VOCAB_REVISION_SPACED spaced revision (default ON, 0=off)
 
 Word standard enforced by the validators (Rudro's gate, 2026-12-10,
 as recorded in rules/word-gate-2026-12-10.json):
@@ -45,12 +47,25 @@ FLAGS = (
     "NIRJAS_VOCAB_PHRASE_GUARD",
     "NIRJAS_VOCAB_REVISION_SPACED",
 )
+# Promoted 2026-12-21 (ADR-0006): default ON, rollback "=0".
+# QUALITY_SHADOW (audit logging) was not in the promotion list and
+# stays default OFF ("1" enables).
+FLAG_DEFAULTS = {
+    "NIRJAS_VOCAB_QUALITY_SHADOW": "0",
+    "NIRJAS_VOCAB_EXAMPLE_RANK": "1",
+    "NIRJAS_VOCAB_PREREQ_ORDER": "1",
+    "NIRJAS_VOCAB_PHRASE_GUARD": "1",
+    "NIRJAS_VOCAB_REVISION_SPACED": "1",
+}
 
 
 def flag_enabled(name, environ=None):
-    """True only when the named shadow flag is explicitly "1"."""
+    """Promoted flags: on unless explicitly "0" (rollback).
+    Shadow flags: on only when explicitly "1"."""
     env = os.environ if environ is None else environ
-    return env.get(name, "0") == "1"
+    default = FLAG_DEFAULTS.get(name, "0")
+    value = env.get(name, default)
+    return value != "0" if default == "1" else value == "1"
 
 
 # ---------------------------------------------------------------- text utils
@@ -424,6 +439,188 @@ SHADOW_PHRASE_BLOCKLIST = frozenset({
 })
 
 
+# ---------------------------------------------------------------- phrase rubric
+# Rudro-approved value bar (2026-12-21): a taught phrase must earn its
+# slot on (1) syllabus/exam relevance, (2) authentic context (a real
+# article sentence that shows the meaning), and (3) collocation (a
+# learnable pattern, not just two words side by side).
+# Proper-noun / event labels are quarantined outright: they teach a
+# name, not vocabulary ("victory day", "west bengal", an institution
+# or place label used capitalised in every example).
+PHRASE_RUBRIC_BAR = 45.0
+_EVENT_LABEL_WORDS = frozenset(
+    "day festival anniversary celebration parade fair expo summit "
+    "conference ceremony".split())
+# Grammar-pattern phrases carry direct BCS/Bank English value
+# (phrasal verbs, prepositional and linking patterns are tested as
+# patterns, not as topic vocabulary).
+_GRAMMAR_TYPES = frozenset({
+    "Phrasal verb", "Prepositional phrase", "Linking phrase",
+    "Adverbial phrase", "Adjective phrase"})
+_TAXONOMY_KEYWORDS = None
+
+
+def _taxonomy_keywords():
+    """English syllabus keywords from docs/taxonomy/{bcs,bank}.json
+    (node keyword lexicons).  Empty when the taxonomy is absent --
+    the rubric then relies on its other signals, never invents."""
+    global _TAXONOMY_KEYWORDS
+    if _TAXONOMY_KEYWORDS is not None:
+        return _TAXONOMY_KEYWORDS
+    import json
+    from pathlib import Path
+    here = Path(__file__).resolve().parent
+    kws = set()
+    for base in (here.parent / "docs" / "taxonomy", here / "taxonomy"):
+        for name in ("bcs.json", "bank.json"):
+            try:
+                data = json.loads((base / name).read_text(
+                    encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            for node in data.get("nodes", []) or []:
+                for kw in (node.get("keywords", {}) or {}).get(
+                        "en", []) or []:
+                    kw = str(kw).strip().lower()
+                    if kw:
+                        kws.add(kw)
+    _TAXONOMY_KEYWORDS = frozenset(kws)
+    return _TAXONOMY_KEYWORDS
+
+
+def _phrase_proper_label(phrase, examples):
+    """True when the phrase is used as a proper name / event label:
+    an event word in the phrase itself, or every example occurrence
+    capitalised mid-sentence (a name/title, not common vocabulary)."""
+    p = phrase.lower()
+    if set(p.split()) & _EVENT_LABEL_WORDS and p not in (
+            "day to day",):
+        return True
+    occ = []
+    for ex in examples or []:
+        for m in re.finditer(r"\b" + re.escape(phrase) + r"s?\b",
+                             ex or "", re.IGNORECASE):
+            before = (ex or "")[:m.start()].rstrip(" \"\u201c'\u2018(")
+            sentence_initial = (not before or before.endswith(
+                (".", "!", "?", ":", "\n")))
+            occ.append((m.group(0), sentence_initial))
+    if not occ:
+        return False
+    return all(not initial and any(c.isupper() for c in text)
+               and text[:1].isupper()
+               for text, initial in occ)
+
+
+def phrase_rubric(phrase, entry=None, enrichment=None, examples=(),
+                  collocations="", hits=1, headline=""):
+    """Grade one phrase candidate under Rudro's rubric.
+
+    entry: bank entry {p,type,bn,explanation}; enrichment: curated
+    {collocations,usage,exam_value}; examples: candidate example
+    sentences from today's articles; hits: articles containing it.
+    Returns {score 0..100, tier keep|below_bar|quarantine,
+    components {syllabus, context, collocation}, reasons [...]}.
+    Deterministic; no invented exam data -- syllabus relevance is a
+    taxonomy-keyword match, reported as such."""
+    entry = entry or {}
+    enrichment = enrichment or {}
+    p = phrase.lower().strip()
+    reasons = []
+    if p in SHADOW_PHRASE_BLOCKLIST:
+        return {"score": 0.0, "tier": "quarantine",
+                "components": {"syllabus": 0.0, "context": 0.0,
+                               "collocation": 0.0},
+                "reasons": ["curated low-value blocklist"]}
+    if _phrase_proper_label(phrase, examples):
+        return {"score": 0.0, "tier": "quarantine",
+                "components": {"syllabus": 0.0, "context": 0.0,
+                               "collocation": 0.0},
+                "reasons": ["proper-noun/event label"]}
+
+    # (1) Syllabus / exam relevance, 0..40.
+    syllabus = 0.0
+    text = (p + " " + (entry.get("explanation", "") or "")).lower()
+    kws = _taxonomy_keywords()
+    matched = [kw for kw in kws
+               if re.search(r"\b" + re.escape(kw) + r"\b", text)]
+    if matched:
+        syllabus += 24.0
+        reasons.append("syllabus keyword: " + sorted(matched)[0])
+    if entry.get("type", "") in _GRAMMAR_TYPES:
+        syllabus += 22.0
+        reasons.append("grammar pattern (" + entry.get("type", "")
+                       + ")")
+    # A content word outside the easy lists carries vocabulary value;
+    # two transparent easy words ("fish production") carry little.
+    content = [t for t in p.split()
+               if t not in _STOP and len(t) >= 3]
+    top3000 = _s10.load_top3000()
+    hard = [t for t in content if t not in top3000]
+    if hard:
+        syllabus += 10.0
+        reasons.append("non-easy word: " + hard[0])
+    elif content:
+        reasons.append("transparent easy words only")
+    exam_value = str(enrichment.get("exam_value", "") or "").strip()
+    if exam_value and exam_value.lower() not in (
+            "medium", "general", "news"):
+        syllabus += 6.0
+        reasons.append("exam_value on record")
+    syllabus = min(40.0, syllabus)
+
+    # (2) Authentic context, 0..30: real, non-severe example
+    # sentence(s) that show the phrase in use.
+    context = 0.0
+    exs = [e for e in (examples or []) if (e or "").strip()]
+    usable = [e for e in exs
+              if not (SEVERE_EXAMPLE & set(
+                  example_defects(phrase, e, headline)))]
+    if usable:
+        context += 16.0
+        best = max(example_quality_score(
+            phrase, e, entry.get("explanation", ""), "",
+            collocations, headline) for e in usable)
+        context += 8.0 * max(0.0, min(1.0, best / 100.0))
+        if len({e.strip().lower() for e in usable}) >= 2:
+            context += 4.0
+            reasons.append("two authentic examples")
+    else:
+        reasons.append("no usable authentic example")
+    if hits >= 2:
+        context += 2.0
+    context = min(30.0, context)
+
+    # (3) Collocation, 0..30: a clean, learnable pattern on record.
+    collocation = 0.0
+    field = collocations or enrichment.get("collocations", "") or ""
+    clean = clean_collocations(phrase, field)
+    if clean:
+        collocation += 18.0
+        if p in clean.lower():
+            collocation += 8.0
+            reasons.append("collocation pattern on record")
+    elif field.strip():
+        collocation += 4.0
+        reasons.append("collocation field present but unclean")
+    else:
+        reasons.append("no collocation on record")
+    usage = str(enrichment.get("usage", "") or "").strip()
+    if usage and usage.lower() not in ("general", "news reporting"):
+        collocation += 4.0
+    collocation = min(30.0, collocation)
+
+    score = round(syllabus + context + collocation, 1)
+    tier = "keep" if score >= PHRASE_RUBRIC_BAR else "below_bar"
+    if tier == "below_bar":
+        reasons.append("score %.1f below bar %.0f"
+                       % (score, PHRASE_RUBRIC_BAR))
+    return {"score": score, "tier": tier,
+            "components": {"syllabus": round(syllabus, 1),
+                           "context": round(context, 1),
+                           "collocation": round(collocation, 1)},
+            "reasons": reasons}
+
+
 def phrase_defects(phrase, examples, collocations="", headline="",
                    other_phrases=()):
     out = []
@@ -551,6 +748,24 @@ def audit_vocab(vocab, date="", gate_records=None, bank_words=(),
             defects.append(_defect(
                 "PHRASE_REPEAT", "phrases", name.lower(),
                 "last used " + history_phrases[name.lower()][-1]))
+        _rubric = phrase_rubric(
+            name,
+            {"type": p.get("Type", ""),
+             "explanation": p.get("English explanation", "")},
+            {"usage": p.get("Usage / register", ""),
+             "exam_value": p.get("Exam value", "")},
+            [p.get("Original example 1", ""),
+             p.get("Original example 2", "")],
+            p.get("Common collocations / grammar pattern", ""),
+            headline=p.get("Article headline", ""))
+        if _rubric["tier"] == "quarantine":
+            defects.append(_defect(
+                "PHRASE_QUARANTINED", "phrases", name.lower(),
+                "; ".join(_rubric["reasons"])))
+        elif _rubric["tier"] == "below_bar":
+            defects.append(_defect(
+                "PHRASE_BELOW_BAR", "phrases", name.lower(),
+                "score %.1f" % _rubric["score"]))
 
     today_words = {w["Headword / phrase"].lower() for w in words}
     for w in revision:
@@ -735,7 +950,12 @@ def shadow_repair_vocab(vocab, items=None):
         ranked, seen = [], set()
         for c in cands:
             norm = " ".join(c.split()).lower()
-            if norm in seen or not _headword_occurrences(name, c):
+            # Tolerate a plural on the last word ("non-performing
+            # loans"), matching step10's phrase matcher; a strict
+            # whole-phrase check ranked zero candidates and blanked
+            # the shipped example (promoted replay Dec 19).
+            if norm in seen or not re.search(
+                    r"\b" + re.escape(name) + r"s?\b", c, re.IGNORECASE):
                 continue
             seen.add(norm)
             ranked.append((example_quality_score(
@@ -745,9 +965,16 @@ def shadow_repair_vocab(vocab, items=None):
         ranked.sort(key=lambda t: (-t[0], len(t[1])))
         usable = [c for score, c in ranked
                   if not (SEVERE_EXAMPLE & set(example_defects(name, c)))]
-        p["Original example 1"] = usable[0] if usable else \
-            (ranked[0][1] if ranked else "")
-        p["Original example 2"] = usable[1] if len(usable) > 1 else ""
+        if usable:
+            p["Original example 1"] = usable[0]
+            p["Original example 2"] = usable[1] \
+                if len(usable) > 1 else ""
+        elif ranked:
+            p["Original example 1"] = ranked[0][1]
+            p["Original example 2"] = ""
+        # No ranked candidate: keep the original examples exactly.
+        # Repair must never blank a shipped example (convert
+        # self-check requires the complement in both examples).
     return v
 
 
@@ -808,12 +1035,14 @@ def shadow_build(items, date, runs_dir=None, editions_dir=None,
         bank=copy.deepcopy(bank), page_ids=page_ids)
 
     # Calling shadow_build() is the explicit opt-in for this offline
-    # comparison; the NIRJAS_VOCAB_* flags gate any future live
-    # wiring of these improvements into run_v2/build_vocab.
+    # comparison; live wiring is in step10_vocab.build_vocab behind
+    # the NIRJAS_VOCAB_* flags (promoted 2026-12-21).
     shadow_bank = copy.deepcopy(bank)
+    # Rubric quarantine (blocklist + event labels; proper-label
+    # detection needs examples and happens in live selection).
     shadow_bank["phrases"] = [
         e for e in shadow_bank.get("phrases", [])
-        if e["p"].lower() not in SHADOW_PHRASE_BLOCKLIST]
+        if phrase_rubric(e["p"], e)["tier"] != "quarantine"]
 
     exclude, shadow = set(), None
     for _round in range(max_rounds):

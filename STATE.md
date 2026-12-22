@@ -18,10 +18,21 @@ Yield: Dec 19 = 30 stories (rebuilt), Dec 20 = 25 stories/20 words.
 Open blockers: none for tomorrow's run. Watch: keep-pool crime-story
 mix (Bengali selection widening), first hashed-index app sync,
 archive Bengali phases Nov 1-6 / Nov 14-30 / Dec 1-7.
-Phase 5-6 shadow done (ADR-0006): vocab/question validators +
-flag-gated fixes default OFF; nothing promoted before Dec21
-rollout verified. Resume point: BACKLOG.md top item. Watch first live P1 edition
-2026-12-21: yield, EN template headlines, cross-day repeats.
+Phase 5-6 PROMOTED live 2026-12-21 (ADR-0006 addendum,
+engine-v2/PHASE56_PROMOTION_PROOF.md): phrase rubric guard
+(Rudro-approved: syllabus/exam + authentic context + collocation,
+proper/event labels quarantined), example ranking, prerequisite
+ordering, spaced revision (published only), distractor canonical
+dedup, digit-script normalisation — each default ON, rollback
+flag=0, fallback tiers force incumbent. Replay Dec19-21:
+28/20/28 stories both variants, gate 18/18, bn_sense 0 severe,
+20/10/25/5, converted severe 11/14/5->0/0/0, digit cue
+9/10/10->0, quarantined phrases selected 0, below-bar fills 0.
+Shadow kept: audit logging, explanation check, MCQ quarantine
+selection (pool unmeasured). Dec22 live verified: 10/10 keep (62-94), quarantine 2 logged,
+below-bar fills 0, empty collocation 1, gate 18/18, 27 stories;
+ex2 duplicates 5/10 residual (single-example phrases, validator
+forces complement in both examples — see proof). Pushed 2026-12-22.
 Node tagging/knowledge_map shadow done (ADR-0007): flag OFF,
 Dec17-20 BCS tagged 9/15,11/15,17/30,15/25; km 11,11,15,4.
 Root: converter never emits km; chain gate facts>=4 vs GK tables

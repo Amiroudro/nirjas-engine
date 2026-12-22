@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Question-quality shadow validators (Phase 6, Nirjas engine v2).
+"""Question-quality validators (Phase 6, Nirjas engine v2).
 
-SHADOW ONLY. Nothing in the live selection / composer / gate path
-imports a verdict from here to change behaviour. The only live-path
-touch points are two default-off root-fix helpers wired behind env
-flags (see FLAGS); with the flags unset they are identity functions,
-so live output is byte-identical.
+Validators stay advisory (no verdict changes live selection/gate).
+Two root-fix helpers were promoted individually 2026-12-21 per
+ADR-0006 -- canonical distractor dedup and digit-script
+normalisation -- wired in convert_to_app behind env flags that now
+default ON; "=0" is the per-fix rollback (identity).  Explanation
+check and shadow logging were not promoted and stay default OFF.
 
 Autonomous evaluation only: every check is deterministic (verbatim /
 whole-number support against the cited source text, canonical
@@ -52,15 +53,16 @@ except ImportError:  # imported from another cwd
     import number_context
 
 # ---------------------------------------------------------------------------
-# Flags (all default OFF; shadow phase)
+# Flags (dedup/digit-script promoted default ON 2026-12-21,
+# rollback "=0"; explanation/shadow stay default OFF)
 # ---------------------------------------------------------------------------
 FLAGS = {
     # Canonical (digit-script / unit / spelling aware) distractor
     # dedup at generation time instead of plain norm() equality.
-    "NIRJAS_QQ_DISTRACTOR_DEDUP": "0",
+    "NIRJAS_QQ_DISTRACTOR_DEDUP": "1",
     # Render numeric distractors in the correct option's digit
     # script, so script alone does not cue the key.
-    "NIRJAS_QQ_DIGIT_SCRIPT": "0",
+    "NIRJAS_QQ_DIGIT_SCRIPT": "1",
     # Explanation-number gate: problems only when enabled.
     "NIRJAS_QQ_EXPLANATION_CHECK": "0",
     # Shadow audit logging hook for a future daily-run report.

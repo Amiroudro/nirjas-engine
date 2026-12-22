@@ -2134,6 +2134,81 @@
       "collocations": "despite a revenue shortfall of more than",
       "provenance": "hand-checked and trimmed from auto-draft 2026-12-18 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-16.json)",
       "usage": "News; economy and fiscal reporting"
+    },
+    "admission tests": {
+      "collocations": "the admission tests will be; the mbbs-bds admission tests",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json; items-2026-12-21.json)",
+      "usage": "News; education reporting"
+    },
+    "gazette notification": {
+      "collocations": "issues gazette notification for; the government gazette notification",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json; items-2026-12-20.json)",
+      "usage": "News; government reporting"
+    },
+    "information commissioner": {
+      "collocations": "chief information commissioner",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json)",
+      "usage": "News; governance reporting"
+    },
+    "freedom fighters": {
+      "collocations": "garo freedom fighters took up; list of freedom fighters",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json; items-2026-12-20.json)",
+      "usage": "News; defence and history reporting"
+    },
+    "senior secretary": {
+      "collocations": "former senior secretary",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json; items-2026-12-20.json)",
+      "usage": "News; government and administration reporting"
+    },
+    "associate professor": {
+      "collocations": "associate professor dr; an associate professor of",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json)",
+      "usage": "News; education reporting"
+    },
+    "academic session": {
+      "collocations": "the 2026-27 academic session",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json; items-2026-12-21.json)",
+      "usage": "News; education reporting"
+    },
+    "public security": {
+      "collocations": "ensure public security",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json)",
+      "usage": "News; law and order reporting"
+    },
+    "debt-to-gdp ratios": {
+      "collocations": "government debt-to-gdp ratios",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-20.json)",
+      "usage": "News; economy and fiscal reporting"
+    },
+    "export diversification": {
+      "collocations": "limited export diversification",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json)",
+      "usage": "News; trade and economy reporting"
+    },
+    "ldc graduation": {
+      "collocations": "support bangladesh’s ldc graduation; prepares for ldc graduation",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json)",
+      "usage": "News; economy and development reporting"
+    },
+    "palliative care": {
+      "collocations": "regular palliative care consultations",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-20.json)",
+      "usage": "News; health reporting"
+    },
+    "legal proceedings": {
+      "collocations": "through legal proceedings conducted by; initiated legal proceedings to recover",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json; items-2026-12-21.json)",
+      "usage": "News; legal reporting"
+    },
+    "emerging economies": {
+      "collocations": "advanced and emerging economies",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-20.json)",
+      "usage": "News; economy reporting"
+    },
+    "competitive bidding": {
+      "collocations": "a competitive bidding process; awarded without competitive bidding; bypassing open competitive bidding",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json; items-2026-12-20.json)",
+      "usage": "News; economy reporting"
     }
   },
   "words": {

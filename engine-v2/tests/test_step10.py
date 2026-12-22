@@ -14,6 +14,7 @@ kept-article summaries (a stricter test than the dry-run, which uses
 full body text).
 """
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -142,6 +143,33 @@ def test_load_previous_words_skips_scratch():
                   for r in prev2), str(prev2))
 
 
+_QUALITY_FLAGS = ("NIRJAS_VOCAB_EXAMPLE_RANK", "NIRJAS_VOCAB_PREREQ_ORDER",
+                  "NIRJAS_VOCAB_PHRASE_GUARD",
+                  "NIRJAS_VOCAB_REVISION_SPACED")
+
+
+def _quality_off(fn):
+    """Picker-mechanics tests run with the promoted Phase 5 quality
+    fixes (ADR-0006, default ON) rolled back: synthetic fixture
+    sentences are severe examples by design, and spaced revision
+    intentionally breaks previous-edition order. Promotion behaviour
+    is covered by test_vocab_quality.py."""
+    def wrap(*a, **k):
+        old = {f: os.environ.get(f) for f in _QUALITY_FLAGS}
+        for f in _QUALITY_FLAGS:
+            os.environ[f] = "0"
+        try:
+            return fn(*a, **k)
+        finally:
+            for f, v in old.items():
+                if v is None:
+                    os.environ.pop(f, None)
+                else:
+                    os.environ[f] = v
+    return wrap
+
+
+@_quality_off
 def test_synthetic():
     print("== synthetic items (controlled vocabulary) ==")
     # The picker-mechanics test: run it with NO gate file (hard
@@ -431,6 +459,7 @@ def test_exclude_words():
           vocab["stats"]["excluded_words"] == 1, vocab["stats"])
 
 
+@_quality_off
 def test_ranking_difficulty_first():
     """Difficulty-first ranking (2026-12-10): Advanced first, then
     Intermediate, then Basic; within a difficulty, most articles,
@@ -679,6 +708,7 @@ def test_live_coverage():
           len(vocab["revision_words"]))
 
 
+@_quality_off
 def test_dedupe_and_enrichment():
     """Dedupe + curated-enrichment-first (Phase 0 ws1, 2026-11-18).
 

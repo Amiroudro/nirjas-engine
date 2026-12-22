@@ -3,9 +3,9 @@
 
 Runnable as:  python3 tests/test_vocab_quality.py  (from engine-v2/)
 Fixtures are drawn from the Dec 17-20 audit defect classes; every
-code the audit can emit has a fixture here.  Shadow only: importing
-vocab_quality must not change live Step 10 behaviour, and all
-NIRJAS_VOCAB_* flags default off.
+code the audit can emit has a fixture here.  Promoted 2026-12-21
+(ADR-0006): example-rank/prereq/phrase-guard/revision flags default
+ON with "=0" rollback; audit logging stays default OFF.
 """
 import sys
 from pathlib import Path
@@ -48,12 +48,18 @@ def word(headword, example, definition="A thing done carefully",
 GOOD = ("The committee showed great diligence in checking every "
         "figure before approving the annual budget report.")
 
-# --- flags default off -------------------------------------------------
+# --- flags: promoted default on, shadow default off ---------------------
 for flag in vq.FLAGS:
-    check("flag default off " + flag, not vq.flag_enabled(flag, {}))
-    check("flag on only for 1 " + flag,
-          vq.flag_enabled(flag, {flag: "1"})
-          and not vq.flag_enabled(flag, {flag: "yes"}))
+    if flag == "NIRJAS_VOCAB_QUALITY_SHADOW":
+        check("shadow flag default off", not vq.flag_enabled(flag, {}))
+        check("shadow flag on only for 1",
+              vq.flag_enabled(flag, {flag: "1"})
+              and not vq.flag_enabled(flag, {flag: "yes"}))
+    else:
+        check("promoted flag default on " + flag,
+              vq.flag_enabled(flag, {}))
+        check("promoted flag rollback 0 " + flag,
+              not vq.flag_enabled(flag, {flag: "0"}))
 
 # --- gate recomputation (Rudro's standard) -----------------------------
 check("exam_hits saves top1500",
@@ -220,6 +226,42 @@ check("phrase sharing stopword not overlap",
           "participate in talks",
           other_phrases=["participate in", "in connection with"]))
 
+# --- phrase rubric (Rudro-approved bar, 2026-12-21) -----------------------
+_r = vq.phrase_rubric(
+    "victory day", {"type": "Noun phrase", "explanation": "A holiday"},
+    {}, ["The nation observed Victory Day with parades across the "
+         "capital city on Monday morning."])
+check("rubric quarantines event label", _r["tier"] == "quarantine", _r)
+_r = vq.phrase_rubric(
+    "west bengal", {"type": "Noun phrase", "explanation": "A state"},
+    {}, ["The miners were located in West Bengal state today."])
+check("rubric quarantines proper label", _r["tier"] == "quarantine", _r)
+_r = vq.phrase_rubric(
+    "capital adequacy ratio",
+    {"type": "Noun phrase",
+     "explanation": "A bank capital adequacy measure"},
+    {"collocations": "capital adequacy ratio of banks",
+     "usage": "banking"},
+    ["The capital adequacy ratio of banks fell below the "
+     "regulatory requirement during the quarter, the central "
+     "bank reported on Tuesday."])
+check("rubric keeps syllabus+context+collocation phrase",
+      _r["tier"] == "keep" and _r["components"]["syllabus"] > 0
+      and _r["components"]["collocation"] > 0, _r)
+_r = vq.phrase_rubric(
+    "job market", {"type": "Noun phrase",
+                   "explanation": "Where people find work"},
+    {}, ["The job market remained weak for graduates seeking "
+         "employment in the capital this year."])
+check("rubric transparent phrase below bar",
+      _r["tier"] == "below_bar", _r)
+_r = vq.phrase_rubric(
+    "handed over", {"type": "Phrasal verb",
+                    "explanation": "Gave control to someone"},
+    {}, ["Police handed over the suspect to the court after "
+         "completing the investigation on Sunday evening."])
+check("rubric grammar pattern keeps", _r["tier"] == "keep", _r)
+
 # --- audit_vocab defect classes ------------------------------------------
 vocab = {
     "date": "2026-12-19",
@@ -347,6 +389,25 @@ check("repair preserves counts",
       len(repaired["phrases"]) == 1 and len(repaired["words"]) == 0)
 check("repair does not mutate input",
       "\n" in broken["phrases"][0]["Original example 1"])
+
+# Plural phrase occurrence must not blank the shipped example
+# (promoted replay Dec 19: "non-performing loans" ranked zero
+# candidates under a strict whole-phrase check).
+_plural = {"date": "2026-12-19", "words": [], "revision_words": [],
+           "phrases": [{"Phrase": "non-performing loan",
+                        "English explanation": "A loan in default",
+                        "Article headline": "Banks report defaults",
+                        "Original example 1":
+                        "Non-performing loans rose sharply across "
+                        "the banking sector during the last quarter, "
+                        "the central bank reported.",
+                        "Original example 2": "",
+                        "Common collocations / grammar pattern": ""}]}
+_repaired_plural = vq.shadow_repair_vocab(_plural, [])
+check("repair keeps plural phrase example",
+      "Non-performing loans rose" in
+      _repaired_plural["phrases"][0]["Original example 1"],
+      _repaired_plural["phrases"][0])
 
 print()
 if FAILURES:

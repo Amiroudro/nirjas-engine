@@ -532,11 +532,19 @@ def _main_impl(argv=None):
         # ADR-0008: fallback also disables authority/density/power
         # feeder (exact incumbent); dedupe quarantine stays ON in
         # every tier — conflicting tolls must never publish.
+        # ADR-0006 promotions also revert in fallback: the retry
+        # is the exact incumbent edition, every promoted fix off.
         _std_env = {"NIRJAS_STORY_TARGET": "15",
                     "NIRJAS_P1_SELECTION": "0",
                     "NIRJAS_AUTHORITY_WEIGHT": "0",
                     "NIRJAS_DENSITY_PENALTY": "0",
-                    "NIRJAS_POWER_WORDS": "0"}
+                    "NIRJAS_POWER_WORDS": "0",
+                    "NIRJAS_VOCAB_EXAMPLE_RANK": "0",
+                    "NIRJAS_VOCAB_PREREQ_ORDER": "0",
+                    "NIRJAS_VOCAB_PHRASE_GUARD": "0",
+                    "NIRJAS_VOCAB_REVISION_SPACED": "0",
+                    "NIRJAS_QQ_DISTRACTOR_DEDUP": "0",
+                    "NIRJAS_QQ_DIGIT_SCRIPT": "0"}
         try:
             rc, _ = run_cmd(
                 [PY, str(ENGINE_V2 / "run_v2.py"), "--date", date],
@@ -597,9 +605,14 @@ def _main_impl(argv=None):
             and (run_dir / f"edition-{date}.json").exists()):
         log("fallback tier 1: re-running convert+export from surviving "
             "artefacts")
+        # Tier-1 recovery re-convert: newest convert fixes off, so
+        # a convert crash they caused cannot repeat here.
         ok, stage2, gate2 = convert_export_gate(
             date, run_dir, staging, editions_dir, args.learning_modules,
-            app_editions_dir)
+            app_editions_dir,
+            env_extra={"NIRJAS_QQ_DISTRACTOR_DEDUP": "0",
+                       "NIRJAS_QQ_DIGIT_SCRIPT": "0",
+                       "NIRJAS_VOCAB_EXAMPLE_RANK": "0"})
         if ok:
             recovered = True
             gate_review = gate2
@@ -641,7 +654,13 @@ def _main_impl(argv=None):
             env_extra={"NIRJAS_P1_SELECTION": "0",
                        "NIRJAS_AUTHORITY_WEIGHT": "0",
                        "NIRJAS_DENSITY_PENALTY": "0",
-                       "NIRJAS_POWER_WORDS": "0"})
+                       "NIRJAS_POWER_WORDS": "0",
+                       "NIRJAS_VOCAB_EXAMPLE_RANK": "0",
+                       "NIRJAS_VOCAB_PREREQ_ORDER": "0",
+                       "NIRJAS_VOCAB_PHRASE_GUARD": "0",
+                       "NIRJAS_VOCAB_REVISION_SPACED": "0",
+                       "NIRJAS_QQ_DISTRACTOR_DEDUP": "0",
+                       "NIRJAS_QQ_DIGIT_SCRIPT": "0"})
         if rc != 0:
             raise RuntimeError(f"nirjas_fallback.py exited {rc}")
         fb_stats = edition_stats(fb_dir, date)
@@ -676,7 +695,10 @@ def _main_impl(argv=None):
             f"{fb_vocab.get('revision_words')} vocab; reason: {fb_reason}")
         ok, failed_stage2, gate2 = convert_export_gate(
             date, fb_dir, fb_staging, editions_dir, args.learning_modules,
-            app_editions_dir)
+            app_editions_dir,
+            env_extra={"NIRJAS_VOCAB_EXAMPLE_RANK": "0",
+                       "NIRJAS_QQ_DISTRACTOR_DEDUP": "0",
+                       "NIRJAS_QQ_DIGIT_SCRIPT": "0"})
         gate_review = gate2
         if ok:
             report["gate"] = (f"fallback {gate2['tally']} "

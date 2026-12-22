@@ -20,3 +20,21 @@ ex2 usable-or-blank, QQ digit-script + distractor dedup).
 counts preserved, gate records 100% bank words, phrase bank
 graded (Rudro value bar), replacement pool measured for MCQ
 quarantine. Rollback: flags 0.
+
+## Promotion addendum 2026-12-21
+
+Dec 21 live day verified (27 unique stories, gate 18/18). Rudro
+approved the phrase value bar: syllabus/exam relevance + authentic
+context + collocation, proper-noun/event labels quarantined.
+Promoted individually (proof: engine-v2/PHASE56_PROMOTION_PROOF.md),
+each default ON with per-flag rollback "=0": phrase rubric guard,
+example ranking (+ phrase quote split, converter ex2
+usable-paragraph/quote fill rejecting severe sentences),
+prerequisite ordering, spaced revision from published editions
+only (orphan impossible), canonical distractor dedup, digit-script
+normalisation. Replay Dec 19-21: stories 28/20/28 both variants,
+gate 18/18, bn_sense 0 severe, counts 20/10/25/5, converted
+severe 11/14/5 -> 0/0/0, digit cue 9/10/10 -> 0, quarantined
+phrases selected 0. Kept shadow: audit logging, explanation
+check, QQ shadow, MCQ quarantine/hold selection (replacement
+pool unmeasured). Fallback tiers force promoted flags 0.
