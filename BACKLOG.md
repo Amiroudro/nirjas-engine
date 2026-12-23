@@ -1,5 +1,13 @@
 # BACKLOG
 
+- Duplicate sections ADR-0009: promote gate check 19 advisory ->
+  blocking after one clean live edition; update editions-repo
+  renovated validator (<=2 exam_qa, empty why/exam_facts) before
+  first deduped publish; hand-repair scripts must not reintroduce
+  "মূল তথ্য: <question>" / Remember-repeat exam_qa. Real why
+  context sentence + syllabus-node exam angle remain unbuilt
+  (why_important is a per-topic template; node tagging shadow).
+
 - P2 language LIVE (ADR-0005). Watch Dec21: yield (Dec20 proof
   22), bare-count headline thinness, duplicate bare-count
   headlines. Phase 5-6 promoted 2026-12-21, pushed 2026-12-22 (ADR-0006):

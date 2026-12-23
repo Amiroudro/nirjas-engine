@@ -222,12 +222,18 @@ def repair_bn_story(en, bn, missing_numbers_fn=None, story_id="CA??"):
             actions.append(f"removed {kind}[{idx}] ({rule}): "
                            f"{quote[:70]}")
         elif field == "one_liner":
-            first = sents(bn.get("summary"))
-            if not first or chk.norm(first[0]) == chk.norm(quote):
+            # Promoted sentence must itself pass the one-liner
+            # 45-word cap (2026-12-21 CA21: repair promoted a
+            # 56-word summary chunk and convert self-check failed
+            # after build-time validation had passed).
+            cand = [s for s in sents(bn.get("summary"))
+                    if chk.norm(s) != chk.norm(quote)
+                    and len(s.split()) <= 45]
+            if not cand:
                 actions.append("unrepairable one_liner: no clean "
                                "summary sentence to promote")
                 return False, actions
-            bn["one_liner"] = first[0]
+            bn["one_liner"] = cand[0]
             actions.append(f"one_liner replaced from summary "
                            f"({rule}): {quote[:70]}")
         else:
@@ -282,7 +288,14 @@ def repair_bn_story(en, bn, missing_numbers_fn=None, story_id="CA??"):
             actions.append("unrepairable: summary emptied by repair")
             return False, actions
         first = sents(bn["summary"])[0]
-        for field in ("exam_facts", "detail", "why_it_matters"):
+        # ADR-0009: never refill why/exam_facts from the summary --
+        # that is the duplicate-section defect. detail is the
+        # container field and still refills. Rollback restores all.
+        import os as _os
+        _refill = ("detail",) if _os.environ.get(
+            "NIRJAS_DEDUPE_SECTIONS", "1") != "0" else (
+            "exam_facts", "detail", "why_it_matters")
+        for field in _refill:
             if not (bn.get(field) or "").strip():
                 bn[field] = bn["summary"]
         if not (bn.get("what_happened") or []):

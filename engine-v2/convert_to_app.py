@@ -80,6 +80,12 @@ except ImportError:  # imported from another cwd: engine-v2 dir is HERE
     import bn_sense_gate
 
 try:
+    import duplicate_sections as dupsec
+except ImportError:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import duplicate_sections as dupsec
+
+try:
     import question_quality
 except ImportError:  # imported from another cwd: engine-v2 dir is HERE
     sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -1341,10 +1347,26 @@ def build_story_fields(item, article, day_iso, items_by_id):
     used_en = set(en_summary.split(". "))  # rough: sentences in summary
     rest_en = [s for _, s in en_sents
                if s not in en_summary]
-    exam_facts = " ".join(rest_en) if rest_en else en_summary
+    # Duplicate sections (2026-12-23, ADR-0009): exam_facts is only
+    # the sentences BEYOND the summary. The old fallback
+    # (exam_facts = summary) rendered the same prose twice; omit
+    # ('') instead. Rollback NIRJAS_DEDUPE_SECTIONS=0.
+    _dedupe = dupsec.dedupe_enabled()
+    if _dedupe:
+        # A leftover sentence that restates the one-liner (often a
+        # headline-derived gist not in the summary) is not an
+        # exam fact; drop it from exam_facts only.
+        rest_en = [s for s in rest_en
+                   if not dupsec.duplicates(s, en_one)]
+    exam_facts = " ".join(rest_en) if rest_en else \
+        ("" if _dedupe else en_summary)
     detail = " ".join(s for _, s in en_sents) if en_sents else en_summary
     rest_bn = [s for _, s in bn_sents if s not in bn_summary]
-    bn_exam_facts = " ".join(rest_bn) if rest_bn else bn_summary
+    if _dedupe:
+        rest_bn = [s for s in rest_bn
+                   if not dupsec.duplicates(s, bn_one)]
+    bn_exam_facts = " ".join(rest_bn) if rest_bn else \
+        ("" if _dedupe else bn_summary)
     bn_detail = " ".join(s for _, s in bn_sents) if bn_sents else bn_summary
 
     # --- key_facts (max 4): the label IS the question (Rudro's
@@ -1542,12 +1564,18 @@ def build_story_fields(item, article, day_iso, items_by_id):
     bn_what = [s for _, s in bn_sents] or [bn_summary]
 
     # --- exam_qa: filtered v2 Q&A (no HTML, no why-QA in EN).
-    # Renovated-archive standard: exactly 2 short Q&A per story,
-    # EN and BN. The BN why-QA counts as one of the two, so trim
-    # AFTER inserting it.
+    # Duplicate sections (2026-12-23, ADR-0009): "How it appears in
+    # exams" must not repeat a Remember (key_fact) Q+A verbatim, and
+    # the why-QA answer is the generic per-topic template, so both
+    # are dropped when dedupe is on; 0-2 distinct Q&A remain (the
+    # section hides when empty). Rollback restores exactly-2.
     qa_all = items_by_id.get("_qa", {}).get(item["id"], [])
     exam_qa_en, exam_qa_bn = [], []
     why_qa = None
+    _kf_en = {(dupsec.normalize(k["label"]), dupsec.normalize(k["value"]))
+              for k in key_facts}
+    _kf_bn = {(dupsec.normalize(k["label"]), dupsec.normalize(k["value"]))
+              for k in bn_key_facts}
     for q in qa_all:
         if q.get("id", "").endswith("-why") or \
                 q.get("question", "").strip() == "এই খবরটি কেন গুরুত্বপূর্ণ?":
@@ -1558,11 +1586,17 @@ def build_story_fields(item, article, day_iso, items_by_id):
             continue
         if not qq or not aa or "<" in qq or ">" in qq or "<" in aa or ">" in aa:
             continue
+        if _dedupe and (dupsec.normalize(qq), dupsec.normalize(aa)) in _kf_en:
+            continue
         if len(exam_qa_en) < 2:
             exam_qa_en.append({"q": qq, "a": aa})
+        _bq, _ba = bn_sanitise(qq), bn_sanitise(aa)
+        if _dedupe and (dupsec.normalize(_bq),
+                        dupsec.normalize(_ba)) in _kf_bn:
+            continue
         if len(exam_qa_bn) < 2:
-            exam_qa_bn.append({"q": bn_sanitise(qq), "a": bn_sanitise(aa)})
-    if why_qa:
+            exam_qa_bn.append({"q": _bq, "a": _ba})
+    if why_qa and not _dedupe:
         wa = clean(why_qa.get("answer", ""))
         if wa:
             exam_qa_bn.insert(0, {"q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
@@ -1601,23 +1635,83 @@ def build_story_fields(item, article, day_iso, items_by_id):
                           else "Which number fills the blank?")
                 rows[i] = {"q": f"{cloze} — {prompt}", "a": card["answer"]}
                 break
+    # A recall-card substitution must not reintroduce a Remember
+    # repeat into exam_qa.
+    if _dedupe:
+        exam_qa_en = [r for r in exam_qa_en
+                      if (dupsec.normalize(r["q"]),
+                          dupsec.normalize(r["a"])) not in _kf_en]
+        exam_qa_bn = [r for r in exam_qa_bn
+                      if (dupsec.normalize(r["q"]),
+                          dupsec.normalize(r["a"])) not in _kf_bn]
 
-    # --- why_it_matters.
-    # EN: the one-liner as a complete sentence + the exam carry-line.
-    # BN: the why_important background line (a real Bengali sentence)
-    # when it exists, else the one-liner prefixed as a memory line.
-    en_why = (f"Key fact to remember: {en_one} This is the one to carry "
-              f"into BCS/Bank questions on {TOPIC_LABEL.get(topic, 'current affairs')}.")
+    # --- why_it_matters (ADR-0009). Only a source-supported context
+    # sentence that is distinct from everything already shown.
+    # The pipeline's why_important is a fixed per-topic template
+    # (step4 WHY_TEMPLATES) and the old EN line was the one-liner
+    # in a "Key fact to remember:" frame -- both are duplicates /
+    # generic, so the section is omitted ('') until a real context
+    # sentence exists. Never "মূল তথ্য: <question>".
     why_bn_raw = clean(item.get("why_important", ""))
     why_bn_raw = re.sub(r"^\[পটভূমি\]\s*", "", why_bn_raw)
-    if why_bn_raw:
-        bn_why = bn_sanitise(why_bn_raw)
-    elif bn_sents:
-        bn_why = f"মনে রাখার তথ্য: {bn_sents[0][1]}"
+    _shown_en = [en_one, en_summary] + [
+        f"{k['label']} {k['value']}" for k in key_facts]
+    _shown_bn = [bn_one, bn_summary] + [
+        f"{k['label']} {k['value']}" for k in bn_key_facts]
+    if _dedupe:
+        en_why = dupsec.distinct_why(
+            clean(item.get("why_important_en", "")), *_shown_en)
+        bn_why = dupsec.distinct_why(
+            bn_sanitise(why_bn_raw) if why_bn_raw else "", *_shown_bn)
+        if not en_why and not bn_why:
+            notes.append("why_it_matters omitted: no distinct "
+                         "source-supported context sentence "
+                         "(template/one-liner repeat suppressed)")
     else:
-        bn_why = "মনে রাখার তথ্য: এই খবরের তথ্যগুলো পরীক্ষার জন্য গুরুত্বপূর্ণ।"
-        notes.append("BN why_it_matters is a generic template: no "
-                     "why_important line and no composed sentence")
+        en_why = (f"Key fact to remember: {en_one} This is the one to carry "
+                  f"into BCS/Bank questions on {TOPIC_LABEL.get(topic, 'current affairs')}.")
+        if why_bn_raw:
+            bn_why = bn_sanitise(why_bn_raw)
+        elif bn_sents:
+            bn_why = f"মনে রাখার তথ্য: {bn_sents[0][1]}"
+        else:
+            bn_why = "মনে রাখার তথ্য: এই খবরের তথ্যগুলো পরীক্ষার জন্য গুরুত্বপূর্ণ।"
+            notes.append("BN why_it_matters is a generic template: no "
+                         "why_important line and no composed sentence")
+
+    # --- exam_relevance (ADR-0009): only a story-specific subject /
+    # syllabus node / question-type. The fixed per-topic template
+    # is omitted; a node tag, when the item carries one, is kept.
+    _node = clean(item.get("syllabus_node") or item.get("node_label")
+                  or "")
+    if _dedupe:
+        exam_relevance = dupsec.distinct_exam_relevance(
+            _node, *_shown_en)
+    else:
+        exam_relevance = EXAM_RELEVANCE.get(topic,
+                                            EXAM_RELEVANCE["BD-NATL"])
+
+    # --- stickers (ADR-0009): key_facts[].original is the sticker
+    # statement. Prefer a supporting sentence distinct from the
+    # one-liner when another composed sentence carries the value;
+    # otherwise keep the evidence sentence (gate advisory, app
+    # hides the duplicate sticker -- evidence is never deleted).
+    if _dedupe:
+        for _kfs, _sents, _one in ((key_facts, en_sents, en_one),
+                                   (bn_key_facts, bn_sents, bn_one)):
+            for _kf in _kfs:
+                if not dupsec.duplicates(_kf.get("original", ""), _one):
+                    continue
+                _val = dupsec.normalize(_kf.get("value", ""))
+                _nums = re.findall(r"\d[\d,.]*", _val)
+                for _, _sent in _sents:
+                    if dupsec.duplicates(_sent, _one):
+                        continue
+                    if _nums and not any(
+                            n in dupsec.normalize(_sent) for n in _nums):
+                        continue
+                    _kf["original"] = _sent
+                    break
 
     keywords = []
     for w in content_words(headline):
@@ -1644,7 +1738,7 @@ def build_story_fields(item, article, day_iso, items_by_id):
         "summary": en_summary,
         "why_it_matters": en_why,
         "exam_facts": exam_facts,
-        "exam_relevance": EXAM_RELEVANCE.get(topic, EXAM_RELEVANCE["BD-NATL"]),
+        "exam_relevance": exam_relevance,
         "key_people": "",
         "figures": figures,
         "sources": [{"publication": src.get("name", ""),
@@ -1952,11 +2046,17 @@ def build_editorial_story(ed_item, day_iso, ca_id):
         "event_date": article_date,
         "article_date": article_date,
         "summary": summary,
-        "why_it_matters": (f"Opinion: {summary_src} -- the argument to carry "
+        # ADR-0009: no distinct context sentence exists for the
+        # editorial slot; omit why/exam_facts/relevance instead of
+        # restating the summary. Rollback restores the old shape.
+        "why_it_matters": ("" if dupsec.dedupe_enabled() else
+                           f"Opinion: {summary_src} -- the argument to carry "
                            f"into Focus Writing practice."),
-        "exam_facts": summary_src + " (Opinion -- " +
-                      clean(ed_item.get("source", "")) + ".)",
-        "exam_relevance": EXAM_RELEVANCE["EDITORIAL"],
+        "exam_facts": ("" if dupsec.dedupe_enabled() else
+                       summary_src + " (Opinion -- " +
+                       clean(ed_item.get("source", "")) + ".)"),
+        "exam_relevance": ("" if dupsec.dedupe_enabled()
+                           else EXAM_RELEVANCE["EDITORIAL"]),
         "key_people": "",
         "figures": f"Published {datetime.strptime(article_date, '%Y-%m-%d').strftime('%d %B %Y')}.",
         "sources": [{"publication": clean(ed_item.get("source", "")),
@@ -1977,8 +2077,10 @@ def build_editorial_story(ed_item, day_iso, ca_id):
         "headline": ed_bn_headline,
         "image_url": "",
         "summary": ed_bn_summary_text,
-        "why_it_matters": f"মতামত: {ed_bn_summary_text}",
-        "exam_facts": ed_bn_summary_text,
+        "why_it_matters": ("" if dupsec.dedupe_enabled()
+                           else f"মতামত: {ed_bn_summary_text}"),
+        "exam_facts": ("" if dupsec.dedupe_enabled()
+                       else ed_bn_summary_text),
         "key_people": "",
         "figures": bn_sanitise(f"প্রকাশিত {datetime.strptime(article_date, '%Y-%m-%d').strftime('%d %B %Y')}."),
         "one_liner": ed_bn_one,
@@ -2432,10 +2534,14 @@ def story_quality_problems(en, bn):
         if viol:
             problems.append(f"BN hygiene {path}: {viol[:2]}")
             break
-    if len(en.get("exam_qa", [])) != 2:
-        problems.append(f"EN exam_qa {len(en.get('exam_qa', []))} != 2")
-    if len(bn.get("exam_qa", [])) != 2:
-        problems.append(f"BN exam_qa {len(bn.get('exam_qa', []))} != 2")
+    # ADR-0009: exam_qa 0-2 distinct (Remember repeats omitted);
+    # exactly 2 only on rollback.
+    _qa_bad = (lambda n: n > 2) if dupsec.dedupe_enabled() \
+        else (lambda n: n != 2)
+    if _qa_bad(len(en.get("exam_qa", []))):
+        problems.append(f"EN exam_qa {len(en.get('exam_qa', []))}")
+    if _qa_bad(len(bn.get("exam_qa", []))):
+        problems.append(f"BN exam_qa {len(bn.get('exam_qa', []))}")
     if not (1 <= len(en.get("key_facts", [])) <= 4):
         problems.append(f"key_facts {len(en.get('key_facts', []))}")
     if not (1 <= len(bn.get("key_facts", [])) <= 4):
@@ -2444,8 +2550,13 @@ def story_quality_problems(en, bn):
         problems.append("BN what_happened empty")
     if len(en.get("summary", "").split()) > 90:
         problems.append("EN summary > 90 words")
-    for field in ("headline", "summary", "why_it_matters",
-                  "exam_facts", "figures"):
+    # ADR-0009: why_it_matters/exam_facts '' = omitted duplicate
+    # section, not a quality failure.
+    _required_bn = ("headline", "summary", "figures") \
+        if dupsec.dedupe_enabled() else \
+        ("headline", "summary", "why_it_matters", "exam_facts",
+         "figures")
+    for field in _required_bn:
         if not bn.get(field):
             problems.append(f"BN {field} empty")
     # Bengali-sense (2026-12-19): a story whose Bengali is
@@ -3439,6 +3550,9 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
         report["notes"].append(f"Study brief unavailable: {type(exc).__name__}")
 
     # Reading context only. Do not count reference links as evidence.
+    # (Merged from nirjas-engine 95b36e03, 2026-12-23: local tree did
+    # not carry knowledge_links.py, so this fails soft locally and
+    # attaches where the module exists.)
     try:
         from knowledge_links import attach as attach_knowledge
         report["knowledge_matches"] = attach_knowledge(stories_en, stories_bn)
@@ -3566,11 +3680,13 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
     check("BN story ids == EN", set(stories_bn) == sids)
     check("BN MCQ numbers == EN 1..25",
           set(bn["mcqs"]) == {str(m["no"]) for m in mcqs})
+    # ADR-0009: why_it_matters/exam_facts may be '' (omitted
+    # duplicate section); headline/summary/figures stay required.
     check("BN story fields non-empty",
           all(bool(bs.get(k)) for bs in stories_bn.values()
-              for k in ("headline", "summary", "why_it_matters",
-                        "exam_facts", "figures")),
-          "all stories carry headline/summary/why/exam_facts/figures")
+              for k in ("headline", "summary", "figures")),
+          "all stories carry headline/summary/figures "
+          "(why/exam_facts omitted when duplicate)")
     # Renovated-archive standard (repo validator
     # tools/validate_renovated_editions.py): exactly 2 EN + 2 BN
     # short Q&A per story, BN english_fallback_allowed False. The
@@ -3578,15 +3694,19 @@ def convert(date_str, run_dir, staging_dir, learning_modules=False,
     # the conversion (exit 1) if a story ever yields fewer than 2
     # usable Q&A, instead of letting the gate auto-publish a file
     # the repo validator then fails (run #17 lesson, 2026-11-17).
-    check("renovated standard: exactly 2 EN exam_qa per story",
-          all(len(s.get("exam_qa", [])) == 2 for s in stories_en),
+    _qa_ok = (lambda n: n <= 2) if dupsec.dedupe_enabled() \
+        else (lambda n: n == 2)
+    check("renovated standard: exam_qa per story "
+          "(<=2 distinct, ADR-0009; exactly 2 on rollback)",
+          all(_qa_ok(len(s.get("exam_qa", []))) for s in stories_en),
           str([(s["id"], len(s.get("exam_qa", []))) for s in stories_en
-               if len(s.get("exam_qa", [])) != 2]))
-    check("renovated standard: exactly 2 BN exam_qa per story",
-          all(len(bs.get("exam_qa", [])) == 2 for bs in stories_bn.values()),
+               if not _qa_ok(len(s.get("exam_qa", [])))]))
+    check("renovated standard: BN exam_qa per story (<=2 distinct)",
+          all(_qa_ok(len(bs.get("exam_qa", [])))
+              for bs in stories_bn.values()),
           str([(sid, len(bs.get("exam_qa", [])))
                for sid, bs in stories_bn.items()
-               if len(bs.get("exam_qa", [])) != 2]))
+               if not _qa_ok(len(bs.get("exam_qa", [])))]))
     check("renovated standard: BN english_fallback_allowed is False",
           bn.get("english_fallback_allowed") is False)
     # Gist completeness, not a word cap (2026-11-26 'এক লাইনে' fix):

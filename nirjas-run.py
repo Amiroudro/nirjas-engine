@@ -544,7 +544,12 @@ def _main_impl(argv=None):
                     "NIRJAS_VOCAB_PHRASE_GUARD": "0",
                     "NIRJAS_VOCAB_REVISION_SPACED": "0",
                     "NIRJAS_QQ_DISTRACTOR_DEDUP": "0",
-                    "NIRJAS_QQ_DIGIT_SCRIPT": "0"}
+                    "NIRJAS_QQ_DIGIT_SCRIPT": "0",
+                    # ADR-0009: fallback = exact incumbent shape;
+                    # duplicate-section gate advisory, never blocks
+                    # a recovery edition.
+                    "NIRJAS_DEDUPE_SECTIONS": "0",
+                    "NIRJAS_DUP_GATE": "advisory"}
         try:
             rc, _ = run_cmd(
                 [PY, str(ENGINE_V2 / "run_v2.py"), "--date", date],
@@ -612,7 +617,9 @@ def _main_impl(argv=None):
             app_editions_dir,
             env_extra={"NIRJAS_QQ_DISTRACTOR_DEDUP": "0",
                        "NIRJAS_QQ_DIGIT_SCRIPT": "0",
-                       "NIRJAS_VOCAB_EXAMPLE_RANK": "0"})
+                       "NIRJAS_VOCAB_EXAMPLE_RANK": "0",
+                       "NIRJAS_DEDUPE_SECTIONS": "0",
+                       "NIRJAS_DUP_GATE": "advisory"})
         if ok:
             recovered = True
             gate_review = gate2

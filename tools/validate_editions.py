@@ -511,10 +511,15 @@ def main():
         check(set(bn["mcqs"]) == {str(m["no"]) for m in en["mcqs"]},
               f"{day}: BN MCQ numbers == EN 1..25")
         for sid, bs in bn["stories"].items():
-            for key in ("headline", "summary", "why_it_matters",
-                        "exam_facts", "figures"):
+            # ADR-0009: why_it_matters/exam_facts may be '' when the
+            # section would duplicate another; key must exist.
+            for key in ("headline", "summary", "figures"):
                 check(bool(bs.get(key)),
                       f"{day} BN {sid}: {key} translated")
+            for key in ("why_it_matters", "exam_facts"):
+                check(key in bs and isinstance(bs.get(key), str),
+                      f"{day} BN {sid}: {key} present ('' = omitted "
+                      f"duplicate section, ADR-0009)")
             for key in ("one_liner", "key_facts", "what_happened",
                         "exam_qa", "recall_cards", "keywords"):
                 check(key in bs, f"{day} BN {sid}: new field '{key}'")

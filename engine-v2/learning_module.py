@@ -1399,13 +1399,37 @@ def _ensure_outline(outline, en_story, bn_story, item):
     pool += [clean(x) for x in bn_story.get("what_happened", []) or []]
     pool += [clean(x) for x in en_story.get("key_facts", []) or []]
     pool.append(clean(en_story.get("headline", "")))
-    pool.append(clean(item.get("why_important", "")))
+    _why_pool = clean(item.get("why_important", ""))
+    _why_pool = re.sub(r"^\[পটভূমি\]\s*", "", _why_pool)
+    try:
+        import duplicate_sections as _ds
+        if _ds.is_generic_template(_why_pool):
+            _why_pool = ""
+    except Exception:
+        pass
+    pool.append(_why_pool)
     for line in pool:
         if line and line not in out:
             out.append(line)
         if len(out) >= 2:
             break
     return out[:4]
+
+
+def _distinct_why_line(item):
+    """why_important minus the generic per-topic template (ADR-0009):
+    a template line is not a story-specific outline bullet."""
+    why = clean(item.get("why_important", ""))
+    why = re.sub(r"^\[পটভূমি\]\s*", "", why)
+    if not why:
+        return ""
+    try:
+        import duplicate_sections as _ds
+        if _ds.dedupe_enabled() and _ds.is_generic_template(why):
+            return ""
+    except Exception:
+        pass
+    return why
 
 
 def _build_written_prep(en_story, bn_story, item, ctx):
@@ -1466,8 +1490,7 @@ def _build_written_prep(en_story, bn_story, item, ctx):
                 # the Step 8 question, outline from the story's own
                 # why-line + fact lines (the generic template) --
                 # the gate needs 2-4 outline bullets.
-                _why = clean(item.get("why_important", ""))
-                _why = re.sub(r"^\[পটভূমি\]\s*", "", _why)
+                _why = _distinct_why_line(item)
                 _outline = ([_why] if _why else []) + fact_lines[:2]
                 _outline = _outline[:3]
                 if len(_outline) < 2:
@@ -1480,8 +1503,7 @@ def _build_written_prep(en_story, bn_story, item, ctx):
                              "was one run-on sentence)")
         break
     if analytical is None:
-        why = clean(item.get("why_important", ""))
-        why = re.sub(r"^\[পটভূমি\]\s*", "", why)
+        why = _distinct_why_line(item)
         outline = ([why] if why else []) + fact_lines[:2]
         outline = outline[:3]
         if len(outline) < 2:

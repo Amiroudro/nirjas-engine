@@ -268,6 +268,7 @@ CHECK_TITLES = {
     16: "CONTENT gate (Phase 3): runs/<date>/content-gate-<date>.json exists and passed — every number/date in every page story and every MCQ checked against the quoted source lines, no forecast stated as fact (Edition 20 GDP regression). A missing file FAILS.",
     17: "FRESHNESS (P0): <=50% of enabled routes stale in sources-<date>.json (DROPPED/paste excluded; small fallback route sets <20 enabled are exempt -- cached-article tiers must never be blocked by this check). Healthy Dec 18-20: 21-24% stale.",
     18: "ROUTE-HEALTH present (P0): route-health-<date>.json exists with >=1 route record, or edition stats carry a non-empty route_health summary.",
+    19: "DUPLICATE SECTIONS (ADR-0009): no prose section duplicates another within a story (why/exam_facts/exam_relevance/exam_qa vs one_liner/summary/key_facts; BN/EN digit-normalised). Advisory by default (NIRJAS_DUP_GATE=advisory); blocking only on NIRJAS_DUP_GATE=blocking after clean replay proof.",
 }
 
 
@@ -983,6 +984,34 @@ def check_gate(date_str, run_dir, staging_dir, editions_dir=None,
         f"route-health-{date_str}.json missing/empty and no "
         "stats.route_health -- route health not recorded")
 
+    # --- 19. Duplicate sections (ADR-0009) ------------------------------
+    # Advisory first: flags are reported, never block, until replay
+    # proof is clean and NIRJAS_DUP_GATE=blocking is set. Sticker
+    # evidence-sentence flags are advisory in every mode.
+    try:
+        sys.path.insert(0, str(HERE))
+        import duplicate_sections as _dupsec
+        _mode = _dupsec.gate_mode()
+        if _mode == "off":
+            put(19, True, "duplicate-section check off "
+                          "(NIRJAS_DUP_GATE=off)")
+        else:
+            _flags = _dupsec.check_edition(data, bn)
+            _summ = _dupsec.summarise(
+                _flags, len((data or {}).get("stories", []) or []))
+            _detail = (
+                f"{_mode}: {_summ['duplicate_flags']} duplicate-section "
+                f"flag(s) on {_summ['stories_flagged']}/"
+                f"{_summ['stories']} stories {_summ['pairs']}; "
+                f"{_summ['advisory_flags']} sticker advisory flag(s)")
+            if _mode == "blocking":
+                put(19, _summ["duplicate_flags"] == 0, _detail)
+            else:
+                put(19, True, _detail + " -- advisory, not blocking")
+    except Exception as exc:  # noqa: BLE001 - advisory must not break gate
+        put(19, True, f"duplicate-section check unavailable ({exc}) "
+                      "-- advisory, not blocking")
+
     checks = [results[n] for n in sorted(results)]
     context = {"data": data, "bn": bn, "edition": edition,
                "coverage_expected": expected_cov,
@@ -1030,16 +1059,19 @@ def check_renovated_standard(date_str, staging_dir):
         bn = load_json(staging_dir / f"bn-{date_str}.json")
     except Exception as exc:  # noqa: BLE001 - unreadable files fail the check
         return False, f"cannot load staged data/bn files: {exc}"
+    # ADR-0009: exam_qa is 0-2 DISTINCT Q&A (a Remember repeat is
+    # omitted, section hides); >2 still fails. Rollback editions
+    # carry exactly 2, which also passes.
     bad = []
     for s in data.get("stories", []):
         n = len(s.get("exam_qa", []))
-        if n != 2:
-            bad.append(f"{s.get('id')}: EN exam_qa {n} (want 2)")
+        if n > 2:
+            bad.append(f"{s.get('id')}: EN exam_qa {n} (want <=2)")
     bn_stories = bn.get("stories", {}) or {}
     for sid, bs in bn_stories.items():
         n = len(bs.get("exam_qa", []))
-        if n != 2:
-            bad.append(f"{sid}: BN exam_qa {n} (want 2)")
+        if n > 2:
+            bad.append(f"{sid}: BN exam_qa {n} (want <=2)")
     if bn.get("english_fallback_allowed") is not False:
         bad.append("BN english_fallback_allowed is not False")
     for s in data.get("stories", []):
@@ -1063,8 +1095,9 @@ def check_renovated_standard(date_str, staging_dir):
     n_stories = len(data.get("stories", []))
     n_img = sum(1 for s in data.get("stories", [])
                 if s.get("image_url"))
-    return True, (f"renovated standard OK: {n_stories} stories x exactly "
-                  f"2 EN + 2 BN exam_qa, BN english_fallback_allowed False; "
+    return True, (f"renovated standard OK: {n_stories} stories x <=2 "
+                  f"distinct EN + BN exam_qa (ADR-0009), "
+                  f"BN english_fallback_allowed False; "
                   f"image_url on {n_img}/{n_stories} stories "
                   f"({n_stories - n_img} '' — typographic banner)")
 

@@ -68,14 +68,14 @@ Story fields (every story carries all of these):
 | `image_url` | string | Lead image URL (og:image, URL only, never hosted) or `""` — the app shows a typographic banner for `""`. Never null, never a local path or data URI. |
 | `event_date`, `article_date` | string | Dates (`YYYY-MM-DD`). |
 | `summary` | string | English summary. |
-| `why_it_matters` | string | Why the story matters for the exam. |
+| `why_it_matters` | string | Why the story matters; `""` when no distinct source-supported context sentence exists (ADR-0009, section hides). |
 | `exam_facts`, `key_facts` | arrays | Verified facts. |
 | `exam_relevance` | string | Exam relevance note. |
 | `key_people`, `figures` | arrays | People / figures in the story. |
 | `sources` | array | `[{publication, headline, …}]` — the story's sources. |
 | `one_liner` | string | One-line summary. |
 | `what_happened` | string | What happened, in prose. |
-| `exam_qa` | array (exactly 2) | Short Q&A per story (renovated standard). |
+| `exam_qa` | array (0-2) | Distinct short Q&A per story; Remember repeats omitted (ADR-0009). Exactly 2 on rollback editions. |
 | `recall_cards` | array | SRS recall cards for the story. |
 | `keywords` | array | Keywords. |
 | `detail` | string | Longer detail text. |

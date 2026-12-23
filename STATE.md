@@ -1,5 +1,18 @@
 # STATE
 
+Duplicate sections (ADR-0009, 2026-12-23): converter omits
+why/exam_relevance/exam_facts when they would duplicate another
+section (no distinct context sentence exists in the pipeline);
+exam_qa 0-2 distinct (Remember repeats dropped); gate check 19
+duplicate-sections ADVISORY (NIRJAS_DUP_GATE=blocking to enforce,
+=off to skip); rollback NIRJAS_DEDUPE_SECTIONS=0, fallback tiers
+force rollback+advisory. Replay Dec22/23 convert: 30/20/10/25/5,
+dup flags 0, bn_sense 0 severe, check19 blocking PASS; local gate
+18/19 (check15 pre-existing stale app assets). Editions-repo
+renovated validator must accept <=2 exam_qa + empty why/exam_facts
+before first deduped publish. Promote gate to blocking after one
+clean live edition + repair scripts stop reintroducing templates.
+
 Phase: P1 selection + P2 language LIVE from 2026-12-21 (ADR-0004/0005).
 P2 proof Dec19/20: yield 30/22, gate 18/18, bn_sense 0 severe;
 cross-day stale guard + EN composer fixes; rollback
