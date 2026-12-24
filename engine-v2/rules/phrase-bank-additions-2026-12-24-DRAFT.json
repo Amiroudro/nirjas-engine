@@ -1,0 +1,92 @@
+[
+  {
+    "p": "medical admission",
+    "bn": "মেডিকেল ভর্তি",
+    "explanation": "Admission to a medical college or course for studying medicine.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "bank credit",
+    "bn": "ব্যাংক ঋণ",
+    "explanation": "Loans and other credit that banks provide to borrowers.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "bonded warehouse",
+    "bn": "বন্ডেড গুদাম",
+    "explanation": "A customs-controlled warehouse where imported goods are stored without paying duty until they are used or exported.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "banking reform",
+    "bn": "ব্যাংকিং সংস্কার",
+    "explanation": "Changes made to improve how banks are governed, supervised and run.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "chief executive",
+    "bn": "প্রধান নির্বাহী",
+    "explanation": "The highest-ranking officer responsible for running an organisation.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "commercial banks",
+    "bn": "বাণিজ্যিক ব্যাংক",
+    "explanation": "Banks that take deposits from the public and lend money to individuals and businesses.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "corporate sector",
+    "bn": "করপোরেট খাত",
+    "explanation": "Large companies and businesses as a part of the economy.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "cybersecurity risks",
+    "bn": "সাইবার নিরাপত্তা ঝুঁকি",
+    "explanation": "Threats of attack, theft or damage to computer systems and digital data.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "fatality rate",
+    "bn": "মৃত্যুহার",
+    "explanation": "The proportion of people with a disease or in an incident who die.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "financial year",
+    "bn": "অর্থবছর",
+    "explanation": "The twelve-month period used for accounting and government budgets.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "implementation rate",
+    "bn": "বাস্তবায়নের হার",
+    "explanation": "How much of a planned programme or budget has actually been carried out, usually as a percentage.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "judicial independence",
+    "bn": "বিচার বিভাগের স্বাধীনতা",
+    "explanation": "The freedom of courts and judges to decide cases without interference from the government or others.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "jute products",
+    "bn": "পাটজাত পণ্য",
+    "explanation": "Goods made from jute fibre, such as bags, yarn and cloth.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "remittance receipts",
+    "bn": "রেমিট্যান্স প্রাপ্তি",
+    "explanation": "Money sent home by workers abroad and received in their own country.",
+    "type": "Noun phrase"
+  },
+  {
+    "p": "tax burden",
+    "bn": "করের বোঝা",
+    "explanation": "The total amount of tax a person, business or sector has to pay.",
+    "type": "Noun phrase"
+  }
+]

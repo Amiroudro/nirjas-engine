@@ -1,231 +1,231 @@
 {
   "Bing News: Bangladesh": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:15+00:00"
+    "last_success": "2026-12-24T01:59:17+00:00"
   },
   "Bing News: Bangladesh economy": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:16+00:00"
+    "last_success": "2026-12-24T01:59:18+00:00"
   },
   "Bing News: Bangladesh politics": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:17+00:00"
+    "last_success": "2026-12-24T01:59:19+00:00"
   },
   "Bing News: Bangladesh bank": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:18+00:00"
+    "last_success": "2026-12-24T01:59:21+00:00"
   },
   "Bing News: Bangladesh education jobs": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:19+00:00"
+    "last_success": "2026-12-24T01:59:22+00:00"
   },
   "Bing News: site:thedailystar.net": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:20+00:00"
+    "last_success": "2026-12-24T01:59:23+00:00"
   },
   "Bing News: site:tbsnews.net": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:21+00:00"
+    "last_success": "2026-12-24T01:59:24+00:00"
   },
   "Bing News: site:dhakatribune.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:23+00:00"
+    "last_success": "2026-12-24T01:59:25+00:00"
   },
   "Bing News: site:thefinancialexpress.com.bd": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:23+00:00"
+    "last_success": "2026-12-24T01:59:26+00:00"
   },
   "Bing News: site:en.prothomalo.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:24+00:00"
+    "last_success": "2026-12-24T01:59:27+00:00"
   },
   "Bing News: site:ittefaq.com.bd": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:25+00:00"
+    "last_success": "2026-12-24T01:59:28+00:00"
   },
   "Bing News: site:banglatribune.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:26+00:00"
+    "last_success": "2026-12-24T01:59:30+00:00"
   },
   "Bing News: site:jagonews24.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:26+00:00"
+    "last_success": "2026-12-24T01:59:31+00:00"
   },
   "Bing News: site:bdnews24.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:27+00:00"
+    "last_success": "2026-12-24T01:59:32+00:00"
   },
   "Bing News: site:unb.com.bd": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:28+00:00"
+    "last_success": "2026-12-24T01:59:33+00:00"
   },
   "Bing News: site:bssnews.net": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:29+00:00"
+    "last_success": "2026-12-24T01:59:34+00:00"
   },
   "Bing News: site:newagebd.net": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:30+00:00"
+    "last_success": "2026-12-24T01:59:35+00:00"
   },
   "Prothom Alo English": {
     "method": "rss",
-    "last_success": "2026-12-19T01:59:46+00:00"
+    "last_success": "2026-12-24T01:59:52+00:00"
   },
   "Prothom Alo English news sitemap": {
     "method": "sitemap",
-    "last_success": "2026-12-19T01:59:46+00:00"
+    "last_success": "2026-12-24T01:59:53+00:00"
   },
   "Editorial Bing: site:thedailystar.net/opinion": {
     "method": "bing-rss-editorial",
-    "last_success": "2026-12-19T01:59:47+00:00"
+    "last_success": "2026-12-24T01:59:53+00:00"
   },
   "Editorial Bing: site:en.prothomalo.com/opinion": {
     "method": "bing-rss-editorial",
-    "last_success": "2026-12-19T01:59:48+00:00"
+    "last_success": "2026-12-24T01:59:55+00:00"
   },
   "Editorial Bing: site:tbsnews.net/thoughts": {
     "method": "bing-rss-editorial",
-    "last_success": "2026-12-19T01:59:49+00:00"
+    "last_success": "2026-12-24T01:59:55+00:00"
   },
   "Editorial Bing: site:thefinancialexpress.com.bd/editorial": {
     "method": "bing-rss-editorial",
-    "last_success": "2026-12-19T01:59:50+00:00"
+    "last_success": "2026-12-24T01:59:57+00:00"
   },
   "Editorial Bing: site:dhakatribune.com/opinion": {
     "method": "bing-rss-editorial",
-    "last_success": "2026-12-19T01:59:51+00:00"
+    "last_success": "2026-12-24T01:59:58+00:00"
   },
   "TBS sitemap index": {
     "method": "sitemap-index",
-    "last_success": "2026-12-19T01:59:54+00:00"
+    "last_success": "2026-12-24T02:00:01+00:00"
   },
   "TBS sitemap 2026-1": {
     "method": "sitemap",
-    "last_success": "2026-12-19T02:00:09+00:00"
+    "last_success": "2026-12-21T08:40:57+00:00"
   },
   "TBS sitemap 2026-2": {
     "method": "sitemap",
-    "last_success": "2026-12-19T02:00:15+00:00"
+    "last_success": "2026-12-24T02:00:11+00:00"
   },
   "TBS sitemap 2025-1": {
     "method": "sitemap",
-    "last_success": "2026-12-10T01:59:57+00:00"
+    "last_success": "2026-12-21T08:41:16+00:00"
   },
   "TBS sitemap 2019-1": {
     "method": "sitemap",
-    "last_success": "2026-12-18T01:59:59+00:00"
+    "last_success": "2026-12-21T08:41:23+00:00"
   },
   "Jugantor news sitemap": {
     "method": "sitemap",
-    "last_success": "2026-12-19T02:00:19+00:00"
+    "last_success": "2026-12-24T02:00:15+00:00"
   },
   "Prothom Alo Bangla": {
     "method": "rss",
-    "last_success": "2026-12-19T02:00:21+00:00"
+    "last_success": "2026-12-24T02:00:18+00:00"
   },
   "Prothom Alo Bangla news sitemap": {
     "method": "sitemap",
-    "last_success": "2026-12-19T02:00:22+00:00"
+    "last_success": "2026-12-24T02:00:19+00:00"
   },
   "bdnews24 news sitemap": {
     "method": "sitemap",
-    "last_success": "2026-12-19T02:00:23+00:00"
+    "last_success": "2026-12-24T02:00:20+00:00"
   },
   "Daily Star sitemap 2026": {
     "method": "sitemap",
-    "last_success": "2026-12-19T02:00:59+00:00"
+    "last_success": "2026-12-24T02:00:51+00:00"
   },
   "Daily Star section: Business": {
     "method": "section",
-    "last_success": "2026-12-19T02:01:02+00:00"
+    "last_success": "2026-12-22T02:01:29+00:00"
   },
   "Daily Star section: World": {
     "method": "section",
-    "last_success": "2026-12-19T02:01:03+00:00"
+    "last_success": "2026-12-22T02:01:30+00:00"
   },
   "Daily Star section: Bangladesh": {
     "method": "section",
-    "last_success": "2026-12-19T02:01:01+00:00"
+    "last_success": "2026-12-22T02:01:28+00:00"
   },
   "Bing News: site:dhakapost.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:31+00:00"
+    "last_success": "2026-12-24T01:59:36+00:00"
   },
   "Bing News: site:daily-sun.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:32+00:00"
+    "last_success": "2026-12-24T01:59:37+00:00"
   },
   "Bing News: site:rtvonline.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:32+00:00"
+    "last_success": "2026-12-24T01:59:38+00:00"
   },
   "Bing News: site:sarabangla.net": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:33+00:00"
+    "last_success": "2026-12-24T01:59:39+00:00"
   },
   "Bing News: site:newsbangla24.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:35+00:00"
+    "last_success": "2026-12-24T01:59:40+00:00"
   },
   "Bing News: site:bangladeshpost.net": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:36+00:00"
+    "last_success": "2026-12-24T01:59:41+00:00"
   },
   "Bing News: site:dailyasianage.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:37+00:00"
+    "last_success": "2026-12-24T01:59:42+00:00"
   },
   "Bing News: site:dailynayadiganta.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:38+00:00"
+    "last_success": "2026-12-24T01:59:43+00:00"
   },
   "Bing News: site:dailyinqilab.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:39+00:00"
+    "last_success": "2026-12-24T01:59:44+00:00"
   },
   "Bing News: site:deshrupantor.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:39+00:00"
+    "last_success": "2026-12-24T01:59:46+00:00"
   },
   "Bing News: site:kalbela.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:41+00:00"
+    "last_success": "2026-12-24T01:59:47+00:00"
   },
   "Bing News: site:shomoyeralo.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:42+00:00"
+    "last_success": "2026-12-24T01:59:48+00:00"
   },
   "Bing News: site:observerbd.com": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:43+00:00"
+    "last_success": "2026-12-24T01:59:49+00:00"
   },
   "Bing News: site:en.ittefaq.com.bd": {
     "method": "bing-rss",
-    "last_success": "2026-12-19T01:59:44+00:00"
+    "last_success": "2026-12-24T01:59:49+00:00"
   },
   "Daily Bangladesh news sitemap": {
     "method": "sitemap",
-    "last_success": "2026-12-19T02:00:25+00:00"
+    "last_success": "2026-12-24T02:00:22+00:00"
   },
   "Ajker Patrika news sitemap": {
     "method": "sitemap",
-    "last_success": "2026-12-19T02:00:29+00:00"
+    "last_success": "2026-12-24T02:00:25+00:00"
   },
   "Amar Desh news sitemap": {
     "method": "sitemap",
-    "last_success": "2026-12-19T02:00:34+00:00"
+    "last_success": "2026-12-24T02:00:28+00:00"
   },
   "The Bangladesh Today": {
     "method": "rss",
-    "last_success": "2026-12-19T02:00:37+00:00"
+    "last_success": "2026-12-24T02:00:31+00:00"
   },
   "Daily Azadi": {
     "method": "rss",
-    "last_success": "2026-12-19T02:00:45+00:00"
+    "last_success": "2026-12-24T02:00:37+00:00"
   },
   "Sonali Sangbad": {
     "method": "rss",
-    "last_success": "2026-12-19T02:00:50+00:00"
+    "last_success": "2026-12-24T02:00:42+00:00"
   },
   "TBS sitemap 2024-2": {
     "method": "sitemap",
@@ -237,50 +237,50 @@
   },
   "Sarabangla": {
     "method": "registry-rss",
-    "last_success": "2026-12-19T02:00:51+00:00"
+    "last_success": "2026-12-24T02:00:43+00:00"
   },
   "Dinkal Digital": {
     "method": "registry-news-sitemap",
-    "last_success": "2026-12-19T02:00:52+00:00"
+    "last_success": "2026-12-24T02:00:44+00:00"
   },
   "NewsBangla24": {
     "method": "registry-news-sitemap",
-    "last_success": "2026-12-19T02:00:53+00:00"
+    "last_success": "2026-12-24T02:00:45+00:00"
   },
   "Amar Sangbad": {
     "method": "registry-news-sitemap",
-    "last_success": "2026-12-19T02:00:53+00:00"
+    "last_success": "2026-12-24T02:00:45+00:00"
   },
   "Dainik Bangla": {
     "method": "registry-news-sitemap",
-    "last_success": "2026-12-19T02:00:53+00:00"
+    "last_success": "2026-12-24T02:00:45+00:00"
   },
   "The Business Standard": {
     "method": "registry-news-sitemap",
-    "last_success": "2026-12-19T02:00:54+00:00"
+    "last_success": "2026-12-24T02:00:47+00:00"
   },
   "Risingbd": {
     "method": "registry-bing",
-    "last_success": "2026-12-19T02:00:54+00:00"
+    "last_success": "2026-12-24T02:00:46+00:00"
   },
   "The Daily Star": {
     "method": "registry-news-sitemap",
-    "last_success": "2026-12-19T02:00:54+00:00"
+    "last_success": "2026-12-24T02:00:47+00:00"
   },
   "Alokito Bangladesh": {
     "method": "registry-bing",
-    "last_success": "2026-12-19T02:00:54+00:00"
+    "last_success": "2026-12-24T02:00:46+00:00"
   },
   "Bonik Barta": {
     "method": "registry-bing",
-    "last_success": "2026-12-19T02:00:54+00:00"
+    "last_success": "2026-12-24T02:00:46+00:00"
   },
   "Dainik Purbokone": {
     "method": "registry-api",
-    "last_success": "2026-12-19T02:00:56+00:00"
+    "last_success": "2026-12-24T02:00:45+00:00"
   },
   "The Sangbad": {
     "method": "registry-news-sitemap",
-    "last_success": "2026-12-19T02:00:56+00:00"
+    "last_success": "2026-12-24T02:00:48+00:00"
   }
 }

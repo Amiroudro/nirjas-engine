@@ -1,5 +1,9 @@
 # BACKLOG
 
+- Within-day cross-language duplicate guard (Dec24 servers/
+  compensation pairs still caught by eye-read only); cross-day
+  guard Dec23-24 fixes landed, unaided clean-at-30 unproven.
+
 - Duplicate sections ADR-0009: promote gate check 19 advisory ->
   blocking after one clean live edition; update editions-repo
   renovated validator (<=2 exam_qa, empty why/exam_facts) before

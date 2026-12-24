@@ -145,6 +145,63 @@ class TestClassify(unittest.TestCase):
         label, ev = classify(cand, prior, candidate_date="2026-12-20")
         self.assertEqual(label, "stale_repeat", ev)
 
+    def test_same_url_bengali_headline_is_stale(self):
+        # Dec 24 Ecnec repeat: page item had no published date and
+        # the BN marker অনুমোদন read as a new outcome, but the URL
+        # was the prior story's own source.
+        prior = [story("CA02",
+                       "Ecnec approves 14 projects worth "
+                       "Tk14,000 crore",
+                       "Ecnec approved 14 projects.",
+                       edition="2026-12-23",
+                       url="https://example.com/ecnec")]
+        cand = {"id": "a2790",
+                "headline": "একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন",
+                "sources": [{"name": "Wire",
+                             "url": "https://example.com/ecnec"}]}
+        label, ev = classify(cand, prior, candidate_date="2026-12-24")
+        self.assertEqual(label, "stale_repeat", ev)
+
+    def test_predating_article_precise_figure_is_stale(self):
+        # Dec 24 Ecnec again, other source: Dec 22 article, precise
+        # 14,032 vs prior rounded 14,000 is not a development.
+        prior = [story("CA02",
+                       "Ecnec approves 14 projects worth "
+                       "Tk14,000 crore",
+                       "Ecnec approved 14 projects.",
+                       edition="2026-12-23",
+                       url="https://example.com/ecnec-bn")]
+        cand = {"id": "a505",
+                "headline": "Ecnec okays 14 projects worth "
+                            "Tk14,032cr",
+                "published": "2026-12-22T21:41:26+06:00",
+                "url": "https://example.com/ecnec-en"}
+        label, ev = classify(cand, prior, candidate_date="2026-12-24")
+        self.assertEqual(label, "stale_repeat", ev)
+
+    def test_bengali_candidate_matches_english_prior_keywords(self):
+        # Dec 24 Grameenphone repeat: BN headline, EN prior, matched
+        # via prior BN keywords + ১ লাখ == 100,000.
+        prior = [story("CA15",
+                       "Grameenphone–National University deal to "
+                       "skill 100,000 students a year",
+                       "Grameenphone and the National University "
+                       "have signed a deal to develop the skills "
+                       "of 100,000 students a year.",
+                       edition="2026-12-22",
+                       url="https://example.com/gp-en")]
+        prior[0]["keywords"] = ["বছরে", "শিক্ষার্থীর", "দক্ষতা",
+                                "উন্নয়নে", "গ্রামীণফোন"]
+        cand = {"id": "a1449",
+                "headline": "১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে "
+                            "গ্রামীণফোন একাডেমি ও জাতীয় "
+                            "বিশ্ববিদ্যালয়ের উদ্যোগ",
+                "published": "2026-12-22T09:13:39Z",
+                "url": "https://example.com/gp-bn"}
+        label, ev = classify(cand, prior, candidate_date="2026-12-24")
+        self.assertEqual(label, "stale_repeat", ev)
+        self.assertEqual(ev["matched_prior_id"], "CA15")
+
     def test_partition(self):
         prior = [story("CA19", SHIP, "Tk 22,000 wage demanded.")]
         cands = [story("CA01", SHIP, "Tk 22,000 wage demanded.",
@@ -185,6 +242,13 @@ class TestLoaderAndNumerals(unittest.TestCase):
                          {"22000", "9.25"})
         self.assertEqual(numerals("সাতজন নিহত, ৯ আহত"), {"7", "9"})
         self.assertEqual(numerals("five shot on 2026-12-19"), {"5"})
+        # scale words: mantissa replaced, BN and EN agree
+        self.assertEqual(numerals("১ লাখ শিক্ষার্থী"), {"100000"})
+        self.assertEqual(numerals("100,000 students"), {"100000"})
+        self.assertEqual(numerals("১৪ হাজার কোটি টাকা"),
+                         numerals("Tk14,000 crore"))
+        self.assertEqual(numerals("Tk14,032cr"),
+                         {str(14032 * 10_000_000)})
 
 
 if __name__ == "__main__":

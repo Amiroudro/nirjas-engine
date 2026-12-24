@@ -7,3 +7,24 @@ dist/
 .venv/
 review*.json
 partner-input/
+# secrets / signing — never commit
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.key
+keystore.properties
+credentials*
+*secret*
+# local run/state artifacts (publishing truth is nirjas-editions)
+*.bak-*
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+engine-v2/state/*.db
+engine-v2/runs/
+editions/
+editions-backup-*/
+backfill-scratch/
+proof/
+repo-sync-batches/

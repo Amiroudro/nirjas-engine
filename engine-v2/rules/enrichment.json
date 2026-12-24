@@ -2209,6 +2209,81 @@
       "collocations": "a competitive bidding process; awarded without competitive bidding; bypassing open competitive bidding",
       "provenance": "hand-checked and trimmed from auto-draft 2026-12-22 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-19.json; items-2026-12-20.json)",
       "usage": "News; economy reporting"
+    },
+    "medical admission": {
+      "collocations": "medical admission test results; medical admission result",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-21.json)",
+      "usage": "News; education reporting"
+    },
+    "bank credit": {
+      "collocations": "per capita bank credit data; per capita bank credit",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-21.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "bonded warehouse": {
+      "collocations": "bonded warehouse misuse; misuse of bonded warehouse facilities; bonded warehouse facilities",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-21.json)",
+      "usage": "News; trade and customs reporting"
+    },
+    "banking reform": {
+      "collocations": "$3b for banking reform",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-22.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "chief executive": {
+      "collocations": "chief executive officer; bank's chief executive",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-21.json; items-2026-12-22.json)",
+      "usage": "News; business reporting"
+    },
+    "commercial banks": {
+      "collocations": "advised commercial banks to allocate; rely on commercial banks",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-21.json; items-2026-12-23.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "corporate sector": {
+      "collocations": "to the corporate sector; for the corporate sector; in the corporate sector",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-21.json; items-2026-12-22.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "cybersecurity risks": {
+      "collocations": "over cybersecurity risks; possible cybersecurity risks",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-22.json; items-2026-12-23.json)",
+      "usage": "News; banking and technology reporting"
+    },
+    "fatality rate": {
+      "collocations": "fatality rate stands at; average fatality rate; fatality rate of",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-22.json)",
+      "usage": "News; health reporting"
+    },
+    "financial year": {
+      "collocations": "2025–26 financial year; during the financial year",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-21.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "implementation rate": {
+      "collocations": "highest implementation rate; implementation rate of",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-22.json)",
+      "usage": "News; economy and development reporting"
+    },
+    "judicial independence": {
+      "collocations": "judicial independence still",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-21.json)",
+      "usage": "News; legal reporting"
+    },
+    "jute products": {
+      "collocations": "high-value jute products; diversified jute products",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-21.json)",
+      "usage": "News; trade and economy reporting"
+    },
+    "remittance receipts": {
+      "collocations": "for remittance receipts",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-21.json)",
+      "usage": "News; banking and economy reporting"
+    },
+    "tax burden": {
+      "collocations": "overall tax burden on; total tax burden on imports",
+      "provenance": "hand-checked and trimmed from auto-draft 2026-12-24 -- hand-check required; collocations are verbatim windows from recent kept stories (items-2026-12-22.json)",
+      "usage": "News; banking and economy reporting"
     }
   },
   "words": {

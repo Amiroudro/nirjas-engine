@@ -18,7 +18,7 @@ Every morning it collects Bangladeshi + world news from ~55 publishers
 (46 collecting as of 2026-12-19; see `docs/publisher-routes-2026-12-19/`),
 selects exam-relevant stories for BCS/Bank job preparation, composes English +
 Bengali study editions (stories, vocabulary words, phrases, MCQs, revision),
-runs a 16-check publish gate, and publishes to `nirjas-editions`.
+runs a 19-check publish gate (check 19 duplicate-sections advisory, ADR-0009), and publishes to `nirjas-editions`.
 
 Current edition shape: **30 stories / 20 words / 10 phrases / 25 MCQs / 5 revision**.
 2026-12-19 edition: 30 stories, gate 16/16 (see
@@ -39,7 +39,11 @@ Current edition shape: **30 stories / 20 words / 10 phrases / 25 MCQs / 5 revisi
   - `convert_to_app.py` — converts page → app edition JSON (EN + BN overlay)
   - `sentence_composer.py` — EN↔BN sentence/headline composition
   - `bn_sense_gate.py` + `tools/bn_sense_check.py` — Bengali-sense checker
-  - `publish_v2.py` — 16-check publish gate
+  - `publish_v2.py` — 19-check publish gate
+  - `cross_day_guard.py` — cross-day repeat guard (same-URL always stale;
+    predating article never an update; lakh/crore scale numerals;
+    Bengali-keyword cross-language matching; Dec 23–24 fixes,
+    tests `tests/test_p2_cross_day.py` 15/15)
   - `cross_source.py`, `route_health.py`, `fetch_guard.py`,
     `rights_registry.py` — advisory corroboration, route health, fetch
     discipline, rights registry (0 approved; no permission on record)
@@ -47,7 +51,7 @@ Current edition shape: **30 stories / 20 words / 10 phrases / 25 MCQs / 5 revisi
   - `tests/` — test suites (bn_sense gate, content gate, adoption, story count)
 
 ## Non-negotiable rules
-- **Gate is 16/16 or it does not publish.** Never loosen the gate silently;
+- **Gate is 19/19 or it does not publish** (check 19 advisory). Never loosen the gate silently;
   gate changes need Rudro's explicit approval.
 - **Bengali-sense hard stop:** any severe flag in a new edition fails check 12
   (archive never scanned). Repair-first loop deletes/replaces garble; fallback

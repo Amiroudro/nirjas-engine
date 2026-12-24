@@ -93,7 +93,12 @@ RUNS_DIR = ENGINE_V2 / "runs"
 PY = sys.executable
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-GATE_TOTAL = 18  # 15 form + 16 content + 17 freshness + 18 route-health (P0)
+GATE_TOTAL = 19  # 15 form + 16 content + 17 freshness + 18 route-health (P0)
+# + 19 duplicate-sections advisory (ADR-0009, added 2026-12-23).
+# 2026-12-24 regression: this stayed 18 after check 19 landed, so a
+# 19/19 READY gate was treated as failure, the expanded 30-story
+# edition was discarded for the standard-15 retry, and the fallback
+# tiers then ran until the process was killed -- nothing published.
 AUTO_REVIEWER = "auto-15/15 (Rudro's rule 2026-11-15)"
 
 
@@ -241,10 +246,10 @@ def try_publish(date, run_dir, staging, editions_dir, app_editions_dir,
     """Publish only with approval. Returns (published, reason)."""
     appr_path = Path(run_dir) / f"approval-{date}.json"
     if auto_publish:
-        notes = ("Auto-publish on 18/18 under Rudro's rule 2026-11-15 "
+        notes = ("Auto-publish on 19/19 under Rudro's rule 2026-11-15 "
                  "(reviewer 'auto-15/15' is the historical name of the "
-                 "grant; the gate is now 18 checks (Phase 3 content + P0 "
-                 "freshness/route-health). "
+                 "grant; the gate is now 19 checks (Phase 3 content + P0 "
+                 "freshness/route-health + duplicate-sections advisory). "
                  "Checks 1-15 verify form, check 16 verifies content "
                  "against quoted sources (Edition 7 / Edition 20 "
                  "lessons) -- spot-check before relying on it.")
@@ -459,7 +464,7 @@ def _main_impl(argv=None):
 
     published, published_reason = False, ""
     gate_ok = bool(gate_review) and not gate_review["failed"] \
-        and len(gate_review["passed"]) == GATE_TOTAL
+        and len(gate_review["passed"]) == gate_review["total"] == GATE_TOTAL
     if gate_review is not None:
         report["gate"] = (f"{gate_review['tally']} "
                           f"(engine {gate_review.get('engine') or '?'}; "

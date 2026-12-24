@@ -1,5 +1,18 @@
 # STATE
 
+Cross-day guard second fix (2026-12-24, pushed with this note):
+identical source URL always stale; article predating prior edition
+never an update (no figure-precision exception); scale numerals
+(lakh/লাখ, crore/কোটি/cr, thousand/হাজার, million, billion/bn) so
+১ লাখ == 100,000; cross-language arm >=3 shared headline/keyword
+tokens + distinctive shared numeral. Tests 15/15
+(engine-v2/tests/test_p2_cross_day.py). Replay Dec22-24: every flip
+a genuine repeat. Converter now logs guard crashes (fail-open,
+never silent) + matched_prior_id. nirjas-run.py GATE_TOTAL 18->19
+(Dec24 regression: 19/19 edition discarded, retries ~2h).
+Gate now 19 checks, check 19 advisory. Within-day cross-language
+duplicates still eye-read only. Phrase top-up Dec24 applied:
+bank 595->610 (+15), enrichment +15 (see rules/*2026-12-24*).
 Duplicate sections (ADR-0009, 2026-12-23): converter omits
 why/exam_relevance/exam_facts when they would duplicate another
 section (no distinct context sentence exists in the pipeline);

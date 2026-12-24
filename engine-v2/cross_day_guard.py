@@ -42,10 +42,13 @@ Design notes (deterministic, stdlib only, no invented content):
     summary + one_liner), NOT on figures/exam_facts: re-converting
     the same article extracts a different figure set each run, so
     figure-set differences are converter noise, not developments.
-  * Identical headline + identical source URL is always a stale
-    repeat: it is literally the same article re-collected, and any
-    summary difference is extraction noise. A genuine follow-up
-    arrives under a new URL and/or a changed headline.
+  * Identical source URL is always a stale repeat: it is
+    literally the same article re-collected, whatever the headline
+    language or verb, and any summary difference is extraction
+    noise. A genuine follow-up arrives under a new URL. Likewise
+    an article dated before the prior edition ran is re-collected
+    coverage, never an update -- a more precise figure in its
+    headline (14,032 vs a rounded 14,000) is not a development.
   * Dates: the candidate's date is its EDITION date
     (edition_date / candidate_date / date, or the candidate_date
     argument) -- never article_date, because a Dec 18 article
@@ -161,16 +164,47 @@ def content_tokens(text):
     return tokens
 
 
+_SCALE_WORDS = {
+    "thousand": 1_000, "হাজার": 1_000,
+    "lakh": 100_000, "লাখ": 100_000, "লক্ষ": 100_000,
+    "million": 1_000_000,
+    "crore": 10_000_000, "কোটি": 10_000_000, "cr": 10_000_000,
+    "billion": 1_000_000_000, "bn": 1_000_000_000,
+}
+
+
 def numerals(text):
     """Numeral set of a text, normalised: BN digits folded,
     thousands commas removed, word numerals (two..twenty) folded,
-    ISO dates and bare years (1900-2099) excluded -- a year
-    changing is not a development, a toll changing is."""
+    scale words applied (1 lakh / ১ লাখ == 100000, 14 thousand
+    crore == 14000 crore -- the Dec 24 Grameenphone repeat hid
+    behind ১ লাখ vs the prior edition's 100,000), ISO dates and
+    bare years (1900-2099) excluded -- a year changing is not a
+    development, a toll changing is. A scaled figure replaces its
+    raw mantissa, so "1 lakh" does not also register a bare "1"
+    that would read as a new headline figure."""
     tn = _norm(text)
     tn = re.sub(r"\b\d{4}-\d{2}-\d{2}\b", " ", tn)
     found = set()
-    for raw in re.findall(r"\d[\d,]*(?:\.\d+)?", tn):
-        value = raw.replace(",", "").rstrip(".")
+    scaled_spans = []
+    scale_alt = "|".join(sorted(_SCALE_WORDS, key=len, reverse=True))
+    for m in re.finditer(
+            r"(\d[\d,]*(?:\.\d+)?)\s*(" + scale_alt + r")"
+            r"(?:\s*(" + scale_alt + r"))?(?![a-z])", tn):
+        mantissa = float(m.group(1).replace(",", ""))
+        factor = _SCALE_WORDS[m.group(2)]
+        # Compound only for "14 thousand crore" / ১৪ হাজার কোটি;
+        # "1 lakh 50 thousand" is a sum, not a product.
+        if m.group(3) and m.group(2) in ("thousand", "হাজার"):
+            factor *= _SCALE_WORDS[m.group(3)]
+        value = mantissa * factor
+        found.add(str(int(value)) if value == int(value)
+                  else str(value).rstrip("0").rstrip("."))
+        scaled_spans.append(m.span(1))
+    for m in re.finditer(r"\d[\d,]*(?:\.\d+)?", tn):
+        if any(s <= m.start() < e for s, e in scaled_spans):
+            continue
+        value = m.group(0).replace(",", "").rstrip(".")
         if re.fullmatch(r"(19|20)\d{2}", value):
             continue
         if "." in value:
@@ -250,6 +284,18 @@ def _compare(candidate, prior):
     """Pairwise evidence + same-event verdict for one prior story."""
     c_head = content_tokens(_headline(candidate))
     p_head = content_tokens(_headline(prior))
+    # Cross-language anchor: a Bengali candidate headline shares no
+    # tokens with the prior English headline, but prior stories
+    # carry Bengali keywords (গ্রামীণফোন, শিক্ষার্থীর, দক্ষতা) that
+    # the candidate headline does share (Dec 24 Grameenphone
+    # repeat, classified "new" on headline overlap 0.0).
+    def _keyword_tokens(story):
+        kw = story.get("keywords") or []
+        if isinstance(kw, str):
+            kw = [kw]
+        return content_tokens(" ".join(str(k) for k in kw))
+    shared_match = (c_head | _keyword_tokens(candidate)) & \
+        (p_head | _keyword_tokens(prior))
     c_sum = content_tokens(candidate.get("summary") or "")
     p_sum = content_tokens(prior.get("summary") or "")
     shared_head = c_head & p_head
@@ -262,8 +308,8 @@ def _compare(candidate, prior):
     # the Dec 19/20 proof editions). Short headlines need numeral
     # + summary corroboration instead (below).
     same_headline = len(c_head) >= 3 and c_head == p_head
-    short_headline_repeat = (
-        bool(c_head) and c_head == p_head
+    short_headline_repeat = bool(
+        c_head and c_head == p_head
         and numerals(_headline(candidate))
         and numerals(_headline(candidate))
         == numerals(_headline(prior))
@@ -277,7 +323,11 @@ def _compare(candidate, prior):
     c_fp, p_fp = _fingerprint(candidate), _fingerprint(prior)
     same_fp = c_fp is not None and c_fp == p_fp
 
-    same_event = (
+    # bool(): the fingerprint arm ends in a set (distinctive_shared),
+    # and a set leaking into same_event crashed classify's best-match
+    # comparison (set > bool) -- swallowed by the caller's fail-open
+    # except, which let the Dec 23 bKash repeat publish.
+    same_event = bool(
         same_url
         or same_headline
         or short_headline_repeat
@@ -292,6 +342,10 @@ def _compare(candidate, prior):
         # cross-language: fingerprint + distinctive shared numeral
         or (same_fp and distinctive_shared)
         or (same_fp and len(shared_head) >= 2 and head_overlap >= 0.34)
+        # cross-language: >=3 shared headline/keyword tokens plus a
+        # distinctive shared numeral (scale-normalised, so
+        # ১ লাখ matches 100,000)
+        or (len(shared_match) >= 3 and distinctive_shared)
     )
     return {
         "same_event": same_event,
@@ -327,10 +381,38 @@ def _novelty(candidate, prior, cmp_evidence):
                         _norm(_headline(candidate))))
          & _DEVELOPMENT_MARKERS) - p_raw)
 
-    if cmp_evidence["same_headline"] and cmp_evidence["same_source_url"]:
+    # An article published before the prior edition ran cannot
+    # carry a development after it: a reworded headline verb
+    # ("signs" vs "deal", BN "শুরু" vs EN "starts") is not novelty
+    # when the article itself predates the prior coverage (Dec 23
+    # Grameenphone + income-tax repeats, both Dec 21 articles
+    # already covered Dec 22). Strictly-before only, so a same-day
+    # afternoon development still passes. No figure exception:
+    # Dec 24's Ecnec repeat was a Dec 22 article whose precise
+    # Tk14,032cr read as "new" against the prior edition's
+    # rounded Tk14,000 crore -- precision is not a development
+    # when the article predates the coverage.
+    article_date = (_parse_date(candidate.get("article_date"))
+                    or _parse_date(candidate.get("published"))
+                    or _parse_date(candidate.get("date")))
+    prior_date = _prior_date(prior)
+    predates_prior = bool(article_date and prior_date
+                          and article_date < prior_date)
+
+    if cmp_evidence["same_source_url"]:
+        # Same URL is literally the same article, whatever the
+        # headline language or verb: Dec 24's Ecnec repeat carried
+        # the prior story's own source URL, but page items carry
+        # no published date and the Bengali marker অনুমোদন read as
+        # a new outcome against the English prior.
         is_update, reason = False, (
-            "identical headline and source URL: same article "
-            "re-collected, no new development presented")
+            "identical source URL: same article re-collected, "
+            "no new development presented")
+    elif predates_prior:
+        is_update, reason = False, (
+            f"article dated {article_date} predates prior edition "
+            f"{prior_date}: re-collected coverage, headline "
+            "wording or figure precision is not a development")
     elif new_head_nums:
         is_update, reason = True, (
             f"new figure(s) in headline not in prior: {new_head_nums}")
